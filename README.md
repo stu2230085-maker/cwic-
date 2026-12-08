@@ -9,11 +9,20 @@ Hearts of Iron IV の大型 MOD **Cold War Iron Curtain: A World Divided (CWIC)*
 ├── descriptor.mod                  # HoI4 MOD 定義ファイル
 ├── localisation/
 │   └── japanese/
-│       └── replace/                # 日本語化テキストファイル (*_l_japanese.yml)
+│       └── replace/                # 日本語化済みテキスト (*_l_japanese.yml)
+├── original/
+│   └── english/                    # CWIC 本体の英語原文ファイル（翻訳元リファレンス）
 ├── .gitattributes
 ├── .gitignore
 └── README.md
 ```
+
+## 新しいファイルの翻訳手順
+
+1. `original/english/` から翻訳したい `*_l_english.yml` ファイルを選ぶ。
+2. `localisation/japanese/replace/` にコピーし、ファイル名を **`*_l_japanese.yml`** に変更する。
+3. ファイルの1行目を `l_english:` から **`l_japanese:`** に書き換える。
+4. `"..."` の中身を日本語に翻訳し、**UTF-8 with BOM** で保存する。
 
 ## 翻訳・編集時の注意点（重要）
 

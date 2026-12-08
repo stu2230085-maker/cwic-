@@ -1,0 +1,640 @@
+﻿l_english:
+#### Decisions ####
+ mission_click_cooldown:0 "Has started a mission recently"
+ payload_req_tt:0 "Weight: [?modifier@space_mission_weight|Y0]Kg < Capacity: $RIGHT|Y0$Kg."
+ cost_req_tt:0 "Cost: [?modifier@space_mission_cost|Y]B < Budget $RIGHT|Y$B."
+ risk_payload_req_tt:0 "Payload Reliability: [?modifier@space_mission_payload_reliability|Y0%%] < $RIGHT|Y0%%$."
+ risk_booster_req_tt:0 "Booster Reliability: [?modifier@space_mission_booster_reliability|Y0%%] < $RIGHT|Y0%%$."
+ risk_upper_stage_req_tt:0 "Upper Stage Reliability: [?modifier@space_mission_upper_stage_reliability|Y0%%] < $RIGHT|Y0%%$."
+ duration_req_tt:0 "Total Time:  [?total_time|0Y] Days > $RIGHT|Y0$ Day."
+ ongoing_flight:0 "Ongoing Flight."
+ calculate_launch_parameters:0 "Calculate Launch Parameters."
+ SPACE_MISSION_part1:0 "Build Phase"
+ SPACE_MISSION_part2:0 "Launch Phase"
+ SPACE_MISSION_part3:0 "Mission Operations Phase"
+ space_mission_payload_weight:0 "Payload Weight"
+ space_mission_payload_reliability:0 "Payload Reliability"
+ space_mission_booster_reliability:0 "Booster Reliability"
+ space_mission_upper_stage_reliability:0 "Upper Stage Reliability"
+ space_mission_cost:0 "Mission Cost"
+ space_mission_lift_capacity:0 "Booster Lift Capacity"
+ space_mission_weight:0 "Rocket Weight"
+ space_mission_reliability:0 "Rocket Reliability"
+ space_mission_mission_length:0 "Mission Length"
+ space_mission_building_length:0 "Construction Length"
+ mission:0 "Missions"
+ booster:0 "Boosters"
+ upper_stages:0 "Upper Stages"
+ launch_mission:0 "Start Mission"
+ space_missions:0 "Space Missions"
+ space_upper_stage_size:0 "Upper Size"
+ space_booster_size:0 "Booster Size"
+ #ideas#
+ Vanguard:0 "Vanguard"
+ Vanguard_desc:0 "An early American liquid-propellant rocket booster used in the Vanguard space program."
+
+ Lambda_45_booster:0 "Lambda 45"
+ Lambda_45_booster_desc:0 "Japanese solid-propellant booster known for early satellite launches."
+
+ Long_March_1_booster:0 "Long March 1"
+ Long_March_1_booster_desc:0 "Chinese liquid-propellant booster from the Long March rocket family."
+
+ R_7_booster:0 "R-7"
+ R_7_booster_desc:0 "The Soviet Union's iconic liquid-fueled booster, basis for many space missions."
+
+ Emeraude:0 "Emeraude"
+ Emeraude_desc:0 "French booster designed for medium-lift space launch vehicles."
+
+ Algol:0 "Algol"
+ Algol_desc:0 "A solid rocket motor used as a first stage for several American launch vehicles."
+
+ Jupiter_Booster:0 "Jupiter"
+ Jupiter_Booster_desc:0 "Heavy-lift liquid-propellant booster from the United States' early space efforts."
+
+ Nippon_1_Booster:0 "Nippon 1"
+ Nippon_1_Booster_desc:0 "Japanese booster used in early domestic launch vehicle designs."
+
+ Long_March_2_Booster:0 "Long March 2"
+ Long_March_2_Booster_desc:0 "An upgraded Chinese liquid-propellant booster for heavier payloads."
+
+ R_7_Vostok_Booster:0 "R-7 Vostok"
+ R_7_Vostok_Booster_desc:0 "Modified R-7 booster used for launching the first human into space."
+
+ Atlas_Booster:0 "Atlas"
+ Atlas_Booster_desc:0 "American liquid-fueled booster with numerous successful launches."
+
+ Tsyklon:0 "Tsyklon"
+ Tsyklon_desc:0 "Soviet reliable booster used for medium-lift space missions."
+
+ Ariane_1_Booster:0 "Ariane 1"
+ Ariane_1_Booster_desc:0 "European Space Agency's first Ariane series liquid-propellant booster."
+
+ Redstone_Booster:0 "Redstone"
+ Redstone_Booster_desc:0 "Early American ballistic missile booster adapted for space launches."
+
+ Delta_Booster:0 "Delta"
+ Delta_Booster_desc:0 "A versatile American rocket booster used extensively in space missions."
+
+ MU_3_Booster:0 "MU-3"
+ MU_3_Booster_desc:0 "Japanese medium-lift liquid-propellant booster."
+
+ Nippon_2_Booster:0 "Nippon 2"
+ Nippon_2_Booster_desc:0 "Advanced Japanese booster capable of heavy payloads."
+
+ Vega_Booster:0 "Vega"
+ Vega_Booster_desc:0 "European small-lift launch vehicle booster for versatile payloads."
+
+ R_7_Soyuz_Booster:0 "R-7 Soyuz"
+ R_7_Soyuz_Booster_desc:0 "Improved Soviet booster for the Soyuz launch vehicle."
+
+ Titan_II_Booster:0 "Titan II"
+ Titan_II_Booster_desc:0 "American medium-lift booster with dual-use missile and space applications."
+
+ UR_700:0 "Neutron"
+ UR_700_desc:0 "Soviet super heavy-lift booster designed for moon missions and more."
+ 
+ N1:0 "N1"
+ N1_desc:0 "Soviet super heavy-lift booster designed for moon missions."
+
+ Saturn_Ib:0 "Saturn Ib"
+ Saturn_Ib_desc:0 "American heavy-lift booster, part of the Apollo program."
+
+ Saturn_5:0 "Saturn V"
+ Saturn_5_desc:0 "Legendary American super heavy-lift booster that took astronauts to the Moon."
+
+ Delta_4:0 "Delta IV"
+ Delta_4_desc:0 "Modern American heavy-lift rocket booster."
+
+ Titan_3:0 "Titan III"
+ Titan_3_desc:0 "Versatile American medium-to-heavy booster used in various missions."
+
+ Proton:0 "Proton"
+ Proton_desc:0 "Soviet heavy-lift launch vehicle booster with extensive flight history."
+
+ Atlas_3:0 "Atlas III"
+ Atlas_3_desc:0 "American heavy-lift booster part of the Atlas rocket family."
+
+ MU_5:0 "MU-5"
+ MU_5_desc:0 "Japanese booster with enhanced payload capacity."
+
+ Long_March_5_Booster:0 "Long March 5"
+ Long_March_5_Booster_desc:0 "China's newest heavy-lift booster for ambitious space missions."
+
+ Zenit_RD_171:0 "Zenit RD-171"
+ Zenit_RD_171_desc:0 "Ukrainian liquid-propellant booster known for high thrust."
+
+ Ariane_5_Booster:0 "Ariane 5"
+ Ariane_5_Booster_desc:0 "European heavy-lift booster with reliable flight record."
+
+ Atlas_5:0 "Atlas V"
+ Atlas_5_desc:0 "Advanced American heavy-lift booster with multiple configurations."
+
+ H_2A:0 "H-IIA"
+ H_2A_desc:0 "Japanese heavy-lift liquid-propellant booster."
+
+ Titan_4:0 "Titan IV"
+ Titan_4_desc:0 "Heavy-lift American booster used for strategic payloads."
+
+ Viking:0 "Viking"
+ Viking_desc:0 "Early American upper stage used to boost payloads further into orbit."
+
+ Lambda_45_upper_stage:0 "Lambda 45"
+ Lambda_45_upper_stage_desc:0 "Japanese upper stage designed for small payload orbital insertion."
+
+ Long_March_1_upper_stage:0 "Long March 1"
+ Long_March_1_upper_stage_desc:0 "Chinese upper stage providing additional velocity to payloads."
+
+ R_7_upper_stage:0 "R-7"
+ R_7_upper_stage_desc:0 "Soviet upper stage designed to increase mission capabilities."
+
+ Topaze:0 "Topaze"
+ Topaze_desc:0 "French upper stage used for moderate payload deliveries."
+
+ Able:0 "Able"
+ Able_desc:0 "American upper stage with improved reliability and lift capacity."
+
+ Jupiter_Upper_stage:0 "Jupiter"
+ Jupiter_Upper_stage_desc:0 "Upper stage designed to enhance the Jupiter booster missions."
+
+ Nippon_1_Upper_Stage:0 "Nippon 1"
+ Nippon_1_Upper_Stage_desc:0 "Japanese upper stage for increased orbital insertion efficiency."
+
+ Scout:0 "Scout"
+ Scout_desc:0 "Lightweight American upper stage with moderate reliability."
+
+ Star_37:0 "Star 37"
+ Star_37_upper_stage_desc:0 "American solid rocket motor upper stage for precise orbital adjustments."
+
+ Redstone_Upper_Stage:0 "Redstone"
+ Redstone_Upper_Stage_desc:0 "Adapted from the Redstone missile for upper stage applications."
+
+ Ariane_1_Upper_Stage:0 "Ariane 1"
+ Ariane_1_Upper_Stage_desc:0 "European upper stage for improved payload delivery."
+
+ R_7_Vostok_Upper_Stage:0 "R-7 Vostok"
+ R_7_Vostok_Upper_Stage_desc:0 "Soviet upper stage complementing the Vostok launch vehicle."
+
+ Long_March_2_Upper_Stage:0 "Long March 2"
+ Long_March_2_Upper_Stage_desc:0 "Chinese upper stage for enhanced orbital insertion."
+
+ Delta_Upper_Stage:0 "Delta"
+ Delta_Upper_Stage_desc:0 "American upper stage with high reliability for various missions."
+
+ Nippon_2_Upper_Stage:0 "Nippon 2"
+ Nippon_2_Upper_Stage_desc:0 "Advanced Japanese upper stage with improved performance."
+
+ MU_3_Upper_Stage:0 "MU-3"
+ MU_3_Upper_Stage_desc:0 "Japanese upper stage with moderate reliability and cost."
+
+ Delta_K:0 "Delta-K"
+ Delta_K_desc:0 "American cryogenic upper stage used on Delta IV rockets."
+
+ Centaur_C:0 "Centaur C"
+ Centaur_C_desc:0 "High-performance American upper stage with versatile fuel options."
+
+ R_7_Soyuz_Upper_Stage:0 "R-7 Soyuz"
+ R_7_Soyuz_Upper_Stage_desc:0 "Soviet upper stage used for Soyuz missions."
+
+ Titan_II_Upper_Stage:0 "Titan II"
+ Titan_II_Upper_Stage_desc:0 "American upper stage used with Titan II rockets."
+
+ Blok_D:0 "Blok D"
+ Blok_D_desc:0 "Soviet upper stage designed for lunar missions."
+
+ Agena:0 "Agena"
+ Agena_desc:0 "Versatile American upper stage used for many space missions."
+
+ LK_700:0 "LK 700"
+ LK_700_desc:0 "Heavy Soviet upper stage designed for moon missions."
+
+ L3:0 "L3"
+ L3_desc:0 "Heavy Soviet upper stage designed for moon missions."
+
+ Long_March_2F:0 "Long March 2F"
+ Long_March_2F_desc:0 "Chinese upper stage used in crewed spaceflight."
+
+ Saturn_4b:0 "Saturn 4b"
+ Saturn_4b_desc:0 "American upper stage part of the Saturn family for heavy payloads."
+
+ Saturn_2:0 "Saturn II"
+ Saturn_2_desc:0 "Improved heavy-lift upper stage from the Saturn series."
+
+ Centaur_D:0 "Centaur D"
+ Centaur_D_desc:0 "An upgraded version of the Centaur upper stage with better performance."
+
+ Long_March_3:0 "Long March 3"
+ Long_March_3_desc:0 "Chinese upper stage for geostationary satellite launches."
+
+ Athena:0 "Athena"
+ Athena_desc:0 "American versatile upper stage for medium payloads."
+
+ Mu_5_Upper_Stage:0 "MU-5"
+ Mu_5_Upper_Stage_desc:0 "Japanese upper stage designed for larger payload capacities."
+
+ Blok_DM_2:0 "Blok DM-2"
+ Blok_DM_2_desc:0 "Improved Soviet upper stage for enhanced orbital maneuvers."
+
+ Buran:0 "Buran"
+ Buran_desc:0 "Soviet reusable spacecraft with significant payload capacity."
+ 
+ Sea_Dragon:0 "Sea Dragon"
+ Sea_Dragon_desc:0 "American spacecraft with significant payload capacity."
+
+ Hermes:0 "Hermes"
+ Hermes_desc:0 "European reusable spacecraft designed for crewed missions."
+
+ Space_Shuttle:0 "Space Shuttle"
+ Space_Shuttle_desc:0 "American reusable spacecraft combining crew transport and cargo delivery."
+
+ Hope:0 "Hope"
+ Hope_desc:0 "Japanese reusable spacecraft concept for crewed missions."
+
+ Centaur_G:0 "Centaur G"
+ Centaur_G_desc:0 "Advanced Centaur upper stage with enhanced fuel capacity."
+
+ DCSS:0 "Delta Cryogenic Second Stage (DCSS)"
+ DCSS_desc:0 "American cryogenic upper stage for heavy payloads."
+
+ Long_March_5_Upper_Stage:0 "Long March 5"
+ Long_March_5_Upper_Stage_desc:0 "Chinese heavy-lift upper stage for advanced missions."
+ 
+ Zenit_RD_8:0 "Zenit RD-8"
+ Zenit_RD_8_desc:0 "A high-thrust Soviet liquid-propellant upper stage used on the Zenit launch vehicles, known for reliability and versatility."
+
+ Ariane_5_Upper_Stage:0 "Ariane 5"
+ Ariane_5_Upper_Stage_desc:0 "The upper stage of the European Ariane 5 rocket, providing powerful and efficient orbital insertion capabilities."
+
+ H_2A_Upper_stage:0 "H-IIA"
+ H_2A_Upper_stage_desc:0 "Japan's H-IIA rocket upper stage, designed for precise payload deployment and high reliability in space missions."
+
+ SRBS_2x:0 "2x SRBS"
+ SRBS_2x_desc:0 "A pair of solid rocket boosters enhancing lift capacity for smaller launch vehicles."
+
+ SRBS_4x:0 "4x SRBS"
+ SRBS_4x_desc:0 "Four solid rocket boosters increasing thrust and payload capacity on medium-class rockets."
+
+ SRBS_6x:0 "6x SRBS"
+ SRBS_6x_desc:0 "Six solid rocket boosters providing significant additional thrust for heavy payload launches."
+
+ SRBS_8x:0 "8x SRBS"
+ SRBS_8x_desc:0 "Eight solid rocket boosters used for maximum lift performance on heavy-lift rockets."
+
+ Long_March_2_4x:0 "4x Long March 2 SRBS"
+ Long_March_2_4x_desc:0 "Four solid rocket boosters augmenting the Long March 2 launch vehicle for improved payload capability."
+
+ Delta_2x:0 "2x Delta SRBS"
+ Delta_2x_desc:0 "Two solid rocket boosters enhancing the Delta launch vehicle’s thrust and reliability."
+
+ Titan_3C_2x:0 "2x Titan 3C SRBS"
+ Titan_3C_2x_desc:0 "Two solid rocket boosters used to increase the Titan 3C rocket's lift capacity."
+
+#Missions
+ mission_early_satellite:0 "[test_text]"
+ mission_early_satellite_desc:0 "A basic satellite launch to establish early orbital capabilities with limited payload and moderate reliability."
+
+ mission_improved_satellite:0 "Improved Satellite"
+ mission_improved_satellite_desc:0 "An advanced satellite mission featuring improved batteries and directional antennas, increasing payload capacity and communication."
+
+ mission_manned_suborbital:0 "Manned Suborbital Flight"
+ mission_manned_suborbital_desc:0 "A crewed flight that reaches suborbital altitudes, testing human spaceflight systems with moderate reliability."
+
+ mission_manned_orbital:0 "Manned Orbital Flight"
+ mission_manned_orbital_desc:0 "A human spaceflight mission achieving stable orbit, requiring robust life support and communication technology."
+
+ mission_lunar_flyby:0 "Lunar Flyby"
+ mission_lunar_flyby_desc:0 "A probe mission that flies past the Moon, gathering data with enhanced communication and power systems."
+
+ mission_lunar_orbiter:0 "Lunar Orbiter"
+ mission_lunar_orbiter_desc:0 "An orbital mission around the Moon designed to map and study its surface over an extended period."
+
+ mission_venus_mission:0 "Venus Exploration"
+ mission_venus_mission_desc:0 "A mission to explore Venus' atmosphere and surface conditions using heat shields and atmospheric probes."
+ 
+ mission_unmanned_mars_flyby:0 "Unmanned Mars Flyby"
+ mission_unmanned_mars_flyby_desc:0 "A robotic mission performing a flyby of Mars, equipped with methane fuel cells and broadband communication."
+
+ mission_cosmonaut_module:0 "Cosmonaut Module"
+ mission_cosmonaut_module_desc:0 "A crewed module equipped for human life support and spaceflight, supporting short-duration missions."
+
+ mission_unmanned_mars_orbital_probe:0 "Unmanned Mars Orbital Probe"
+ mission_unmanned_mars_orbital_probe_desc:0 "An orbiting probe studying Mars remotely with advanced communication and power systems."
+
+ mission_advanced_satellite:0 "Advanced Satellite"
+ mission_advanced_satellite_desc:0 "A high-performance satellite mission featuring advanced guidance and battery technologies."
+
+ mission_lunar_landing:0 "Lunar Landing"
+ mission_lunar_landing_desc:0 "A mission to land on the Moon's surface, requiring solar panels and communication for extended operations."
+
+ mission_moon_capsule:0 "Moon Capsule"
+ mission_moon_capsule_desc:0 "A crewed capsule designed for Moon missions with reentry technology and heat shielding."
+
+ mission_interplanetary_probe:0 "Interplanetary Probe"
+ mission_interplanetary_probe_desc:0 "A long-duration probe designed for missions beyond Earth orbit, relying on advanced solar panels and geosynchronous networks."
+
+ mission_planetary_lander:0 "Planetary Lander"
+ mission_planetary_lander_desc:0 "A mission deploying a lander on a planetary surface with autonomous navigation and thermal control."
+
+ mission_space_station:0 "Space Station"
+ mission_space_station_desc:0 "A mission to assemble and maintain a space station with solar power and communication arrays."
+
+ mission_space_station_module:0 "Space Station Module"
+ mission_space_station_module_desc:0 "A modular component mission designed for orbital assembly and long-term station expansion."
+
+ mission_orbital_telescope:0 "Orbital Telescope"
+ mission_orbital_telescope_desc:0 "Deployment of an advanced telescope in orbit to study deep space with cutting-edge optics."
+
+ mission_jupiter_probe:0 "Jupiter Probe"
+ mission_jupiter_probe_desc:0 "A long-range mission to study Jupiter using nuclear propulsion and deep space communication."
+
+ mission_pluto_probe:0 "Pluto Probe"
+ mission_pluto_probe_desc:0 "A mission to explore Pluto’s distant environment with advanced propulsion and communication systems."
+
+ mission_outer_solar_system_probe:0 "Outer Solar System Probe"
+ mission_outer_solar_system_probe_desc:0 "A probe designed for extended missions into the outer solar system, equipped with nuclear propulsion."
+
+ mission_space_telescope:0 "Space Telescope"
+ mission_space_telescope_desc:0 "A large-scale telescope mission in orbit, optimized for long-term observation and data collection."
+
+ mission_asteroid_explorer:0 "Asteroid Explorer"
+ mission_asteroid_explorer_desc:0 "An exploratory mission targeting asteroids, combining autonomous navigation and mining technology."
+
+ mission_comet_probe:0 "Comet Probe"
+ mission_comet_probe_desc:0 "A long-duration mission to study comets using autonomous navigation and advanced sensors."
+
+ mission_mars_explorer:0 "Mars Explorer"
+ mission_mars_explorer_desc:0 "A mission to explore Mars with advanced communication and life support systems."
+
+ mission_planetary_rovers:0 "Planetary Rover"
+ mission_planetary_rovers_desc:0 "Deploying robotic rovers to explore planetary surfaces using autonomous navigation and robotics."
+
+ mission_mars_helicopter:0 "Mars Helicopter"
+ mission_mars_helicopter_desc:0 "A lightweight rotorcraft mission designed for aerial exploration of Mars."
+
+ mission_lunar_outpost:0 "Lunar Outpost"
+ mission_lunar_outpost_desc:0 "Establishing a permanent base on the Moon with modular habitats and advanced life support."
+
+ mission_exoplanet_observer:0 "Exoplanet Observer"
+ mission_exoplanet_observer_desc:0 "A mission observing exoplanets using deep space communication and advanced optics."
+
+ mission_space_cargo_ship:0 "Space Cargo Ship"
+ mission_space_cargo_ship_desc:0 "A cargo mission designed for heavy lift and modular spacecraft assembly."
+
+ mission_space_mining:0 "Space Mining"
+ mission_space_mining_desc:0 "An extended mission to mine resources in space with autonomous navigation and mining technology."
+
+ mission_solar_explorer:0 "Solar Explorer"
+ mission_solar_explorer_desc:0 "A mission to study the Sun using heat shields and solar sail technologies."
+
+ mission_manned_mars_landing:0 "Manned Mars Landing"
+ mission_manned_mars_landing_desc:0 "A crewed mission landing on Mars, requiring advanced propulsion and laser communications."
+
+ mission_jupiter_mission:0 "Jupiter Exploration"
+ mission_jupiter_mission_desc:0 "A crewed or robotic mission to Jupiter with nuclear propulsion and life support."
+
+ mission_jupiter_moon_mission:0 "Jupiter Moon Exploration"
+ mission_jupiter_moon_mission_desc:0 "A mission to explore Jupiter’s moons using advanced life support and autonomous navigation."
+
+ mission_saturn_moon_mission:0 "Saturn Moon Exploration"
+ mission_saturn_moon_mission_desc:0 "A mission targeting the moons of Saturn with advanced propulsion and life support."
+
+ mission_outer_spacecraft:0 "Outer Spacecraft"
+ mission_outer_spacecraft_desc:0 "A spacecraft mission equipped with ion propulsion and deep space communication for long-duration travel."
+
+ mission_mars_outpost:0 "Mars Outpost"
+ mission_mars_outpost_desc:0 "Establishing a permanent base on Mars with advanced life support and modular habitats."
+
+ mission_venus_outpost:0 "Venus Outpost"
+ mission_venus_outpost_desc:0 "A mission to establish a research base on Venus, equipped with atmospheric probes and modular habitats."
+
+# Moon Landing
+ unmanned_fly_by:0 "Unmanned fly-by"
+ unmanned_hard_landing:0 "Unmanned hard landing"
+ unmanned_soft_landing:0 "Unmanned soft landing"
+ lunar_rover:0 "Lunar rover"
+ manned_fly_by:0 "Manned fly-by"
+ manned_soft_landing:0 "Manned soft landing (Apollo 11)"
+# Tooltips
+ money_100_TT:0 "Has more than£dollarsmall£§Y100B§! available"
+# Events
+
+
+ CWIC_SP_FLAG_LOCALIZATION_HEADER: "Space Project Flag Localization"
+
+ # Country flags used by space special project prerequisites and module availability.
+ cwic_sp_completed_sp_cargo_orbital: "Orbital Cargo Spacecraft Special Project Completed"
+ cwic_sp_completed_sp_crew_jupiter_mission: "Crewed Jupiter Mission Special Project Completed"
+ cwic_sp_completed_sp_crew_jupiter_moon: "Jupiter Moon Expedition Special Project Completed"
+ cwic_sp_completed_sp_crew_lunar_capsule: "Crewed Lunar Mission Architecture Special Project Completed"
+ cwic_sp_completed_sp_crew_mars_landing: "Crewed Mars Landing Architecture Special Project Completed"
+ cwic_sp_completed_sp_crew_multi_person_module: "Multi-Person Orbital Crew Module Special Project Completed"
+ cwic_sp_completed_sp_crew_orbital_capsule: "Crewed Orbital Capsule Special Project Completed"
+ cwic_sp_completed_sp_crew_outer_spacecraft: "Outer-System Crewed Spacecraft Special Project Completed"
+ cwic_sp_completed_sp_crew_saturn_moon: "Saturn Moon Expedition Special Project Completed"
+ cwic_sp_completed_sp_crew_suborbital_capsule: "Crewed Suborbital Capsule Special Project Completed"
+ cwic_sp_completed_sp_explorer_mars: "Mars Surface Explorer Special Project Completed"
+ cwic_sp_completed_sp_explorer_solar: "Solar Explorer Special Project Completed"
+ cwic_sp_completed_sp_helicopter_mars: "Mars Atmospheric Helicopter Special Project Completed"
+ cwic_sp_completed_sp_lander_lunar: "Uncrewed Lunar Lander Special Project Completed"
+ cwic_sp_completed_sp_lander_planetary: "Planetary Lander Platform Special Project Completed"
+ cwic_sp_completed_sp_lv_fra_ariane1: "Ariane 1 Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_fra_ariane5: "Ariane 5 Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_fra_diamant: "Diamant Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_fra_vega: "Vega Small Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_jap_h2a: "H-IIA Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_jap_lambda: "Lambda 4S Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_jap_mu3: "Mu-3 Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_jap_mu5: "Mu-5 Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_jap_nippon1: "Nippon I Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_jap_nippon2: "Nippon II Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_prc_lm1: "Long March 1 Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_prc_lm2: "Long March 2 Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_prc_lm2f: "Long March 2F Crew-Rated Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_prc_lm5: "Long March 5 Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_sov_n1: "N1 Lunar Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_sov_proton: "Proton Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_sov_r7: "R-7 Orbital Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_sov_soyuz: "Soyuz Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_sov_tsyklon: "Tsyklon Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_sov_ur700: "UR-700 Heavy Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_sov_vostok: "Vostok Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_sov_zenit: "Zenit Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_usa_athena: "Athena Small Launcher Special Project Completed"
+ cwic_sp_completed_sp_lv_usa_atlas_agena: "Atlas-Agena Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_usa_atlas_iii: "Atlas III Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_usa_atlas_v: "Atlas V Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_usa_delta: "Delta Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_usa_delta_iv: "Delta IV Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_usa_jupiter: "Jupiter Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_usa_redstone: "Redstone Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_usa_saturn_ib: "Saturn IB Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_usa_saturn_v: "Saturn V Heavy Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_usa_scout: "Scout/Algol Small Launcher Special Project Completed"
+ cwic_sp_completed_sp_lv_usa_titan_ii: "Titan II Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_usa_titan_iii: "Titan III Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_usa_titan_iv: "Titan IV Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_lv_usa_vanguard: "Vanguard Launch Vehicle Special Project Completed"
+ cwic_sp_completed_sp_mining_space: "Space Resource Extraction System Special Project Completed"
+ cwic_sp_completed_sp_observer_exoplanet: "Exoplanet Observatory Special Project Completed"
+ cwic_sp_completed_sp_orbiter_fra_hermes: "Hermes Reusable Spaceplane Special Project Completed"
+ cwic_sp_completed_sp_orbiter_jap_hope: "HOPE Reusable Spaceplane Special Project Completed"
+ cwic_sp_completed_sp_orbiter_sov_buran: "Buran Reusable Orbiter Special Project Completed"
+ cwic_sp_completed_sp_orbiter_usa_shuttle: "Space Shuttle Orbiter Special Project Completed"
+ cwic_sp_completed_sp_outpost_lunar: "Permanent Lunar Outpost Special Project Completed"
+ cwic_sp_completed_sp_outpost_mars: "Permanent Mars Outpost Special Project Completed"
+ cwic_sp_completed_sp_outpost_venus: "Permanent Venus Outpost Special Project Completed"
+ cwic_sp_completed_sp_payload_advanced_satellite: "Advanced Artificial Satellite Special Project Completed"
+ cwic_sp_completed_sp_payload_early_satellite: "Early Artificial Satellite Special Project Completed"
+ cwic_sp_completed_sp_payload_improved_satellite: "Improved Artificial Satellite Special Project Completed"
+ cwic_sp_completed_sp_probe_asteroid: "Asteroid Explorer Special Project Completed"
+ cwic_sp_completed_sp_probe_comet: "Comet Probe Special Project Completed"
+ cwic_sp_completed_sp_probe_interplanetary: "Interplanetary Probe Bus Special Project Completed"
+ cwic_sp_completed_sp_probe_jupiter: "Jupiter Probe Special Project Completed"
+ cwic_sp_completed_sp_probe_lunar_flyby: "Lunar Flyby Probe Special Project Completed"
+ cwic_sp_completed_sp_probe_lunar_orbiter: "Lunar Orbiter Special Project Completed"
+ cwic_sp_completed_sp_probe_mars_flyby: "Mars Flyby Probe Special Project Completed"
+ cwic_sp_completed_sp_probe_mars_orbiter: "Mars Orbital Probe Special Project Completed"
+ cwic_sp_completed_sp_probe_outer_solar_system: "Outer Solar System Probe Special Project Completed"
+ cwic_sp_completed_sp_probe_pluto: "Pluto Probe Special Project Completed"
+ cwic_sp_completed_sp_probe_venus: "Venus Probe Special Project Completed"
+ cwic_sp_completed_sp_rover_planetary: "Planetary Rover Platform Special Project Completed"
+ cwic_sp_completed_sp_stage_generic_srb2: "Twin Solid Rocket Booster Integration Special Project Completed"
+ cwic_sp_completed_sp_stage_generic_srb4: "Four-Booster Cluster Integration Special Project Completed"
+ cwic_sp_completed_sp_stage_generic_srb6: "Six-Booster Cluster Integration Special Project Completed"
+ cwic_sp_completed_sp_stage_generic_srb8: "Eight-Booster Cluster Integration Special Project Completed"
+ cwic_sp_completed_sp_stage_prc_lm3: "Long March 3 Cryogenic Stage Special Project Completed"
+ cwic_sp_completed_sp_stage_sov_blok_d: "Blok D Translunar Stage Special Project Completed"
+ cwic_sp_completed_sp_stage_sov_blok_dm2: "Blok DM-2 Upper Stage Special Project Completed"
+ cwic_sp_completed_sp_stage_usa_able: "Able Upper Stage Special Project Completed"
+ cwic_sp_completed_sp_stage_usa_centaur_c: "Centaur C Cryogenic Stage Special Project Completed"
+ cwic_sp_completed_sp_stage_usa_centaur_d: "Centaur D Cryogenic Stage Special Project Completed"
+ cwic_sp_completed_sp_stage_usa_centaur_g: "Centaur G Cryogenic Stage Special Project Completed"
+ cwic_sp_completed_sp_stage_usa_delta_k: "Delta K Upper Stage Special Project Completed"
+ cwic_sp_completed_sp_stage_usa_star37: "Star 37 Kick Stage Special Project Completed"
+ cwic_sp_completed_sp_station_modular_expansion: "Modular Orbital Station Expansion Special Project Completed"
+ cwic_sp_completed_sp_station_orbital_lab: "Orbital Research Laboratory Special Project Completed"
+ cwic_sp_completed_sp_telescope_orbital: "Orbital Telescope Special Project Completed"
+ cwic_sp_completed_sp_telescope_space: "Large Space Telescope Special Project Completed"
+ cwic_space_module_able_unlocked: "Able Special Project Completed"
+ cwic_space_module_agena_unlocked: "Agena Special Project Completed"
+ cwic_space_module_algol_unlocked: "Algol Special Project Completed"
+ cwic_space_module_ariane_1_booster_unlocked: "Ariane 1 Booster Special Project Completed"
+ cwic_space_module_ariane_1_upper_stage_unlocked: "Ariane 1 Upper Stage Special Project Completed"
+ cwic_space_module_ariane_5_booster_unlocked: "Ariane 5 Booster Special Project Completed"
+ cwic_space_module_ariane_5_upper_stage_unlocked: "Ariane 5 Upper Stage Special Project Completed"
+ cwic_space_module_athena_unlocked: "Athena Special Project Completed"
+ cwic_space_module_atlas_3_unlocked: "Atlas III Booster Special Project Completed"
+ cwic_space_module_atlas_5_unlocked: "Atlas V Booster Special Project Completed"
+ cwic_space_module_atlas_booster_unlocked: "Atlas Booster Special Project Completed"
+ cwic_space_module_blok_d_unlocked: "Blok D Translunar Stage Special Project Completed"
+ cwic_space_module_blok_dm_2_unlocked: "Blok DM-2 Upper Stage Special Project Completed"
+ cwic_space_module_buran_unlocked: "Buran Reusable Orbiter Special Project Completed"
+ cwic_space_module_centaur_c_unlocked: "Centaur C Special Project Completed"
+ cwic_space_module_centaur_d_unlocked: "Centaur D Special Project Completed"
+ cwic_space_module_centaur_g_unlocked: "Centaur G Special Project Completed"
+ cwic_space_module_dcss_unlocked: "Delta Cryogenic Second Stage Special Project Completed"
+ cwic_space_module_delta_2x_unlocked: "Delta Dual-Booster Configuration Special Project Completed"
+ cwic_space_module_delta_4_unlocked: "Delta IV Booster Special Project Completed"
+ cwic_space_module_delta_booster_unlocked: "Delta Booster Special Project Completed"
+ cwic_space_module_delta_k_unlocked: "Delta K Upper Stage Special Project Completed"
+ cwic_space_module_delta_upper_stage_unlocked: "Delta Upper Stage Special Project Completed"
+ cwic_space_module_emeraude_unlocked: "Emeraude Special Project Completed"
+ cwic_space_module_h_2a_unlocked: "H-IIA Booster Special Project Completed"
+ cwic_space_module_h_2a_upper_stage_unlocked: "H-IIA Upper Stage Special Project Completed"
+ cwic_space_module_hermes_unlocked: "Hermes Spaceplane Special Project Completed"
+ cwic_space_module_hope_unlocked: "HOPE Spaceplane Special Project Completed"
+ cwic_space_module_jupiter_booster_unlocked: "Jupiter Booster Special Project Completed"
+ cwic_space_module_jupiter_upper_stage_unlocked: "Jupiter Upper Stage Special Project Completed"
+ cwic_space_module_lambda_45_booster_unlocked: "Lambda 45 Booster Special Project Completed"
+ cwic_space_module_lambda_45_upper_stage_unlocked: "Lambda 45 Upper Stage Special Project Completed"
+ cwic_space_module_lk_700_unlocked: "LK-700 Upper Stage Special Project Completed"
+ cwic_space_module_long_march_1_booster_unlocked: "Long March 1 Booster Special Project Completed"
+ cwic_space_module_long_march_1_upper_stage_unlocked: "Long March 1 Upper Stage Special Project Completed"
+ cwic_space_module_long_march_2_4x_unlocked: "Long March 2 Four-Booster Configuration Special Project Completed"
+ cwic_space_module_long_march_2_booster_unlocked: "Long March 2 Booster Special Project Completed"
+ cwic_space_module_long_march_2_upper_stage_unlocked: "Long March 2 Upper Stage Special Project Completed"
+ cwic_space_module_long_march_2f_unlocked: "Long March 2F Special Project Completed"
+ cwic_space_module_long_march_3_unlocked: "Long March 3 Cryogenic Stage Special Project Completed"
+ cwic_space_module_long_march_5_booster_unlocked: "Long March 5 Booster Special Project Completed"
+ cwic_space_module_long_march_5_upper_stage_unlocked: "Long March 5 Upper Stage Special Project Completed"
+ cwic_space_module_mission_advanced_satellite_unlocked: "Advanced Artificial Satellite Special Project Completed"
+ cwic_space_module_mission_asteroid_explorer_unlocked: "Asteroid Explorer Special Project Completed"
+ cwic_space_module_mission_comet_probe_unlocked: "Comet Probe Special Project Completed"
+ cwic_space_module_mission_cosmonaut_module_unlocked: "Multi-Person Crew Module Special Project Completed"
+ cwic_space_module_mission_early_satellite_unlocked: "Early Artificial Satellite Special Project Completed"
+ cwic_space_module_mission_exoplanet_observer_unlocked: "Exoplanet Observatory Special Project Completed"
+ cwic_space_module_mission_improved_satellite_unlocked: "Improved Artificial Satellite Special Project Completed"
+ cwic_space_module_mission_interplanetary_probe_unlocked: "Interplanetary Probe Bus Special Project Completed"
+ cwic_space_module_mission_jupiter_mission_unlocked: "Crewed Jupiter Mission Special Project Completed"
+ cwic_space_module_mission_jupiter_moon_mission_unlocked: "Jupiter Moon Expedition Special Project Completed"
+ cwic_space_module_mission_jupiter_probe_unlocked: "Jupiter Probe Special Project Completed"
+ cwic_space_module_mission_lunar_flyby_unlocked: "Lunar Flyby Mission Special Project Completed"
+ cwic_space_module_mission_lunar_landing_unlocked: "Uncrewed Lunar Landing Mission Special Project Completed"
+ cwic_space_module_mission_lunar_orbiter_unlocked: "Lunar Orbiter Mission Special Project Completed"
+ cwic_space_module_mission_lunar_outpost_unlocked: "Permanent Lunar Outpost Special Project Completed"
+ cwic_space_module_mission_manned_mars_landing_unlocked: "Crewed Mars Landing Architecture Special Project Completed"
+ cwic_space_module_mission_manned_orbital_unlocked: "Crewed Orbital Mission Special Project Completed"
+ cwic_space_module_mission_manned_suborbital_unlocked: "Crewed Suborbital Mission Special Project Completed"
+ cwic_space_module_mission_mars_explorer_unlocked: "Mars Surface Explorer Special Project Completed"
+ cwic_space_module_mission_mars_helicopter_unlocked: "Mars Atmospheric Helicopter Special Project Completed"
+ cwic_space_module_mission_mars_outpost_unlocked: "Permanent Mars Outpost Special Project Completed"
+ cwic_space_module_mission_moon_capsule_unlocked: "Crewed Lunar Mission Architecture Special Project Completed"
+ cwic_space_module_mission_orbital_telescope_unlocked: "Orbital Telescope Special Project Completed"
+ cwic_space_module_mission_outer_solar_system_probe_unlocked: "Outer Solar System Probe Special Project Completed"
+ cwic_space_module_mission_outer_spacecraft_unlocked: "Outer-System Crewed Spacecraft Special Project Completed"
+ cwic_space_module_mission_planetary_lander_unlocked: "Planetary Lander Platform Special Project Completed"
+ cwic_space_module_mission_planetary_rovers_unlocked: "Planetary Rover Platform Special Project Completed"
+ cwic_space_module_mission_pluto_probe_unlocked: "Pluto Probe Special Project Completed"
+ cwic_space_module_mission_saturn_moon_mission_unlocked: "Saturn Moon Expedition Special Project Completed"
+ cwic_space_module_mission_solar_explorer_unlocked: "Solar Explorer Special Project Completed"
+ cwic_space_module_mission_space_cargo_ship_unlocked: "Orbital Cargo Spacecraft Special Project Completed"
+ cwic_space_module_mission_space_mining_unlocked: "Space Resource Extraction System Special Project Completed"
+ cwic_space_module_mission_space_station_module_unlocked: "Modular Space Station Module Special Project Completed"
+ cwic_space_module_mission_space_station_unlocked: "Orbital Research Laboratory Special Project Completed"
+ cwic_space_module_mission_space_telescope_unlocked: "Large Space Telescope Special Project Completed"
+ cwic_space_module_mission_unmanned_mars_flyby_unlocked: "Mars Flyby Probe Mission Special Project Completed"
+ cwic_space_module_mission_unmanned_mars_orbital_probe_unlocked: "Mars Orbital Probe Mission Special Project Completed"
+ cwic_space_module_mission_venus_mission_unlocked: "Venus Probe Mission Special Project Completed"
+ cwic_space_module_mission_venus_outpost_unlocked: "Permanent Venus Outpost Special Project Completed"
+ cwic_space_module_mu_3_booster_unlocked: "Mu-3 Booster Special Project Completed"
+ cwic_space_module_mu_3_upper_stage_unlocked: "Mu-3 Upper Stage Special Project Completed"
+ cwic_space_module_mu_5_unlocked: "Mu-5 Booster Special Project Completed"
+ cwic_space_module_mu_5_upper_stage_unlocked: "Mu-5 Upper Stage Special Project Completed"
+ cwic_space_module_n1_unlocked: "N1 Special Project Completed"
+ cwic_space_module_nippon_1_booster_unlocked: "Nippon 1 Booster Special Project Completed"
+ cwic_space_module_nippon_1_upper_stage_unlocked: "Nippon 1 Upper Stage Special Project Completed"
+ cwic_space_module_nippon_2_booster_unlocked: "Nippon 2 Booster Special Project Completed"
+ cwic_space_module_nippon_2_upper_stage_unlocked: "Nippon 2 Upper Stage Special Project Completed"
+ cwic_space_module_proton_unlocked: "Proton Special Project Completed"
+ cwic_space_module_r_7_booster_unlocked: "R-7 Booster Special Project Completed"
+ cwic_space_module_r_7_soyuz_booster_unlocked: "R-7 Soyuz Booster Special Project Completed"
+ cwic_space_module_r_7_soyuz_upper_stage_unlocked: "R-7 Soyuz Upper Stage Special Project Completed"
+ cwic_space_module_r_7_upper_stage_unlocked: "R-7 Upper Stage Special Project Completed"
+ cwic_space_module_r_7_vostok_booster_unlocked: "R-7 Vostok Booster Special Project Completed"
+ cwic_space_module_r_7_vostok_upper_stage_unlocked: "R-7 Vostok Upper Stage Special Project Completed"
+ cwic_space_module_redstone_booster_unlocked: "Redstone Booster Special Project Completed"
+ cwic_space_module_redstone_upper_stage_unlocked: "Redstone Upper Stage Special Project Completed"
+ cwic_space_module_saturn_2_unlocked: "Saturn II Stage Special Project Completed"
+ cwic_space_module_saturn_4b_unlocked: "Saturn IVB Stage Special Project Completed"
+ cwic_space_module_saturn_5_unlocked: "Saturn V Booster Special Project Completed"
+ cwic_space_module_saturn_ib_unlocked: "Saturn IB Booster Special Project Completed"
+ cwic_space_module_scout_unlocked: "Scout Special Project Completed"
+ cwic_space_module_space_shuttle_unlocked: "Space Shuttle Orbiter Special Project Completed"
+ cwic_space_module_srbs_2x_unlocked: "Twin Solid Rocket Boosters Special Project Completed"
+ cwic_space_module_srbs_4x_unlocked: "Four Solid Rocket Boosters Special Project Completed"
+ cwic_space_module_srbs_6x_unlocked: "Six Solid Rocket Boosters Special Project Completed"
+ cwic_space_module_srbs_8x_unlocked: "Eight Solid Rocket Boosters Special Project Completed"
+ cwic_space_module_star_37_unlocked: "Star 37 Special Project Completed"
+ cwic_space_module_titan_3_unlocked: "Titan III Booster Special Project Completed"
+ cwic_space_module_titan_3c_2x_unlocked: "Titan IIIC Dual-Booster Configuration Special Project Completed"
+ cwic_space_module_titan_4_unlocked: "Titan IV Booster Special Project Completed"
+ cwic_space_module_titan_ii_booster_unlocked: "Titan II Booster Special Project Completed"
+ cwic_space_module_titan_ii_upper_stage_unlocked: "Titan II Upper Stage Special Project Completed"
+ cwic_space_module_topaze_unlocked: "Topaze Special Project Completed"
+ cwic_space_module_tsyklon_unlocked: "Tsyklon Special Project Completed"
+ cwic_space_module_ur_700_unlocked: "UR-700 Special Project Completed"
+ cwic_space_module_vanguard_unlocked: "Vanguard Special Project Completed"
+ cwic_space_module_vega_booster_unlocked: "Vega Booster Special Project Completed"
+ cwic_space_module_viking_unlocked: "Viking Special Project Completed"
+ cwic_space_module_zenit_rd_171_unlocked: "Zenit RD-171 Booster Special Project Completed"
+ cwic_space_module_zenit_rd_8_unlocked: "Zenit RD-8 Upper Stage Special Project Completed"
+ ongoing_flight: "No active space mission"

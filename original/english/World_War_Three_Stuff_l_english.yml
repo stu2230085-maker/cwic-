@@ -1,0 +1,58 @@
+﻿l_english:
+ #spirits
+ ALG_For_Algeria: "Paix, Pait, Liberte."
+ ALE_Provisional_Government: "Provisional Government"
+ ALE_Political_Instability: "Political Instability and Chaos"
+ LUX_New_Commonwealth: "New Commonwealth"
+ JAP_VKSY: "Soviet Administration Over Japan"
+ JAP_Memory_of_Third_Russo_Japanese_War: "Memory of the Second Soviet-Japanese War"
+ 
+ #faction
+ PRC_FACTION_WW3: "East Asian Liberation Front"
+ KOR_FACTION_WW3: ""
+ WW3_MIDDLE_EAST_FACTION_ARAB: "Middle Eastern Defense Organization"
+ WW3_MIDDLE_EAST_FACTION_ISRAEL: "Jerusalem Charter"
+
+ #country flag
+ DPRK_Letter_Join_War: "[KPA.GetName] has asked to join the war."
+ WW3_Started: "World War III is ongoing."
+
+ #events
+ jap_sov.9.t: "[GetNewspaperHeader]Fighting Ends in Home Island!"
+ jap_sov.9.d: "Following the Soviet landing on the Japanese Home Islands, a series of intense and sporadic battles broke out, ultimately leading to Japan's formal surrender to the advancing Soviet Army.\n\nEmperor Hirohito, who had been previously spared from prosecution by the Supreme Command of Allied Powers during the 1940s due to his symbolic role in Japanese culture, now faces a new trial. In a historic move, Hirohito has been compelled to abdicate the throne and cede power to his eldest son, Akihito. Akihito has been appointed the Chairman of the newly established National Diet.\n\nTo oversee the transition and administration of the Japanese-occupied territories, Soviet commander Konstantin Rokossovsky has been designated as the interim administrator. His role will involve managing the region until a new constitution is drafted, establishing a framework for governance that reflects the ideals of the new political landscape in Japan."
+ jap_sov.9.a: "Another American Ally has fallen..."
+ jap_sov.10.t: "[GetNewspaperHeader]Japan New Constitution"
+ jap_sov.10.d: "After Japan's defeat, the Soviet Union commissioned the Japanese Communist Party to begin drafting a new Constitution. The day finally arrived when the Japanese Communist Party merged with the Left Faction of the Japanese Socialist Party, forming a new party called the Japanese Peasant and Worker’s Party. As stated in the new Constitution, this party became the sole legal party and the guiding force for the nation.\n\nThe United States and other NATO allies condemned this development, viewing it as an act of imperialism in Japan. The American President expressed shock and anger at the idea of Japan becoming another Soviet puppet state.\n\nKenji Miyamoto was elected as the new party chairman and, consequently, the Prime Minister of Japan. Meanwhile, Prince Akihito, the son of former Emperor Hirohito, was appointed as the President of Japan."
+ jap_sov.10.a: "The Red Sun has Risen."
+ WW3_news.1.t: "[GetNewspaperHeader]Syndicalist Revolution in Monaco!"
+ WW3_news.1.d: "Just a week ago, France fell into the hands of the Soviet Union, creating disarray in the neighboring country of Monaco. A wave of French refugees rushed towards the small nation, leading to a series of riots. The Monaco Syndicalist Union organized a demonstration in support of the new French government, while Prince Rainier III appeared to side with the exiles in Algiers.\n\nDuring this tumultuous week, Monaco was engulfed in looting and riots. As a result, the Prince of Monaco abdicated, leaving a power vacuum. The Syndicalists took advantage of this situation, abolishing the monarchy and establishing a new republic."
+ WW3_news.1.a: "Ideological Gambling"
+ WW3_news.3.t: "[GetNewspaperHeader]Jordanian Victory, Israeli Ashamed By The Strength of Arabs!"
+ WW3_news.3.d: ""
+ WW3_news.3.a: "Well that escalated..."
+ WW3_news.4.t: "[GetNewspaperHeader]Israeli Victory, Jordanian Troops Went Home!"
+ WW3_news.4.d: ""
+ WW3_news.4.a: "Well that escalated..."
+ WW3_news.5.t: "[GetNewspaperHeader]Nuclear Detonation Across Europe"
+ WW3_news.5.d: "People around the world are in shock and horror as reports confirm the first detonation of a nuclear weapon since Hiroshima and Nagasaki. Amid the ongoing Third World War, NATO forces continue their relentless advance, prompting the Soviet Union to officially launch the first nuclear attack of the conflict under operation "Red Star." This strike targeted, a non-nuclear state. Fears of a full-scale global nuclear war have reached unprecedented levels since the outset of the Third World War.\n\nWhile the attack has drawn near-universal condemnation, Moscow insists that it was a necessary action undertaken in the name of national survival. Washington and the rest of NATO view it as a desperate attempt to reverse the tide of the war. It remains uncertain whether the United States will respond to this nuclear attack with equal force; some NATO officials even believe that peace negotiations are essential to prevent further nuclear escalation. However, one thing is clear: the clock is ticking closer to midnight as families worldwide brace for the worst."
+ WW3_news.5.a: "God help us all..."
+ WW3_news.6.t: "[GetNewspaperHeader]Execution of the Royal Family"
+ WW3_news.6.d: "Following the Japanese defeat against China, the Imperial Family was arrested by the People's Liberation Army and put under house arrest.\n\nWithin Chinese Politburo arise a decision to impose a decisive execution for the crimes it did during the Second World War, which was overlooked by the American for the stabilization of Japan post-war. Now with the Chinese occupying Japan, the royal family was marched through the former national diet building and was sentenced to be executed, with former Emperor Hirohito being the first to receive the bullet, followed by Takahito, Prince Mikasa and finally, Crown Prince Akihito.\n\nThe United States has issued a ultimatum to China to stop the trial but was ultimately ignored."
+ WW3_news.6.a: "Horrible!"
+ WW3_news.7.t: "[GetNewspaperHeader]Formation of the People's Republic of Japan"
+ WW3_news.7.d: "With the pacific war raging on, and Soviet advances seem unstoppable, a new nation rise in the east, the People's Republic of Japan.\n\nFollowing the execution of the royal family, Japan was left with power vaccuum, being a kingdom for two millenia, the Japanese was left without a Emperor to guide them, with a collective leadership formed between the JCP and the remnant of JSP.\n\nUltimately, essayist and literature critic, and a former fascist-turned-communist Kiyoteru Hanada being elected as the first Premier of Japan. On the same day the constitution was approved, replacing the 1947 constitution."
+ WW3_news.7.a: "Red Sun in the Sky."
+
+
+ WW3_ME.1.t: "East Jerusalem Massacre"
+ WW3_ME.1.d: "While the world on fire, it seems that not even the Levant has been spared from Midnight. With protests eventually spreading to the West Bank over Jordan amassing troops at the border of Israel and mounting fears of a potential Israeli annexation of the West Bank. Much like the protests predicted, Israeli forces began moving into East Jerusalem to ensure “security” for the State of Israel. Israeli officials themselves even downplaying the amount of troops they actually sent.\n\nWhen the Israeli forces finally arrived today, panic and riots ensued all over the West Bank, angered over the attempt of Israel to ensure sovereignty over the West Bank. Within minutes protestors threw firebombs, rocks at Israeli soldiers who were told to keep their actions as limited as possible. But out of nowhere like the old Second Temple, gunshots, like bells, began to ring over the crowd.\n\nOn this day, hundreds of people died. But no-one can say for certain who started it."
+ WW3_ME.1.a: "The Jews did it!"
+ WW3_ME.2.t: "Jordanian troops on our border!"
+ WW3_ME.2.d: ""
+ WW3_ME.2.a: "They want to die? Lets send them to Jannah then."
+ WW3_ME.3.t: "Crossing The Border"
+ WW3_ME.3.d: ""
+ WW3_ME.3.a: "Death to the Jews!"
+ WW3_ME.4.t: "Crossing The Border"
+ WW3_ME.4.d: ""
+ WW3_ME.4.a: "For the Defense of Israel!"
