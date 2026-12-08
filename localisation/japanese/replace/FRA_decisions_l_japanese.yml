@@ -1,0 +1,22 @@
+﻿l_japanese:
+
+ # from FULL_LOC_FRANCE_l_english.yml
+ Algeria_Governor:0 "アルジェリア総督は[fra_algeria_governor]である"
+ FRA_misc_category:0 "フランスの政治"
+ FRA_misc_category_desc:0 "大統領：§Y[4th_republic_pres]§!\n帝国の現状：\nインドシナ：[Indochina_status]\nアルジェリア：[Algeria_status]\nモロッコ：§C[Morocco_status]§!\n西アフリカ：[West_Africa_status]\n赤道アフリカ：[Equatorial_Africa_status]\nカメルーン：[Cameroon_Status]" #\nSuez: [Suez_Status]
+ FRA_Indochina_War_category:0 "インドシナ戦争"
+ Commence_Preparations_for_Geneva_Conference:0 "ジュネーヴ会議の準備を開始"
+ Commence_Preparations_for_Geneva_Conference_desc:0 "インドシナ戦争の今後の方針を協議するため、ジュネーヴで会議を開催する。"
+ FRA_Indochina_War_category_desc:0 "インドシナ戦争\n\nフランスと日本に対する長期の抵抗運動の末、1945年8月15日に北部の日本軍とヴィシー・フランス軍が降伏すると、ベトミンは勝利を宣言した（八月革命）。\n\nベトナム戦争では、1945年9月13日からイギリス軍が南部を一時占領したが、1946年にはフランスの植民地支配が復活した。冷戦下でフランスは、コミンテルン諸国の外へのソ連の勢力拡大に対抗するNATOへの参加に同意する前に、国連および英米との同盟を通じて旧インドシナ植民地の返還を要求した。\n\n第二次世界大戦中に連合国の支援を受けていた共産主義勢力ベトミンは、共産中国とソ連の支援を受け、フランスとの戦いを続けた。"
+ FRA_Algerian_War_category:0 "アルジェリア戦争"
+ FRA_Algerian_War_category_desc: "仏領アルジェリアへの支持：§G[?FRA.Algerian_mending]§!\nアルジェリア民族主義：§R[?FRA.Algerian_Nationalism]§!\n軍部の不満：§R[?FRA.Army_discontent]§!\n左派の不満：§R[?FRA.Left_Discontent]§!\nド・ゴールの支持率：§H[?FRA.Degaulle_Support]§!\nフランス連合：§Y[?FRA.French_Union_Unity]§!\n植民地独立運動：§Y[?FRA.Rda_Support]§!"
+ gaulle_speech_category:0 "シャルル・ド・ゴール将軍の公開演説"
+ gaulle_speech_category_desc:0 "ド・ゴール将軍は我が国のために数々の偉業を成し遂げ、ナチスとの戦いを指導してきた。外国の影響から自由な、より強いフランスを望んでおり、その演説は常にフランス国民の士気を高めている。"
+ Upgrade_Our_Fighting_Capacity:0 "戦闘能力の向上"
+
+ # from insurgency_l_english.yml
+ FLN_decisions:0 "£FLN_Icon 民族解放戦線"
+ FLN_decisions_desc:0 "£FLN_Icon FLN（民族解放戦線）は、フランスからの完全な独立と主権の獲得を求めるアルジェリア民族主義政党である。民主的自由勝利運動から分裂した武装組織であり、反対派やフランスの支配に対して強硬な姿勢を取っている。アルジェリアでは独立への支持が圧倒的である一方、政治的反対派やFLNの反乱の動機を懸念する人々など、同組織に反対するアルジェリア人も少なくない。\n\nフランスが勝利するには、抵抗を継続できないほどアルジェリアの人的資源を減少させ、紛争の中心となる3地域すべてでアルジェリア側の人的資源を0にする必要がある。\n\n現在のアルジェリア側人的資源：\nブイラ [?1587.ALG_deployed_manpower]\nオラン [?513.ALG_deployed_manpower]\nコンスタンティーヌ [?460.ALG_deployed_manpower]"
+ The_Algerian_National_Liberation_Front_Uprising:0 "仏領アルジェリアの終焉"
+ Liquidate_The_Algerian_National_Liberation_Front:0 "アルジェリア反乱の終結"
+ The_Evian_Accords:0 "エヴィアン協定"

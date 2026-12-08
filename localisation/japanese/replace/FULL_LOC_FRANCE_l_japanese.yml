@@ -1,0 +1,454 @@
+﻿l_japanese:
+ CWIC.2.t:0 "鋼鉄の子宮の奇跡！"
+ CWIC.2.d:0 "モスクワ、1993年12月4日\n\n科学者、軍人、政治家を等しく驚かせる発表があった。ソ連サイバネティクス研究所は、第IV級自律型コンパニオン機である§Yカテリーナ7号§!が妊娠していると発表した。\n\n人間と機械の間で記録された初の妊娠は、ソ連の人民自動化計画によって連邦全土の工場、農場、事務所にロボットが導入されてからわずか2年後の出来事である。今や肉体と鋼鉄の境界はさらに曖昧になったようだ。\n\n主任技師ユーリ・S・ドミトリエフは、§G「我々は生物学と機械の弁証法的統合を達成した。これは自然の限界に対する社会主義の勝利である」§!と宣言した。国営メディアは胎児を§Y「人民の赤子」§!と呼び、西側ではNATOがこの画期的成果の勢力均衡への影響を協議する緊急会合を開いている。\n\n出産予定は1994年4月である。それまで世界の視線は、すでに未来が育まれているかもしれないモスクワに注がれる。"
+#######REGULAR FRANCE 1950s#########
+
+ strengthen_Government_click_cooldown:0 "最近政府を強化した"
+ support_campaign_click_cooldown:0 "最近支持獲得のための働きかけを行った"
+ support_campaign_TT:0 "[!button_support_campaign_click]"
+ support_campaign_trigger_TT:0 "[!button_support_campaign_click_enabled]"
+ support_government_TT:0 "[!button_strengthen_Government_click]"
+ support_government_trigger_TT:0 "[!button_strengthen_Government_click_enabled]"
+ support_geopolitical_TT:0 "[!button_Geopolitical_Realignment_click]"
+ support_geopolitical_trigger_TT:0 "[!button_Geopolitical_Realignment_click_enabled]"
+ POC_Frame_TT:0 "[!POC_Frame_click]"
+ POC_Frame_trigger_TT:0 "[!POC_Frame_click_enabled]"
+ Effect_text_TT:0 "[!box_text_click]"
+ Effect_text_trigger_TT:0 "[!box_text_click_enabled]"
+ 
+ 
+ move_toward_soviet_TT:0 "§Rソ連§!側へ接近"
+ move_toward_USA_TT:0 "§Cアメリカ§!側へ接近"
+ gaullism_ideology:0 "イデオロギー：§gド・ゴール主義§!"
+ radicalism_ideology:0 "イデオロギー：§Y急進主義§!"
+ christian_democracy_ideology:0 "イデオロギー：§Yキリスト教民主主義§!"
+ socialismsfio_ideology:0 "イデオロギー：§R社会主義§!"
+ liberalconservatism_ideology:0 "イデオロギー：§g自由保守主義§!"
+ liberalsocialism_ideology:0 "イデオロギー：§Y自由社会主義§!"
+ pcf_ideology:0 "イデオロギー：§Rマルクス・レーニン主義§!"
+ ##############################################
+ RPR_Voters_GUI_text:0 "[this.RPR_Voters_GUI]"
+ RPR_Voters_GUI_voters:0 "有権者：§g[?ROOT.Party_pop_RPR]k§!"
+ RPR_Voters_GUI_percentage:0 "有権者：§g[?party_popularity@conservative|%]§!"
+ RPR_Leader_GUI_Name:0 "書記長：§gジャック・スーステル§!"
+ 
+ PCF_Voters_GUI_text:0 "[this.PCF_Voters_GUI]"
+ PCF_Voters_GUI_voters:0 "有権者：§R[?ROOT.Party_pop_PCF]k§!"
+ PCF_Voters_GUI_percentage:0 "有権者：§R[?party_popularity@communism|%]§!"
+ PCF_Leader_GUI_Name:0 "書記長：§Rモーリス・トレーズ§!"
+ 
+ CNIP_Voters_GUI_text:0 "[this.CNIP_Voters_GUI]"
+ CNIP_Voters_GUI_voters:0 "有権者：§g[?ROOT.Party_pop_CNIP]k§!"
+ CNIP_Voters_GUI_percentage:0 "有権者：§g[?party_popularity@Liberal_Conservatism|%]§!"
+ CNIP_Leader_GUI_Name:0 "書記長：§gロジェ・デュシェ§!"
+ 
+ MRP_Voters_GUI_text:0 "[this.MRP_Voters_GUI]"
+ MRP_Voters_GUI_voters:0 "有権者：§Y[?ROOT.Party_pop_MRP]k§!"
+ MRP_Voters_GUI_percentage:0 "有権者：§Y[?party_popularity@Christian_Democratic|%]§!"
+ MRP_Leader_GUI_Name:0 "書記長：§Yアンドレ・コラン§!"
+ 
+ RAD_Voters_GUI_text:0 "[this.RAD_Voters_GUI]"
+ RAD_Voters_GUI_voters:0 "有権者：§Y[?ROOT.Party_pop_RAD]k§!"
+ RAD_Voters_GUI_percentage:0 "有権者：§Y[?party_popularity@Social_Liberalism|%]§!"
+ RAD_Leader_GUI_Name:0 "書記長：§Y[RAD_PARTY_LEADER]§!"
+ 
+ UDSR_Voters_GUI_text:0 "[this.UDSR_Voters_GUI]"
+ UDSR_Voters_GUI_voters:0 "有権者：§Y[?ROOT.Party_pop_UDSR]k§!"
+ UDSR_Voters_GUI_percentage:0 "有権者：§Y[?party_popularity@Social_Democratic|%]§!"
+ UDSR_Leader_GUI_Name:0 "書記長：§Yジョゼフ＝ピエール・ラネ§!"
+ 
+ SFIO_Voters_GUI_text:0 "[this.SFIO_Voters_GUI]"
+ SFIO_Voters_GUI_voters:0 "有権者：§R[?ROOT.Party_pop_SFIO]k§!"
+ SFIO_Voters_GUI_percentage:0 "有権者：§R[?party_popularity@socialist|%]§!"
+ SFIO_Leader_GUI_Name:0 "書記長：§Rギー・モレ§!"
+ 
+ ############################
+ Gaullist_name_text:0 "[this.Gaullist_name]"
+ pdx_tooltip_french_senate:0 "[this.current_french_senate_name]"
+ pdx_tooltip_french_senate_description:0 "[this.current_french_senate_desc]"
+ pdx_tooltip_french_prime_minister:0 "[this.current_french_prime_minister_name]"
+ pdx_tooltip_french_prime_minister_description:0 "[this.current_french_prime_minister_desc]"
+ SUPER_EVENT_WINTER_OF_1954_DESC:0 "1954年の冬、気温が長期にわたり氷点下15度を下回る中、元レジスタンス活動家で人民共和運動の元議員であるピエール神父は、貧困者や困窮者を救うため、全国のメディアを通じて社会的連帯を訴えた。住まいのない人々は社会やメディアから顧みられず、凍死の危機にさらされていた。これが「善意の蜂起」の始まりである。"
+ PCF_WARNING:0 "§R現首相が失敗すれば、惨事につながるかもしれない……§!"
+ SUD_REP:0 "スーダン共和国"
+ SAR_EUROPE:0 "欧州政治防衛共同体"
+ TAR_ALGERIAN_FRENCH:0 "仏領アルジェリア・サハラ"
+ Marcel_Edmond_Naegelen:0 "§Rマルセル＝エドモン・ネージュラン§!"
+ Roger_Leonard:0 "§Cロジェ・レオナール§!"
+ Jacques_Soustelle:0 "§Bジャック・スーステル§!"
+ Robert_Lacoste:0 "§Rロベール・ラコスト§!"
+ Stateofemergency:0 "非常事態宣言"
+ European_Development_description:0 "経済統合：§C[test_loc_fra_ic]§!（§W[loc_alliance_Econ]§!）\n政治協力：[test_loc_fra_ic_2]（§W[loc_alliance_Pol]§!）\n外交協調：§R[test_loc_fra_ic_3]§!（§W[loc_alliance_Mil]§!）\n\n関連機関： \n§W[Other_Orga_1]§!\n§W[Other_Orga_2]§!\n§W[Other_Orga_3]§!"
+ European_Development:0 "欧州の発展"
+ European_Development_Fake:0 "欧州の発展"
+ European_Development_Fake_description:0 "1920年代にアリスティード・ブリアン、グスタフ・シュトレーゼマン、リヒャルト・クーデンホーフ＝カレルギーが独仏協調と欧州統合の理念を推進した際、排外主義者や民族主義者の多くは耳を貸さず、統合と相互依存の重要性を軽視した。第二次世界大戦が終結した今、欧州統合の新たな機会が訪れた。数世紀にわたってこの大陸で繰り返された戦争に終止符を打つべく、欧州諸国の結び付きを強める新たな章となるかもしれない。"
+ nonexistant:0 "§R存在しない§!"
+ Coexistence:0 "§R共存§!"
+ Consultation:0 "§O協議§!"
+ Deconfliction:0 "§O対立回避§!"
+ Coordination:0 "§Y調整§!"
+ Cooperation:0 "§G協力§!"
+ Consolidation:0 "§G結束§!"
+ Integration:0 "§C統合§!"
+ ECSC_desc:0 "欧州協力に向けた前例のない一歩として、§cフランス§!、§P西ドイツ§!、§Gイタリア§!、§mベルギー§!、§Nオランダ§!、§4ルクセンブルク§!は欧州石炭鉄鋼共同体（ECSC）を設立した。1951年のパリ条約を受けて正式に発足したECSCは、石炭と鉄鋼の生産を監督する§R超国家的機関§!を設け、これらの重要な軍需資源を一国が独占できないようにする。生産量、価格、貿易に関する決定は、全加盟国の利益のために市場を規制する独立機関である最高機関の管轄下に置かれる。"
+ french_president_loc:0 "[FRA.GetLeader]"
+ ongoingcolonialwar:0 "§O植民地戦争継続中§!"
+ ongoingamericanintervention:0 "§Cアメリカの介入継続中§!"
+ Federation:0 "§L連邦§!"
+ Republicanvictory:0 "§R共和派の勝利§!"
+ FLNvictory:0 "§RFLNの勝利§!"
+ VietMinhvictory:0 "§Rベトミンの勝利§!"
+ Decolonised:0 "§C脱植民地化済み§!"
+ Chaos:0 "§R混乱§!"
+ Stabilized:0 "§Y安定化済み§!"
+ Stable:0 "§Y安定§!"
+ Partitioned:0 "§Y分割済み§!"
+ FLNdefeated:0 "§GFLNの敗北§!"
+ VietMinhdefeated:0 "§Gベトミンの敗北§!"
+ Protectorate:0 "§L保護領§!"
+ RepublicanRevolt:0 "§O共和派の反乱§!"
+ SocialistRevolt:0 "§RUPCの勝利§!"
+ UNMandate:0 "§L国際連合委任統治領§!"
+ #country flags
+ completed_first_tree:0 "復興完了"
+ Degaulle_called_back:0 "シャルル・ド・ゴールが召還された"
+ Algerian_Compromise:0 "フランス政府はアルジェリアに関する妥協を選択した"
+ FRAcrisis.tt.1:0 "国家方針ツリーのアルジェリア妥協ルートを解禁"
+ FRAcrisis.tt.2:0 "国家方針ツリーのド・ゴール召還ルートを解禁"
+ FRAcrisis.tt.4:0 "1958年5月危機のイベントで適切な選択をしている必要がある"
+ EDC_formed:0 "パリ条約は§G批准された§!"
+ EDC_Failed:0 "パリ条約は§R批准されなかった§!"
+ tooltip_paras_fra:0 "§Cオランに外人落下傘連隊4個を出現させる。§!"
+ tooltip_destroyer_fra:0 "§C駆逐艦18隻を出現させる§!"
+ tooltip_barjot_1_fra:0 "§C軽空母6隻を出現させる§!"
+ tooltip_barjot_2_fra:0 "§C軽空母4隻を出現させる§!"
+ ttp_change_war_exhaustion:0 "§Yこれは次の項目に影響を与える：§! §R戦争疲弊度§!"
+ tooltip_arrest_fln:0 "ALNは§R人的資源§!§Yと§!§C経験値§!§Yを失う§!"
+ tooltip_arrest_fra:0 "フランスは§R人的資源§!§Yと§!§C経験値§!§Yを失う§!"
+ tooltip_arrest_fra_2:0 "フランスは§R人的資源§!§Yと§!§C経験値§!§Yを獲得する§!"
+ tooltip_arrest_fra_3:0 "フランスは§R人的資源§!§Yを失い、§!§C経験値§!§Yを獲得する§!"
+ ECSC_Vote_yes:0 "提案に賛成票を投じる"
+ ECSC_Vote_no:0 "提案に反対票を投じる"
+ ECSC_VOTE_ONGOING:0 "§C現在投票が行われている§!" 
+ 
+ 
+ 
+ ######################
+ ### Parties 1949 ###
+ ######################
+
+
+ 
+ ######################
+ ### Events ###
+ ######################
+
+ ######################
+ ### Decisions ###
+ ######################
+ Proclaim_Victory_in_the_liberation_war:0 "フランス帝国主義者に対する勝利を宣言"
+ Proclaim_Victory_in_Vietnam:0 "ベトナムでの勝利を宣言"
+ Proclaim_Victory_in_the_liberation_war_desc:0 "10年にわたる混乱と闘争の末、ベトナムはついに平定され、再び我々の確固たる支配下に戻った。"
+ Proclaim_Victory_in_Vietnam_desc:0 "10年にわたる混乱と闘争の末、ベトナムはついに平定され、再び我々の確固たる支配下に戻った。"
+
+
+ 
+ ######################
+ ### Focus 49-51 ###
+ ######################
+ 
+ 
+ #######################
+ ### Ideas 49-51 ###
+ #######################
+ 
+ 
+ ######################################
+ ### Focus 53 Elections ###
+ ######################################
+
+
+ 
+ ###########################################
+ ### EUROPEAN COOPERATION AND COALITIONS ###
+ ###########################################
+ 
+ 
+ #########################
+ ### ARMED FORCES TREE ###
+ #########################
+ 
+ ### ARMY TREE ###
+ 
+ 
+ ### NAVY TREE ###
+ 
+ 
+ ### AIR FORCE TREE ###
+ 
+ 
+ #######################
+ ### INDUSTRIAL TREE ###
+ #######################
+ 
+ 
+ 
+ 
+ 
+ 
+ ###################
+ #### ELECTIONS ####
+ ###################
+ 
+ ######################
+ ### 1951 ELECTIONS ###
+ ######################
+ 
+ 
+ ### RPF VICTORY ###
+ 
+
+ ### PRIME MINISTER PLEVEN VICTORY ###
+ 
+
+ 
+ ### LEFT WING COALITION VICTORY###
+ 
+ 
+ ######################
+ ### 1956 ELECTIONS ###
+ ######################
+ 
+ ### Poujadists Victory ###
+ 
+ 
+ ### Center/Republican VICTORY ###
+ 
+ 
+ ####################
+ ### PCF Majority ###
+ ####################
+ 
+ 
+ 
+ tooltip_ecsc:0 "§C注：この国家方針を選択すると欧州石炭鉄鋼共同体の設立に関する投票が開始される§!\n§R現在の投票状況はディシジョンタブで確認できる！§!"
+ tooltip_edc:0 "§C注：この国家方針を選択すると欧州防衛共同体の設立に関する投票が開始される§!\n§R現在の投票状況はディシジョンタブで確認できる！§!"
+ tooltip_epc:0 "§C注：この国家方針を選択すると欧州政治共同体の設立に関する投票が開始される§!\n§R現在の投票状況はディシジョンタブで確認できる！§!"
+ tooltip_eec:0 "§C注：この国家方針を選択すると欧州経済共同体の設立に関する投票が開始される§!\n§R現在の投票状況はディシジョンタブで確認できる！§!"
+ tooltip_alg_milit:0 "§R注：この国家方針で発生するディシジョンを完了すると、以下の負の効果を正の効果に変えられる可能性がある。§!"
+ tooltip_focus_will_be_autocompleted:0 "§Yこの国家方針は後にイベントによって自動的に完了する§!"
+ 
+ ###################
+ ### 1958 CRISIS ###
+ ###################
+ 
+ 
+ ### SECOND FRENCH REVOLUTION AKA COMMIE PATH ###
+ 
+ 
+ ### CHAD DE GAULLE COMES BACK TO SAVE VIRGIN FRANCE ###
+ 
+ 
+ ### LEFTOVER LOC, MOSTLY EVENTS I BELIEVE ###
+ 
+ 
+ 
+ #Ideas
+ fra_bigpush:0 "大規模推進計画"
+ fra_amhelp_1:0 "アメリカの援助"
+ fra_amhelp_2:0 "アメリカの援助"
+ fra_rationing:0 "配給制"
+ fra_legacy_of_occupation:0 "占領の政治的遺産"
+ fra_30glorieuses:0 "栄光の30年"
+ fra_urbanisme:0 "都市計画"
+ fra_hq:0 "再編された最高司令部"
+ fra_armor_bonus:0 "機甲部隊の強化"
+ fra_artillery_effort:0 "砲兵部隊の強化"
+ fra_conscription_effort:0 "徴兵の強化"
+ fra_planning_effort:0 "作戦計画の強化"
+ fra_french_advisors:0 "フランスの顧問団"
+ fra_strong_executive:0 "強力な行政権"
+ fra_small_buisness:0 "中小企業"
+ fra_populist_eco:0 "ポピュリズム経済政策"
+ fra_desert_equipment:0 "砂漠用装備"
+ fra_welfare:0 "福祉計画"
+ fra_nationalizations:0 "国有化"
+ fra_sviet_profits:0 "南ベトナムからの利益"
+ vie_fra_profits:0 "フランスからの利益"
+ tooltip_alg_gov:0 "§Rマルセル＝エドモン・ネージュラン§!§Lは§!§Cロジェ・レオナール§!に交代する"
+ tooltip_alg_gov_2:0 "§Cロジェ・レオナール§!§Lは§!§Bジャック・スーステル§!に交代する"
+ tooltip_alg_gov_3:0 "§Cロジェ・レオナール§!§Lは§!§Rロベール・ラコスト§!に交代する"
+ #Events
+
+ #Opinion
+
+ #work by higuy
+ #Military Tree
+ 
+ 
+ ######SOVIET FRANCE 1950s AND 1960s#################
+ 
+ 
+
+#focuses
+ ALE_FRANCE:0 "フランス共和国臨時政府"
+
+
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 68_Maoist_Victory_desc:0 ""
+ 68_Social_Reorganization_desc:0 ""
+ 
+ 68_Hearts_of_Real_Communism_desc:0 ""
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+######FRANCE PCF 1950s####################
+
+
+ 
+###########FRENCH EVENTS##########################
+
+ 
+ fra_crisis_2_desc:0 "パリの相次ぐ政情不安とアルジェリア戦争に関する方針の欠如は、フランス軍内部の不安を高めている。多くの将校は政治家がフランスの名誉を裏切り、国民を失望させていると危惧している。より急進的な将校たちはアルジェリアに集まり、行動を起こした。フランス政府はアルジェリアの将軍たちが文民当局から権力を奪ったとの報に衝撃を受けた。新たな軍事政権は自らを公安委員会と称し、強力な指導力と英雄シャルル・ド・ゴールの復帰を要求している。その数日後、アルジェリアのフランス軍は政府への圧力を強めるためコルシカ島を掌握した。ド・ゴールは政府から要請されれば国家に奉仕するとのみ述べた。フランス政府はド・ゴールを復帰させるか、公安委員会の政権掌握を受け入れるか、アルジェリアに関する妥協を提示するかを決断しなければならない。"
+ fra.1.t:0 "オーストリアの統一"
+ fra.1.d:0 "オーストリア国民は再び自由で独立した国家となることを望んでいる。東西の緩衝国となる可能性もある。これを認めるべきだろうか？"
+ fra.4.t:0 "ニジェールが独立を要求"
+ AJAX.20.d:0 "驚くべき予想外の展開として、本日シャーがイランに帰還した。搭乗機はメヘラーバード空港に着陸し、熱烈な歓迎を受けた。国家が深刻な不安定期を経た後、その帰還は安定を切望する国民を奮い立たせたようだ。\n\n早朝から首都の大通りには大勢の群衆が押し寄せ、国旗を振り、君主の肖像を掲げていた。多くの人々にとって2500年の歴史を持つ王朝の継承者の帰還は、危機における確かな支えと国家秩序の回復を象徴する重要な転換点である。"
+ idea_IRQ_rights_for_minorities:0 "少数派の権利"
+
+ 
+ 
+######NEWSEVENTS############
+
+
+#############REGULAR FRANCE 1960s####################### 
+
+ coup_success:0 "アルジェのクーデターは成功した"
+ coup_fail:0 "アルジェのクーデターは失敗した"
+ french_civil_war:0 "クーデターが内戦を引き起こした"
+ SAC_Creation:0 "将軍への無条件の奉仕を誓う「忠誠の衛兵」を結成する。"
+ FLN_Arrestation:0 "フランス本土でFLN構成員の逮捕を開始する。"
+ Change_Penal:0 "国家の対外安全保障に対する犯罪と国内安全保障に対する犯罪の区別を廃止する刑法改正のオルドナンスを提案する。"
+ fra_sicomi:0 "SICOMI"
+ 
+ ################SPEECHES#######
+
+
+ 
+ ######################IDEAS###########################
+ 
+ recent_conflict_algeria:0 "最近の戦闘なし"
+ ALGERIA_DESC1:0 "フランス軍と民族解放戦線の戦闘は決着せず、フランス側に[?ALG.Algerian_Casualties_Algerian_Strength_Display]人、アルジェリア側に[?ALG.French_Casualties_Algerian_Strength_Display]人の死傷者が出た。"
+ ALGERIA_DESC3:0 "フランス軍と民族解放戦線の最近の戦闘はフランス側の勝利に終わり、フランス側に[?ALG.Algerian_Casualties_Algerian_Strength_Display]人、アルジェリア側に[?ALG.French_Casualties_Algerian_Strength_Display]人の死傷者が出た。"
+ ALGERIA_DESC2:0 "フランス軍と民族解放戦線の最近の戦闘はアルジェリア側の勝利に終わり、フランス側に[?ALG.Algerian_Casualties_Algerian_Strength_Display]人、アルジェリア側に[?ALG.French_Casualties_Algerian_Strength_Display]人の死傷者が出た。"
+ ALGERIA_WAR_START_DESC_ORAN:0 "アルジェリアのオラン州で戦闘が勃発した。速やかに対応しなければならない。"
+ ALGERIA_WAR_START_DESC_CONSTATINE:0 "アルジェリアのコンスタンティーヌ州で戦闘が勃発した。速やかに対応しなければならない。"
+ ALGERIA_WAR_START_DESC_BOUIRA:0 "アルジェリアのブイラ州で戦闘が勃発した。速やかに対応しなければならない。"
+ 
+ 68_Maoist_Victory:0 "先の危機におけるフランス人民の勝利を祝う大規模なパレードを開催する。"
+ 68_Social_Reorganization:0 "社会は毛沢東主義に沿って再編される。古いフランスは打倒される。"
+ 68_Hearts_of_Real_Communism:0 "我々の国際的な軍事・外交活動を拡大する。"
+
+
+
+
+
+ VGE_Econ_minister:0 "ヴァレリー・ジスカール・デスタン"
+ 
+ 
+ ######FRENCH NAVIY EQUIPMENT######## 
+ 
+#Battleship/Battlecruiser Hulls in research tree# 
+
+ 
+ #Carrier Hulls in research tree#
+ 
+
+ #FRA_carrier_hull_super_1:0 ""
+ #FRA_carrier_hull_super_2:0 ""
+ #FRA_carrier_hull_super_3:0 ""
+ #FRA_carrier_hull_super_1_desc:0 ""
+ #FRA_carrier_hull_super_2_desc:0 ""
+ #FRA_carrier_hull_super_3_desc:0 ""
+ 
+ # Submarine Hulls #
+ #FRA_sub_hull_small_single_2:0 ""
+ #FRA_sub_hull_small_single_2_desc:0 ""
+
+
+
+ # Screen Hulls #
+
+
+ #FRA_battle_hull_light_3:0 ""
+ #FRA_battle_hull_light_3_short:0 ""
+ #FRA_battle_hull_light_3_desc:0 ""
+ #FRA_battle_hull_light_4:0 ""
+ #FRA_battle_hull_light_4_desc:0 "" 
+ 
+ #DECOLONISATION#
+ indochina_decolonisation.1.t:0 "[GetNewspaperHeader]フランスがラオス王国の独立を承認"
+ indochina_decolonisation.1.d:0 "我がラオス王国は[?global.date.GetDateStringNoHourLong]に、新たに獲得した独立を誇りと慎重な希望をもって祝った。長年の植民地支配の後、仏ラオス友好連合条約は国家の新時代を象徴した。シーサワーンウォン国王率いるラオス政府は、この瞬間を民族自決と国家統一への重要な一歩と捉えた。しかし、急速に変化する東南アジアで自国の地位を確立するには、安定の維持と地域の緊張への対処という明白な課題が残っている。"
+ indochina_decolonisation.1.a:0 "我が国民の勝利だ。"
+ indochina_decolonisation.2.t:0 "[GetNewspaperHeader]フランスがカンボジア王国の独立を承認"
+ indochina_decolonisation.2.d:0 "[GetYear]年[GetMonth]、我がカンボジア王国は長年待ち望んだ独立を達成し、ノロドム・シハヌーク国王がプノンペンに凱旋した。クメールの人々はフランスの植民地支配の終焉を喜び、国家の誇りと主権の回復と見なした。シハヌークの独立宣言は国民を一つにする出来事と受け止められ、カンボジア史の新たな章を開いた。しかし地域情勢の不確実性と国内の課題の中で、安定と繁栄を築くという困難な任務が待ち受けている。"
+ indochina_decolonisation.2.a:0 "未来へ前進！"
+ indochina_decolonisation.3.t:0 "[GetNewspaperHeader]フランスがカンボジアとラオスの独立を承認"
+ indochina_decolonisation.3.d:0 "[?global.date.GetDateStringNoHourLong]、フランス海外領土省は仏ラオス友好連合条約を通じて残る権限をラオス王国へ正式に移譲し、フランスの植民地支配に終止符を打った。同様に、カンボジアとの部分的な合意によりノロドム・シハヌーク国王が独立を宣言し、プノンペンに凱旋した。\nフランス側はこれを高まる民族主義運動への必要な譲歩と見なした。独立を認めることで、反植民地主義の潮流が強まる中でも友好関係を維持し、地域での影響力を保つことを期待したのである。"
+ indochina_decolonisation.3.a:0 "これでインドシナの共産主義を封じ込められることを願おう。"
+ indochina_decolonisation.4.t:0 "[GetNewspaperHeader]フランスがカンボジア王国とラオス王国の独立を承認"
+ indochina_decolonisation.4.d:0 "我がベトナム国政府は、カンボジアとラオス両王国の独立を認めるというフランスの決定を慎重ながらも楽観的に受け止めた。これは地域における植民地勢力の後退であると同時に、勢力均衡の変化を意味した。我が指導者[VIE.leader]は、新たな独立国が共産主義の拡大に抵抗し、東南アジアの安定を維持するために我々と協力することを望んだ。この動きはベトミンとその同盟国による脅威に対抗する地域的連帯への一歩と見なされた。"
+ indochina_decolonisation.4.a:0 "友よ、歓迎する。"
+ indochina_decolonisation.5.t:0 "[GetNewspaperHeader]カンボジア王国とラオス王国の独立承認"
+ indochina_decolonisation.5.d:0 "我が党にとってフランスがカンボジアとラオスの独立を認めたことは、より広範な反植民地運動の戦略的勝利であった。ホーおじさんと党はこれをインドシナにおける帝国主義勢力の支配が弱まっているさらなる証拠と見なした。我が指導部は新たな独立国を外国の支配に抗する闘争の潜在的な同盟国と捉え、東南アジアの共産主義運動を支援する革命運動が両国で育つことを期待した。"
+ indochina_decolonisation.5.a:0 "インドシナの同志たちに祝福を。"
+ 
+ fra_state_schneider_et_cie: "シュナイダー社"
+
+ #FP Events
+
+ # restored: pruned by the loc rework
+ ECSC_category:0 "欧州石炭鉄鋼共同体"
+ FRAcrisis.tt.3:0 "国家方針ツリーの公安委員会による政権掌握ルートを解禁"
+ FRAcrisis.tt.5:0 "国家方針ツリーの公安委員会による政権掌握ルートを解禁"
+ FRAcrisis.tt.6:0 "国家方針ツリーの公安委員会による政権掌握ルートを解禁"
+ french_vietnam_tt:0 "勝利点が5000を超え、かつベトナム民主共和国よりも多い必要がある"
+ french_elections.18.d:0 "フランス国民は先ごろ国民議会選挙の投票を行った。多くの人々は新議会によって国内外の混乱を乗り越えられることを期待している。しかし国民議会が再び複数政党に分裂することは明らかであり、どの連立勢力が過半数を得たかはまだ不明である。社会主義諸政党の連合である共和戦線は、所属政党が過半数を得ていれば勝利する可能性が高い。過半数を得られなければ、中道右派諸政党が与党連立を形成するだろう。フランス全土の市民は最終結果と国家の行く末を待ち望んでいる。"
+ ECSC.1.desc:0 "フランスではロベール・シューマン外相が国内の多くの層や非共産主義政党から欧州石炭鉄鋼共同体への支持を取り付けた。この構想は閣僚、外交委員会委員長、ポール・レノー元首相の支持も得ている。我々はどう選択すべきだろうか？"
+ ECSC.2.desc:0 "西ドイツではECSCへの支持が分かれている。クルト・シューマッハ率いる社会民主党は共同体の設立と連邦共和国の加盟に反対した。一方、多くの石炭・鉄鋼施設を擁するノルトライン＝ヴェストファーレン州の首相はECSCへの支持を表明した。我々はどう選択すべきだろうか？"
+ ECSC.3.desc:0 "ベルギーはワロン地域に複数の大規模炭鉱を持つ主要な石炭輸出国である。これは成長する経済を後押しするが、他の西側諸国への屈服と見なされる恐れがある。労働者は喜ぶかもしれないが、実業家はそうではないだろう。我々はどう選択すべきだろうか？"
+ ECSC.4.desc:0 "オランダは農産物と工業製品を大量に輸入している。ECSCは成長する経済を後押しするが、他の西側諸国への屈服と見なされる恐れがある。労働者は喜ぶかもしれないが、実業家はそうではないだろう。我々はどう選択すべきだろうか？"
+ ECSC.5.desc:0 "ルクセンブルクは小国ながら大規模な銀行業と通信産業を擁している。ECSCは成長する経済を後押しするが、他の西側諸国への屈服と見なされる恐れがある。労働者は喜ぶかもしれないが、実業家はそうではないだろう。我々はどう選択すべきだろうか？"
+ ECSC.6.desc:0 "イタリアは農業中心の国家から、自動車や食品の生産を中心に急速に成長する工業国へと移行しつつある。ECSCは成長する経済を後押しするが、他の西側諸国への屈服と見なされる恐れがある。労働者は喜ぶかもしれないが、実業家はそうではないだろう。我々はどう選択すべきだろうか？"
+ 68_Revolution:0 "§C旧体制の失敗によって革命の炎は消えることなく、大いなる変革が目前に迫っている。§!"
+ tooltip_gerboise:0 "ジェルボア・ブルーを起爆する。国家による初の原爆実験としては最も強力なものである。"
+ tooltip_gerboise_rouge:0 "ジェルボア・ルージュを起爆し、ヤギやマウスなど様々な生物への影響を観察する。"
+ tooltip_gerboise_blanche:0 "ジェルボア・ブランシュを起爆し、拘束されたアルジェリア人捕虜への影響を観察する。"
+ 68_Establish_relations_with_PRC:0 "北京へ代表団を派遣する。"
+ Robert_Schuman_Foreign_minister:0 "ロベール・シューマン"

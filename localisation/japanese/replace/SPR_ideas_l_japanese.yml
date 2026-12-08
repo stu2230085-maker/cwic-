@@ -1,0 +1,42 @@
+﻿l_japanese:
+
+ # from focus_SPR_50s_l_english.yml
+ SPR_memories_of_civil_war:0 "スペイン内戦の記憶"
+ SPR_memories_of_civil_war_desc:0 "スペイン内戦は我が国の歴史の暗黒期であり、誰も繰り返したいとは思っていない。しかし同時に、戦時中の彼の人権侵害を、フランコに対抗する格好の宣伝材料として利用できる。"
+
+ # from ideas_SPR_l_english.yml
+ SPR_NATO_advisors:0 "NATO顧問"
+ SPR_land_reform_idea:0 "農地改革"
+ SPR_trade_union_idea:0 "国有化された労働組合"
+ SPR_tve:0 "TVE"
+ SPR_division_azul:0 "青師団"
+ SPR_commercial_bank:0 "商業銀行"
+ SPR_OEEC_associate:0 "OEEC準加盟国"
+ SPR_guarda_franco:0 "フランコ親衛隊"
+ SPR_cia_assistance:0 "CIAの支援"
+ SPR_surveillance:0 "監視"
+ SPR_cut_food_prices:0 "食料価格の引き下げ"
+ SPR_autarky:0 "自給自足"
+
+ # from ideas_l_english.yml
+SPR_NATO_advisors_desc:0 ""
+SPR_land_reform_idea_desc:0 ""
+SPR_trade_union_idea_desc:0 ""
+SPR_tve_desc:0 ""
+SPR_division_azul_desc:0 ""
+SPR_commercial_bank_desc:0 ""
+SPR_OEEC_associate_desc:0 ""
+SPR_air_advisors_desc:0 ""
+SPR_nato_training_desc:0 ""
+SPR_navy_advisors_desc:0 ""
+SPR_guarda_franco_desc:0 ""
+SPR_cia_assistance_desc:0 ""
+SPR_surveillance_desc:0 ""
+SPR_cut_food_prices_desc:0 ""
+SPR_autarky_desc:0 ""
+SPR_exploit_idea_desc:0 ""
+
+ # AUTO placeholder names: ids with no loc, generated from the id
+ SPR_air_advisors:0 "空軍顧問" # AUTO name from id
+ SPR_nato_training:0 "NATO式訓練" # AUTO name from id
+ SPR_navy_advisors:0 "海軍顧問" # AUTO name from id

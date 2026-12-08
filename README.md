@@ -1,0 +1,45 @@
+# Cold War Iron Curtain (CWIC) 日本語化 MOD
+
+Hearts of Iron IV の大型 MOD **Cold War Iron Curtain: A World Divided (CWIC)** の日本語化プロジェクトです。
+
+## フォルダ構成
+
+```text
+.
+├── descriptor.mod                  # HoI4 MOD 定義ファイル
+├── localisation/
+│   └── japanese/
+│       └── replace/                # 日本語化テキストファイル (*_l_japanese.yml)
+├── .gitattributes
+├── .gitignore
+└── README.md
+```
+
+## 翻訳・編集時の注意点（重要）
+
+1. **文字コードは必ず `UTF-8 with BOM` (BOM付きUTF-8) で保存してください。**
+   - BOM なしの UTF-8 や Shift-JIS で保存すると、HoI4 側で読み込まれない・文字化けする原因になります。
+2. **先頭行は `l_japanese:` にしてください。**
+3. **制御文字や変数を壊さないようにしてください。**
+   - 例: `§Y...§!`（色指定）、`\n`（改行）、`[Root.GetName]`（動的変数）など。
+   - ダブルクォーテーション `"` を文中で使う場合は `\"` とエスケープしてください。
+
+## 共同開発の進め方
+
+1. リポジトリをクローンする:
+   ```bash
+   git clone https://github.com/stu2230085-maker/cwic-.git
+   ```
+2. 作業用ブランチを作成する（担当ファイル名などを付けると分かりやすいです）:
+   ```bash
+   git checkout -b translate/usa-events
+   ```
+3. `localisation/japanese/replace/` 内の `.yml` ファイルを編集・追加してコミットする。
+4. GitHub にプッシュして **Pull Request (PR)** を作成し、レビュー後に `main` へマージする。
+
+## HoI4 での動作確認手順
+
+1. Paradox ランチャーの「すべてのインストール済みMOD」→「MODをアップロード」→「MODを作成」から空のMODを作成するか、以下のフォルダにこのリポジトリを配置します:
+   - `Documents/Paradox Interactive/Hearts of Iron IV/mod/cwic-japanese/`
+2. `Documents/Paradox Interactive/Hearts of Iron IV/mod/cwic-japanese.mod` を作成し、`descriptor.mod` の内容に加えて `path="mod/cwic-japanese"` を追記します。
+3. ランチャーで **Cold War Iron Curtain: A World Divided** と本日本語化MODの両方を有効にして起動します。
