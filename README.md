@@ -1,6 +1,6 @@
 # Cold War Iron Curtain (CWIC) 日本語化 MOD
 
-Hearts of Iron IV の大型 MOD **Cold War Iron Curtain: A World Divided (CWIC)** の日本語化プロジェクトです。
+Hearts of Iron IV の大型 MOD **Cold War Iron Curtain: A World Divided (CWIC)** の翻訳プロジェクトです。
 
 ## フォルダ構成
 
@@ -33,7 +33,7 @@ Hearts of Iron IV の大型 MOD **Cold War Iron Curtain: A World Divided (CWIC)*
    - 例: `§Y...§!`（色指定）、`\n`（改行）、`[Root.GetName]`（動的変数）など。
    - ダブルクォーテーション `"` を文中で使う場合は `\"` とエスケープしてください。
 
-## 共同開発の進め方
+## 開発の進め方！
 
 1. リポジトリをクローンする:
    ```bash
@@ -50,5 +50,5 @@ Hearts of Iron IV の大型 MOD **Cold War Iron Curtain: A World Divided (CWIC)*
 
 1. Paradox ランチャーの「すべてのインストール済みMOD」→「MODをアップロード」→「MODを作成」から空のMODを作成するか、以下のフォルダにこのリポジトリを配置します:
    - `Documents/Paradox Interactive/Hearts of Iron IV/mod/cwic-japanese/`
-2. `Documents/Paradox Interactive/Hearts of Iron IV/mod/cwic-japanese.mod` を作成し、`descriptor.mod` の内容に加えて `path="mod/cwic-japanese"` を追記します。
-3. ランチャーで **Cold War Iron Curtain: A World Divided** と本日本語化MODの両方を有効にして起動します。
+2. `Documents/Paradox Interactive/Hearts of Iron IV/mod/cwic-japanese.mod` を作成し、`descriptor.mod` の内容に加えて `path="mod/cwic-japanese"` を追記
+3. ランチャーで **Cold War Iron Curtain: A World Divided** と本日本語化MODの両方を有効にして起動すればいい
