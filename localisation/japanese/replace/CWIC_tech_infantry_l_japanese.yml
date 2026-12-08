@@ -1,0 +1,133 @@
+﻿l_japanese:
+
+ ####Team Weapons
+ 
+ team_weapons_1:0 "チームウェポンI"
+ team_weapons_1_short:0 "チームウェポンI"
+ team_weapons_1_desc:0 "第二次世界大戦期の基本的な支援火器。"
+ team_weapons_2:0 "チームウェポンII"
+ team_weapons_2_short:0 "チームウェポンII"
+ team_weapons_2_desc:0 "冷戦初期の改良型支援火器。"
+ team_weapons_3:0 "チームウェポンIII"
+ team_weapons_3_short:0 "チームウェポンIII"
+ team_weapons_3_desc:0 "冷戦初期から中期にかけてさらに改良された支援火器。"
+ team_weapons_4:0 "チームウェポンIV"
+ team_weapons_4_short:0 "チームウェポンIV"
+ team_weapons_4_desc:0 "冷戦中期から後期にかけてさらに先進的となった支援火器。"
+ team_weapons_5:0 "チームウェポンV"
+ team_weapons_5_short:0 "チームウェポンV"
+ team_weapons_5_desc:0 "重量と火力の面での歴史的教訓を活かした現代の支援火器。"
+ 
+ ####Squad Weapons
+ 
+ squad_weapons_1:0 "分隊火器I"
+ squad_weapons_1_short:0 "分隊火器I"
+ squad_weapons_1_desc:0 "第二次世界大戦期の基本的な分隊火器。"
+ squad_weapons_2:0 "分隊火器II"
+ squad_weapons_2_short:0 "分隊火器II"
+ squad_weapons_2_desc:0 "第二次世界大戦後の戦訓を考慮した改良型分隊火器。"
+ squad_weapons_3:0 "分隊火器III"
+ squad_weapons_3_short:0 "分隊火器III"
+ squad_weapons_3_desc:0 "野戦における歩兵分隊またはセクションのより高い火力を確保するための冷戦期の分隊火器。"
+ squad_weapons_4:0 "分隊火器IV"
+ squad_weapons_4_short:0 "分隊火器IV"
+ squad_weapons_4_desc:0 "分隊火器による追加の火力により、歩兵個人の殺傷能力がさらに高まります。"
+ squad_weapons_5:0 "分隊火器 V"
+ squad_weapons_5_short:0 "分隊火器 V"
+ squad_weapons_5_desc:0 "重量と火力の面での歴史的教訓を活かした現代の分隊支援火器。"
+ 
+ #### Specialist Weapons
+ 
+ specialist_1:0 "専門兵器 I"
+ specialist_1_short:0 "専門兵器 I"
+ specialist_1_desc:0 "第二次世界大戦期の基本的な専門兵器。"
+ specialist_2:0 "専門兵器 II"
+ specialist_2_short:0 "専門兵器 II"
+ specialist_2_desc:0 "第二次世界大戦後の教訓を考慮に入れた改良型専門兵器。"
+ specialist_3:0 "専門兵器 III"
+ specialist_3_short:0 "専門兵器 III"
+ specialist_3_desc:0 "戦場での殺傷力、正確性、精度をさらに高める最新の専門装備。"
+ specialist_4:0 "専門兵器 IV"
+ specialist_4_short:0 "専門兵器 IV"
+ specialist_4_desc:0 "専門部隊の精度と殺傷力を高める、より進んだ冷戦期の専門装備。"
+ specialist_5:0 "専門兵器 V"
+ specialist_5_short:0 "専門兵器 V"
+ specialist_5_desc:0 "正確性と精度を向上させた、現代の高性能専門兵器。"
+
+ ####Ammunition and explosives
+ 
+ ammo_explosives_1:0 "爆発物・弾薬 I"
+ ammo_explosives_1_short:0 "爆発物・弾薬 I"
+ ammo_explosives_1_desc:0 "第二次世界大戦期の爆発物および弾薬の種類。"
+ ammo_explosives_2:0 "爆発物・弾薬 II"
+ ammo_explosives_2_short:0 "爆発物・弾薬 II"
+ ammo_explosives_2_desc:0 "冷戦初期の改良型爆発物および弾薬の種類。"
+ ammo_explosives_3:0 "爆発物・弾薬 III"
+ ammo_explosives_3_short:0 "爆発物・弾薬 III"
+ ammo_explosives_3_desc:0 "冷戦初期から中期にかけての最新型爆発物および弾薬の種類。"
+ ammo_explosives_4:0 "爆発物・弾薬 IV"
+ ammo_explosives_4_short:0 "爆発物・弾薬 IV"
+ ammo_explosives_4_desc:0 "冷戦中期から後期にかけてのさらに高度な爆発物および弾薬の種類。"
+ ammo_explosives_5:0 "爆発物・弾薬 V"
+ ammo_explosives_5_short:0 "爆発物・弾薬 V"
+ ammo_explosives_5_desc:0 "雷管、制圧力、破壊力のポテンシャル、安全対策を向上させた現代の爆発物および弾薬。"
+ 
+ ####Man Portal Anti Tank Systems
+ 
+ manpats_1:0 "携帯対戦車システム I"
+ manpats_1_short:0 "MANPATS I"
+ manpats_1_desc:0 "歩兵部隊が使用する基本的な携帯対戦車兵器。西側諸国ではバズーカとしてもよく知られています。"
+ manpats_2:0 "携帯対戦車システム II"
+ manpats_2_short:0 "MANPATS II"
+ manpats_2_desc:0 "装甲の厚みの向上に伴い、肩撃ち式の携帯対戦車システムには有効性を維持するための改良された弾頭が必要です。"
+ manpats_3:0 "携帯対戦車システム III"
+ manpats_3_short:0 "MANPATS III"
+ manpats_3_desc:0 "装甲貫通技術のさらなる更新と軽量化により、この世代の携帯対戦車システムはさらに効果的になります。"
+ manpats_4:0 "携帯対戦車システム IV"
+ manpats_4_short:0 "MANPATS IV"
+ manpats_4_desc:0 "歩兵部隊があらゆる敵対装甲に対して強力な脅威となることを可能にする、改良された世代の対戦車軽兵器。"
+ manpats_5:0 "携帯対戦車システム V"
+ manpats_5_short:0 "MANPATS V"
+ manpats_5_desc:0 "優れた貫通力を備えた現代の軽量対戦車ランチャーは、戦場で極めて高い殺傷力を発揮します。"
+
+ infantry_manpats_tt:0 "§C歩兵および歩兵車両の対戦車能力を高めるためのMANPATS配備ディシジョンをアンロックします。§!"
+ 
+ ####Man Portable Anti Aircraft Systems
+ 
+ hmg_1:0 "対空重機関銃"
+ hmg_1_short:0 "対空重機関銃"
+ hmg_1_desc:0 "重機関銃を使用することで、専門の対空部隊を別途配備することなく、歩兵部隊が自身の対空防衛を行うことができます。"
+ manpads_1:0 "携帯式防空ミサイルシステム I"
+ manpads_1_short:0 "MANPADS I"
+ manpads_1_desc:0 "第一世代の携帯式防空ミサイル。野戦での精度には欠けますが、敵機を捉えたときの戦果は目覚ましいものがあります。"
+ manpads_2:0 "携帯式防空ミサイルシステム II"
+ manpads_2_short:0 "MANPADS II"
+ manpads_2_desc:0 "赤外線誘導を採用して目標を追尾するよう設計された第二世代の携帯式対空システム。ヘリコプターや低空飛行機にはご注意ください。"
+ manpads_3:0 " 携帯式防空ミサイルシステム III"
+ manpads_3_short:0 "MANPADS III"
+ manpads_3_desc:0 "高い命中確度を誇る高度な携帯式対空システム。"
+ manpads_4:0 "携帯式防空ミサイルシステム IV"
+ manpads_4_short:0 "MANPADS IV"
+ manpads_4_desc:0 "優れた赤外線追尾と高度なミサイルを備えた現代の携帯式防空システム。"
+
+ infantry_manpads_tt:0 "§C歩兵の対空能力を高めるためのMANPADS配備ディシジョンをアンロックします。§!"
+
+ ####Personal Protection Gear 
+ 
+ protection_equip_1:0 "個人防護装備 I"
+ protection_equip_1_short:0 "防護 I"
+ protection_equip_1_desc:0 "榴散弾の破片による負傷を防ぐ第一世代のヘルメット。"
+ protection_equip_2:0 "個人防護装備 II"
+ protection_equip_2_short:0 "防護 II"
+ protection_equip_2_desc:0 "小火器の射撃からも身を守るため、強度を増した第二世代の防護装備。"
+ protection_equip_3:0 "個人防護装備 III"
+ protection_equip_3_short:0 "防護 III"
+ protection_equip_3_desc:0 "小火器の被弾や爆発物の衝撃から身を守る、第三世代のヘルメット防護および防弾ベスト。"
+ protection_equip_4:0 "個人防護装備 IV"
+ protection_equip_4_short:0 "防護 IV"
+ protection_equip_4_desc:0 "破片や爆風エネルギーから身を守る第4世代のヘルメット防護具および防弾ベスト。"
+ protection_equip_5:0 "個人防護装備 V"
+ protection_equip_5_short:0 "防護 V"
+ protection_equip_5_desc:0 "爆風や破片、小火器から兵士を守る現代の防護装備は、個人の生存性を高める。"
+
+ infantry_protection_tt:0 "§C歩兵の生存性を高めるため、歩兵装備・防具・軍服を配備するディシジョンを解禁する§!"

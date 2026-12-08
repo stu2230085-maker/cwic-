@@ -1,0 +1,63 @@
+﻿l_japanese:
+ LATIN_AMERICA_CORPORATE_LEGEND_TWO:0 "§Z主要情報§!"
+ LATIN_AMERICA_CORPORATE_LEADER:0 "§Z指導者: [LATAM_CORPORATE_SELECTED_TARGET.GetLeader]§!"
+ LATIN_AMERICA_CORPORATE_GDP:0 "§ZGDP: [?LATAM_CORPORATE_SELECTED_TARGET.grossdomesticproduct|2]B§!"
+ LATIN_AMERICA_CORPORATE_POL:0 "§Z政治体制: [LATAM_CORPORATE_SELECTED_TARGET.GetPoliticalSystem]§!"
+ LATIN_AMERICA_CORPORATE_LEGEND_COM:0 "§Z共産主義の脅威:§! [LATAM_CORPORATE_SELECTED_TARGET.GetCommunistThreat]"
+
+ COM_THREAT_MINIMAL:0 "§X最小§!"
+ COM_THREAT_LOW:0 "§X低§!"
+ COM_THREAT_MODERATE:0 "§X中程度§!"
+ COM_THREAT_SIGNIFICANT:0 "§X顕著§!"
+ COM_THREAT_HIGH:0 "§X高§!"
+ COM_THREAT_VERY_HIGH:0 "§X非常に高§!"
+
+ LATIN_AMERICA_CORPORATE_TITLE:0 "§Z国別主要地主§!"
+
+ LATAM_UNSTABLE_DEMOCRACY:0 "非自由主義的民主主義"
+ LATAM_STABLE_DEMOCRACY:0 "自由民主主義"
+ LATAM_MILITARY_DICTATORSHIP:0 "軍事独裁政権"
+ LATAM_FAMILIAL_OLIGARCHY:0 "同族寡頭制"
+ LATAM_MARXIST_LENNINIST_REGIME:0 "マルクス・レーニン主義"
+ LATAM_CROWN_COLONY:0 "直轄植民地"
+
+ LATAM_BRITISH_SUPPORT:0 "§Zイギリスの支援§!"
+ LATAM_AMERICAN_SUPPORT:0 "§Zアメリカの支援§!"
+ LATAM_AMERICAN_UFC:0 "§Zユナイテッド・フルーツ・カンパニー支配§!"
+ LATAM_AMERICAN_SFC:0 "§Zスタンダード・フルーツ・カンパニー支配§!"
+ LATAM_AMERICAN_DOMESTIC:0 "§Z国内支配§!"
+ LATAM_AMERICAN_DOMESTIC_BELIZE:0 "§Zベリーズ・エステート・カンパニー支配§!"
+ LATIN_AMERICA_CORPORATE_LEGEND:0 "§Z地図の凡例§!"
+ LATIN_AMERICA_CORPORATE_LEGEND_UFC:0 " - §Zユナイテッド・フルーツ・カンパニー§!"
+ LATIN_AMERICA_CORPORATE_LEGEND_SFC:0 " - §Zスタンダード・フルーツ・カンパニー§!"
+ LATIN_AMERICA_CORPORATE_LEGEND_DOM:0 " - §Z国内所有§!"
+
+ BELIZE_MAP_TT:0 "§Yベリーズ§!を選択"
+ COSTA_RICA_MAP_TT:0 "§Yコスタリカ§!を選択"
+ EL_SALVADOR_MAP_TT:0 "§Yエルサルバドル§!を選択"
+ GUATAMALA_MAP_TT:0 "§Yグアテマラ§!を選択"
+ HONDRUAS_MAP_TT:0 "§Yホンジュラス§!を選択"
+ NICARAGUA_MAP_TT:0 "§Yニカラグア§!を選択"
+ PANAMA_MAP_TT:0 "§Yパナマ§!を選択"
+
+ TOTAL_CORPORATE_CONTROL:0 "§Z総企業市場シェア§!"
+
+ BLZ_TITLE:0 "§Zベリーズ§!"
+ GUA_TITLE:0 "§Zグアテマラ§!"
+ ELS_TITLE:0 "§Zエルサルバドル§!"
+ HON_TITLE:0 "§Zホンジュラス§!"
+ NIC_TITLE:0 "§Zニカラグア§!"
+ COS_TITLE:0 "§Zコスタリカ§!"
+ PAN_TITLE:0 "§Zパナマ§!"
+
+ LATAM_SFC_DESC:0 "§Yスタンダード・フルーツ・カンパニー§!は中央アメリカにおいて大きなプレゼンスを誇っている。1924年にニューオーリンズでヴァッカロ兄弟によって設立された同社は、地域の経済的展望を形作る上で主要な役割を果たしてきた。バナナ農園や輸送ネットワークにおける広範な事業展開は、経済成長と雇用の機会を促進した。しかし、同社の支配的地位は、不平等な富の分配や外国企業への依存に関する懸念を引き起こしている。中央アメリカ諸国は、自国の利益と、外国による支配の象徴とみなされることもあるスタンダード・フルーツ・カンパニーの利益とのバランスを取るという課題に直面している。1949年現在も、同社は同地域の経済と政治に対して影響力を発揮し続け、中央アメリカとの複雑な関係の一因となっている。"
+ LATAM_UFC_DESC:0 "§Yユナイテッド・フルーツ・カンパニー§!は、中央アメリカにおいて物議を醸す存在である。1899年に設立された同社は、地域全体に広大なバナナ農園を築き、莫大な富と政治的権力を獲得した。輸送ネットワークに対する支配力により、現地政府に対して条件を突きつけ、国内の生産者による競争を制限することが可能となった。同社の事業は労働虐待、環境破壊、不平等な富の分配などの告発とともに、搾取的なものと見なされることが多い。ユナイテッド・フルーツ・カンパニーの影響力は中央アメリカ社会全体に及び、多くの人々がこれを外国による搾取の象徴と捉えている。冷戦の勃発する頃までに、ユナイテッド・フルーツ・カンパニーはラテンアメリカと複雑な関係を築いており、それは今日に至るまで論争の的となっている。"
+ DOMESTIC_GROWER_DESC:0 "これは、国際企業によって支配されている部分と比較して、政府、地元の地主、国内企業が国家のインフラと土地をどの程度支配しているかを表している。"
+ BELIZE_ESTATE_DESC:0 "ベリーズ・エステート社§!は、その設立から現在に至るまで、我が国の歴史において重要な役割を果たしてきた。1875年にイギリスで創業された同社は、ベリーズの農業、インフラ、林業の発展を牽引する原動力となってきた。広大なプランテーションと輸送ネットワークにより雇用機会を生み出し、経済成長に寄与するとともに、ユナイテッド・フルーツ社やスタンダード・フルーツ社がベリーズ国内へ完全に進出するのを阻止してきた。しかし一方で、労働環境や富の公正な分配といった問題に関する懸念も提起されている。総じて、ベリーズ・エステート社は我が国の発展の歩みにおける極めて重要なプレイヤーであり続け、ベリーズの未来を形作り続けている。さらに、同社はイギリスで設立された明白な植民地支配の道具であり、我が国の将来の主権に対する脅威をも表している。"
+
+ LATAM_USA_SUPPORT_TT:0 ""
+ LATAM_ENG_SUPPORT_TT:0 ""
+#"§G+$50B§!"
+#"§R-$5B§!"
+
+

@@ -1,0 +1,199 @@
+﻿l_japanese:
+
+#Ireland, Republic of
+
+ IRE_infantry_equipment_0:0 "リー・エンフィールド小銃短機関 No.4 Mk I"
+ IRE_infantry_equipment_0_short:0 "SMLE No.4"
+ IRE_infantry_equipment_0_desc:0 "リー・エンフィールドは、20世紀前半に大英帝国およびイギリス連邦で使用された主力小銃であり、ボルトアクション式の着脱式弾倉を備えた連発銃である。1895年から1957年までイギリス陸軍の制式小銃を務めた。第二次世界大戦中、特に北アフリカ、イタリア、太平洋、ビルマ戦線においてイギリスおよびイギリス連邦軍によって広範に使用された。オーストラリアとインドはこの紛争中もSMLE Mk III*を制式小銃として維持・製造し、同小銃は朝鮮戦争を経て、1950年代後半にL1A1 SLRに置き換えられるまでオーストラリア軍で運用され続けた。"
+
+ IRE_infantry_equipment_1:0 "FN FAL自動小銃"
+ IRE_infantry_equipment_1_short:0 "FN FAL"
+ IRE_infantry_equipment_1_desc:0 "FN FALは、歴史上最も生産された銃の一つである。冷戦期における多くのNATO諸国および西側諸国の軍隊の間での普及と広範な使用により、「自由世界の右腕」という称号が与えられた。"
+
+ IRE_infantry_equipment_2:0 "FN CAL 自動小銃"
+ IRE_infantry_equipment_2_short:0 "FN CAL"
+ IRE_infantry_equipment_2_desc:0 "CAL（Carabine Automatique Légère）は、ベルギーのファブリック・ナショナル（FN）社が製造した銃器である。同社が生産した初めての5.56mmライフルであり、同社の非常に成功したFN FALに似ているが、独自の設計であった。FALとは異なり商業的には失敗に終わったが、その開発は比較的成功を収めたFN FNCへとつながった。"
+
+ IRE_infantry_equipment_3:0 "ステアー AUG A1"
+ IRE_infantry_equipment_3_short:0 "ステアー AUG A1"
+ IRE_infantry_equipment_3_desc:0 "ステアー AUGは、防衛軍の制式標準小銃である。1989年に就役し、防衛軍の全部隊で使用されている。作戦部隊には、2014年後半から配備が始まったACOG 4x32光学照準器を装着した改良型ライフルが配備されており、モデル14またはMOD 14として知られている。"
+
+ IRE_infantry_equipment_4:0 "ステアー AUG モデル14"
+ IRE_infantry_equipment_4_short:0 "ステアー AUG MOD14"
+ IRE_infantry_equipment_4_desc:0 "ステアー AUGは、防衛軍の制式標準小銃である。1989年に就役し、防衛軍の全部隊で使用されている。作戦部隊には、2014年後半から配備が始まったACOG 4x32光学照準器を装着した改良型ライフルが配備されており、モデル14またはMOD 14として知られている。"
+
+
+ ########## NEW IRE ARMOR IRELAND
+ IRE_ht_equipment_1:0 "A22 チャーチル Mk.IV"
+ IRE_ht_equipment_1_short:0 "チャーチル Mk.IV"
+ IRE_ht_equipment_2:0 "A22 チャーチル Mk.VI"
+ IRE_ht_equipment_2_short:0 "チャーチル Mk.VI"
+
+ IRE_mbt_equipment_0:0 "ヴィッカース Mk.D"
+ IRE_mbt_equipment_0_short:0 "ヴィッカース Mk.D"
+ IRE_mbt_equipment_1:0 "A34 コメット巡航戦車"
+ IRE_mbt_equipment_1_short:0 "コメット"
+
+ IRE_lt_equipment_1:0 "ランズヴェルク L-60 軽戦車"
+ IRE_lt_equipment_1_short:0 "L-60"
+ IRE_lt_equipment_2:0 "ランズヴェルク L180 装輪装甲車（イスパノ・スイザ20mm機関砲搭載）"
+ IRE_lt_equipment_2_short:0 "L180 HS20"
+ IRE_lt_equipment_3:0 "ランズヴェルク ウニモグ 偵察車"
+ IRE_lt_equipment_3_short:0 "ランズヴェルク ウニモグ SC"
+ IRE_lt_equipment_4:0 "パナール AML-20"
+ IRE_lt_equipment_4_short:0 "AML-20"
+ IRE_lt_equipment_4_desc:0 "AML-20はAML-60の改良型であり、改修当時、60mm直射迫撃砲を搭載していた元の仕様は、さらなる実戦運用には危険であるとみなされていた。新しい砲塔と20mm機関砲を備えており、アイルランド軍の偵察部隊によって使用された。"
+ IRE_lt_equipment_5:0 "アルヴィス FV101 スコーピオン"
+ IRE_lt_equipment_5_short:0 "FV101 スコーピオン"
+ IRE_lt_equipment_6:0 "パナール AML-30 ラルデン"
+ IRE_lt_equipment_6_short:0 "AML-30 ラルデン"
+
+ IRE_motorized_equipment_1:0 "レイランド レトリーバー 6x6"
+ IRE_motorized_equipment_1_short:0 "レトリーバー 6x6"
+ IRE_motorized_equipment_2:0 "ベッドフォード RL 4x4"
+ IRE_motorized_equipment_2_short:0 "ベッドフォード RL 4x4"
+ IRE_motorized_equipment_3:0 "ACMAT VLRA 4x4"
+ IRE_motorized_equipment_3_short:0 "VLRA 4x4"
+ IRE_motorized_equipment_4:0 "メルセデス・ベンツ 1117 4x4"
+ IRE_motorized_equipment_4_short:0 "MB1117 4x4"
+ IRE_motorized_equipment_5:0 "イヴェコ テクター 4x4"
+ IRE_motorized_equipment_5_short:0 "テクター 4x4"
+
+ IRE_mechanized_equipment_1:0 "ブレン・キャリア Mk.I"
+ IRE_mechanized_equipment_1_short:0 "ブレン・キャリア Mk.I"
+ IRE_mechanized_equipment_2:0 "ブレン・キャリア Mk.II"
+ IRE_mechanized_equipment_2_short:0 "ブレン・キャリア Mk.II"
+ IRE_mechanized_equipment_3:0 "スカニア M41 装甲兵員輸送車"
+ IRE_mechanized_equipment_3_short:0 "M41 APC"
+
+ IRE_mechanized_equipment_5:0 "FMC M113"
+ IRE_mechanized_equipment_5_short:0 "M113"
+ IRE_mechanized_equipment_5_desc:0 "コンゴ動乱における戦闘中、アイルランド軍は何とか6両のM113装甲兵員輸送車を取得することに成功した。これらは当時としては超モダンであり、アイルランド国防軍が保有していたいかなる装備よりも遥かに優れた性能を提供した。しかし、それにより部隊に実戦配備され、部隊の装甲戦力に切望されていた強化をもたらすこととなった。"
+ IRE_mechanized_equipment_6:0 "パナール M3 VTT"
+ IRE_mechanized_equipment_6_short:0 "M3 VTT"
+ IRE_mechanized_equipment_6_desc:0 "コンゴ動乱における戦闘中、アイルランド軍は何とか6両のM113装甲兵員輸送車を取得することに成功した。これらは当時としては超モダンであり、アイルランド国防軍が保有していたいかなる装備よりも遥かに優れた性能を提供した。しかし、それにより部隊に実戦配備され、部隊の装甲戦力に切望されていた強化をもたらすこととなった。"
+ IRE_mechanized_equipment_7:0 "ティモニー Mk IV 装甲兵員輸送車"
+ IRE_mechanized_equipment_7_short:0 "ティモニー Mk IV 装甲兵員輸送車"
+ IRE_mechanized_equipment_7_desc:0 "ミース州を拠点とする企業ティモニー社は、1972年から1974年にかけてアイルランド軍によるテスト用に、マークI、II、IIIと指定された3台のワンオフ試作4x4装甲兵員輸送車を設計・製造した。1977年、アイルランド軍はMk IIIの設計に基づく5台の装甲兵員輸送車を発注し、これらはティモニー Mk IV APCとして知られるようになった。これらは1978年に引き渡され、FN MAG 7.62mm機関銃を連装で武装したティモニー製の砲塔を装備していた。"
+ IRE_mechanized_equipment_8:0 "ティモニー Mk VI 装甲兵員輸送車"
+ IRE_mechanized_equipment_8_short:0 "ティモニー Mk VI 装甲兵員輸送車"
+ IRE_mechanized_equipment_8_desc:0 "1981年、アイルランド軍は改良型のティモニー Mk VI装甲兵員輸送車を5台発注し、1983年に引き渡された。それぞれがM2ブローニング 12.7mm重機関銃とFN MAG 7.62mm機関銃で武装したクルゾ・ロワール TLi 127砲塔を備えていた。ティモニー Mk VI装甲兵員輸送車は1999年までアイルランド軍で使用された。"
+ IRE_mechanized_equipment_9:0 "SISU XA-180"
+ IRE_mechanized_equipment_9_short:0 "XA-180"
+ IRE_mechanized_equipment_10:0 "モワク ピラニア IIIH"
+ IRE_mechanized_equipment_10_short:0 "ピラニア IIIH"
+ IRE_mechanized_equipment_10_desc:0 "1972年以降のモワク社の装甲車両ファミリーは、ルネサンス期の戦争においてヨーロッパの戦場を駆け巡ったかつてのスイス人槍兵傭兵隊を彷彿とさせる、圧倒的な輸出の成功を収めている。この極めて多用途かつモジュール式の車両は、1972年以降、4x4、6x6、8x8、さらには10x10という4つの派生型で生産されてきた。"
+
+ IRE_mechanized_marine_equipment_3:0 "高機動荷重運搬車 (HMLC)、5トン、6x6、アルヴィス/スタルウォート"
+ IRE_mechanized_marine_equipment_3_short:0 "スタルウォート"
+ IRE_mechanized_marine_equipment_4:0 "ヘグランド バンドバグン 206"
+ IRE_mechanized_marine_equipment_4_short:0 "Bv 206"
+ IRE_mechanized_marine_equipment_5:0 "モワク ピラーニャ IIIH 中距離偵察車"
+ IRE_mechanized_marine_equipment_5_short:0 "ピラーニャ IIIH MRV"
+
+########## END OF NEW IRE ARMOR
+ ########## NEW IRE art
+
+ IRE_light_artillery_equipment_1:0 "オードナンス QF 18ポンド砲 Mk.IV"
+ IRE_light_artillery_equipment_1_short:0 "QF 18ポンド砲 Mk.IV"
+ IRE_light_artillery_equipment_2:0 "オードナンスタ QF 25ポンド砲 Mk.IV"
+ IRE_light_artillery_equipment_2_short:0 "QF 25ポンド砲 Mk.IV"
+ IRE_light_artillery_equipment_3:0 "L118 105mm軽量榴弾砲"
+ IRE_light_artillery_equipment_3_short:0 "L118"
+ IRE_light_artillery_equipment_4:0 "L119 ハメル 105mm軽量榴弾砲"
+ IRE_light_artillery_equipment_4_short:0 "L119"
+ IRE_light_artillery_equipment_5:0 "L118A2 105mm軽量榴弾砲"
+ IRE_light_artillery_equipment_5_short:0 "L118A2"
+
+ IRE_auto_cannon_equipment_1:0 "40mm対空機関砲 M1"
+ IRE_auto_cannon_equipment_1_short:0 "M1 ボフォース"
+ IRE_auto_cannon_equipment_2:0 "ボフォース 40mm L/70機関砲"
+ IRE_auto_cannon_equipment_2_short:0 "ボフォース L/70"
+ IRE_auto_cannon_equipment_3:0 "EL-70 ボフォース 40mm機関砲"
+ IRE_auto_cannon_equipment_3_short:0 "EL-70 ボフォース"
+
+ IRE_direct_fire_gun_equipment_1:0 "オードナンスタ QF 17ポンド砲"
+ IRE_direct_fire_gun_equipment_1_short:0 "QF 17ポンド砲"
+ IRE_direct_fire_gun_equipment_2:0 "M27 無反動砲"
+ IRE_direct_fire_gun_equipment_2_short:0 "M27 無反動砲"
+ IRE_direct_fire_gun_equipment_3:0 "M40 無反動砲"
+ IRE_direct_fire_gun_equipment_3_short:0 "M40 無反動砲"
+
+ ########## END OF IRE
+
+ #Ireland Air Corps
+
+ IRE_fighter_equipment_0:0 "グロスター グラディエーター"
+ IRE_fighter_equipment_0_short:0 "グラディエーター"
+
+ IRE_CAS_equipment_1:0 "フェアリー バトル"
+ IRE_CAS_equipment_1_short:0 "バトル"
+
+ IRE_tac_bomber_equipment_0:0 "デ・ハヴィランド DH.9"
+ IRE_tac_bomber_equipment_0_short:0 "DH.9"
+
+ IRE_fighter_equipment_1:0 "ホーカー ハリケーン Mk.I"
+ IRE_fighter_equipment_1_short:0 "ハリケーン Mk.I"
+ IRE_fighter_equipment_2:0 "ホーカー ハリケーン Mk.IIb"
+ IRE_fighter_equipment_2_short:0 "ホーカー ハリケーン Mk.IIb"
+ IRE_fighter_equipment_3:0 "スーパーマリン V.S. 506 シーフライ LF.III"
+ IRE_fighter_equipment_3_short:0 "シーフライ LF.III"
+
+ IRE_jet_light_equipment_1:0 "パーシヴァル P.56 プロヴォスト"
+ IRE_jet_light_equipment_1_short:0 "P.56 プロヴォスト"
+ IRE_jet_light_equipment_1_desc:0 ""
+ IRE_jet_light_equipment_2:0 "デ・ハビランド ヴァンパイア T.55"
+ IRE_jet_light_equipment_2_short:0 "ヴァンパイア T.55"
+ IRE_jet_light_equipment_2_desc:0 ""
+ IRE_jet_light_equipment_3:0 "シュド・アヴィアシオン CM.170-1 マジステール"
+ IRE_jet_light_equipment_3_short:0 "CM.170-1 マジステール"
+ IRE_jet_light_equipment_3_desc:0 ""
+ IRE_jet_light_equipment_4:0 "シュド・アヴィアシオン CM.170-2 マジステール"
+ IRE_jet_light_equipment_4_short:0 "CM.170-2 マジステール"
+ IRE_jet_light_equipment_4_desc:0 ""
+ IRE_jet_light_equipment_5:0 "ピラタス PC-9M"
+ IRE_jet_light_equipment_5_short:0 "ピラタス PC-9M"
+ IRE_jet_light_equipment_5_desc:0 "本型式は1997年に新たな標準モデルとして導入された。縦方向の安定性を向上させるための大型垂直尾翼、改良された主翼付け根フェアリング、前縁のストールストリップ、ならびに新しいエンジンおよびプロペラ制御装置を備えている。兵装の選択肢として、重機関銃およびロケット弾ポッドが用意されている。"
+
+ IRE_recon_equipment_0:0 "ウェストランド ライサンダー IIIA"
+ IRE_recon_equipment_0_short:0 "ライサンダー IIIA"
+ IRE_recon_equipment_0_desc:0 ""
+
+ IRE_transport_plane_equipment_1:0 "デ・ハヴィランド DH.84 ドラゴン 2"
+ IRE_transport_plane_equipment_1_short:0 "DH.84 ドラゴン 2"
+ IRE_transport_plane_equipment_2:0 "デ・ハビランド DH.104 ダブ Mk.4"
+ IRE_transport_plane_equipment_2_short:0 "DH.104 ダブ Mk.4"
+ IRE_transport_plane_equipment_3:0 "デ・ハヴィランド DH.104 ダブ Mk.5"
+ IRE_transport_plane_equipment_3_short:0 "DH.104 ダブ Mk.5"
+ IRE_transport_plane_equipment_4:0 "デ・ハヴィランド DH.104 ダブ Mk.8A"
+ IRE_transport_plane_equipment_4_short:0 "DH.104 ダブ Mk.8A"
+ IRE_transport_plane_equipment_5:0 "ビーチクラフト スーパーキングエア 200T"
+ IRE_transport_plane_equipment_5_short:0 "スーパーキングエア"
+ IRE_transport_plane_equipment_6:0 "ホーカー・シドレー HS.125-600B"
+ IRE_transport_plane_equipment_6_short:0 "HS.125-600B"
+
+ IRE_nav_bomber_equipment_1:0 "スーパーマリン ウォラス"
+ IRE_nav_bomber_equipment_1_short:0 "ウォラス"
+ IRE_nav_bomber_equipment_2:0 "ロッキード ハドソン I"
+ IRE_nav_bomber_equipment_2_short:0 "ハドソン I"
+ IRE_nav_bomber_equipment_3:0 "アヴロ アンソン Mk.I"
+ IRE_nav_bomber_equipment_3_short:0 "アンソン Mk.I"
+
+ IRE_nav_bomber_equipment_7:0 "CASA CN-235 MPA"
+ IRE_nav_bomber_equipment_7_short:0 "CN-235 MPA"
+
+#Ireland Air Corps Helicopters
+
+ IRE_utility_helicopter_equipment_2:0 "アエロスパシアル SA316 アルエット III"
+ IRE_utility_helicopter_equipment_2_short:0 "SA316 アルエット III"
+ IRE_utility_helicopter_equipment_3:0 "アエロスパシアル SA 330 ピュマ"
+ IRE_utility_helicopter_equipment_3_short:0 "SA 330 ピュマ"
+ IRE_utility_helicopter_equipment_5:0 "アエロスパシアル SA365Fi ドーファン II"
+ IRE_utility_helicopter_equipment_5_short:0 "SA365Fi ドーファン II"
+ IRE_utility_helicopter_equipment_6:0 "アグスタウェストランド AW139"
+ IRE_utility_helicopter_equipment_6_short:0 "AW139"
+
+ IRE_scout_helicopter_equipment_2:0 "アエロスパシアル SA 342L ガゼル"
+ IRE_scout_helicopter_equipment_2_short:0 "SA 342L"
+ IRE_scout_helicopter_equipment_5:0 "ユーロコプター EC135"
+ IRE_scout_helicopter_equipment_5_short:0 "EC135"

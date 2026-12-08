@@ -1,0 +1,4 @@
+﻿l_japanese:
+ COLLECTION_FACTION_LAND_FACILITY:0 "陣営が支配するステートの少なくとも1つに§Y陸上施設§!が存在する。"
+ COLLECTION_FACTION_NAVAL_FACILITY:0 "陣営が制御するステートの少なくとも1つに§Y海軍施設§!が存在する"
+ COLLECTION_FACTION_AIR_FACILITY:0 "陣営が制御するステートの少なくとも1つに§Y空軍施設§!が存在する"

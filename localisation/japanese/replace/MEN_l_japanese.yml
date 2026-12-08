@@ -1,0 +1,129 @@
+﻿l_japanese:
+
+ 50s_MENs:0 "内モンゴル 50年代国家方針ツリー"
+
+ POLITICS_ULANHU_DESC:0 "§g雲沢として生まれた烏蘭夫（ウランフ）は、フフホトで児童牧畜民の家庭に育った。彼は北平の蒙蔵専門学校に通い、1924年に中国共産主義青年団、そして1925年に中国共産党に入党した。モスクワでの4年間の留学を経て、烏蘭夫はモンゴルで共産主義集会の組織を開始し、中国共産党の西蒙古工作委員会委員に任命された。彼は第二次世界大戦中に日本軍からフフホトを守り抜き、第二次国共内戦の第2段階における北京および瀋陽の作戦で重要な役割を果たした。戦争へのソ連の介入後、烏蘭夫はシリンゴル盟で内モンゴル臨時政府を宣言し、内モンゴルが歩むべき政治的道筋を模索した。§!"
+ POLITICS_ULANHU_WARLORD_DESC:0 "§g雲沢として生まれた烏蘭夫（ウランフ）は、フフホトで児童牧畜民の家庭に育った。彼は北平の蒙蔵専門学校に通い、1924年に中国共産主義青年団、そして1925年に中国共産党に入党した。モスクワでの4年間の留学を経て、烏蘭夫はモンゴルで共産主義集会の組織を開始し、中国共産党の西蒙古工作委員会委員に任命された。彼は第二次世界大戦中に日本軍からフフホトを守り抜き、第二次国共内戦の第2段階における北京および瀋陽の作戦で重要な役割を果たした。戦争へのソ連の介入後、烏蘭夫はシリンゴル盟で内モンゴル臨時政府を宣言し、内モンゴルが歩むべき政治的道筋を模索した。§!\n\n§CClique Explanation:§!\n\n§g1937年の日本軍侵略の後、内モンゴル地域は日本の協力者であるデムチュドンロブ（徳王）の指導の下、中華民国からの独立を宣言した。しかし、中国国民党が対日闘争のために結成した蒙古族ゲリラ部隊や、ソ連・モンゴルによる満州共同侵攻のおかげで、日本の傀儡政権は1945年に解体された。その直後、代表者らがシリンゴル盟で会合を開き、内モンゴル共和国の樹立を宣言した。分裂主義を恐れた中国共産党は、政府を解体し、中華人民共和国への将来的な統合の準備を進めるために烏蘭夫を同地域に派遣した。中国共産党の壊滅的敗北の後、烏蘭夫は事態を安定させるために別の臨時政府を宣言し、モンゴル人民共和国に合流するか、あるいは中国共産党の残党に合流するかを決定する前に、今後の情勢の推移を見守った。§!"
+
+##Ideas##
+
+ MEN_The_Five_Year_Plan:0 "第1次5カ年計画"
+ MEN_The_Five_Year_Plan_description:0 "政府は初の5カ年計画の導入を発表し、集団化や土地改革を含め、内モンゴルにおけるマルクス・レーニン主義体制確立の基礎を築いた。"
+
+ MEN_Ulanhus_Personality_Cult:0 "烏蘭夫の個人崇拝"
+ MEN_Ulanhus_Personality_Cult_description:0 "烏蘭夫主席は白衛軍、国民革命軍、日本軍との戦いであれ、その全生涯を故郷に捧げてきた。彼は真の社会主義者および反帝国主義指導者の模範である。誰もが彼を仰ぎ見て、その偉大さを目の当たりにし、彼がその不屈の人生を通じて流した血と汗と涙を認識すべきである。"
+
+ MEN_Han_Mongol_Tensions:0 "漢民族とモンゴル人の緊張"
+ MEN_Han_Mongol_Tensions_description:0 "ここ数十年の間に内モンゴルへ移住してきた漢民族の増加は、現地漢民族社会とモンゴル人の間での文化的衝突や社会的紛争を引き起こしている。我々はこの問題に対する解決策を見出さなければならない。"
+
+ MEN_Political_Commissars:0 "政治委員"
+ MEN_Political_Commissars_description:0 "軍隊内の監督官は、部隊の正しい政治教育と組織化を確実にする。軍隊を統制しイデオロギーのレベルで影響を与えることで、国家への絶対的な忠誠を保証する。"
+
+ PRC_Autonomous_region_modifier:0 "自治地域"
+
+###Focuses 1950s###
+
+ MEN_50s_Start_The_3_Year_Plan:0 "第一次五カ年計画の開始"
+ MEN_50s_Expand_Iron_Production:0 "鉄鋼生産の拡大"
+ MEN_50s_Agrarian_Collectivization:0 "農業集団化"
+ MEN_50s_Memories_of_the_fallen_Banner:0 "倒れた軍旗の記憶"
+ MEN_50s_Demand_the_return_of_the_Prince:0 "徳王（デムチュクドンロブ）の身柄引き渡し要求"
+ MEN_50s_Secure_local_loyalties:0 "現地住民の忠誠確保"
+ MEN_50s_A_Second_Inner_Mongolian_Republic:0 "第二内モンゴル共和国"
+ MEN_50s_Bow_to_the_CCP:0 "中国共産党への屈服"
+ MEN_50s_Persecute_Mongol_Nationalists:0 "モンゴルナショナリストの弾圧"
+ MEN_50s_Purgue_Maoist_Loyalists:0 "マオイストの粛清"
+ MEN_50s_Request_Soviet_Aid:0 "ソ連への援助要請"
+ MEN_50s_Empower_Ulanhus_Figure:0 "個人崇拝"
+ MEN_50s_Social_Equality_between_Han_and_Mongols:0 "漢民族とモンゴル人の社会的平等"
+ MEN_50s_The_Path_to_Ulaanbaatar:0 "ウランバートルへの道"
+ MEN_50s_Honor_Sukhbaatar:0 "スフバートルへの敬意"
+ MEN_50s_Empower_Ethnic_Mongolians:0 "モンゴル系民族の権限強化"
+ MEN_50s_Inner_Mongolian_Military:0 "内モンゴル軍"
+ MEN_50s_Expand_the_Garrison:0 "守備隊の拡充"
+ MEN_50s_Scanvenge_Civil_War_Guns:0 "内戦の残存装備の回収"
+ MEN_50s_Establish_Political_Commissars:0 "政治委員の設置"
+ MEN_50s_Cavalry_Legacy:0 "騎兵の伝統"
+ MEN_50s_Foundation_of_the_Inner_Mongolian_Air_Force:0 "内モンゴル空軍の創設"
+ MEN_50s_Xilinhot_Airport:0 "シリンホト飛行場の建設"
+ MEN_50s_Request_old_Planes:0 "旧式機の供与要請"
+ MEN_50s_Soviet_Trained_Pilots:0 "ソ連で訓練を受けたパイロット"
+ MEN_50s_Land_Reform:0 "土地改革"
+ MEN_50s_Reunification_of_Mongolia:0 "モンゴルの再統一"
+ MEN_50s_Join_the_PGNC:0 "中国共産党への合流"
+ MEN_50s_Empower_the_Secret_Police:0 "秘密警察の強化"
+ MEN_50s_Purge_KMT_remnants_and_Japanese_Collaborators:0 "国民党および対日協力者の残党の粛清"
+ MEN_50s_Assassinate_Pro_KMT_Politicians_in_the_Shanxi_Clique:0 "山西派の不安定化"
+ MEN_50s_Open_Inner_Mongolia_University:0 "内モンゴル大学の開校"
+
+ MEN_50s_Open_Inner_Mongolia_University_desc:0 ""
+ MEN_50s_Assassinate_Pro_KMT_Politicians_in_the_Shanxi_Clique_desc:0 ""
+ MEN_50s_Purge_KMT_remnants_and_Japanese_Collaborators_desc:0 ""
+ MEN_50s_Empower_the_Secret_Police_desc:0 ""
+ MEN_50s_Reunification_of_Mongolia_desc:0 ""
+ MEN_50s_Land_Reform_desc:0 ""
+ MEN_50s_Start_The_3_Year_Plan_desc:0 ""
+ MEN_50s_Expand_Iron_Production_desc:0 ""
+ MEN_50s_Agrarian_Collectivization_desc:0 ""
+ MEN_50s_Memories_of_the_fallen_Banner_desc:0 ""
+ MEN_50s_Demand_the_return_of_the_Prince_desc:0 ""
+ MEN_50s_Secure_local_loyalties_desc:0 ""
+ MEN_50s_A_Second_Inner_Mongolian_Republic_desc:0 ""
+ MEN_50s_Bow_to_the_CCP_desc:0 ""
+ MEN_50s_Persecute_Mongol_Nationalists_desc:0 ""
+ MEN_50s_Purgue_Maoist_Loyalists_desc:0 ""
+ MEN_50s_Request_Soviet_Aid_desc:0 ""
+ MEN_50s_Empower_Ulanhus_Figure_desc:0 ""
+ MEN_50s_Social_Equality_between_Han_and_Mongols_desc:0 ""
+ MEN_50s_The_Path_to_Ulaanbaatar_desc:0 ""
+ MEN_50s_Honor_Sukhbaatar_desc:0 ""
+ MEN_50s_Empower_Ethnic_Mongolians_desc:0 ""
+ MEN_50s_Inner_Mongolian_Military_desc:0 ""
+ MEN_50s_Expand_the_Garrison_desc:0 ""
+ MEN_50s_Scanvenge_Civil_War_Guns_desc:0 ""
+ MEN_50s_Establish_Political_Commissars_desc:0 ""
+ MEN_50s_Cavalry_Legacy_desc:0 ""
+ MEN_50s_Foundation_of_the_Inner_Mongolian_Air_Force_desc:0 ""
+ MEN_50s_Xilinhot_Airport_desc:0 ""
+ MEN_50s_Soviet_Trained_Pilots_desc:0 ""
+
+###Events###
+
+ MEN.0.t:0 "内モンゴルの継承問題"
+ MEN.0.d:0 "満州へのソ連軍の再進駐に伴い、かつてのモンゴル自治地域は中国および中国共産党からの独立を宣言し、ウランハ（烏蘭夫）の下で暫定政府を樹立した。彼は、自らの政府が国民党の支配下にない内モンゴル地域を暫定的に統治し、やがて我が政府と再統合すると主張している。これが真実であるかどうかは不確かであるが、残念ながら、ソ連の怒りを買うリスクなしにこの動向に対して我々ができることはほとんどない。"
+ MEN.0.a:0 "彼らの処置は後回しにする。"
+ MEN.0.b:0 "モンゴルを中国に渡してはならない！（内モンゴルでプレイ）"
+
+ MEN.1.t:0 "内モンゴル土地改革運動"
+ MEN.1.d:0 "我々の目標と政策の一環として、大規模な土地改革運動を導入し、残存する中産階級や上流階級から農地を接収して地元の農民に再分配する。我々は大衆の福利の組織者となり、彼らは心から我々の周囲に結集し、熱烈な支持を与えてくれるだろう。没収された土地の旧所有者は、何十年もの間労働階級を搾取してきたことに対するいかなる補償を受ける権利も持たない。"
+ MEN.1.a:0 "素晴らしい。"
+
+ MEN.2.t:0 "内モンゴル共和国が徳王（デムチュクドンロブ）の身柄引き渡しを要求"
+ MEN.2.d:0 "モンゴル・ソ連軍の満州侵攻に伴い、日本の傀儡政権であった満洲国および蒙疆政権は解体された。愛新覚羅溥儀は中国からの脱出に失敗したものの、元対日協力者の徳王（デムチュクドンロブ）は北京の牢獄から我々によって解放され、中国内モンゴル地域の代表に任命された。新しく設立された社会主義内モンゴル共和国ならびにソ連からの圧力の高まりにより、モスクワおよびシリンホトは我が政府に対し、徳王を罪に問うために引き渡すよう要求している。"
+ MEN.2.a:0 "正気の沙汰か？拒絶する。"
+
+ MEN.4.t:0 "南京政府の拒絶"
+ MEN.4.d:0 "南京政府は徳王を内モンゴル送還することを拒否した。あの裏切り者どもは、我が国に引き渡すよりも、帝国主義日本の協力者を安全な場所に置く方を選んだのだ。"
+ MEN.4.a:0 "このことは忘れない。"
+
+ MEN.5.t:0 "第二モンゴル共和国の未来"
+ MEN.5.d:0 "中国人民解放軍の満州への後退と共産党内における毛沢東の失脚を経て、ウランハは地政学的状況が明確になるまで内モンゴル地域を統治する暫定内モンゴル政府を結成した。親ソ派の王明政権の下で華北人民政府が樹立されたことで、暫定政府にとって内モンゴルがどの道を進むべきかを選択すべき時が来た。ある者たちはこの地域が中国と再統合し王明政権に参加すべきだと信じている一方、モンゴル系代表団はモンゴル人民共和国との再統合が最善の選択肢であると主張している。また、ソ連を懐柔しその支持を確保するため、中国とモンゴルの中立地帯（緩衝国）として独立を維持すべきだという声もある。"
+ MEN.5.a:0 "中国共産党と歩調を合わせる。"
+ MEN.5.b:0 "我々は独立を維持しなければならない！"
+ MEN.5.c:0 "モンゴルとの再統合こそが唯一の選択肢だ。"
+
+ MEN.6.t:0 "[GetNewspaperHeader]第二内モンゴル共和国"
+ MEN.6.d:0 "中国における国民党軍に対する人民解放軍の圧倒的敗北を受け、短命に終わった中華人民共和国のかつてのモンゴル自治地区は、暫定的な独立を宣言した。本日シリンホトにおいて、内モンゴル共産党政治局は当面の間独自の国家を維持し、モンゴルや華北人民政府ではなくソ連により接近することを決定した。モンゴル政府は、これらの地域が長らくの間漢民族の支配下にあったとして、この宣言に対する抗議の意を一切示していない。しかし、中国共産党はこの行動を非難し、シリンホトの政府がアジアのプロレタリア運動をさらに分裂させたと非難している。ソ連はまだ公式声明を出していないが、専門家たちは、華北とモンゴルの間に新たな緩衝国を持つことがモスクワの利益になると推測している。国民党政府はこの宣言を「一つの中国」原則の観点から無効であるとして糾弾し、中モ国境での増援拡大を発表した。"
+ MEN.6.a:0 "これは中国をさらに分裂させるのだろうか？"
+
+ MEN.7.t:0 "内モンゴルが我が政府への加盟を希望"
+ MEN.7.d:0 "シリンホトでの激しい議論の末、ウランハ率いる内モンゴル共産党は、内モンゴルが再び我が政府に合流し、自治省として華北人民政府に統合されるべきであると決定した。王明主席はこの決定を歓迎し、北部の人々は移行をできる限り円滑にし、内モンゴル人民の文化的および国内的な要求とニーズを尊重する用意があると発表した。"
+ MEN.7.a:0 "素晴らしい。"
+
+ MEN.8.t:0 "内モンゴルが我が政府への加盟を希望"
+ MEN.8.d:0 "シリンホトでの激しい議論の末、ウランハ率いる内モンゴル共産党は、内モンゴルが我が政府と再統合し、モンゴル人民共和国に統合されるべきであると決定した。ツェデンバル主席はこの決定を歓迎し、北部の外モンゴル人民は移行をできる限り円滑にし、内モンゴル人民の文化的および国内的な要求とニーズを尊重する用意があると発表した。"
+ MEN.8.a:0 "素晴らしい。"
+
+ MEN.9.t:0 "[GetNewspaperHeader]モンゴルの再統一"
+ MEN.9.d:0 "清朝の崩壊とロシア内戦以来、モンゴル地域は分裂しており、外モンゴル地域はソ連圏の一部となり、内モンゴル地域は過去数十年の間に中国と日本の間で支配権が移行してきた。本日、国共内戦と国民党の勝利の余波で結成された内モンゴル暫定政府は、モンゴル人民共和国に合流すると発表した。外モンゴル政府はこの動きに強い感謝を示し、シリンホト側の円滑な統合の準備を支援している一方、中国共産党はこの動きを批判し、内モンゴルに住む何百万人もの漢民族の福利を危うくすると主張している。専門家らはまた、漢民族とモンゴルの分裂が全モンゴル新政府にとって大きな課題となり、社会的緊張と不安が急速に高まるだろうと予測している。"
+ MEN.9.a:0 "驚くべき展開。"

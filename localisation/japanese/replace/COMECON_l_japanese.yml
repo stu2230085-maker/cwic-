@@ -1,0 +1,41 @@
+﻿l_japanese:
+ COMCECON_CRISIS_DESC_1:0 "ヴァルター・ウルブリヒト率いる与党SED（社会主義統一党）が大衆の統制維持に苦闘する中、今日、東ドイツ国内で不満が高まっているという報告が入っている。この危機を解決するため、我が政府による対応が必要となるかもしれない。"
+
+ EMPHASIZE_DOCKYARD_TT:0 "§Y造船所の開発を重視§!\n\n他の経済部門を犠牲にして、造船所の建設時間を§G短縮§!する。§C5年間§!持続する。\n\n現在、どの経済部門も重視して§Rいない§!必要がある。"
+ EMPHASIZE_INDUSTRY_TT:0 "§Y工業の開発を重視§!\n\n他の経済部門を犠牲にして、民需工場の建設時間を§G短縮§!する。§C5年間§!持続する。\n\n現在、どの経済部門も重視して§Rいない§!必要がある。"
+ EMPHASIZE_ARMS_TT:0 "§Y軍需工場の開発を重視§!\n\n他の経済部門を犠牲にして、軍需工場の建設時間を§G短縮§!する。§C5年間§!持続する。\n\n現在、どの経済部門も重視して§Rいない§!必要がある。"
+ EMPHASIZE_FARM_TT:0 "§Y農業の開発を重視§!\n\n他の経済部門を犠牲にして、農業施設の建設時間を§G短縮§!する。§C5年間§!持続する。\n\n現在、どの経済部門も重視して§Rいない§!必要がある。"
+
+ COMECON_MILITARY_ACCESS_TT:0 "軍事通行権を要求するには、§Y[COMECON_TARGET.GetName]§!がすでに我々に通行権を与えていたり、最近通行権の要求を拒否したりしては§Rならない§!。"
+ COMECON_BEGIN_SUBSIDIZING_TT:0 "§Y[COMECON_TARGET.GetName]§!に対する経済援助を開始する。これにより、彼らの月間総費用の§C25%§!を支払い、時間の経過とともに影響力を獲得する。"
+ COMECON_PROMOTE_FRIENDLY_PARTIES_TT:0 "§C2B§!と§Y100§!の政治力を代償として、§Y[COMECON_TARGET.GetName]§!国内で親交のある現地政党や運動を積極的に支援し、1年かけて政治情勢の安定化を助ける。"
+ COMECON_KICK_TT:0 "§Y[COMECON_TARGET.GetName]§!を§YCOMECON§!から追放する\n\n§Y[COMECON_TARGET.GetName]§!は、我が陣営またはソビエト連邦の傀儡国であっては§Rならない§!。"
+ Farm_COMECON_Emphasis:0 "COMECON：農業重視"
+ COMECON_ARMS_Emphasis:0 "COMECON：軍需工場重視"
+ Factory_COMECON_Emphasis:0 "COMECON：工業重視"
+ Dockyard_COMECON_Emphasis:0 "COMECON：造船所重視"
+ COMECON_DOCKYARD_Investment:0 "COMECON：造船所プロジェクト"
+ COMECON_FARM_Investment:0 "COMECON：農業プロジェクト"
+ COMECON_FACTORY_Investment:0 "COMECON：工業プロジェクト"
+ COMECON_ARMS_Investment:0 "COMECON：軍需工場プロジェクト"
+
+ COMECON_STEAL_FACTORY_TT:0 "§Y[COMECON_TARGET.GetName]§!から§G民需工場§!を借用することを申し出る\n\n§Y[COMECON_TARGET.GetName]§!が利用可能な§Y民需工場§!を持っているか、あるいはすでに§Y民需工場§!を借用している必要がある。"
+ COMECON_STEAL_DOCKYARD_TT:0 "§Y[COMECON_TARGET.GetName]§!から§G造船所§!を借用することを申し出る\n\n§Y[COMECON_TARGET.GetName]§!が利用可能な§Y造船所§!を持っているか、あるいはすでに§Y造船所§!を借用している必要がある。"
+ COMECON_STEAL_ARMS_TT:0 "§Y[COMECON_TARGET.GetName]§!から§G1基の軍需工場§!を借用することを申し出る\n\n§Y[COMECON_TARGET.GetName]§!が利用可能な§Y軍需工場§!を持っているか、あるいはすでに§Y軍需工場§!を借用している必要がある。"
+ COMECON_STEAL_FARM_TT:0 "財政的補償の引き換えに、§Y[COMECON_TARGET.GetName]§!の農業生産の§G10%§!を貿易することを申し出る。"
+ 
+ COMECON_BUILD_FARM_TT:0 "§Y[COMECON_TARGET.GetName]§!に§G農業施設§!を建設する\n\n完了まで§R12B§!の費用がかかり、§R5つの民需工場§!を使用する\n§Y[COMECON_TARGET.GetName]§!に対する我が国の§G経済支援§!に応じて調整された§C280日§!がかかる\n\n§Y[COMECON_TARGET.GetName]§!が§G農業施設§!を建設するための有効なステートを所有している必要がある。"
+ COMECON_BUILD_ARMS_TT:0 "§Y[COMECON_TARGET.GetName]§!に§G軍需工場§!を建設する\n\n完了まで§R18B§!の費用がかかり、§R5つの民需工場§!を使用する\n§Y[COMECON_TARGET.GetName]§!に対する我が国の§G経済支援§!に応じて調整された§C360日§!がかかる\n\n§Y[COMECON_TARGET.GetName]§!が§G軍需工場§!を建設するための有効なステートを所有している必要がある。"
+ COMECON_BUILD_FACTORY_TT:0 "§Y[COMECON_TARGET.GetName]§!に§G民需工場§!を建設する\n\n完了まで§R15B§!の費用がかかり、§R5つの民需工場§!を使用する\n§Y[COMECON_TARGET.GetName]§!に対する我が国の§G経済支援§!に応じて調整された§C360日§!がかかる\n\n§Y[COMECON_TARGET.GetName]§!が§G民需工場§!を建設するための有効なステートを所有している必要がある。"
+ COMECON_BUILD_DOCKYARD_TT:0 "§Y[COMECON_TARGET.GetName]§!に§G造船所§!を建設する\n\n完了まで§R15B§!の費用がかかり、§R5つの民需工場§!を使用する\n§Y[COMECON_TARGET.GetName]§!に対する我が国の§G経済支援§!に応じて調整された§C360日§!がかかる\n\n§Y[COMECON_TARGET.GetName]§!が§G造船所§!を建設するための有効なステートを所有している必要がある。"
+
+ PROMPT_COMECON2_ARMS_DESC:0 "現在、§G[?COMECON_TARGET.comecon_stolen_arms_factories]基§!の§Y軍需工場§!を借用中である"
+ PROMPT_COMECON_ARMS_DESC:0 "§Y[SOV.GetName]§!は、さらに最大[?COMECON_TARGET.num_of_available_military_factories|Y0]基の§Y軍需工場§!を借用できる。"
+ PROMPTCOMECON4_DESC:0 "購入数量：[?ROOT.purchase_amount_comecon|Y0]\n月額コスト：§Y[?ROOT.purchase_desc_comecon|Y1]$§!"
+
+ PROMPT_COMECON2_FACTORY_DESC:0 "現在、§G[?COMECON_TARGET.comecon_stolen_factories]基§!の§Y民需工場§!を借用中である"
+ PROMPT_COMECON_FACTORY_DESC:0 "§Y[SOV.GetName]§!は、さらに最大[?COMECON_TARGET.num_of_available_civilian_factories|Y0]基の§Y民需工場§!を借用できる。"
+
+ PROMPT_COMECON2_DOCKYARD_DESC:0 "現在、§G[?COMECON_TARGET.comecon_stolen_dockyards]基§!の§Y造船所§!を借用中である"
+ PROMPT_COMECON_DOCKYARD_DESC:0 "§Y[SOV.GetName]§!は、さらに最大[?COMECON_TARGET.num_of_available_naval_factories|Y0]基の§Y造船所§!を借用できる。"
+

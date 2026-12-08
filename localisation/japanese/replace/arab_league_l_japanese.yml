@@ -1,0 +1,396 @@
+﻿l_japanese:
+ Arab_Trade_Sanctions:0 "アラブ連盟貿易制裁"
+ arab_league_trade_penalty_adjustment:0 "アラブ連盟貿易ペナルティ"
+ ARAB_LEAGUE_INFLUENCE_ACTION:0 "[GetArabLeagueActionDesc]"
+  ##Arab League
+ ARAB_LEAGUE_INFLUENCE_STATUS_COOLDOWN_TT:0 "影響力工作の実行後、次の工作が可能になるまで3日間のクールダウンが必要です"
+ 
+ EGY_CALL:0 "[egypt_tooltip]"
+ EGYPT_DEFAULT:0 "エジプトは§Cアラブ連盟§!の創設加盟国です。"
+ EGYPT_YES:0 "エジプトの受容: §G[?EGY.randomised_acceptance|0]%§!"
+ EGYPT_NO:0 "エジプトの不満: §R[?EGY.randomised_acceptance|0]%§!"
+ EGYPT_ABS:0 "エジプトの無関心: §Y[?EGY.randomised_acceptance|0]%§!"
+ 
+ ALG_CALL:0 "[algeria_tooltip]"
+ ALG_DEFAULT:0 "アルジェリアはアラブ連盟の加盟国です。"
+ ALG_YES:0 "アルジェリアの受容: §G[?ALG.randomised_acceptance|0]%§!"
+ ALG_NO:0 "アルジェリアの不満: §R[?ALG.randomised_acceptance|0]%§!"
+ ALG_ABS:0 "アルジェリアの無関心: §Y[?ALG.randomised_acceptance|0]%§!"
+ 
+ IRQ_CALL:0 "[iraq_tooltip]"
+ IRQ_DEFAULT:0 "イラクは§Cアラブ連盟§!の創設加盟国です。"
+ IRQ_YES:0 "イラクの受容: §G[?IRQ.randomised_acceptance|0]%§!"
+ IRQ_NO:0 "イラクの不満: §R[?IRQ.randomised_acceptance|0]%§!"
+ IRQ_ABS:0 "イラクの無関心: §Y[?IRQ.randomised_acceptance|0]%§!"
+ 
+ JOR_CALL:0 "[jordan_tooltip]"
+ JOR_DEFAULT:0 "ヨルダンは§Cアラブ連盟§!の創設加盟国です。"
+ JOR_YES:0 "ヨルダンの受容: §G[?JOR.randomised_acceptance|0]%§!"
+ JOR_NO:0 "ヨルダンの不満: §R[?JOR.randomised_acceptance|0]%§!"
+ JOR_ABS:0 "ヨルダンの無関心: §Y[?JOR.randomised_acceptance|0]%§!"
+ 
+ KUW_CALL:0 "[kuwait_tooltip]"
+ KUW_EMPTY:0 "クウェートはアラブ連盟の加盟国ではありません。"
+ KUW_DEFAULT:0 "クウェートはアラブ連盟の加盟国です。"
+ KUW_YES:0 "クウェートの受容: §G[?KUW.randomised_acceptance|0]%§!"
+ KUW_NO:0 "クウェートの不満: §R[?KUW.randomised_acceptance|0]%§!"
+ KUW_ABS:0 "クウェートの無関心: §Y[?KUW.randomised_acceptance|0]%§!"
+ 
+ LBA_CALL:0 "[libya_tooltip]"
+ LBA_DEFAULT:0 "リビアはアラブ連盟の加盟国です。"
+ LBA_YES:0 "リビアの受容: §G[?LBA.randomised_acceptance|0]%§!"
+ LBA_NO:0 "リビアの不満: §R[?LBA.randomised_acceptance|0]%§!"
+ LBA_ABS:0 "リビアの無関心: §Y[?LBA.randomised_acceptance|0]%§!"
+ 
+ LEB_CALL:0 "[lebanon_tooltip]"
+ LEB_DEFAULT:0 "レバノンは§Cアラブ連盟§!の創設加盟国です。"
+ LEB_YES:0 "レバノンの受容: §G[?LEB.randomised_acceptance|0]%§!"
+ LEB_NO:0 "レバノンの不満: §R[?LEB.randomised_acceptance|0]%§!"
+ LEB_ABS:0 "レバノンの無関心: §Y[?LEB.randomised_acceptance|0]%§!"
+ 
+ MOR_CALL:0 "[morocco_tooltip]"
+ MOR_DEFAULT:0 "モロッコはアラブ連盟の加盟国です。"
+ MOR_YES:0 "モロッコの受容: §G[?MOR.randomised_acceptance|0]%§!"
+ MOR_NO:0 "モロッコの不満: §R[?MOR.randomised_acceptance|0]%§!"
+ MOR_ABS:0 "モロッコの無関心: §Y[?MOR.randomised_acceptance|0]%§!"
+ 
+ OMA_CALL:0 "[oman_tooltip]"
+ OMA_DEFAULT:0 "オマーンはアラブ連盟の加盟国です。"
+ OMA_YES:0 "オマーンの受容: §G[?OMA.randomised_acceptance|0]%§!"
+ OMA_NO:0 "オマーンの不満: §R[?OMA.randomised_acceptance|0]%§!"
+ OMA_ABS:0 "オマーンの無関心: §Y[?OMA.randomised_acceptance|0]%§!"
+ 
+ TUN_CALL:0 "[tunisia_tooltip]"
+ TUN_DEFAULT:0 "チュニジアはアラブ連盟の加盟国です。"
+ TUN_YES:0 "チュニジアの受容: §G[?TUN.randomised_acceptance|0]%§!"
+ TUN_NO:0 "チュニジアの不満: §R[?TUN.randomised_acceptance|0]%§!"
+ TUN_ABS:0 "チュニジアの無関心: §Y[?TUN.randomised_acceptance|0]%§!"
+ 
+ SYR_CALL:0 "[syria_tooltip]"
+ SYR_DEFAULT:0 "シリアは§Cアラブ連盟§!の創設加盟国です。"
+ SYR_YES:0 "シリアの受容: §G[?SYR.randomised_acceptance|0]%§!"
+ SYR_NO:0 "シリアの不満: §R[?SYR.randomised_acceptance|0]%§!"
+ SYR_ABS:0 "シリアの無関心: §Y[?SYR.randomised_acceptance|0]%§!"
+ 
+ SAU_CALL:0 "[saudi_tooltip]"
+ SAU_DEFAULT:0 "サウジアラビアは§Cアラブ連盟§!の創設加盟国です。"
+ SAU_YES:0 "サウジアラビアの受容: §G[?SAU.randomised_acceptance|0]%§!"
+ SAU_NO:0 "サウジアラビアの不満: §R[?SAU.randomised_acceptance|0]%§!"
+ SAU_ABS:0 "サウジアラビアの無関心: §Y[?SAU.randomised_acceptance|0]%§!"
+ 
+ YEM_CALL:0 "[yemen_tooltip]"
+ YEM_DEFAULT:0 "イエメンはアラブ連盟の加盟国です。"
+ YEM_YES:0 "イエメンの受容: §G[?YEM.randomised_acceptance|0]%§!"
+ YEM_NO:0 "イエメンの不満: §R[?YEM.randomised_acceptance|0]%§!"
+ YEM_ABS:0 "イエメンの無関心: §Y[?YEM.randomised_acceptance|0]%§!"
+ 
+ UAE_CALL:0 "[uae_tooltip]"
+ UAE_DEFAULT:0 "UAEはアラブ連盟の加盟国です。"
+ UAE_YES:0 "アラブ首長国連邦の受容: §G[?UAE.randomised_acceptance|0]%§!"
+ UAE_NO:0 "アラブ首長国連邦の不満: §R[?UAE.randomised_acceptance|0]%§!"
+ UAE_ABS:0 "アラブ首長国連邦の無関心: §Y[?UAE.randomised_acceptance|0]%§!"
+ 
+ QAT_CALL:0 "[qatar_tooltip]"
+ QAT_DEFAULT:0 "カタールは§Cアラブ連盟§!の創設加盟国です。"
+ QAT_YES:0 "カタールの受容: §G[?QAT.randomised_acceptance|0]%§!"
+ QAT_NO:0 "カタールの不満: §R[?QAT.randomised_acceptance|0]%§!"
+ QAT_ABS:0 "カタールの無関心：§Y[?QAT.randomised_acceptance|0]%§!"
+ 
+ BHR_CALL:0 "[bahrain_tooltip]"
+ BHR_DEFAULT:0 "バーレーンはアラブ連盟の加盟国です。"
+ BHR_YES:0 "バーレーンの受容：§G[?BHR.randomised_acceptance|0]%§!"
+ BHR_NO:0 "バーレーンの不満：§R[?BHR.randomised_acceptance|0]%§!"
+ BHR_ABS:0 "バーレーンの無関心：§Y[?BHR.randomised_acceptance|0]%§!"
+ 
+ ##RELATIONS
+ EGY_REL:0 "§Cエジプトとの関係：§!  [?ROOT.opinion@EGY|+=0]"
+ JOR_REL:0 "§Cヨルダンとの関係：§!  [?ROOT.opinion@JOR|+=0]"
+ SYR_REL:0 "§Cシリアとの関係：§!  [?ROOT.opinion@SYR|+=0]"
+ LEB_REL:0 "§Cレバノンとの関係：§!  [?ROOT.opinion@LEB|+=0]"
+ IRQ_REL:0 "§Cイラクとの関係：§!  [?ROOT.opinion@IRQ|+=0]"
+ SAU_REL:0 "§Cサウジアラビアとの関係：§!  [?ROOT.opinion@SAU|+=0]"
+ QAT_REL:0 "§Cカタールとの関係：§!  [?ROOT.opinion@QAT|+=0]"
+ 
+ MOR_REL:0 "§Cモロッコとの関係：§!  [?ROOT.opinion@MOR|+=0]"
+ ALG_REL:0 "§Cアルジェリアとの関係：§!  [?ROOT.opinion@ALG|+=0]"
+ TUN_REL:0 "§Cチュニジアとの関係：§!  [?ROOT.opinion@TUN|+=0]"
+ LBA_REL:0 "§Cリビアとの関係：§!  [?ROOT.opinion@LBA|+=0]"
+ KUW_REL:0 "§Cクウェートとの関係：§!  [?ROOT.opinion@KUW|+=0]"
+ YEM_REL:0 "§Cイエメンとの関係：§!  [?ROOT.opinion@YEM|+=0]"
+ OMA_REL:0 "§Cオマーンとの関係：§!  [?ROOT.opinion@OMA|+=0]"
+ UAE_REL:0 "§Cアラブ首長国連邦との関係：§!  [?ROOT.opinion@UAE|+=0]"
+ BHR_REL:0 "§Cバーレーンとの関係：§!  [?ROOT.opinion@BHR|+=0]"
+ 
+ ARAB_OVERVIEW:0 "アラブ連盟の本部は[]に置かれています。"
+ 
+ idea_EGY_Mobilizate_League_Arabe:0 "アラブ連盟の動員"
+ idea_JOR_Mobilizate_League_Arabe:0 "アラブ連盟の動員"
+ idea_LEB_Mobilizate_League_Arabe:0 "アラブ連盟の動員"
+ idea_PAL_Mobilizate_League_Arabe:0 "アラブ連盟の動員"
+ idea_SAU_Mobilizate_League_Arabe:0 "アラブ連盟の動員"
+ idea_SYR_Mobilizate_League_Arabe:0 "アラブ連盟の動員"
+ idea_arab_league_educational_aid:0 "アラブ連盟教育支援"
+ idea_arab_league_member:0 "アラブ連盟加盟国"
+
+ arab_league_decision_category:0 "アラブ連盟の決定事項"
+ arab_league_join:0 "アラブ連盟への加入"
+ arab_league_leave:0 "アラブ連盟からの脱退"
+
+ ##unifying Arab League
+ UNITY_DESC_0:0 "数世紀にわたる屈辱、従属、そして分断は、我々の統一への決意を強めるばかりであった。アラブの民の運命を確実に守ることができるのは、団結した未来のみである。"
+ UNITY_DESC_1:0 "アラブ世界の現在の情勢に応じて、以下の決議がアンロックされます。世論が統一へ向けて傾き始めるにつれて、より重大な法案を通すことができるようになります。このプロセスは、統一への道における最初の利用可能な決議を進めることで開始できます。"
+ UNITY_DESC_2:0 "統一はアラブ連盟の陳腐化、ひいては公式な解散へとつながる。統一に投票しない諸国は、裏切り者国家としてアラブの民の同胞愛から放逐され、後ほど対処されることとなる…\nただし、アラブ世界の安全保障と繁栄のために、正式に陣営を結成するという、より受け入れやすい妥協案を試みることもできる。"
+
+ UNITY_CALL_0:0 "[unity_text_0]"
+ UNITY_CALL_1:0 "[unity_text_1]"
+ UNITY_CALL_2:0 "[unity_text_2]"
+ UNITY_CALL_3:0 "[unity_text_3]"
+ UNITY_CALL_4:0 "[unity_text_4]"
+ UNITY_CALL_5:0 "[unity_text_5]"
+ UNITY_CALL_6:0 "[unity_text_6]"
+ UNITY_CALL_7:0 "[unity_text_7]"
+ UNITY_CALL_8:0 "[unity_text_8]"
+ UNITY_CALL_9:0 "[unity_text_9]"
+
+ UNITY_0:0 "         | \n共通経済圏の確立"
+ UNITY_1:0 "「アザード経済特区」の確立\n          |"
+ UNITY_2:0 "         | \n研究共有の確立"
+ UNITY_3:0 "連盟本部の移転を試みる\n          |"
+ UNITY_4:0 "         | \nアラブ議会の結成"
+ UNITY_5:0 "パン・アラブ主義の強化\n          |"
+ UNITY_6:0 "         | \n連盟の結束を強化する"
+ UNITY_7:0 "統一への支持を結集する\n            |"
+ UNITY_8:0 "         | \nアラブ戦線の結成"
+ UNITY_9:0 "連盟の統一\n       |"
+
+ ALLOWED_UNITY_0:0 "         | \n§G共通経済圏の確立§!"
+ ALLOWED_UNITY_1:0 "§G「アザード経済特区」の確立§!\n          |"
+ ALLOWED_UNITY_2:0 "         | \n§G研究共有の確立§!"
+ ALLOWED_UNITY_3:0 "§G連盟本部の移転を試みる§!\n          |"
+ ALLOWED_UNITY_4:0 "         | \n§Gアラブ議会の結成§!"
+ ALLOWED_UNITY_5:0 "§Gパン・アラブ主義の強化§!\n          |"
+ ALLOWED_UNITY_6:0 "         | \n§G連盟の結束を強化する§!"
+ ALLOWED_UNITY_7:0 "§G統一への支持を結集する§!\n            |"
+ ALLOWED_UNITY_8:0 "         | \n§Gアラブ戦線の結成§!"
+ ALLOWED_UNITY_9:0 "§G連盟の統一§!\n       |"
+ 
+ NOT_ALLOWED_UNITY_0:0 "         | \n§R共通経済圏の確立§!"
+ NOT_ALLOWED_UNITY_1:0 "§R「アザード経済特区」の確立§!\n          |"
+ NOT_ALLOWED_UNITY_2:0 "         | \n§R研究共有の確立§!"
+ NOT_ALLOWED_UNITY_3:0 "§R連盟本部の移転を試みる§!\n          |"
+ NOT_ALLOWED_UNITY_4:0 "         | \n§Rアラブ議会の結成§!"
+ NOT_ALLOWED_UNITY_5:0 "§Rパン・アラブ主義の強化§!\n          |"
+ NOT_ALLOWED_UNITY_6:0 "         | \n§R連盟の結束を強化する§!"
+ NOT_ALLOWED_UNITY_7:0 "§R統一への支持を結集する§!\n            |"
+ NOT_ALLOWED_UNITY_8:0 "         | \n§Rアラブ戦線の結成§!"
+ NOT_ALLOWED_UNITY_9:0 "§R連盟の統一§!\n       |"
+ 
+ ##BUTTON text
+ action_list_0:0 "£international 超大国と同調する"
+ action_list_1:0 "£politics_slavery_1 植民地主義を非難する"
+ action_list_2:0 "£politics_pluralism 外国の影響力を抑え込む"
+ action_list_3:0 "£ban_small 外交官を追放する"
+ action_list_4:0 "£annex アラブ国家の要求"
+ action_list_5:0 "£embargo アラブ貿易制裁"
+ action_list_6:0 "£topbar_trade 国際社会での非難"
+ action_list_7:0 "£icon_oil_small 石油禁輸の発動"
+ action_list_8:0 "£budget_gold アラブに借款を要請"
+ action_list_9:0 "£annex 国家管理権の要求"
+ action_list_10:0 "£peace 平和維持ミッションの宣言"
+ action_list_11:0 "£strongarm アラブへの介入を要請"
+ action_list_12:0 "£embargo アラブ国家への禁輸"
+ action_list_13:0 "£embargo 禁輸の解除"
+ action_list_14:0 "£politics_unemplsub 資金援助の送付"
+ action_list_15:0 "£politics_education_reform 教育支援の送付"
+ action_list_16:0 "£release_nation 国家の解放"
+ action_list_17:0 "£session_length 会期延長（8ヶ月へ）"
+ action_list_18:0 "£session_length 会期の短縮"
+ action_list_19:0 "£economic_zone 共通経済圏の設立"
+ action_list_20:0 "£azad_zone 「アザド・ゾーン」の設立 "
+ action_list_21:0 "£research 研究共有の確立"
+ action_list_22:0 "£league_hq 連盟本部の移転を試みる"
+ action_list_23:0 "£parliament アラブ議会の結成"
+ action_list_24:0 "£pan_arabism アラブ・ナショナリズムの強化"
+ action_list_25:0 "£unification_support 連盟の団結強化"
+ action_list_26:0 "£league_unity 統合への支持を結集"
+ action_list_27:0 "£arab_front アラブ戦線の結成"
+ action_list_28:0 "£arab_league 連盟の統合"
+
+ influence_list_0:0 "£budget_rich 政府の懐柔"
+ influence_list_1:0 "£piety 反アラブとして非難"
+ influence_list_2:0 "£strongarm 国家影響力のブースト"
+ influence_list_3:0 "£aid 経済支援の送付"
+ influence_list_4:0 "£humiliate_rival 侮辱の送付"
+ influence_list_5:0 "£embargo 制裁の示唆"
+ influence_list_6:0 "£globe 国際的な蔑視"
+ influence_list_7:0 "£tradeunions2 絆の強化"
+ influence_list_8:0 "£tank 戦車の送付"
+ influence_list_9:0 "£aircraft 航空機の送付"
+ influence_list_10:0 "£ships 艦艇の送付"
+ influence_list_11:0 "£military_exercise 防衛条約の締結"
+ influence_list_12:0 "£imam 宗教的ジェスチャーの実施"
+ influence_list_13:0 "£corruption2 高級官僚の買収"
+ 
+ influence_list_desc_0:0 "\n二国間関係 +50\n決議支持率 約10%\n政治力 100消費"
+ influence_list_desc_1:0 "\n関係 -50\n全アラブ連盟加盟国との対象国の関係 -50\n決議反対派 約10%\n政治力 50消費"
+ influence_list_desc_2:0 "\n対象に影響力\n決議支持率 約10%\n政治力 100消費"
+ influence_list_desc_3:0 "\n対象に民需工場 2つを100日間送付\n対象への経済支援を100日間実施\n決議支持率 約10%"
+ influence_list_desc_4:0 "\n対象との関係 -50\n決議反対派 約10%\n政治力 10消費"
+ influence_list_desc_5:0 "\n貿易評価の低下で脅迫\n決議反対派 約10%\n政治力 100消費"
+ influence_list_desc_6:0 "\nプレースホルダー"
+ influence_list_desc_7:0 "\n二国間関係 +25\n決議支持率 約5%\n政治力 50消費"
+ influence_list_desc_8:0 "\n主力戦車 50両を送信\n決議支持率 約20%"
+ influence_list_desc_9:0 "\nマルチロール機 10機を送信\n決議支持率 約15%"
+ influence_list_desc_10:0 "\n海軍工廠 2つを100日間送信\n決議支持率 約15%"
+ influence_list_desc_11:0 "\n相互不可侵条約および相互保証の締結を試みる\n決議支持率 約10%\n政治力 500消費"
+ influence_list_desc_12:0 "\nプレースホルダー"
+ influence_list_desc_13:0 "\n対象国家の汚職 +5%\n決議支持率 20%\n失敗する可能性がある\n1000万を消費"
+
+ ##################################
+ ## events
+
+ ##align with superpower
+ ARAB_LEAGUE_RESOLUTION.0.t:0 "[GetNewspaperHeader]アラブ連盟、[arab_league_nation_global_target.GetAdjective]陣営への接近を決議"
+ ARAB_LEAGUE_RESOLUTION.0.d:0 "\n[arab_league_nation_global_target.GetAdjective]当局との数か月にわたる交渉の末、アラブ連盟は繁栄する未来に向けた共同歩調を取ることを可決した。この投票は、数週間にわたる証言、議論、そして決議を巡る論争の末に行われた。[arab_league_nation_global_target.GetAdjective]の代表者らは強力な関係の構築を目指しており、それはさらなる高みへとつながる可能性があり、もしかすればNATOへの加盟や西側の防衛的傘の下への参入すらもたらすかもしれない。関係良好な状態は少なくとも数年間、あるいは次の重大な事件が起きるまでは続くだろう……。"
+ ARAB_LEAGUE_RESOLUTION.01.t:0 "[GetNewspaperHeader]アラブ連盟、[arab_league_nation_global_target.GetAdjective]陣営への接近を決議"
+ ARAB_LEAGUE_RESOLUTION.01.d:0 "\n我が国当局との数か月にわたる交渉の末、アラブ連盟は繁栄する未来に向けた共同歩調を取ることを可決した。この投票は、数週間にわたる証言、議論、そして決議を巡る論争の末に行われた。アラブ連盟の代表者らは強力な関係の構築を目指しており、それはさらなる高みへとつながる可能性があり、もしかすればNATOへの加盟や西側の防衛的傘の下への参入すらもたらすかもしれない。関係良好な状態は少なくとも数年間、あるいは次の重大な事件が起きるまでは続くだろう……。"
+ ARAB_LEAGUE_RESOLUTION.1.d:0 "アラブ連盟の最近の会合において、我が国の人権侵害がひとつの決議の中で公然と非難された。この行動は、我が国の国際的イメージと観光業に多大な打撃を与えるものである。さらに重要なことに、我が国の行動に対する世界的な監視が強まる中、国家の敵や反対派がより露骨に行動するための力を与えてしまうことになる。高級官僚の中には、この決議をひとつの警鐘と受け止め、我が国が正義の国家であることを国際社会と我が国民に安心させるために行動しなければならないと信じる者もいる。一方、別の高官グループは、アラブ連盟の投票はプロパガンダの結果であり、潜在的には我が国に対する危険な内部陰謀の結果であると主張している。彼らは、必要な政策を止めてはならないが、一般の目からそれらをよりうまく隠すよう努めるべきだと主張している。"
+
+ ##condemn colonialism
+ ARAB_LEAGUE_RESOLUTION.2.t:0 "[GetNewspaperHeader]アラブ連盟、[arab_league_nation_global_target.GetAdjective]の植民地主義を非難する決議を可決"
+ ARAB_LEAGUE_RESOLUTION.2.d:0 "\nアラブ連盟は、[arab_league_nation_global_target.GetAdjective]の植民地主義を非難する強力な決議を可決した。投票前に行われた議論の中で、多くの加盟国が自決権はアラブ連盟憲章の不可欠な原則であるにもかかわらず、[arab_league_nation_global_target.GetAdjective]はその植民地民に対し自由や将来の地位へのいかなる道筋も提供できなかったと指摘した。多くの加盟国は提示された反論に感銘を受けず、ほとんどの加盟国は、[arab_league_nation_global_target.GetAdjective]がその行政や政治的将来において植民地に適切な発言権を与えることに失敗したと確信している模様である。[arab_league_nation_global_target.GetAdjective]の代表者らは指導部に相談するためアラブ連盟の会場を去る際、公式声明の発表を拒否した。この投票は、世界中の反植民地主義活動家にとって大きな勝利とみなされている。"
+ ARAB_LEAGUE_RESOLUTION.3.d:0 "最近のアラブ連盟の決議により、我が国の植民地保有地が非難された。アラブ連盟の決議は、我が国がそれらの地域に安全保障、教育、経済の面で提供してきたすべてのものを認めてはいないが、それにもかかわらずこの決議は我が国の国際的イメージに甚大な打撃を与えた。植民地内の悪党や誤った指導を受けた者どもが、さらなるストライキや我が国への恥辱を与えるために勢いづくのは疑いない。アラブ連盟によるさらなる制裁のリスクはあるものの、我々は確かに植民地における政策とプレゼンスを維持することができる。数名の軍高官および植民地高官は、この選択肢への支持を早々に表明した。あるいは、我が国に対する否定的な国際的関心を相殺するため、脱植民地化計画の準備の可能性を検討することもできる。一部の高級官僚は、これらの国家を解放しつつ強力な影響力を維持することは可能だと信じているが、これを保証することはできない。"
+
+ ## contain foreign influence
+ ARAB_LEAGUE_RESOLUTION.4.t:0 "[GetNewspaperHeader]アラブ連盟、[arab_league_nation_global_target.GetAdjective]の影響力抑止を決議"
+ ARAB_LEAGUE_RESOLUTION.4.d:0 "\nアラブ連盟によって可決された新しい決議により、[arab_league_nation_global_target.GetAdjective]に対して他国に対する影響力を獲得するためにリソースをこれ以上拡大してはならないことが正式に通知された。多くの加盟国は、[arab_league_nation_global_target.GetAdjective]の活動が不安定化、経済的苦境を招き、あまりに多くの国家の主権を脅かす恐れがあると主張した。[arab_league_nation_global_target.GetAdjective]の行動は一般の目から隠された新しいタイプの植民地主義を生み出すことに等しいとする議論に、多くの者が納得したようである。投票後、複数の代表者は、[arab_league_nation_global_target.GetAdjective]の手法は極悪非道であり、行動を起こさなければ世界が暴力的な世界的競争の状態に逆戻りするリスクがあると指摘した。"
+
+ ## ban diplomats
+ ARAB_LEAGUE_RESOLUTION.5.t:0 "[GetNewspaperHeader]アラブ連盟、[arab_league_nation_global_target.GetAdjective]の国家資産凍結を決議"
+ ARAB_LEAGUE_RESOLUTION.5.d:0 "\n長い議論の末、アラブ連盟は[arab_league_nation_global_target.GetAdjective]の国家資産を凍結することを投票によって可決した。アラブ連盟の加盟国は、[arab_league_nation_global_target.GetAdjective]政府が国際社会とその人民に害をなす形で不適切に資金を利用していると判断した。これは[arab_league_nation_global_target.GetAdjective]政府にとって大きな打撃となる。採決後、その代表者はプレスに対し、今回の結果は失望を誘うばかりか、各国の主権に関する国際規範における後退を意味すると伝えた。代表者は、こうした採決が国家と人民の権利に対するさらなる侵害につながると予測した。他の国々からは、[arab_league_nation_global_target.GetAdjective]が容認可能な規範があまりにも多く違反したため、この結果は不可避であったとする声明が発表された。"
+
+ ##demand Arab states
+ ARAB_LEAGUE_RESOLUTION.6.t:0 "[GetNewspaperHeader]アラブ連盟、[arab_league_nation_global_target.GetAdjective]の著名人物への制裁決議を可決"
+ ARAB_LEAGUE_RESOLUTION.6.d:0 "\nアラブ連盟は、[arab_league_nation_global_target.GetAdjective]国内の著名な人物に対する制裁を投票によって可決した。これらの人物は、数々の犯罪や汚職で告発されている。アラブ連盟は、この制裁により[arab_league_nation_global_target.GetAdjective]政府に対し、これらの人物を逮捕または拘留するよう圧力がかかることを期待している。この採決は、社会全体や政府全体を処罰するのではなく主な首謀者を標的としていると見て、多くのメディアから称賛された。このテーマを繰り返すように、ある著名な外交官はメディアに対し、この制裁は[arab_league_nation_global_target.GetAdjective]の人々が身ぎれいにし、自らの熱意を達成するのを助けるためのものであると語った。制裁対象となった人物の中で、この件について声明を出す意志を示した者は一人もいなかった。"
+
+ ##Arab trade sanctions
+ ARAB_LEAGUE_RESOLUTION.7.t:0 "[GetNewspaperHeader]アラブ連盟、[arab_league_nation_global_target.GetName]に対する貿易制裁の実施を可決"
+ ARAB_LEAGUE_RESOLUTION.7.d:0 "\n激しい議論の末、アラブ連盟は[arab_league_nation_global_target.GetName]に対する広範な貿易制裁の実施を投票によって可決した。決議のテキストには、確立された規範に対する継続的な違反および[arab_league_nation_global_target.GetName]政府の悪質な行為が特記されている。複数の外交官は、この制裁は人民を苦しめる意図はなく、あくまで[arab_league_nation_global_target.GetName]の行動を制御するために施行せざるを得なかったのだと、速やかにメディアに語った。[arab_league_nation_global_target.GetName]政府はこの決議に非常に動揺していると伝えられており、国際的な陰謀のせいだとして、自国の人民に対し、アラブ連盟から被害者扱いされいじめを受けていると伝えている。"
+
+ ##denounce internationally
+ ARAB_LEAGUE_RESOLUTION.8.t:0 "[GetNewspaperHeader]アラブ連盟、[arab_league_nation_global_target.GetName]に対する武器貿易禁止措置の可決を発表"
+ ARAB_LEAGUE_RESOLUTION.8.d:0 "\nアラブ連盟は、[arab_league_nation_global_target.GetName]政府による兵器の購入を禁止する新たな決議を可決した。[arab_league_nation_global_target.GetName]が取得した兵器は必要量を大幅に上回っているという主張に、多くの加盟国が同意した。さらに加盟国は、[arab_league_nation_global_target.GetName]が過度かつ脅威的な軍備拡張のために、人民を支援するために必要な資源を流用していると感じていた。アラブ連盟は、国際社会をさらに不安定化させるのを[arab_league_nation_global_target.GetName]に阻止するため、行動を起こさざるを得ないと最終的に結論付けた。[arab_league_nation_global_target.GetName]の代表らは、この決議を主権の侵害であり、自国を防衛する能力に対する直接的な攻撃であるとして非難する短い声明を発表した。"
+
+ ##enact oil embargo
+ ARAB_LEAGUE_RESOLUTION.9.t:0 "[GetNewspaperHeader]国際連合、[arab_league_nation_global_target.GetName]の核開発計画の停止を要求"
+ ARAB_LEAGUE_RESOLUTION.9.d:0 "\nアラブ連盟は、[arab_league_nation_global_target.GetName]に対し核開発計画を終了するよう求める決議を可決した。決議を巡る議論の中で、数か国がこれらの核兵器が地域だけでなく地球全体にもたらす存亡の危機について言及した。[arab_league_nation_global_target.GetName]の代表らは、人民の発展と保護に必要なあらゆる技術を追求し、開発する権利があると主張した。さらに、アラブ連盟の決議はこの組織の偏見と偽善を物語っているが、上層部と協議した上で公式な回答を発表する予定であると付け加えた。他の外交官らは、リスクが世界中に明白であり、行動を起こさないこと自体が重大な過ちであったと指摘し、そうした主張を退けた。"
+
+ ##request Arab loans
+ ARAB_LEAGUE_RESOLUTION.10.t:0 "[GetNewspaperHeader]国際連合、[arab_league_nation_global_target.GetName]からの大量破壊兵器の撤去を要求"
+ ARAB_LEAGUE_RESOLUTION.10.d:0 "\n激しい議論の末、アラブ連盟は[arab_league_nation_global_target.GetName]に対しすべての大量破壊兵器の撤去を要求する決議を可決した。複数の国家の外交官らは、[arab_league_nation_global_target.GetName]にはこのような兵器を生産、保有、または使用するための適切な指揮統制手続き、自制心、そして正当性が欠如していると主張した。アラブ連_盟の決議では、こうした兵器の撤去が地域の平和の展望を前進させ、武力紛争の可能性を減らすことになると指摘された。[arab_league_nation_global_target.GetName]の首席代表は、今回の議論と採決は単に自国を辱めるために行われたと主張した。上層部と協議するため帰国次第、公式な回答がなされるだろうと彼は述べた。"
+ ARAB_LEAGUE_RESOLUTION.11.d:0 "我が国の核開発計画を一時停止し、アラブ連盟の監督下に置くことを要求する決議案がアラブ連盟で採決された。決議を巡る議論の過程で、国際社会がこのような兵器の運用において我が国を信用していないことは明白である。この決議を受け入れ、非核化のプロセスを開始することは可能である。これにより反対派の勢いを削ぎ、我が国が国際社会の責任ある一員であることを示すことができる。また、エスカレーションのリスクを軽減することもできるだろう。しかし、国家が核抑止力を確立するために莫大な富、生命、資源を犠牲にしたと指摘する上層部や軍高官も存在する。非核化を行えば国家への侮辱となり、脆弱を招くことになる。彼らはまた、アラブ連盟の決議が敵による侵略に備えて核兵器を排除するための策略に過ぎないのではないかという懸念を抱いている。"
+ ARAB_LEAGUE_RESOLUTION.12.d:0 "アラブ連盟によって最近可決された決議は、我が国の化学兵器計画の中止と終了を要求している。採決の結果から、国際社会が我が国の計画を重大な脅威と見なしており、拒否すればアラブ連盟によるさらなる行動を招くリスクがあることは明らかである。決議を受け入れてそのプロセスを開始すれば、エスカレーションは間違いなく終結するだろうし、道徳的にもいずれにせよこうした兵器を撤去することが正しいことなのだと指摘する当局者も一部に存在する。しかし他の当局者、特に軍関係者は、これらの兵器は国家防衛のためのものであり内政問題であるため、屈服しないよう強く求めている。彼らにとって、主権国家が内部で何をなし得るかをアラブ連盟が指図する権利はない。"
+
+ ##request control of state
+
+ ##declare peacekeeping mission
+
+ ##request Arab intervention
+ ARAB_LEAGUE_RESOLUTION.13.t:0 "[GetNewspaperHeader]アラブ連盟、[arab_league_state_global_target.GetName]の返還を求める決議を可決"
+ ARAB_LEAGUE_RESOLUTION.13.d:0 "\n[arab_league_state_owner_global_target.GetName]にとって大きな痛手となったが、アラブ連盟は[arab_league_state_global_target.GetName]の返還を求める決議案を可決した。主要な議論の中で、多くの加盟国が同領土内の動揺や緊張に関する報道に対して懸念を表明した。彼らは、人民の意志こそが[arab_league_state_global_target.GetName]の返還にあることで一致した。決議可決後、事務総長はこの見解に同調し、[arab_league_state_global_target.GetName]の返還は同地域の緊張と暴力の解決に向けて大きく寄与するだろうと述べた。このアラブ連盟の最新の動きによって、[arab_league_state_owner_global_target.GetName]が[arab_league_state_global_target.GetName]を国際社会に返還するよう促すことができるかどうかは、今後の推移を見守る必要がある。"
+ 
+ ##embargo Arab state
+ ARAB_LEAGUE_RESOLUTION.14.t:0 "[GetNewspaperHeader]アラブ連盟、[arab_league_state_global_target.GetName]の管理権放棄を我が国に要求"
+ ARAB_LEAGUE_RESOLUTION.14.d:0 "\nアラブ連盟は先日、[arab_league_state_global_target.GetName]に対する我が国の管理権の放棄を要求する決議案を可決した。これは世界機関からの痛烈な非難であり、我が国政府にとって重大な試練となる。我が国がアラブ連盟の要求に従うべきだとする意見もある。そうすることで国際的な善意を獲得し、我が国に対する否定的な論調を変えることができるというのだ。また、拒否すれば国家安全保障にリスクをもたらす可能性があるとも指摘されている。しかしその一方で、決議を受け入れることは国民に対する裏切りとみなされ、政府が存続できなくなるかもしれないと主張する者もいる。さらに彼らは、アラブ連盟が我が国に対してそのような要求を強制することなどできないとして、その考えを退けている。我が国は、この決議を受け入れるか拒否するかを決定しなければならない。"
+ 
+ 
+ ##remove embargo Arab state
+ ARAB_LEAGUE_RESOLUTION.15.t:0 "[GetNewspaperHeader]アラブ連盟、[arab_league_nation_global_target.GetName]へ平和維持軍を派遣"
+ ARAB_LEAGUE_RESOLUTION.15.d:0 "\nアラブ連盟は、[arab_league_nation_global_target.GetName]への平和維持軍の派遣を承認した。平和維持軍は、同地域の緊張と暴力を緩和し、平和を維持することが期待されている。この措置を承認した加盟国は、平和維持軍が平和と安定の先兵として行動するだろうと述べた。複数の加盟国が平和維持軍の派遣に関心を表明しているが、実際の部隊規模や参加国についてはまだ発表されていない。[arab_league_nation_global_target.GetName]の多くの新聞は派遣を歓迎しているが、アラブ連盟軍が国家の独立に対する脅威であり、受け入れるべきではなかったと恐れる声も一部にある。"
+ 
+ ##send monetary aid
+ ARAB_LEAGUE_RESOLUTION.16.t:0 "[GetNewspaperHeader]アラブ連盟、[arab_league_nation_global_target.GetName]で仲介工作を開始"
+ ARAB_LEAGUE_RESOLUTION.16.d:0 "\nアラブ連盟は、[arab_league_nation_global_target.GetName]における問題の仲介を支援するため、高位代表団の派遣を承認した。アラブ連盟の代表団は、現地情勢に精通したベテラン外交官が率いることになる。一団は正式な渡航許可が下り次第、出発するものとみられている。情勢に詳しい外交官らは、中立的なグループが主導するこの仲介の試みが、事態解決への最大の希望をもたらすかもしれないと考えている。この最新の仲介工作はおおむね称賛されているが、期待値があまりにも高いため、失敗すれば壊滅的な結果を招きかねないと示唆する外交官も少なくない。"
+ 
+ ##send research aid
+ ARAB_LEAGUE_RESOLUTION.17.d:0 "アラブ連盟は我が国に対し、敵対行為を停止し、停戦を受け入れるよう求めている。アラブ連盟は、平和交渉を有利に進めるために前線の状況を操作しようとする敵の企てを防ぎ、現在の戦線を維持する停戦が確実に発効するよう保証すると約束している。我々は軍および防衛の最高幹部と協議し、戦闘を継続すべきか否かについての評価を確認しなければならない。"
+ 
+ ##release nation
+ ARAB_LEAGUE_RESOLUTION.18.t:0 "[GetNewspaperHeader][FROM.GetName]と[arab_league_nation_global_target.GetName]が停戦に合意"
+ ARAB_LEAGUE_RESOLUTION.18.d:0 "\n[FROM.GetName]と[arab_league_nation_global_target.GetName]は、アラブ連盟の主導の下で停戦に合意した。停戦ラインを維持するため、アラブ連盟の監視部隊が間もなく到着する予定である。アラブ連盟事務総長は、両陣営がこの停戦を利用して平和交渉を前進させ、未解決の諸問題を最終的に解決することを期待している。当事国はいずれも、停戦の促進におけるアラブ連盟の役割を歓迎する声明を発表した。アラブ連盟はその停戦における役割を自賛しているが、一部の外交官はメディアに対して、停戦合意に至るまでに時間がかかりすぎたと個人的に不満を漏らしている。"
+  
+ ##increase session length
+ ARAB_LEAGUE_RESOLUTION.19.t:0 "[GetNewspaperHeader][FROM.GetName]、和平交渉を拒絶"
+ ARAB_LEAGUE_RESOLUTION.19.d:0 "\nアラブ連盟は、[FROM.GetName]が和平交渉の申し入れを拒否したと発表した。アラブ連盟の主要外交官らはこの拒絶に強い失望を表明し、中立的な世界機関としての地位を持つアラブ連盟こそが和平交渉の理想的なパートナーたり得たはずだと強調した。安全保障理事会は次回の会合でこの新たな展開について協議するものと見られている。この拒絶により、紛争が激化する一方であり、アラブ連盟には創設者たちの理想を実現するだけの影響力が欠けているのではないかという懸念が高まっている。"
+ 
+ ##reset session
+ ARAB_LEAGUE_RESOLUTION.20.d:0 "\n拮抗した投票の末、アラブ連盟は[arab_league_nation_global_target.GetName]への軍事介入を承認した。投票後、事務総長は現地のあまりに悲惨な状況が介入の決定を不可避かつ必要なものにしたと述べた。すでに複数の国家が新たな任務への支援提供に関心を表明しているが、アラブ連盟は具体的な派遣兵力数や派遣国についてはまだ明らかにしていない。[arab_league_nation_global_target.GetName]国内では、アラブ連盟の決定を歓迎し、永続的な平和に必要な安全と安定をもたらす一助となることを期待する声が多くある。一方で、[arab_league_nation_global_target.GetName]の一部勢力は、これを外国の介入とみなしてアラブ連盟の派遣に反対している。アラブ連盟は慎重な立ち回りを迫られることになるが、その成功に対する期待は大きい。"
+ 
+ ##establish the Azad zone
+ ARAB_LEAGUE_RESOLUTION.21.t:0 "[GetNewspaperHeader]アラブ連盟、[arab_league_nation_global_target.GetName]に対する介入を開始"
+ ARAB_LEAGUE_RESOLUTION.21.d:0 "\n厳粛な投票の末、アラブ連盟は[arab_league_nation_global_target.GetName]への軍事介入を承認した。投票後、事務総長はこれが組織の目的や望みではないものの、事態があまりにも悪化しており他の選択肢がなかったと述べた。アラブ連盟の他の外交官らはより率直に、[arab_league_nation_global_target.GetName]との状況はもはや引き返せない地点に達しており、介入は不可避であったと述べた。どの国家が介入を主導し、どの程度の規模になるのかは現在のところ不明である。[arab_league_nation_global_target.GetName]政府は公式声明を発表していないが、アナリストらは政府が強硬な態度を崩さず、国際的な圧力に屈することはないだろうと見ている。"
+ 
+ 
+ ##establish research sharing
+ ARAB_LEAGUE_RESOLUTION.22.d:0 "最近のアラブ連盟の決議は、混乱にある地域の平和維持を支援するための有志連合の結成を求めている。地元の報道機関の一部は、国際平和への連帯と支持を示すために、我が国もこの有志連合に参加すべきだと強く求めている。軍部の一部将校も、このような連合への参加は部隊や軍需品の実戦テストの場になるとしてこれを支持している。しかしその一方で、他国の内政に関与すべきではないとするメディアの反対論もある。また、軍部内には、そのような部隊への参加は人命を危険に晒し、目に見える利益もないまま資源を浪費するだけだと主張する別のグループも存在する。我が国にとって苦しい選択である。"
+
+ ##attempt to shift league HQ
+ ARAB_LEAGUE_RESOLUTION.23.t:0 "[GetNewspaperHeader]アラブ連盟、[arab_league_nation_global_target.GetName]に対する貿易制裁の緩和を可決"
+ ARAB_LEAGUE_RESOLUTION.23.d:0 "\nアラブ連盟は、[arab_league_nation_global_target.GetName]に対する大規模な貿易制裁を解除することを可決した。安全保障理事会は、[arab_league_nation_global_target.GetName]がアラブ連盟に貿易制裁の発動を余儀なくさせた慣行を終わらせるために多くの進展を遂げたと指摘した。事務総長はこの投票を受けて、本機構は国家を罰するためのものではなく、今回の投票が[arab_league_nation_global_target.GetName]の国際社会の一員としての復帰の一助となることを希望する旨を表明した。[arab_league_nation_global_target.GetName]の代表団はこの決定を歓迎し、今回の投票が関係正常化において大きな役割を果たすだろうと述べた。"
+ 
+ ##form Arab parliament
+ ARAB_LEAGUE_RESOLUTION.24.t:0 "[GetNewspaperHeader]アラブ連盟、[arab_league_nation_global_target.GetName]に対する武器貿易禁止措置の緩和を可決"
+ ARAB_LEAGUE_RESOLUTION.24.d:0 "\nアラブ連盟は、[arab_league_nation_global_target.GetName]に対して課されていた武器禁輸措置を解除する決議案を可決した。安全保障理事会は、武器禁輸の理由はもはや正当化できず、[arab_league_nation_global_target.GetName]政府の姿勢も最近では非常に前向きなものになっているとの見解を示した。事務総長は演説の中で、機構として脅威はもはや存在しないと見なしていると指摘した。さらに、[arab_league_nation_global_target.GetName]政府が自ら開始した前向きな歩みを継続することを期待すると付け加えた。一部の外交官はこれらの発言に同調し、制裁はしばしば最後の手段であり、いったん前向きな変化が見られれば、制裁を継続したいという望みはほとんどなくなるものだと述べた。しかし、非公式な場では、制裁解除が結果的に地域での軍拡競争を引き起こす引き金になりかねないのではないかと懸念する代表者も一部で見られた。"
+ 
+ ##reform pan Arabism
+ ARAB_LEAGUE_RESOLUTION.25.t:0 "[GetNewspaperHeader]アラブ連盟、[arab_league_nation_global_target.GetAdjective]の自由を可決"
+ ARAB_LEAGUE_RESOLUTION.25.d:0 "\nアラブ連盟は[arab_league_nation_global_target.GetAdjective]社会に自由を認める決議を可決した。採決に先立ちこの問題について活発な議論が交わされたが、可決されると、すべての代表団の間に歴史的意義のある出来事が今まさに起きたという実感が広がった。事務総長は、決議案を議論し投票した加盟国を称賛した。演説の中で事務総長は、自決権がアラブ連盟憲章のみならず、ほぼすべての国家において不可欠な要素であることを指摘した。この決議の可決は、国際社会が依然として世界中のすべての人々の理想と願望を支持し続けていることを示している。"
+ 
+ 
+ ##strengthen league unity
+ ARAB_LEAGUE_RESOLUTION.26.t:0 "アラブ連盟、[arab_league_nation_global_target.GetAdjective]の自由を要求"
+ ARAB_LEAGUE_RESOLUTION.26.d:0 "\n重要な進展として、アラブ連盟は[arab_league_nation_global_target.GetAdjective]の人々の自由を求める決議案を可決した。アラブ連盟は民族自決の重要性に言及し、本件への適用を求めた。決議案が可決される前には、多くの加盟国から、かかる決議は国家の主権に対する直接的な介入にあたると懸念が示され、激しい議論が交わされた。彼らは、そのような先例を作れば多くの加盟国が同様の決議に対して脆弱になると懸念し、その原則ゆえに決議への投票に反対した。しかし最終的には、決議可決に必要な票数が確保された。アラブ連盟の場外では、[arab_league_nation_global_target.GetAdjective]の支持者やコミュニティの人々が歓声を上げて喜んでいると伝えられた。もっとも、この決議が受け入れられるかどうかは、今後の時機を待たねばならない。"
+ 
+ 
+ ##rally support for unification
+ ARAB_LEAGUE_RESOLUTION.27.t:0 "[GetNewspaperHeader][FROM.GetName]、[arab_league_nation_global_target.GetAdjective]の自由を求める要求を拒否"
+ ARAB_LEAGUE_RESOLUTION.27.d:0 "\n[FROM.GetName]政府は、[arab_league_nation_global_target.GetAdjective]コミュニティの独立を求めるアラブ連盟の決議を断固として拒否した。声明において、彼らはアラブ連盟には内政に干渉する管轄権も権利もないと主張した。アラブ連盟の決議を受け入れることは、主権を犠牲にするだけでなく、危険な先例を作ることになるという。声明ではまた、この決議および国際キャンペーンは、[FROM.GetName]の団結と強さを破壊することを目的とした国際的陰謀である可能性が高いと指摘された。この反抗的な声明はアラブ連盟では冷淡に受け止められ、事務総長は強い失望を表明した。安全保障理事会は次回の会合でこの問題について協議するものとみられる。"
+ 
+ 
+ ##form the Arab front / super event
+ ARAB_LEAGUE_RESOLUTION.28.t:0 "[GetNewspaperHeader][FROM.GetAdjective]の[arab_league_nation_global_target.GetName]解放"
+ ARAB_LEAGUE_RESOLUTION.28.d:0 "\n[FROM.GetAdjective]のコミュニティは、[arab_league_nation_global_target.GetName]によって正式に独立を認められた。これは、[FROM.GetAdjective]の人々の解放を求める最近のアラブ連盟の決議を受けたものである。[arab_league_nation_global_target.GetName]政府は、恐怖や圧力からではなく、平和を確実にするための最善の道であると結論付けたため、アラブ連盟の決議に従うことを選んだとする非常に短い声明を発表した。アラブ連盟では、主要な外交官らがこの進展に歓喜し、近年における民族自決の偉大な表現の一つであると称賛した。国際報道機関もおおむね、この結果が恒久的な平和の確立にとって最善のものであると支持する姿勢を見せている。"
+
+ ##unite the league / super event
+ ARAB_LEAGUE_RESOLUTION.29.t:0 "[GetNewspaperHeader]アラブ連盟、決議案を否決"
+ ARAB_LEAGUE_RESOLUTION.29.d:0 "\n緊密な議論の末、最近の決議案である[ARAB_LEAGUE_SELECTION_BUTTON_3]は、アラブ連盟において大差で否決された。アナリストらは、この決議案には主要なアラブ諸国からの支持が欠けており、反対派がそのような決議案のもたらす潜在的なマイナス面がいかなるプラスの結果をも上回ると主張することに成功したと見ている。決議案の可決失敗にはいくらかの失望があったものの、多くの外交官らは、アラブ連盟の場においてアラブ社会が議論し、討議し、そして投票することができたという点に満足していた。このようなシナリオは、最近に至るまでほとんど不可能に見えたものであった。"
+ ARAB_LEAGUE_RESOLUTION.30.d:0 "\n最近の決議案である[ARAB_LEAGUE_SELECTION_BUTTON_3]は、アラブ連盟安全保障理事会の常任理事国によって拒否権を行使された。この拒否権に対し、一部の代表からは、拒否権の行使により決議案に関する議論を終結させコンセンサス形成に向けて取り組む望みがすべて断たれたとして批判の声が上がっている。また、親密な国家を保護するための政治的策略にすぎないと拒否権を批判する向きもある。一方で、当初の決議案は最初から政治的動機に基づくものだったとして、拒否権を支持する国家もあった。これにより、拒否権は不可避であるだけでなく、正しい決定であったという。いずれにせよ、決議案は事実上廃案となった。"
+
+ ###misc 
+ ARAB_LEAGUE_RESOLUTION.90.t:0 "[GetNewspaperHeader][arab_league_nation_global_target.GetName]、非核化を求めるアラブ連盟の要求を拒否"
+ ARAB_LEAGUE_RESOLUTION.91.t:0 "[GetNewspaperHeader][arab_league_nation_global_target.GetName]における非核化"
+ ARAB_LEAGUE_RESOLUTION.100.t:0 "[GetNewspaperHeader][arab_league_nation_global_target.GetName]、大量破壊兵器の撤廃を求めるアラブ連盟の要求を拒否"
+ ARAB_LEAGUE_RESOLUTION.101.t:0 "[GetNewspaperHeader][arab_league_nation_global_target.GetName]、大量破壊兵器を解体"
+ ARAB_LEAGUE_RESOLUTION.131.t:0 "[GetNewspaperHeader][arab_league_state_owner_global_target.GetName]、[arab_league_state_global_target.GetName]の返還を拒否"
+ ARAB_LEAGUE_RESOLUTION.132.t:0 "[GetNewspaperHeader][arab_league_state_owner_global_target.GetName]、[arab_league_state_global_target.GetName]の返還に同意"
+ ARAB_LEAGUE_RESOLUTION.30.t:0 "[GetNewspaperHeader][ARAB_LEAGUE_SELECTION_BUTTON_3]への拒否権行使"
+
+ ARAB_LEAGUE_RESOLUTION.90.d:0 "\n[arab_league_nation_global_target.GetName]政府は、非核化を求める最近のアラブ連盟の決議を断固として拒否した。政府は公式声明の中で、この決議は主権を侵害するものであり、国家の発展のためにいかなる技術を追求すべきか、あるいは追求すべきでないかをアラブ連盟が指図する権利はないと主張した。また、いかなる組織や外国の権力も国民に要求を突きつけることはできないと述べて締めくくった。アラブ連盟事務総長からの即座の反応はなかったが、列強諸国はこの新たな挑発に対して適切な対応に奔走していると言われている。"
+ ARAB_LEAGUE_RESOLUTION.91.d:0 "\n本日のアラブ連盟では、外交官や指導者たちの間に広範な喜びが広がった。これは、[arab_league_nation_global_target.GetName]が核計画を終結させ、すべての核兵器を解体することに合意したというニュースを受けたものである。アラブ連盟から専門家チームが派遣され、そのプロセスを監督することが期待されている。多くの世界の指導者たちは、世界平和と安定を最前線に置くという決断を下した[arab_league_nation_global_target.GetName]を称賛する声明を発表した。実際、[arab_league_nation_global_target.GetName]の代表者らはすでに、アラブ連盟の決議を受け入れたことで、国際社会からのより良い関係と恩恵を期待していると表明している。"
+ ARAB_LEAGUE_RESOLUTION.100.d:0 "\n[arab_league_nation_global_target.GetName]政府はそっけない反応を示し、すべての大量破壊兵器の廃棄を求めるアラブ連盟の決議を完全に拒否した。[arab_league_nation_global_target.GetName]は、このような要求を受け入れることは安全保障と主権を危うくすると主張している。彼らはアラブ連盟を道徳的に破綻しており、外国の利益のための傀儡であると非難した。アラブ連盟事務総長はこの声明に不満を表明した。ある有力な外交官はこの反応に驚きを示さず、国際社会が断固たる行動をとることに決めた理由をまさに示していると述べた。安全保障理事会は次回の会合でこの問題を取り上げる可能性が高い。"
+ ARAB_LEAGUE_RESOLUTION.101.d:0 "\nアラブ連盟は、[GetNewspaperHeader][arab_league_nation_global_target.GetName]政府が最近、大量破壊兵器の廃絶と破棄を行う意向を安全保障理事会に通知したことを喜んで発表した。これは、計画の終結を要求する最近のアラブ連盟の投票に応じたものである。アラブ連盟事務総長は、世界平和を支持する正しい決定を下した[GetNewspaperHeader][arab_league_nation_global_target.GetName]の指導力を称賛した。別の声明で、[GetNewspaperHeader][arab_league_nation_global_target.GetName]の報道官は計画の終了を認めたが、その行動は恐怖や脅威によるものではないと主張した。むしろ、国民の願いを考慮して行われたものである。国際報道機関は、最近の出来事と、世界平和の積極的な組織としてのアラブ連盟に与える信頼性について賞賛の言葉であふれていた。"
+ ARAB_LEAGUE_RESOLUTION.131.d:0 "\n[arab_league_state_owner_global_target.GetName]は、[arab_league_state_global_target.GetName]の返還を拒否することにより、アラブ連盟と国際社会に反旗を翻した。拒否の決定は、係争地域内およびアラブ連盟の外で、決議の支持者たちが行動を要求する怒りの抗議を引き起こした。[arab_league_state_owner_global_target.GetName]政府は声明の中で、アラブ連盟の決議は内政への直接的な干渉であり不法であると述べた。さらに、神聖な土地と国民に関するいかなる決定も、他国の内政に干渉する外国の権力ではなく、国家自身によって決定されるべきであると付け加えた。アラブ連盟安全保障理事会は、次回の会合でこの最新の展開に対応するものと予想される。"
+ ARAB_LEAGUE_RESOLUTION.132.d:0 "\n世界平和にとって大きな勝利として歓迎されている中、[arab_league_state_global_target.GetName]は[arab_league_state_global_target.GetName]を返還することに合意した。[arab_league_state_global_target.GetName]の政府は、自国が責任ある国家であり、国際社会の意志を受け入れると述べた。この決定は圧力や恐怖からではなく、敬意からなされたものであると主張した。アラブ連盟事務総長はこの決定を称賛し、すべての国がこの模範から学ぶよう促した。世界中の多くの新聞が、アラブ連盟と世界平和と安定のために変化をもたらすその能力を称賛する熱烈な報道を掲載した。しかし、一部の外交官は、一部の国が領土的目標を達成するためにアラブ連盟を操作しようとするのではないかと私的に懸念を表明した。"
+ 
+ ###GUI actions
+ ARAB_LEAGUE_RESOLUTION.506.t:0 "\n制裁の脅威"
+ ARAB_LEAGUE_RESOLUTION.506.d:0 "\n不穏な展開が発生した：[from.GetName]は、我々が彼らの提案を受け入れなければ制裁を加えると脅してきた。我々は彼らの脅威を無視することができるだろうか、それとも彼らの要求に屈して彼らが皆を牛耳るのを許すべきだろうか？"
+ ARAB_LEAGUE_RESOLUTION.507.t:0 "\n脅威に対する制裁"
+ ARAB_LEAGUE_RESOLUTION.507.d:0 "\n我々の工作は退けられ、[from.GetName]は我々の要求への服従を拒否した。どのように進めるべきか？"
+ ARAB_LEAGUE_RESOLUTION.508.t:0 "\n相互防衛協定の提案"
+ ARAB_LEAGUE_RESOLUTION.508.d:0 "\n望むと望まないにかかわらず、[from.GetName]が軍事援助の相互保証を目的として、我々と防衛条約を結ぼうとしているのは歓迎すべきことである。"
+ ARAB_LEAGUE_RESOLUTION.509.t:0 "\n買収の発覚！"
+ ARAB_LEAGUE_RESOLUTION.509.d:0 "\n[from.GetName]は我々の役人たちを軽視しているようだ。彼らは賄賂を使って役人を買収しようとした。これを看過することはできない。"
+ 
+ 
+ 

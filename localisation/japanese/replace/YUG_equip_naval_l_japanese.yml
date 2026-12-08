@@ -1,0 +1,86 @@
+﻿l_japanese:
+ 
+ YUG_ww_capitals: "クンボル"
+ YUG_ww_capitals_short: "クンボル"
+ YUG_ww_capitals_desc: "「クロンプリンツ・エルツヘルツォーク・ルドルフ」級海防戦艦。"
+
+ YUG_battle_hull_light_0: "「ガツェレ」級巡洋艦"
+ YUG_battle_hull_light_0_short: "「ガツェレ」級巡洋艦"
+ YUG_battle_hull_light_0_desc: "ドイツの小型巡洋艦（クライナー・クロイツァー）「ニオベ」。1943年12月22日、2本の魚雷を受けて損傷し乗員に放棄された。間もなくその船体はユーゴスラビア・パートザンによって捕獲されたが、サルベージが不可能だったため放棄され、1947年に金属解体が開始され、1952年にユーゴスラビアのサルベージ会社「ブロドスパス」によって完全に解体された。"
+ 
+ YUG_battle_hull_light_4: "「コトル」級"
+ YUG_battle_hull_light_4_short: "「コトル」級"
+ YUG_battle_hull_light_4_desc: "「コトル」級大型警備艦（ヴェリキ・パトルニ・ブロドヴィ）。本艦は4基のミサイル（艦対艦ミサイルP-21またはP-22、NATOコード名SS-N-2「ステックス」）を搭載している。ミサイル重量は2607kg、弾頭重量480kg、射程は8～80km、飛行高度は25または50メートル、速度はマッハ0.9である。赤外線誘導システム（P-22）またはアクティブレーダー誘導（P-21）を備えている。"
+ 
+ YUG_screen_hull_heavy_0: "「Tb 74T」級"
+ YUG_screen_hull_heavy_0_short: "「Tb 74T」級"
+ YUG_screen_hull_heavy_0_desc: "「T1」は戦後、ユーゴスラビア海軍によって「ゴレシュニツァ」として就役した。単装の40mm（1.6インチ）砲2基と20mm（0.79インチ）砲4基で再武装され、魚雷発射管は撤去された。同名は1959年10月までユーゴスラビア海軍で運用され続けた。「T5」も戦後にユーゴスラビア海軍で就役し、「ツェル」と改名された。単装の40mm（1.6インチ）砲2基と20mm（0.79インチ）砲1基が装備され、魚雷発射管も同様に撤去された。1962年に解体されるまで運用された。"
+ YUG_screen_hull_heavy_1: "スプリト"
+ YUG_screen_hull_heavy_1_short: "スプリト"
+ YUG_screen_hull_heavy_1_desc: "「スプリト」の主砲は、上部構造物の前後にそれぞれ背負い式で配置された、38口径5インチ（13cm）単装砲4基であった。対空兵装は、ライセンス生産された40mmボフォース対空砲の連装マウント4基と単装マウント4基で構成されていた。21インチ5連装魚雷発射管1基を搭載し、40個の機雷を搭載する能力も維持していた。対潜戦闘用として、「スプリト」には2基のヘッジホッグ迫撃砲、6基の爆雷投射機、2基の爆雷ラックが装備されていた。また、5インチ砲用のMk 37射撃指揮装置と対空砲用のMk 51射撃指揮装置が備えられていた。"
+ YUG_screen_hull_heavy_2: "W級"
+ YUG_screen_hull_heavy_2_short: "W級"
+ YUG_screen_hull_heavy_2_desc: "先行するU級およびV級駆逐艦の同型艦であり、指揮装置の構造が変更されている。Z級は4.5インチ砲で武装していた。"
+ YUG_screen_hull_heavy_3: "「アニモソ」級"
+ YUG_screen_hull_heavy_3_short: "「アニモソ」級"
+ YUG_screen_hull_heavy_3_desc: "派生元となったスピカ級と比較して、アリエテ級は3基あった100mm（4インチ）/47口径両用砲のうち1基を失う一方、魚雷兵装は艦の中央線上に配置された2基の3連装発射管により、4門から6門の450mm（18インチ）魚雷発射管へと強化されていた。対空兵装には10門の20mm機関砲が含まれていた。"
+ YUG_screen_hull_heavy_4: "1159計画型"
+ YUG_screen_hull_heavy_4_short: "1159計画型"
+ YUG_screen_hull_heavy_4_desc: "兵装としては、76mmAK726連装砲塔2基と30mm連装対空砲2基を搭載し、一部の艦にはSS-N-2対艦ミサイル発射機4基が装備され、艦尾には爆雷および機雷ラックが備えられていた。"
+ 
+ YUG_screen_hull_medium_0: "「Tb 82F」級"
+ YUG_screen_hull_medium_0_short: "「Tb 82F」級"
+ YUG_screen_hull_medium_0_desc: "「Tb 82F」級水雷艇（トルピリャルケ）。1945年にユーゴスラビア海軍に移管され、警備艦（パトルニ・ブロド）T 5（1949年5月18日よりPBR 92「ツェル」（PBR 92 \"Cer\"）艦番号92）として導入された。1962年に除籍され、1963年に金属解体のため移管された。"
+ YUG_screen_hull_medium_1: "「ドゥブロヴニク」級"
+ YUG_screen_hull_medium_1_short: "「ドゥブロヴニク」級"
+ YUG_screen_hull_medium_1_desc: "ユーゴスラビアの駆逐艦ドゥブロヴニク。"
+ YUG_screen_hull_medium_2: "「ベオグラード」級"
+ YUG_screen_hull_medium_2_short: "「ベオグラード」級"
+ YUG_screen_hull_medium_2_desc: "「ベオグラード」級駆逐艦"
+ YUG_screen_hull_medium_3: "「アリエテ」級"
+ YUG_screen_hull_medium_3_short: "「アリエテ」級"
+ YUG_screen_hull_medium_3_desc: "「アリエテ」級護衛駆逐艦（ラザライ・エスコルトニ）。"
+ YUG_screen_hull_medium_4: "トリグラウ"
+ YUG_screen_hull_medium_4_short: "トリグラウ"
+ YUG_screen_hull_medium_4_desc: "トリグラウはスヴェトリアク級哨戒艇である"
+ 
+ 
+ 
+ # Submarine Hulls #
+ 
+ YUG_sub_hull_ww: "フラブリー級"
+ YUG_sub_hull_ww_short: "フラブリー級"
+ YUG_sub_hull_ww_desc: "水上航行時、フラブリー級潜水艦は2軸のプロペラを駆動する総出力2,400ブレーキ馬力（1,800kW）のディーゼルエンジン2基を動力としていた。潜航時は、プロペラが1,600軸馬力（1,200kW）を発生する電動機2基によって駆動された。水上では最高15.7ノット（29.1km/h; 18.1mph）、潜航中の電動機による航行では10ノット（19km/h; 12mph）の最高速度に達することができた。艦首に装備された533mm（21インチ）魚雷発射管6門を備え、12本の魚雷を搭載していた。"
+
+
+ YUG_sub_hull_small_single_3: "ウナ級"
+ YUG_sub_hull_small_single_3_short: "ウナ級"
+ YUG_sub_hull_small_single_3_desc: "ウナ級潜水艦（911型とも呼ばれる）は、1980年代にブロドグラディリシュテ・スペツィヤルニ・オブジェカタ（特殊船舶造船所）でユーゴスラビア海軍向けに建造された6隻の小型潜水艦の級である。大型潜水艦が進入できない浅海域において、小型機雷原の敷設や、潜水艇の有無を問わず海軍特殊部隊の輸送を目的として設計された。小型設計が求められた任務プロファイルや、未発見のまま留まる必要性から、魚雷兵装やバッテリー再充電用の発電機を欠いていた。"
+ 
+
+ YUG_sub_hull_large_single_0: "「フルット」型"
+ YUG_sub_hull_large_single_0_short: "「フルット」型"
+ YUG_sub_hull_large_single_0_desc: "1953年9月10日にユーゴスラビア海軍に就役、近代化改修を受け、1968年に退役。"
+ 
+ YUG_sub_hull_large_single_1: "「B-81/1」計画"
+ YUG_sub_hull_large_single_1_short: "「B-81/1」計画"
+ YUG_sub_hull_large_single_1_desc: "スチェスカ級は、1950年代後半から1960年代初頭にかけてユーゴスラビア海軍向けに建造された2隻の電気推進潜水艦（ディーゼル・エレクトリック方式）の級である。プーラのウルヤニク造船所によって建造された。"
+ 
+ YUG_sub_hull_large_single_2: "「B-81/2」計画"
+ YUG_sub_hull_large_single_2_short: "「B-81/2」計画"
+ YUG_sub_hull_large_single_2_desc: "スチェスカ級は、1950年代後半から1960年代初頭にかけてユーゴスラビア海軍向けに建造された2隻の電気推進潜水艦（ディーゼル・エレクトリック方式）の級である。プーラのウルヤニク造船所によって建造された。"
+ 
+ YUG_sub_hull_large_single_3: "英雄級"
+ YUG_sub_hull_large_single_3_short: "英雄級"
+ YUG_sub_hull_large_single_3_desc: "英雄級は、1960年代にユーゴスラビア海軍向けに建造された電気推進攻撃潜水艦の級である。本級の兵装は、最大6発のSET-65Eアクティブ/パッシブ誘導魚雷の発射、または最大12個の海軍機雷の敷設に使用される533mm（1フィート9.0インチ）魚雷発射管4門で構成されていた。艦のセンサー一式には、「ストップ・ライト」レーダー警戒受信機、「スヌープ・グループ」対水上捜索レーダー、トムソン・シントラ・エレドン・ハルマウント・ソナーが含まれていた。"
+ 
+ YUG_sub_hull_large_single_4: "サヴァ級"
+ YUG_sub_hull_large_single_4_short: "サヴァ級"
+ YUG_sub_hull_large_single_4_desc: "サヴァ級は、1970年代後半から1980年代初頭にかけてユーゴスラビア海軍向けに建造された電気推進攻撃潜水艦の級である。兵装は、最大射程10.8海里（20 km、12 mi）のTEST-71ME魚雷を最大10発、または機雷敷設任務に使用する場合は最大20個の海軍機雷を搭載して発射するために使用される、前方指向の533mm（21.0インチ）魚雷発射管6門で構成されていた。センサーには「ストップ・ライト」レーダー警戒システムと「スヌープ・グループ」対水上捜索レーダーが含まれる。搭載されているソナー装備に関しては、資料によって多少の矛盾がある。"
+ 
+ 
+ YUG_sub_hull_large_double_0: "「スメリ」型"
+ YUG_sub_hull_large_double_0_short: "「スメリ」型"
+ YUG_sub_hull_large_double_0_desc: "ユーゴスラビアの電気推進潜水艦。"
+
+ 

@@ -1,0 +1,165 @@
+﻿l_japanese:
+ 
+ ########### KPA
+ 
+ KPA_fighter_equipment_0:0 "朝鮮人民軍空軍および対空軍"
+ KPA_fighter_equipment_0_short:0 "KPAAF"
+ KPA_fighter_equipment_0_desc:0 "朝鮮人民軍空軍および対空軍は、北朝鮮の統合軍事航空戦力である。朝鮮人民軍の第2の規模を誇る兵科であり、推定11万人の人員を擁する。主にソ連および中国製の数十年落ちの機体を含む、約950機のさまざまな航空機を保有している。その主要任務は北朝鮮の空域を防衛することである。"
+
+ #Fighter
+
+ KPA_fighter_equipment_1:0 "ヤコヴレフ Yak-3"
+ KPA_fighter_equipment_1_short:0 "Yak-3"
+ KPA_fighter_equipment_1_desc:0 "ヤコヴレフ Yak-3は、第二次世界大戦中のソ連の単座単発戦闘機である。頑丈で整備性が高く、パイロットや整備兵の間で非常に人気があった。戦争中にあらゆる参戦国が配備した最小かつ最軽量の戦闘機のひとつであり、高いパワーウェイトレシオにより優れた性能を発揮し、卓越したドッグファイターであることが証明された。"
+ KPA_fighter_equipment_2:0 "ラヴォチキン La-7"
+ KPA_fighter_equipment_2_short:0 "La-7"
+ KPA_fighter_equipment_2_desc:0 "ラヴォチキン La-7は、第二次世界大戦中にラヴォチキン設計局によって開発された、ピストンエンジン式のソ連の単座戦闘機である。La-5の発展・改良型であり、1938年のLaGG-1に端を発する航空機ファミリーの最後を飾る機体である。"
+ KPA_fighter_equipment_3:0 "ラヴォチキン La-9"
+ KPA_fighter_equipment_3_short:0 "La-9"
+ KPA_fighter_equipment_3_desc:0 "La-9は、ラヴォチキン La-126試作機のさらなる発展型である。La-130と命名された最初の試作機は1946年に完成した。有名なラヴォチキン La-7との類似性は表面的なものにすぎず、新しい戦闘機は全金属製構造と層流翼を採用していた。機体から木材を排除したことによる軽量化により、燃料搭載量が大幅に増加し、4門の機関砲武装が可能となった。模擬空戦の結果、La-130はLa-7と互角であったが、水平面での機動性ではヤコヴレフ Yak-3に劣ることが判明した。公式にLa-9と命名されたこの新型戦闘機は、1946年8月に生産が開始された。1948年の生産終了までに合計1,559機が建造された。"
+ 
+ #CAS
+
+ KPA_CAS_equipment_3:0 "Il-10"
+ KPA_CAS_equipment_3_short:0 "Il-10"
+ 
+ #fighter
+
+ KPA_heavy_fighter_equipment_1:0 "ヤコヴレフ Yak-9"
+ KPA_heavy_fighter_equipment_1_short:0 "Yak-9"
+ KPA_heavy_fighter_equipment_1_desc:0 "Yak-9は、全周視界型キャノピーを備えるよう後部胴体が切り詰められていた。木製の従来モデルよりも軽量化された金属構造により、燃料搭載量と武装の強化が可能となった。Yak-9は低・中高度における高速機動性に優れ、操縦が容易であったため、第二次世界大戦におけるソ連の主力戦闘機の一つとなった。"
+ #KPA_heavy_fighter_equipment_2:0 ""
+ #KPA_heavy_fighter_equipment_2_short:0 ""
+ #KPA_heavy_fighter_equipment_2_desc:0 ""
+ KPA_heavy_fighter_equipment_3:0 "ラヴォチキン La-11"
+ KPA_heavy_fighter_equipment_3_short:0 "La-11"
+ KPA_heavy_fighter_equipment_3_desc:0 "第二次世界大戦終結後の1947年に開発されたLa-11は、長距離護衛戦闘機としてLa-9「フリッツ」をさらに発展させた機体である。増加した重量に対応するため大型のタイヤが装着され、座席のクッション増量、アームレスト、簡易トイレなど、長距離飛行のための設備が備えられた。さらに、完全な無線航法システムが設置された。当然のことながら、満タン状態での戦闘性能は低下した。しかし、燃料がLa-9のレベルに近づくにつれて、性能も同等になった。ソ連軍およびその後の中国軍で運用されたLa-11のパイロットは防空任務に従事し、朝鮮戦争ではアメリカ製のマスタングや攻撃機を撃墜した。NATOコードネームは「ファング」。"
+
+ #Multirole
+
+ KPA_jet_multirole_equipment_1:0 "ミコヤン・グレヴィッチ MiG-9"
+ KPA_jet_multirole_equipment_1_short:0 "MiG-9"
+ KPA_jet_multirole_equipment_2:0 "ミコヤン・グレヴィッチ MiG-15"
+ KPA_jet_multirole_equipment_2_short:0 "MiG-15"
+ KPA_jet_multirole_equipment_3:0 "MiG-15bis (ミコヤン・グレヴィッチ)"
+ KPA_jet_multirole_equipment_3_short:0 "MiG-15bis"
+ KPA_jet_multirole_equipment_4:0 "殲撃5型 (Shenyang F-5)"
+ KPA_jet_multirole_equipment_4_short:0 "F-5"
+ KPA_jet_multirole_equipment_5:0 "殲教-6（Shenyang F-6）"
+ KPA_jet_multirole_equipment_5_short:0 "F-6"
+ KPA_jet_multirole_equipment_6:0 "MiG-21F (ミコヤン・グレヴィッチ)"
+ KPA_jet_multirole_equipment_6_short:0 "MiG-21F"
+ KPA_jet_multirole_equipment_7:0 "ミコヤン・グレヴィッチ MiG-21bis"
+ KPA_jet_multirole_equipment_7_short:0 "MiG-21bis"
+ KPA_jet_multirole_equipment_8:0 "ミコヤン・グレヴィッチ MiG-23ML"
+ KPA_jet_multirole_equipment_8_short:0 "MiG-23ML"
+ KPA_jet_multirole_equipment_9:0 "ミコヤン・グレヴィッチ MiG-23MLD"
+ KPA_jet_multirole_equipment_9_short:0 "MiG-23MLD"
+ KPA_jet_multirole_equipment_10:0 "ミコヤン・グレヴィッチ MiG-29A"
+ KPA_jet_multirole_equipment_10_short:0 "MiG-29A"
+ 
+ KPA_mr_stealth_fighter_equipment_1:0 "MiG-29SM"
+ KPA_mr_stealth_fighter_equipment_1_short:0 "MiG-29SM"
+
+ #Interceptor
+
+ KPA_jet_interceptor_equipment_4:0 "殲撃5型A (Shenyang F-5A)"
+ KPA_jet_interceptor_equipment_4_short:0 " F-5A"
+ KPA_jet_interceptor_equipment_5:0 "殲撃6型A (Shenyang F-6A)"
+ KPA_jet_interceptor_equipment_5_short:0 "F-6A"
+ #KPA_jet_interceptor_equipment_6:0 "Chengdu F-7"
+ #KPA_jet_interceptor_equipment_6_short:0 "F-7"
+ KPA_jet_interceptor_equipment_7:0 "MiG-21MF"
+ KPA_jet_interceptor_equipment_7_short:0 "MiG-21MF"
+ KPA_jet_interceptor_equipment_8:0 "MiG-23MLA (ミコヤン・グレヴィッチ)"
+ KPA_jet_interceptor_equipment_8_short:0 "MiG-23MLA"
+ #KPA_jet_interceptor_equipment_9:0 "Mikoyan-Gurevich MiG-23MLD"
+ #KPA_jet_interceptor_equipment_9_short:0 "MiG-23MLD"
+ 
+ #CAS
+
+ KPA_jet_CAS_equipment_4:0 "Su-7"
+ KPA_jet_CAS_equipment_4_short:0 "Su-7"
+ KPA_jet_CAS_equipment_5:0 "Su-20"
+ KPA_jet_CAS_equipment_5_short:0 "Su-20"
+ KPA_jet_CAS_equipment_6:0 "Q-5"
+ KPA_jet_CAS_equipment_6_short:0 "Q-5"
+ KPA_jet_CAS_equipment_7:0 "Su-25"
+ KPA_jet_CAS_equipment_7_short:0 "Su-25"
+ KPA_jet_CAS_equipment_8:0 "Su-25UBK"
+ KPA_jet_CAS_equipment_8_short:0 "Su-25UBK"
+ 
+ #Tac bombers
+ 
+ KPA_jet_tac_bomber_equipment_2:0 "Il-28 ビーグル (イリューシン)"
+ KPA_jet_tac_bomber_equipment_2_short:0 "Il-28 ビーグル"
+ 
+ #Transport
+
+ KPA_transport_plane_equipment_2:0 "An-2"
+ KPA_transport_plane_equipment_2_short:0 "An-2"
+ #KPA_transport_plane_equipment_2_desc:0 ""
+ KPA_transport_plane_equipment_3:0 "An-2群"
+ KPA_transport_plane_equipment_3_short:0 "An-2群"
+ #KPA_transport_plane_equipment_3_desc:0 ""
+ KPA_transport_plane_equipment_4:0 "An-24"
+ KPA_transport_plane_equipment_4_short:0 "An-24"
+ #KPA_transport_plane_equipment_4_desc:0 ""
+ KPA_transport_plane_equipment_5:0 "Il-18"
+ KPA_transport_plane_equipment_5_short:0 "Il-18"
+ #KPA_transport_plane_equipment_5_desc:0 ""
+ KPA_transport_plane_equipment_6:0 "Il-62"
+ KPA_transport_plane_equipment_6_short:0 "Il-62"
+ #KPA_transport_plane_equipment_6_desc:0 ""
+ KPA_transport_plane_equipment_7:0 "Il-76"
+ KPA_transport_plane_equipment_7_short:0 "Il-76"
+ #KPA_transport_plane_equipment_7_desc:0 ""
+ KPA_transport_plane_equipment_8:0 "An-148"
+ KPA_transport_plane_equipment_8_short:0 "An-148"
+ #KPA_transport_plane_equipment_8_desc:0 ""
+ 
+ #Light Jet
+
+ KPA_jet_light_equipment_1:0 "ヤコヴレフ Yak-18"
+ KPA_jet_light_equipment_1_short:0 "Yak-18"
+ KPA_jet_light_equipment_2:0 "教撃2型 (Shenyang FT-2)"
+ KPA_jet_light_equipment_2_short:0 "FT-2"
+ KPA_jet_light_equipment_3:0 "教撃5型 (Shenyang FT-5)"
+ KPA_jet_light_equipment_3_short:0 "FT-5"
+ 
+ #Recon
+
+ KPA_recon_equipment_0:0 "ツポレフ Tu-2R"
+ KPA_recon_equipment_0_short:0 "Tu-2R"
+ KPA_jet_recon_equipment_0:0 "ミコヤーン＝グレヴィッチ MiG-15Rbis"
+ KPA_jet_recon_equipment_0_short:0 "MiG-15Rbis"
+ KPA_jet_recon_equipment_1:0 "MiG-21R (ミコヤン・グレヴィッチ)"
+ KPA_jet_recon_equipment_1_short:0 "MiG-21R"
+
+ ##Helicopters
+
+ #Attack
+ KPA_attack_helicopter_equipment_2:0 "Mi-24"
+ KPA_attack_helicopter_equipment_2_short:0 "Mi-24"
+ 
+ #Utility
+ KPA_utility_helicopter_equipment_1:0 "ミル Mi-4"
+ KPA_utility_helicopter_equipment_1_short:0 "Mi-4"
+ KPA_utility_helicopter_equipment_3:0 "ミル Mi-8"
+ KPA_utility_helicopter_equipment_3_short:0 "Mi-8"
+ KPA_utility_helicopter_equipment_4:0 "ミル Mi-8TB"
+ KPA_utility_helicopter_equipment_4_short:0 "Mi-8TB"
+ 
+ #Cargo
+ KPA_cargo_helicopter_equipment_4:0 "ミル Mi-26"
+ KPA_cargo_helicopter_equipment_4_short:0 "Mi-26"
+ 
+ #Scout
+ KPA_scout_helicopter_equipment_2:0 "ミル Mi-2URN"
+ KPA_scout_helicopter_equipment_2_short:0 "Mi-2URN"
+ #KPA_scout_helicopter_equipment_3:0 ""
+ #KPA_scout_helicopter_equipment_3_short:0 ""
+ KPA_scout_helicopter_equipment_4:0 "MD 500"
+ KPA_scout_helicopter_equipment_4_short:0 "MD 500"
+
+ 

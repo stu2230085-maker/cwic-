@@ -1,0 +1,349 @@
+﻿l_japanese:
+ Political_Consequences_TT:0 "これは来るべき選挙において§Y政治的影響§!をもたらすことになります。\n\n慎重に進めてください"
+
+ NATO_ARTICLE_5_NO_TT:0 "§YNATO§!の加盟国では§Rない§!"
+ NATO_ARTICLE_5_TT:0 "§CNATO§!の加盟国であり、かつ§Y[ROOT.GetName]§!が§Y[FROM.GetName]§!の従属国であるか、§Y[FROM.GetName]§!が§Y[ROOT.GetName]§!の従属国であるか、あるいは§R第5条§!が発動されている。"
+
+ NATO_unity_title_label:0 "北大西洋理事会"
+ NATO_council_title_label:0 "北大西洋理事会"
+
+ NATO_military_title:0 "軍事協力"
+ NATO_political_title:0 "政治統合"
+
+ NATO_military_operability_bar_tt:0 "NATOの§Y軍事協力§!は現在§Y[?NAT.NATO_military_cooperation]§!/100です。"
+ NATO_military_operability_bar_tt_long:0 "NATOは、誇り高く、歴史ある、名だたる各国の軍隊を結びつけています。これらの軍隊の多くは、独自の視点や作戦行動の慣行を持っています。しかし、NATOが真に効果的なものとなるためには、同盟へのいかなる脅威にも効果的に対処できるよう、加盟国が協力し合い、軍事力を統合しなければなりません。\n\nNATOの§Y軍事協力§!は、NATO軍がどれほど組織化され、共同作業に慣れているかの尺度です。§Y軍事協力§!を高めることで、段階的により強力なボーナスが解放されます。"
+
+ NATO_military_1_idea: "レベル1 - 欧州連合軍最高司令部"
+ NATO_military_1_tt:0 "[GetNATOMilitary1Status][!NATO_military_1_click]"
+ NATO_military_1_unlocked:0 "§Y軍事協力§!が20以上であり、以下が解放される:"
+ NATO_military_1_locked:0 "以下を解放するには§Y軍事協力§!が少なくとも20必要である:"
+ NATO_military_1_tt_long:0 "数か月にわたる計画の末、欧州連合軍最高司令部（SHAPE）が発足しました。欧州連合軍最高司令官は、空軍、海軍、および副最高司令官の補佐を受けながら、欧州各地におけるNATO司令部の組織と構造の監督を支援します。戦術的にはNATOの各部隊は分かれたままですが、SHAPEは組織の戦略的計画の統合を支援します。"
+
+ NATO_military_2_idea: "レベル2 - 駐留軍地位協定"
+ NATO_military_2_tt:0 "[GetNATOMilitary2Status][!NATO_military_2_click]"
+ NATO_military_2_unlocked:0 "§Y軍事協力§!が40以上であり、以下が解放される:"
+ NATO_military_2_locked:0 "以下を解放するには§Y軍事協力§!が少なくとも40必要である:"
+ NATO_military_2_tt_long:0 "米国とそのNATO同盟国は最近、自国以外の同盟国領内で勤務するNATO軍事要員の権利と特権を定めた一連の駐留軍地位協定に調印しました。この明確な政策は、軍事協力を促進し、外国軍の存在に対する現地住民の懸念を和らげる上で大いに役立つでしょう。\n\n§YNATOが陣営となります。§!"
+
+ NATO_military_3_idea: "レベル3 - 事務総長ポストの新設"
+ NATO_military_3_idea_modifier_tooltip:0 "§G主要なNATO演習が定期的に開催されるようになる§!"
+ NATO_military_3_tt:0 "[GetNATOMilitary3Status][!NATO_military_3_click]"
+ NATO_military_3_unlocked:0 "§Y軍事協力§!が50以上であり、以下が解放される:"
+ NATO_military_3_locked:0 "以下を解放するには§Y軍事協力§!が少なくとも50必要である:"
+ NATO_military_3_tt_long:0 "初期において、NATO加盟国間の軍対軍の接触のみに頼ることは、意図せざる政治的または外交的論争を招く可能性があることが認識されていました。そのため、NATOは事務総長ポストを新設し、高官を任命して加盟国間の外交的・政治的接触を強化し、加盟国間で生じうる緊張を解消する必要がありました。外交的・政治的な結束は、同盟の軍事統合を強化するための不可欠な要素です。"
+
+ NATO_military_4_idea: "レベル4 - 定期的な演習"
+ NATO_military_4_tt:0 "[GetNATOMilitary4Status][!NATO_military_4_click]"
+ NATO_military_4_unlocked:0 "§Y軍事協力§!が75以上であり、以下が解放される:"
+ NATO_military_4_locked:0 "以下を解放するには§Y軍事協力§!が少なくとも75必要である:"
+ NATO_military_4_tt_long:0 "軍事演習により、指揮官は戦闘準備態勢、新技術、戦略、部隊の統合、結束力をテストすることができます。SHAPEの指揮の下、NATOは陸・海・空の各司令部による定期的な軍事演習を実施することを決定しました。かつては個別の国家の統制と指揮下にあった軍事演習ですが、これからはNATO自身が直接指揮を執ることで、複数の同盟国から集まった要員が一体となって演習を実施できるようになります。\n\n年次軍事演習が開催されるようになる。§!"
+
+ NATO_military_5_idea: "レベル5 - 即応部隊"
+ NATO_military_5_tt:0 "[GetNATOMilitary5Status][!NATO_military_5_click]"
+ NATO_military_5_unlocked:0 "§Y軍事協力§!が90以上であり、以下が解放される:"
+ NATO_military_5_locked:0 "以下を解放するには§Y軍事協力§!が少なくとも90必要である:"
+ NATO_military_5_tt_long:0 "集団防衛はNATOの基礎です。即応部隊があれば、同盟は攻撃を受けた加盟国に対して直ちに第5条に基づく支援を提供することができます。これにより、同盟に信頼性と、敵対勢力に対する抑止力がもたらされます。しかし、このような部隊には全加盟国からの拠出、数か月にわたる統合訓練、そして部隊に貢献するすべての軍事部隊が作戦面で足並みを揃えるための定期的な演習が必要です。\n\n§Y即応部隊§!ディシジョンを解放する。§!"
+
+ NATO_political_integration_bar_tt:0 "NATOの§Y政治統合§!は現在§Y[?NAT.NATO_political_integration]§!/100です。"
+ NATO_political_integration_bar_tt_long:0 "NATOの§Y政治統合§!は、国際舞台においてNATO加盟国がどれほど団結しているかの尺度です。§Y政治統合§!を高めることで、段階的により強力なボーナスが解放されます。"
+
+ NATO_political_1_idea: "レベル1 - 科学プログラム"
+ NATO_political_1_tt:0 "[GetNATOPolitical1Status][!NATO_political_1_click]"
+ NATO_political_1_unlocked:0 "§Y政治統合§!が15以上であり、以下が解放される:"
+ NATO_political_1_locked:0 "以下を解放するには§Y政治統合§!が少なくとも15必要である:"
+ NATO_political_1_tt_long:0 "NATOは単なる軍事協力にとどまるべきではありません。加盟国間の協力、特に他分野での協力を奨励することは、同盟内の結束を促し、敵対的なプロパガンダに対抗することにつながります。また協力は、NATOが敵対者に対して技術的および経済的な優位性を維持し続けるためにも役立ちます。科学プログラムの設立はそのような取り組みを支援するものです。このグループは、NATO加盟国の科学者が同盟の戦略的ビジョンを支持するプロジェクトを遂行するための協力を奨励し、助成金を提供します。"
+
+ NATO_political_2_idea: "レベル2 - 北大西洋原子力開発共同体"
+ NATO_political_2_tt:0 "[GetNATOPolitical2Status][!NATO_political_2_click]"
+ NATO_political_2_unlocked:0 "§Y政治統合§!が35以上であり、以下が解放される:"
+ NATO_political_2_locked:0 "以下を解放するには§Y政治統合§!が少なくとも35必要である:"
+ NATO_political_2_tt_long:0 "原子力の研究は、その潜在能力を効果的に活用できる者に対して、無限の可能性を秘めたエネルギーやその他の利益をもたらします。提案されている北大西洋原子力開発共同体は、NATO全域から最高の原子力の専門家や科学者を集め、同盟のどの加盟国も原子力研究で遅れをとらないようにし、NATO加盟国がそのような研究の利益を最大化できるようにします。"
+
+ NATO_political_3_idea: "レベル3 - 北大西洋銀行"
+ NATO_political_3_tt:0 "[GetNATOPolitical3Status][!NATO_political_3_click]"
+ NATO_political_3_unlocked:0 "§Y政治統合§!が50以上であり、以下が解放される:"
+ NATO_political_3_locked:0 "以下を解放するには§Y政治統合§!が少なくとも50必要である:"
+ NATO_political_3_tt_long:0 "NATO内では、北大西洋銀行と呼ばれる、同盟のための金融機関を設立しようという強い関心が存在します。この金融機関はすべてのNATO加盟国において活動を行うことになります。すべての加盟国が新銀行への初期出資を行い、防衛力の近代化やNATO標準の防衛インフラストラクチャーの構築を目指す加盟国に対し、低利での融資を提供することに注力します。"
+
+ NATO_political_4_idea: "レベル4 - 大西洋自由貿易地域"
+ NATO_political_4_tt:0 "[GetNATOPolitical4Status][!NATO_political_4_click]"
+ NATO_political_4_unlocked:0 "§Y政治統合§!が少なくとも75以上あり、以下が解除されます："
+ NATO_political_4_locked:0 "解除するには§Y政治統合§!が少なくとも75必要です："
+ NATO_political_4_tt_long:0 "NATOの最高幹部らは、NATOが単なる防衛同盟から進化する次の段階は、大西洋自由貿易地域の設立にあると考えている。この提案された自由貿易圏により、北米とヨーロッパのすべてのNATO加盟国が統一された自由貿易ブロックに統合され、間違いなく世界で最も裕福なものとなるだろう。経済的利益と統合により加盟国が一体となり、潜在的に敵対的あるいは信頼できない非NATOパートナーへの依存を防ぐことができる。"
+
+ NATO_political_5_idea: "レベル5 - 北大西洋共通通貨"
+ NATO_political_5_tt:0 "[GetNATOPolitical5Status][!NATO_political_5_click]"
+ NATO_political_5_unlocked:0 "§Y政治統合§!が少なくとも90以上あり、以下が解除されます："
+ NATO_political_5_locked:0 "解除するには§Y政治統合§!が少なくとも90必要です："
+ NATO_political_5_tt_long:0 "NATO加盟国の市民は、自由な旅行に加え、強力な貿易、文化、そしてもちろん軍事的な結びつきを享受している。同盟および国民間の深い絆をさらに強固にするため、新たに「北大西洋共通通貨」を設立する提案がなされている。同盟全域における貿易やビジネス取引へのメリットは計り知れない。すべてのNATO市民が、経済的競争、コスト削減、そしてより高い生活水準の恩恵を受けられるようになる。"
+
+ NATO_espionage_integration_bar_tt:0 "NATOの§Yスパイ活動協力度§!は現在 §Y[?NAT.NATO_espionage_integration]§!/100 です。"
+ NATO_espionage_integration_bar_tt_long:0 "諜報活動はすべての国家によって、しばしば隠密裏に行われている。国家は往々にして自国の諜報能力を固く隠そうとする。しかし、NATOは同盟国の諜報機関を統合することが同盟に大きな優位性をもたらし得ることを認識している。さらに重要なことに、同盟とその加盟国にとっての利益を最大化できるよう、諜報活動の効果的な調整を組織的に確保することが可能となる。\n\nNATOの§Yスパイ活動協力度§!は、情報共有や隠密作戦においてNATO加盟国がどれほど連携できているかを示す尺度である。§Yスパイ活動協力度§!を高めることで、段階的により強力なボーナスが解除されていく。"
+ 
+ NATO_espionage_1_idea: "レベル1 - ステイビハインド・ネットワーク"
+ NATO_espionage_1_tt:0 "[GetNATOEspionage1Status][!NATO_espionage_1_click]"
+ NATO_espionage_1_unlocked:0 "§Yスパイ活動協力度§!が少なくとも15以上あり、以下が解除されます："
+ NATO_espionage_1_locked:0 "解除するには§Yスパイ活動協力度§!が少なくとも15必要です："
+ NATO_espionage_1_tt_long:0 "諜報および軍事関係者、特にイギリスの関係者は、枢軸国との闘いにおいてパルチザンやレジスタンス組織がいかに効果的であったかを認識している。ソビエトがNATO領土に対して大規模な侵略を開始した場合、こうしたネットワークはソビエト軍を足止めし遅らせる上で極めて重要な役割を果たし得る。反撃のための貴重な時間を稼ぐのだ。このような努力に備えるため、NATO全域の諜報機関が協力して武器隠匿所を設置し、ソビエト占領の際にレジスタンス運動として活動化できるパラ軍事組織のネットワークを秘密裏に準備することができる。\n\n§Yステイビハインド作戦（グラディオ作戦）を有効化します。§!"
+
+ NATO_espionage_2_idea: "レベル2 - 連合国秘密委員会"
+ NATO_espionage_2_tt:0 "[GetNATOEspionage2Status][!NATO_espionage_2_click]"
+ NATO_espionage_2_unlocked:0 "§Yスパイ活動協力度§!が少なくとも35以上あり、以下が解除されます："
+ NATO_espionage_2_locked:0 "解除するには§Yスパイ活動協力度§!が少なくとも35必要です："
+ NATO_espionage_2_tt_long:0 "ステイビハインド・ネットワークにはNATOによる監督と指導が必要であり、そのため「連合国秘密委員会」の設置が提案された。この委員会は、NATOが設立したすべてのステイビハインド・ネットワークを直接監督、調整し、その方向性を指し示すことになる。これにより、ネットワークが時期尚早に活動化されたり、準備不足や資金不足のまま放置されたり、脆弱な地域に適切なステイビハインド資産が残されない事態を防ぐことができる。"
+
+ NATO_espionage_3_idea: "レベル3 - 非公式な海外協力"
+ NATO_espionage_3_tt:0 "[GetNATOEspionage3Status][!NATO_espionage_3_click]"
+ NATO_espionage_3_unlocked:0 "§Yスパイ活動協力度§!が少なくとも50以上あり、以下が解除されます："
+ NATO_espionage_3_locked:0 "解除するには§Yスパイ活動協力度§!が少なくとも50必要です："
+ NATO_espionage_3_tt_long:0 "NATO加盟国の諜報機関が協力と調整を続ける中、NATO外の領土において加盟国同士が非公式に協力することを奨励することは、NATOにとってますます価値のあるものとなっている。海外の諜報員が制度上の規範にとらわれずに関与し、協力し、情報を共有することで、情報収集や隠密作戦における秘密工作の努力が強化される。"
+
+ NATO_espionage_4_idea: "レベル4 - 国際長距離偵察パトロール学校"
+ NATO_espionage_4_tt:0 "[GetNATOEspionage4Status][!NATO_espionage_4_click]"
+ NATO_espionage_4_unlocked:0 "§Yスパイ活動協力度§!が少なくとも75以上あり、以下が解除されます："
+ NATO_espionage_4_locked:0 "解除するには§Yスパイ活動協力度§!が少なくとも75必要です："
+ NATO_espionage_4_tt_long:0 "国際長距離偵察パトロール学校の設立により、NATO加盟国は経験を共有し、長距離偵察作戦に関する統一された訓練を受けることが可能となる。多くの加盟国はこうした極めて重要な軍事諜報能力において経験を欠いており、そのような学校はソビエトの敵対的な意図を特定するNATOの取り組みを強化することになる。"
+
+ NATO_espionage_5_idea: "レベル5 - 情報融合センター"
+ NATO_espionage_5_tt:0 "[GetNATOEspionage5Status][!NATO_espionage_5_click]"
+ NATO_espionage_5_unlocked:0 "§Yスパイ活動協力度§!が少なくとも90以上あり、以下が解除されます："
+ NATO_espionage_5_locked:0 "解除するには§Yスパイ活動協力度§!が少なくとも90必要です："
+ NATO_espionage_5_tt_long:0 "情報融合センターは、NATO内における情報共有の最高峰となる。主要なNATO諜報機関のすべてを一つの屋根の下に集結させる。情報をリアルタイムで交換し、リソースを最大化し、複数の情報源からのデータを統合することで、NATOがその使命を遂行するために必要なすべての情報を常に把握し続けられるようにする。"
+
+
+ NATO_current_issue_label:0 "現在の議題：§Y[NAT.GetCurrentNATOIssue]§!"
+ NATO_current_issue_tt:0 "[!NATO_current_issue_click]"
+ NATO_sort_button_tt:0 "NATO加盟国リストを更新"
+ 
+ TA_member_title_label:0 "[THIS.GetName]"
+
+ NATO_begin_voting:0 "北大西洋条約機構理事会は、§Y新たな動議§!についての投票を開始する。"
+
+ NATO_member_type_tt:0 "[GetNATOMemberTT]"
+ NATO_member_type_leader:0 "[This.GetNameDef] はNATOの§Y盟主§!であり、その方針に対して最大の統率力を発揮している。"
+ NATO_member_type_major:0 "[This.GetNameDef] はNATOの§Y主要加盟国§!であり、その方針に対して一定の影響力を発揮している。"
+ NATO_member_type_minor:0 "[This.GetNameDef] はNATOの§Y小規模加盟国§!であり、その方針に対してわずかな影響力を発揮している。"
+
+ NATO_voting_icon_tt:0 "[GetNATOMemberVoting]"
+ NATO_member_voting_neutral:0 "[This.GetName] は§Y[NAT.GetCurrentNATOIssue]§!に対して中立の立場であり、理事会が決定した事項に従う。"
+ NATO_member_voting_positive:0 "[This.GetName] は §Y[NAT.GetCurrentNATOIssue]§! に賛成しており、重み付けは [?NATO_vote_intention|0+=].[GetNATOWhipAccepted] である。"
+ NATO_member_voting_negative:0 "[This.GetName] は §Y[NAT.GetCurrentNATOIssue]§! に反対しており、重み付けは [?NATO_vote_intention|0+=].[GetNATOWhipAccepted] である。"
+
+ NATO_whip_positive_tt:0 "§Y[THIS.GetNameWithFlag] を [NAT.GetCurrentNATOIssue] 賛成へ向けて締め上げる§!\n\n§Y前提条件：§!\n[!NATO_whip_positive_click_enabled]\n§Y選択時の効果：§!\n[!NATO_whip_positive_click]"
+ NATO_whip_negative_tt:0 "§Y[THIS.GetNameWithFlag] を [NAT.GetCurrentNATOIssue] 反対へ向けて締め上げる§!\n\n§Y前提条件：§!\n[!NATO_whip_negative_click_enabled]\n§Y選択時の効果：§!\n[!NATO_whip_negative_click]"
+ NATO_whip_accepting_whipping:0 " [THIS.GetNameWithFlag] は §Y[NAT.GetCurrentNATOIssue]§! に対する立場を再検討する意思がある。"
+
+ NATO_whip_not_accepted:0 " 彼らはこの問題について§Y非常に強い信念§!を持っており、通常の外交手段による説得には§R応じない§!。"
+
+ NATO_whip_positive_vote_tt:0 "[THIS.GetName] は現在、現在の議題に§G賛成§!していない。"
+ NATO_whip_negative_vote_tt:0 "[THIS.GetName] は現在、現在の議題に§R反対§!投票をしていない。"
+
+ NATO_whip_positive_click_tt:0 "[THIS.GetName]は§Y[NAT.GetCurrentNATOIssue]§!への賛成投票を再考する。\n\n同盟内における[GetNATOVoteIntention][?NATO_this_relative_power|1] §Y重要度評価§!により、賛成票を取り付けるには£pol_power [GetNATOWhipCostRedYellow][?NATO_whip_cost|0]§!が必要となる。"
+
+ NATO_whip_negative_click_tt:0 "[THIS.GetName]は§Y[NAT.GetCurrentNATOIssue]§!への反対票を再考する。\n\n同盟における[GetNATOVoteIntention][?NATO_this_relative_power|1] §Y重要度評価§!のため、同国の票を取りまとめるには£pol_power [GetNATOWhipCostRedYellow][?NATO_whip_cost|0]§!が必要である。"
+
+ NATO_vote_intention:0 "[?NATO_whippee:NATO_vote_intention|0=+] による現在の議題の評価と、その"
+
+ NATO_whip_tt_long:0 "我々は現在、同盟内で [?NATO_whipper_relative_power|1] の§Y重要度評価§!を有しており、[THIS.GetName] は §Y重要度評価§! が [?NATO_this_relative_power|1] であるため、係数は [GetNATOWhipCoefficientInfo][GetNATOVoteIntentionEffect] となっている。"
+ 
+ NATO_whip_efficiency_bad:0 "彼らを切り崩すコストが[?NATO_whip_coefficient_display|-=%0]増加します。"
+ NATO_whip_efficiency_good:0 "彼らを切り崩すコストが[?NATO_whip_coefficient_display|-=%0]減少します。"
+ NATO_whip_efficiency_normal:0 "彼らを切り崩すコストは§Y通常通り§!です。"
+
+ NATO_vote_intention_effect:0 "\n\nまた、彼らは現在、現在の議題に対して[?NATO_vote_intention|0=+]の支持意向を示しており、このため、このように支持を取り付けるための費用が[?NATO_vote_intention_effect_display|%-0=]増加しています。"
+
+ NATO_whip_has_voted_tt:0 "[This.GetName]は投票を完了しました。"
+ NATO_has_been_whipped_recently:0 "[THIS.GetName]は投票の再考を行っていません。"
+
+ NATO_yellow_key:0 "§Y"
+ NATO_red_key:0 "§R"
+
+ NATO_voting_positive:0 "[GetNATOVoteTotals]賛成票：\n§G[?NATO_votes_positive]§!/[?NAT.NATO_member_countries^num]"
+ NATO_voting_negative:0 "[GetNATOVoteTotals]反対票：\n§R[?NATO_votes_negative]§!/[?NAT.NATO_member_countries^num]"
+ NATO_voting_neutral:0 "[GetNATOVoteTotals]中立票：\n§Y[?NATO_votes_neutral]§!/[?NAT.NATO_member_countries^num]"
+
+ NATO_countries_have_voted:0 "[GetNATOVoteTotals]全加盟国が投票を完了しました。"
+ NATO_voting_successful:0 "[GetNATOVoteTotals]現在の投票は過半数に達しています（現在§G賛成§![?NATO_votes_positive]票、§Y必要§!票数は[?NATO_votes_majority_needed]票）。"
+ NATO_voting_no_vetoes:0 "§R拒否権§!を行使した国はありません。"
+
+ NATO_join_tt:0 "[THIS.GetName]が北大西洋理事会に加盟しました。"
+ NATO_leave_tt:0 "[THIS.GetName]が北大西洋理事会から離脱しました。"
+ NATO_become_major_tt:0 "[This.Getname]が北大西洋理事会の§Y主要§!加盟国となりました。"
+ NATO_stop_major_tt:0 "[THIS.Getname]は今後、北大西洋理事会の§Y主要§!加盟国ではなくなります。"
+
+ # Decisions
+
+ NATO_decisions_category:0 "大西洋条約機構"
+ NATO_decisions_category_desc:0 "北大西洋条約機構（NATO）は、第二次世界大戦の終結とそれがヨーロッパにもたらした荒廃の後に誕生した。当組織は、将来のヨーロッパにおける平和と安定を確実にするための集団防衛体制を確立するため、アメリカ合衆国とヨーロッパのパートナー諸国によって署名された北大西洋条約を具現化するものである。この同盟は、戦後のソ連の拡張主義に対する西側の懸念への対応として広く見なされている。NATOは防衛的な性格のものであると主張しているが、ソ連は当組織をその独立に対する直接的な脅威とみなしている。\n\n"
+
+ NATO_vote_mission:0 "§Y[NAT.GetCurrentNATOIssue]§!に関する投票"
+ NATO_vote_mission_desc:0 "北大西洋理事会は現在、§Y[NAT.GetCurrentNATOIssue]§!に関する投票を実施しています。\n\n投票終了まで残り[?days_mission_timeout@NATO_vote_mission]日。"
+ NATO_vote_neutral:0 "§Y[NAT.GetCurrentNATOIssue]§!に対して§Y中立§!を表明する"
+ NATO_vote_no:0 "§Y[NAT.GetCurrentNATOIssue]§!に§R反対§!票を投じる"
+ NATO_vote_no_desc:0 "反対票の投じることは§R拒否権§!として機能します。"
+ NATO_vote_yes:0 "§Y[NAT.GetCurrentNATOIssue]§!に§G賛成§!票を投じる"
+
+ NATO_vote_failure_tt:0 "投票が§R失敗§!した場合、NATOの§Y政治的統合度§!が[?-5|+=0]低下します。"
+ NATO_vote_failure_none_tt:0 "投票が§R失敗§!しました。"
+
+ #Events
+ twrta.1001.t:0 "[FROM.GetName]が北大西洋理事会での支持を求めています"
+ twrta.1001.d:0 "[FROM.GetNameDef]の外交官たちは、北大西洋理事会における現在提案されている議案に対して、我が国が投票を§G賛成§!へと変更するよう要請してきました。既に投票は済ませていますが、彼らの主張にはいくつかの説得力があります。"
+ twrta.1001.a:0 "スタンスを変更する。"
+ twrta.1001.b:0 "我が国の立場はすでに明確にしている。"
+
+ twrta.1002.t:0 "[FROM.GetName]が立場を変更しました"
+ twrta.1002.d:0 "[FROM.GetNameDef]は、首都に派遣された我が国の外交官による熱心な説得を受け、北大西洋理事会での投票を変更しました。彼らは現在、[NAT.GetCurrentNATOIssue]に関して我が国と同調しています！"
+ twrta.1002.a:0 "素晴らしい！"
+
+ twrta.1003.t:0 "[FROM.GetName]が立場の変更を拒否しました"
+ twrta.1003.d:0 "外交団の最大限の努力にもかかわらず、[FROM.GetNameDef]はその立場を崩さず、来たる北大西洋理事会の投票における意向を変更することはありませんでした。"
+ twrta.1003.a:0 "くそっ！"
+
+ twrta.1004.t:0 "[FROM.GetName]が北大西洋理事会での支持を求めています"
+ twrta.1004.d:0 "[FROM.GetNameDef]の外交官たちは、北大西洋理事会における現在提案されている議案に対して、我が国が投票を§R反対§!へと変更するよう要請してきました。既に投票は済ませていますが、彼らの主張にはいくつかの説得力があります。"
+ twrta.1004.a:0 "スタンスを変更する。"
+ twrta.1004.b:0 "我が国の立場はすでに明確にしている。"
+
+ NATO_accept_whipping:0 "[NAT.GetCurrentNATOIssue]に対する投票を§G賛成§!に変更する。"
+ NATO_reject_whipping:0 "[NAT.GetCurrentNATOIssue]に対する投票を§R反対§!に変更する。"
+
+ twrta.1006.t:0 "年2回のNATO合同軍事演習"
+ twrta.1006.d:0 "NATOの盟主として、我々は次回の主要なNATO演習を主導する機会を得ており、すべてのNATO加盟国がこれに参加する機会を持ちます。"
+ twrta.1006.a:0 "陸軍演習を予定する"
+ twrta.1006.b:0 "海軍演習を予定する"
+ twrta.1006.c:0 "空軍演習を予定する"
+ twrta.1006.e:0 "統合軍演習を予定する"
+
+ twrta.1007.t:0 "陸軍演習が提案されました！"
+ twrta.1007.d:0 "NATOの盟主である[NAT.GetName]は、地上軍を中心に焦点を当てた大規模な軍事演習を提案し、我が国に参加部隊の派遣を求めています！"
+ twrta.1007.a:0 "連絡要員として士官を派遣する"
+ twrta.1007.b:0 "小規模な歩兵部隊を派遣する"
+ twrta.1007.c:0 "戦闘団を派遣する"
+ NATO_army_exercise_bonus:0 "NATO陸軍演習"
+
+ twrta.1008.t:0 "海軍演習が提案されました！"
+ twrta.1008.d:0 "NATOの盟主である[NAT.GetName]は、潜水艦および水上艦艇の双方を含む海軍戦力に主眼を置いた大規模な軍事演習を提案し、我が国に参加艦艇の派遣を求めています！"
+ twrta.1008.a:0 "象徴的な艦艇を1隻派遣する"
+ twrta.1008.b:0 "小規模な部隊を派遣する"
+ twrta.1008.c:0 "本格的な機動部隊を派遣する"
+ NATO_navy_exercise_bonus:0 "NATO海軍演習"
+
+ twrta.1009.t:0 "空軍演習が提案されました！"
+ twrta.1009.d:0 "NATOの盟主である[NAT.GetName]は、航空機および防空を中心に焦点を当てた大規模な軍事演習を提案し、我が国に参加部隊の派遣を求めています！"
+ twrta.1009.a:0 "輸送機と士官をいくつか派遣する"
+ twrta.1009.b:0 "いくつかの飛行隊を派遣する"
+ twrta.1009.c:0 "最新鋭の航空機と最高潮の訓練を受けた搭乗員を派遣する"
+ NATO_airforce_exercise_bonus:0 "NATO空軍演習"
+
+ twrta.1010.t:0 "統合軍演習が提案されました！"
+ twrta.1010.d:0 "NATOの盟主である[NAT.GetName]は、主要な3軍すべてを統合する大規模な軍事演習を提案し、我が国に参加部隊の派遣を求めています！"
+ twrta.1010.a:0 "象徴的な部隊を派遣する"
+ twrta.1010.b:0 "少数の派遣隊を送る"
+ twrta.1010.c:0 "大規模な関与を行う"
+ NATO_combinedarms_exercise_bonus:0 "NATO合同軍事演習"
+
+ twrta.1012.t:0 "NATO演習は大成功！"
+ twrta.1012.d:0 "NATO同盟国官民の協力により、我々が計画した演習は大成功を収めました！"
+ twrta.1012.a:0 "よくやった！"
+
+ twrta.1013.t:0 "NATO演習は失敗に終わる"
+ twrta.1013.d:0 "NATO同盟国からの限定的な関与しか得られず、NATOの戦闘能力を向上させるための大規模演習の開催に向けた取り組みは、ほとんど実を結びませんでした。"
+ twrta.1013.a:0 "彼らも相応の貢献をすべきだ！"
+
+ NATO_military_exercise_tt:0 "NATO加盟国に、我が国の軍事演習に参加する機会が与えられます！"
+
+ NATO_token_force_tt:0 "[THIS.GetNameDef]からの§Y象徴的§!な部隊がNATOの軍事演習に参加します。\n\n§5我が国の関与は、演習全体の成功に影響を与えます。§!"
+ NATO_minor_force_tt:0 "[THIS.GetNameDef]からの§Y少数§!の部隊がNATOの軍事演習に参加します。\n\n§5我が国の関与は、演習全体の成功に影響を与えます。§!"
+ NATO_major_force_tt:0 "[THIS.GetNameDef]からの§Y大規模§!な部隊がNATOの軍事演習に参加します。\n\n§5我が国の関与は、演習全体の成功に影響を与えます。§!"
+
+ twrta.1014.t:0 "北大西洋理事会での動議の提案"
+ twrta.1014.d:0 "[NAT.GetNameDef]からの電報が届き、[NAT.GetCurrentNATOIssue]が北大西洋理事会に提案されたことが知らされました。\n\nセッションが終了する前に、他国へ働きかけを行い、投票を投じるまで30日間の猶予があります。"
+ twrta.1014.a:0 "選択肢を慎重に検討しなければならない。"
+
+ NATO_voting_open:0 "§YNATOの投票は決定タブで確認できます。§!"
+
+ NATO_exercise_complete_tt:0 "§G次回の演習は約6ヶ月後に開催されます。§!"
+ NATO_military_cooperation_change_tt:0 "§YNATO軍事協力：§! $RIGHT|1=+$"
+ NATO_civil_integration_change_tt:0 "§YNATO政治統合：§! $RIGHT|1=+$"
+
+ twrTAnew.1.t:0 "NATOの支援"
+ twrTAnew.1.d:0 "北大西洋理事会は決議案を可決し、ナチスの侵略者に対する我が国政府への物資および軍事的支援を誓約しました。"
+ twrTAnew.1.a:0 "世界はノルウェーと共にあります！"
+
+ twrTAnew.2.t:0 "ノルウェーへのNATO介入"
+ twrTAnew.2.d:0 "英国の要請によって招集された北大西洋理事会の緊急会合に続き、同盟国メンバーは合意し、ノルウェー解放支援のための介入開始を決議しました。\n\nNATO加盟国は現在、ナチスの侵略者に対抗するノルウェー人に対し、物資と人員の支援を送ろうと奔走しています。ノルウェー政府は、介入を決定したNATOに対し感謝の意を表明しました。"
+ twrTAnew.2.a:0 "予想外だ。"
+ twrTAnew.2.c:0 "ノルウェーへのフリーメイソン的介入！"
+
+ NATO_Greek_Civil_War_Intervention:0 "ギリシャ内戦への介入を提案する"
+ NATO_Greek_Civil_War_Intervention_desc:0 "ギリシャからの報告によると、共産主義者が内戦での勝利に近づいているとのことです。共産主義者の勝利は、ギリシャ国民をソ連の暴政と共産主義の弾圧の下に置くことになります。戦略的に見れば、ギリシャの喪失は共産主義者に地中海における優位な立場を与えることになります。NATO司令官は「エーゲ海の盾」と呼ばれる作戦を提案しました。これにより、NATO軍はギリシャ政府および軍の諸島への撤退を促進し、おそらくキプロスのギリシャへの割譲も含まれることになります。"
+
+ NATO_Albanian_Civil_War_Intervention:0 "アルバニア内戦への介入を提案する"
+ NATO_Albanian_Civil_War_Intervention_desc:0 "アルバニアからの報告によると、自由アルバニア国民委員会がホッジャ政権打倒のため国内北部で蜂起を開始したとのことです。共産主義者の弾圧は、アルバニア国民をソ連寄りの独裁政権下でさらなる抑圧に晒すことになります。戦略的に見れば、北部アルバニアの陥落はバルカン半島における共産主義者の支配を固めることになります。NATO司令官は「バルカン・シールド」と名付けられた作戦を提案しており、これによってNATO軍は反共勢力およびアルバニア亡命政府の主要地点確保のための撤退を支援することになります。"
+
+
+ NATO_GREECE_MOTION_START:0 "§Gギリシャ介入の動議を発議するためのNATO理事会緊急会合§!"
+ NATO_ALBANIA_MOTION_START:0 "§Gアルバニア介入の動議を発議するためのNATO理事会緊急会合§!"
+
+ #NATO Issues
+ NATO_issue_0:0 "問題なし"
+ NATO_issue_0_desc:0 "北大西洋理事会は現在、いかなる問題についても投票を行っていません。"
+
+ NATO_issue_1:0 "ノルウェーへの軍事援助"
+ NATO_issue_1_desc:0 "北大西洋理事会は現在、ノルウェーのレジスタンスグループに軍事援助を送るべきかどうかを議論しています。"
+ NOR_INTERVENTION_BILL:0 "ノルウェー介入決議"
+
+ NATO_issue_10:0 "ギリシャ内戦への介入"
+ NATO_issue_10_desc:0 "ギリシャからの報告によると、共産主義者が内戦での勝利に近づいているとのことです。共産主義者の勝利は、ギリシャ国民をソ連の暴政と共産主義の弾圧の下に置くことになります。戦略的に見れば、ギリシャの喪失は共産主義者に地中海における優位な立場を与えることになります。NATO司令官は「エーゲ海の盾」と呼ばれる作戦を提案しました。これにより、NATO軍はギリシャ政府および軍の諸島への撤退を促進し、おそらくキプロスのギリシャへの割譲も含まれることになります。"
+
+ NATO_issue_11:0 "アルバニア内戦への介入"
+ NATO_issue_11_desc:0 "アルバニアからの報告によると、自由アルバニア国民委員会がホッジャ政権打倒のため国内北部で蜂起を開始したとのことです。共産主義者の弾圧は、アルバニア国民をソ連寄りの独裁政権下でさらなる抑圧に晒すことになります。戦略的に見れば、北部アルバニアの陥落はバルカン半島における共産主義者の支配を固めることになります。NATO司令官は「バルカン・シールド」と名付けられた作戦を提案しており、これによってNATO軍は反共勢力およびアルバニア亡命政府の主要地点確保のための撤退を支援することになります。"
+ 
+ NATO_norwegian_mission:0 "ノルウェー派遣団"
+
+ TA_NORWAY_MOTION_START:0 "§Gノルウェー介入の動議を発議するためのNATO理事会緊急会合§!"
+
+ TA_FORMAL_JOIN_MOTION_START:0 "§G加盟要請を評価するためのNATO理事会会合の召集を正式に申請する§!"
+
+ NO_ONGOING_TA_MOTION:0 "§Y北大西洋理事会における進行中の動議はありません§!"
+
+ TA_INTERVENING_IN_NOR:0 "NATOのノルウェー介入"
+
+ NATO_issue_2:0 "フォートップ演習"
+ NATO_issue_2_desc:0 ""
+
+ NATO_foretop_effect_tt:0 "NATOの全加盟国："
+ NATO_exercise_foretop:0 "フォートップ演習"
+ NATO_exercise_foretop_desc:0 ""
+ 
+ NATO_APPLICATION_BILL:0 "[event_target:NATO_toronto_accord_applicant.GetAdjective]のNATO加盟申請"
+
+ NATO_issue_3:0 "[event_target:NATO_toronto_accord_applicant.GetAdjective]の申請"
+
+ twrta.3001.t:0 "NATO正式加盟"
+ twrta.3001.d:0 "熟考の末、NATO加盟国は多数決により合意に達し、我が国の申請を承認し、NATOへの加盟を認めました。"
+ twrta.3001.a:0 "ついにやった！"
+ twrta.3002.t:0 "[ROOT.GetAdjective]のNATO加盟"
+ twrta.3002.d:0 "少し前、[ROOT.GetAdjective]の当局者はNATO軍事同盟への加入に強い関心を表明しました。その後、[ROOT.GetNameDef]がNATO加盟申請書を提出し、それがNATO加盟国の多数派によって承認されたことが確認されました。\n\nNATOの広報担当者は[ROOT.GetAdjective]の加盟に関して公式声明を発表し、最新の加盟国に温かい歓迎の意を表しました。"
+ twrta.3002.a:0 "NATOが拡大する。"
+ twrta.3003.t:0 "NATO加盟申請の拒否"
+ twrta.3003.d:0 "NATO加盟の意向にもかかわらず、NATO加盟国は我々の加盟を拒否することを投票で決定し、自分たちを正当化するための一般的な言い訳を並べ立てました。"
+ twrta.3003.a:0 "残念だ。"
+
+
+ #Stuff
+ NATO_INTERVENTION.10.d:0 "勇敢な努力にもかかわらず、共産主義者たちは進軍を続けています。自由なギリシャの終焉に直面する可能性は高いと言えます。しかし、NATO軍事同盟が我々に接近し、救いの手を差し伸べてきました。彼らは平和維持軍として介入し、政府および軍のイオニア諸島やクレタ島への撤退を支援したいと望んでいます。英国はさらに我々の正統性を高めるため、キプロスの割譲すら検討するでしょう。これらの島々から我々は軍を再建し、将来のギリシャ解放の基礎を築くことができます。しかし、政府や軍の中には、これが我々をNATOの傀儡に変えてしまうかもしれないとして、この提案を拒否するよう強く求める者もいます。"
+ NATO_INTERVENTION.11.d:0 "ギリシャ政府が「エーゲ海の盾」作戦に対する支持や承認を与えないというニュースを受け、NATO当局者は大きな衝撃を受けました。どうやらギリシャ政府や軍の多くは、ギリシャの島々での政府の樹立は単に無駄に紛争を長引かせ、ギリシャの主権を損なうだけだと感じているようです。また、抵抗運動や共産主義者との妥協への努力は、ギリシャの指導者たちがギリシャ本土にとどまる場合にのみ成功し得るという意見もあります。ギリシャ政府の支持がなければ、「エーゲ海の盾」作戦を発動することはできません。"
+ NATO_INTERVENTION.12.d:0 "NATOの最高幹部らは、結束した力の誇示として、「エーゲ海の盾」作戦の開始を発表しました。指導者らは、共産主義者の前進がギリシャの正当な政府を転覆させ、多くの罪のない人々を報復の危険にさらす恐れがあると述べました。これに対抗するため、「エーゲ海の盾」作戦ではNATO軍が平和的介入を行い、ギリシャの当局者、軍関係者、および最も危険にさらされている民間人の平和的な移転を円滑に進めることになります。NATOの資産はすでに陣地へと移動しつつあります。当局者はさらに、NATOに対するいかなるギリシャ共産主義者の攻撃に対しても、厳格に対処すると付け加えました。ソビエト連邦およびギリシャ共産主義者（KKE）はまだ反応を示していません。"
+ NATO_INTERVENTION.13.d:0 "ギリシャにおける同盟国であるKKE（ギリシャ共産党）から、NATOによる「エーゲ海の盾（Aegean Shield）」作戦の発動に関する指導を求められています。西側の帝国主義者たちは、危険にさらされていると称するギリシャ人をエーゲ海の島々へと避難させることだけが目的であり、島々はNATOの保護下に置かれるとあらゆる関係国に保証しています。KKEには、NATOの目的を阻止するための軍事力、特に海軍力が明らかに不足しています。しかし、KKEは自らの部隊を動かすか、いくつかの隠密作戦を展開して退避ルートを遮断し、NATOがその目的を達成するのを潜在的に妨害することが可能です。とはいえ、そのような動きは資本主義側のプロパガンダを正当化する結果になりかねず、むしろ帝国主義者たちが手先を守るためなら手段を選ばないという事実を世界に見せつける方が得策かもしれません。"
+ NATO_INTERVENTION.14.d:0 "NATOの軍事報道官は記者会見において、「エーゲ海の盾」作戦の成功裡の完了を満足げに宣言しました。NATO軍は、かつての民主的ギリシャ政府および軍事資産のエーゲ海の島々への避難と保護に成功しました。ギリシャ共産党は作戦を妨害せず、共産党が到着する前に多くのギリシャ人が逃亡を図ったため、NATO人員は予想をはるかに上回る人々の避難を行いました。また、この作戦により、共産主義からの脱出を必死に求めるギリシャ人の姿をとらえた印象的な映像がもたらされ、同盟の広報活動に大きな弾みがつきました。ソビエト連邦は、NATOの不当な介入を非難する独自の声明を発表しました。"
+ NATO_INTERVENTION.15.d:0 "「エーゲ海の盾」作戦の四面楚歌となったNATO司令官は、本任務がその目的を達成できなかったことを認めました。西側軍事同盟は、共産主義者の完全な勝利を防ぐため、ギリシャの島々に自由なギリシャ政府の樹立を円滑に進めるべくこの作戦を発動しました。しかし、共産党のサボワテールや工作員は、主要な政府および軍事関係者の退避に向けた取り組みを首尾よく阻止しました。また、共産党の潜入工作員も避難民にまぎれて合流し、一部の島ではNATOに対して共産党政府への参加を許可するよう要求する抗議活動を成功させました。多くのNATO司令官は、作戦の制約が厳しすぎたと不満を漏らし、共産党に対処するための完全な自由裁量が与えられていれば同盟は介入すべきだったと考えています。作戦失敗の理由を調査するための委員会設置に向けた計画がすでに持ち上がっています。"
+ NATO_INTERVENTION.16.d:0 "NATO主導の「エーゲ海の盾」作戦は、ギリシャの島々に自由なギリシャ政府を樹立することに概ね成功しました。しかし、ギリシャ共産党が公然、隠密、あるいはプロパガンダを通じてこれらの島々の奪還を図るのではないかという懸念が存在します。ギリシャの高官および一部のNATO大使からは、キプロス島の行政権を自由なギリシャ政府に譲渡するという案が浮上しています。これにより、彼らに大幅に高い正当性、より大きな人口層へのアクセス、そしてギリシャ本土解放を計画するための安全な拠点がもたらされる可能性があります。我が国の当局者たちはそこまで確信を持っておらず、キプロスにおける英国統治は同地域の安定の力であり、イギリスにとって戦略的に極めて重要であると感じている者が少なくありません。キプロスのトルコ系住民はこれに反対する見込みであり、いかなる権限委譲にも彼らの権利に対する保証が伴わなければなりません。首相と内閣は、キプロスを譲渡するか、あるいは島を保持するかを決定しなければなりません。"
+ NATO_INTERVENTION.17.d:0 "我が国の外務大臣は、イギリスがNATOによってギリシャの島々に樹立された自由なギリシャ政府へのキプロス譲渡を強く検討しているという情報を確認しました。キプロス系トルコ人の人々について我が国の国民が当然ながら懸念を抱いているため、これは重大な問題です。キプロス系トルコ人の指導者たちも、ギリシャによる実効支配の可能性に対する懸念を表明するため接触を図ってきました。この計画に対する深い懸念を提示するため、高官チームをロンドンへ派遣することを強く検討すべきです。これが最善の策に見えますが、英国がこの状況を巧みに処理することを期待し、我が国は関与すべきではないと感じる者も一部に存在します。"
+ NATO_INTERVENTION.18.d:0 "先日、トルコの高度な使節団が協議のために到着しました。関心の対象となる唯一の話題はキプロス情勢です。トルコ側は、同島を自由なギリシャ政府に割譲するという我々の議論に強く反対しています。彼らは、キプロス系トルコ人が周縁化され、トルコ国内で生じる反発がNATOに対するトルコ国民の支持を著しく損なう恐れがあると考えています。トルコにとって受け入れ可能な状況となり得るのは、島の西半分のみを割譲し、東半分にはプレゼンスを維持するという場合です。彼らはまた、必要であれば東半分の行政権を引き受けると「申し出て」います。トルコの懸念に対処して島の一部のみを割譲するか、あるいは当初の決定を堅持して島全体を割譲するかを選ぶことができます。外務省の一部には、トルコ政府がキプロス全域の割譲による影響を大げさに誇張していると信じている者もいます。"
+ NATO_INTERVENTION.19.d:0 "英国政府は、キプロスの特定のマジョリティがギリシャ系である地域を、エーゲ海の島々を拠点とする自由なギリシャ政府に引き渡すと発表しました。キプロス系ギリシャ人の希望を尊重することがこの決定の主たる動機として挙げられました。しかし政府は、キプロス系トルコ人人口に対しても依然として義務を負っているため、英国は島の東部とそのコミュニティに対する管理権を保持すると言明しました。このニュースは、最近敗北を喫したギリシャ政府に大きな弾みを与えることになります。共産主義のギリシャ当局は、この発表を帝国主義的な駆け引きであると非難しました。"
+ NATO_INTERVENTION.20.d:0 "キプロスにおける英国当局は、合同式典において正式に自由なギリシャ政府へ権限を移譲しました。数世紀にわたるオスマン帝国および英国の統治を経て、同島はギリシャの統治下に戻ることになります。著名なキプロス系ギリシャ人が出席し、現地の報道陣によれば、キプロス系ギリシャ人の間には全般的な熱狂の雰囲気が漂っているとのことです。しかしながら、多数を占めるキプロス系トルコ人の少数派の間でのムードは著しく陰鬱なものです。彼らの指導者の多くは式典への出席を見送り、現在トルコ国内では反英デモが発生しています。これは、ギリシャ政府がキプロス系トルコ人の権利と地位を保護するという英国の条件に同意したにもかかわらず起きているものです。ギリシャ政府は戦略的地位や政治的正当性の面で大きな恩恵を受けることになりますが、本土の共産主義ギリシャ政権に対処する計画を検討する前に、最終的には島内の問題を解決しなければならないでしょう。"
+ NATO_INTERVENTION.21.d:0 "数世紀にわたる外国の占領を経て、キプロスはギリシャの人々に引き渡されました。英国は、キプロス系トルコ人の権利を保証することを条件に、我が国にこの島を譲渡しました。キプロスからはすでに、我が国の国民が旗を掲げてこのニュースを祝っているとの報告が入っています。権限移譲を監督するため、政府および軍の高官を直ちに派遣することになっています。島内でいかなる問題も起こさず、本土ギリシャ解放に向けた主要な礎石として速やかに確立することが極めて重要です。我々の敵対者たちはこのニュースを大声で非難し、疑いなくそれを抑圧しようとしていますが、我が国は速やかに体制を整え、すべてのギリシャ人を団結させつつあります。"
+ NATO_INTERVENTION.22.d:0 "イギリス政府は、慎重に言葉を選んだ声明のなかで、キプロス島を民主的なギリシャ政府に割譲するつもりはないと明言した。イギリス側の主張によれば、島内の不安定な治安環境や、地中海東部において強固なプレゼンスを確保する必要性は最優先事項であり、妥協することはできないとのことである。この失望すべき知らせの一方で、イギリスは我が国の闘争を引き続き支持し、関係の深化および協力分野の拡大を心待ちにしているとも表明した。キプロスを手に入れていれば、より高い正統性と、本国ギリシャを共産主義者から最終的に解放するための強固な拠点を得られたはずであるだけに、これは我が国にとって大きな痛手である。時を経て、キプロスのギリシャ系住民がいつの日か我が大義のもとに結集し、イギリス側が態度を再考してくれることを願うほかはない。"
+ 

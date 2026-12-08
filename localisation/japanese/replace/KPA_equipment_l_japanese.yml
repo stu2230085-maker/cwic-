@@ -1,0 +1,174 @@
+﻿l_japanese:
+ 
+ KPA_infantry_equipment_0:0 "45式小銃"
+ KPA_infantry_equipment_0_short:0 "45式"
+ KPA_infantry_equipment_0_desc:0 "SM-45、すなわちシャム（タイ）製モーゼル45式小銃は、1903年に小石川工廠で開発されたボルトアクション式ライフルである。東洋における欧米の勢力拡大を恐れたラーマ5世（チュラロンコン大王）の軍事近代化計画の一環として当初開発された。本銃自体はゲッケル98（Gewehr 98）をベースに開発されたが、操作性と人間工学の面でいくつかの顕著な改良が加えられている。"
+
+ KPA_infantry_equipment_1:0 "58式アサルトライフル"
+ KPA_infantry_equipment_1_short:0 "58式"
+ KPA_infantry_equipment_1_desc:0 "58式は、ミハイル・カラシニコフが設計したソ連のAK-47を派生させて北朝鮮で製造されたアサルトライフルである。これは、PPSh-41をライセンス生産した49式とともに、北朝鮮で作られた最初の兵器であった。朝鮮戦争後、金日成主席は68式の製造を命じた。本アサルトライフルは1958年に初めて生産され、当初は北朝鮮が独自生産できるようになるまでロシア製部品を用いて製造されていた。58式は削り出しレシーバーを持つAK-47をベースとしているが、両者の違いは、前者が円形の中に五芒星がある刻印やハングルでの「58式」といった識別マークを持っている点である。ライフルの品質は製造によって異なり、通常は平均的から粗悪の範囲に収まる。"
+
+ KPA_infantry_equipment_2:0 "68式アサルトライフル"
+ KPA_infantry_equipment_2_short:0 "68式"
+ KPA_infantry_equipment_2_desc:0 "68式はAKMの北朝鮮版であり、58式を置き換えるために1968年に採用された。ソ連の7.62x39mm中間弾薬を使用する、ガス圧作動式・選択射撃式の兵器である。内部的には68式はAK-47に似ている。唯一の違いは、68式には発射速度低下メカニズムが存在しないことである。基本型の68式は頑丈な木製銃床を備えている。従来の58式と比較して、銃床とレシーバーの結合方法に改良が見られた。また、下方に折り畳み可能な金属製銃床を備えた68-1式アサルトライフルも存在する。68式には単純な照準器が付属している。最大照準距離は800メートルだが、有効射程は300〜400メートルに制限されている。もっとも、68式は改良されたソ連製のAKMアサルトライフルほどの精度はない。"
+
+ KPA_infantry_equipment_3:0 "88式アサルトライフル"
+ KPA_infantry_equipment_3_short:0 "88式"
+ KPA_infantry_equipment_3_desc:0 "88式はガス圧作動式、セレクティブ・ファイア式の火器である。その設計はAK-74に類似しており、同じソ連製の5.45x39mm弾を使用する。88式アサルトライフルは、ソ連製の7.62x39mm弾を使用する従来の68式よりも命中精度が高いが、米国のM16や他のほとんどの西側製アサルトライフルほどではない。このアサルトライフルは北朝鮮軍に採用され、AK-47のコピーである従来の68式アサルトライフルを徐々に置き換えている。一部のアフリカ諸国へも輸出されている。"
+
+ KPA_infantry_equipment_4:0 "OICW型自動小銃"
+ KPA_infantry_equipment_4_short:0 "OICW型"
+ KPA_infantry_equipment_4_desc:0 "独特の外観を持つ異例の二連バレル歩兵火器。一体型のグレネードランチャーを備えた韓国のK11アサルトライフルを模して設計されている。北朝鮮のこの火器は、設計が完全に伝統的な、改良型88-2式アサルトライフル（ソ連のAK-74の派生型）を統合している。ガス圧作動式で、標準的なソ連製5.45x39mm弾を使用する。この火器は極めて信頼性が高く、最悪の条件下でも発射可能である。一体型グレネードランチャーは小銃パーツの上部に配置されており、20mmの「スマート」グレネードを発射する。これらのプログラマブル弾薬は、あらかじめ設定された距離で空中爆発するように電子制御される。"
+ 
+ KPA_auto_cannon_equipment_4:0 "323型ZPU-4"
+ KPA_auto_cannon_equipment_4_short:0 "323型ZPU-4"
+ 
+ KPA_auto_cannon_equipment_3:0 "SR 131 ZPU-4"
+ KPA_auto_cannon_equipment_3_short:0 "SR 131 ZPU-4"
+ 
+ KPA_auto_cannon_equipment_2:0 "C-60"
+ KPA_auto_cannon_equipment_2_short:0 "C-60"
+ 
+ KPA_auto_cannon_equipment_1:0 "61-K"
+ KPA_auto_cannon_equipment_1_short:0 "61-K"
+ 
+ 
+ KPA_spaag_equipment_2:0 "M1978 37mm対空砲"
+ KPA_spaag_equipment_2_short:0 "M1978 37mm対空砲"
+ 
+ KPA_spaag_equipment_3:0 "M1978 37mm地対空ミサイルシステム"
+ KPA_spaag_equipment_3_short:0 "M1978 携帯式防空ミサイルシステム"
+ 
+ KPA_spaag_equipment_4:0 "M1985 57mm対空砲"
+ KPA_spaag_equipment_4_short:0 "M1985 57mm対空砲"
+ 
+ KPA_spaag_equipment_5:0 "M1992"
+ KPA_spaag_equipment_5_short:0 "M1992"
+ 
+ 
+ KPA_light_artillery_equipment_1:0 "M-30 122 mm榴弾砲"
+ KPA_light_artillery_equipment_1_short:0 "M-30 122 mm榴弾砲"
+ 
+ KPA_light_sp_artillery_equipment_1:0 "Su-76"
+ KPA_light_sp_artillery_equipment_1_short:0 "Su-76"
+ KPA_light_sp_artillery_equipment_1_desc:0 ""
+ 
+ KPA_light_sp_artillery_equipment_2:0 "M1977"
+ KPA_light_sp_artillery_equipment_2_short:0 "M1977"
+ KPA_light_sp_artillery_equipment_2_desc:0 ""
+ 
+ KPA_light_sp_artillery_equipment_3:0 "M1981"
+ KPA_light_sp_artillery_equipment_3_short:0 "M1981"
+ KPA_light_sp_artillery_equipment_3_desc:0 ""
+ 
+ KPA_light_sp_artillery_equipment_4:0 "M1992-A"
+ KPA_light_sp_artillery_equipment_4_short:0 "M1992-A"
+ KPA_light_sp_artillery_equipment_4_desc:0 ""
+ 
+ 
+
+ KPA_artillery_equipment_1:0 "ML-20"
+ KPA_artillery_equipment_1_short:0 "ML-20"
+ 
+ KPA_artillery_equipment_2:0 "D-20"
+ KPA_artillery_equipment_2_short:0 "D-20"
+ 
+ KPA_artillery_equipment_3:0 "D-74"
+ KPA_artillery_equipment_3_short:0 "D-74"
+ 
+ KPA_artillery_equipment_4:0 "M-46"
+ KPA_artillery_equipment_4_short:0 "M-46"
+ 
+ 
+ 
+
+ KPA_sp_artillery_equipment_3:0 "323型 100mm自走砲"
+ KPA_sp_artillery_equipment_3_short:0 "323型 100mm自走砲"
+ KPA_sp_artillery_equipment_3_desc:0 ""
+ 
+ KPA_sp_artillery_equipment_4:0 "M-1991"
+ KPA_sp_artillery_equipment_4_short:0 "M-1991"
+ KPA_sp_artillery_equipment_4_desc:0 ""
+ 
+ KPA_sp_artillery_equipment_5:0 "M2018 152mm自走砲"
+ KPA_sp_artillery_equipment_5_short:0 "M2018 152mm自走砲"
+ KPA_sp_artillery_equipment_5_desc:0 ""
+ 
+ 
+ 
+ KPA_heavy_sp_artillery_equipment_2:0 "徳川（トクチョン） 152mm自走砲"
+ KPA_heavy_sp_artillery_equipment_2_short:0 "徳川（トクチョン） 152mm自走砲"
+ KPA_heavy_sp_artillery_equipment_2_desc:0 ""
+ 
+ KPA_heavy_sp_artillery_equipment_3:0 "M-1972"
+ KPA_heavy_sp_artillery_equipment_3_short:0 "M-1972"
+ KPA_heavy_sp_artillery_equipment_3_desc:0 ""
+ 
+ KPA_heavy_sp_artillery_equipment_4:0 "M-1978 コクサン"
+ KPA_heavy_sp_artillery_equipment_4_short:0 "M-1978 コクサン"
+ KPA_heavy_sp_artillery_equipment_4_desc:0 ""
+ 
+ KPA_heavy_sp_artillery_equipment_5:0 "170mm M-1989自走カノン砲"
+ KPA_heavy_sp_artillery_equipment_5_short:0 "170mm M-1989自走カノン砲"
+ KPA_heavy_sp_artillery_equipment_5_desc:0 ""
+
+
+
+ KPA_medium_tank_destroyer_equipment_2:0 "Su-100"
+ KPA_medium_tank_destroyer_equipment_2_short:0 "Su-100"
+ 
+ 
+ KPA_motorized_rocket_equipment_1:0 "BM-24多連装ロケット砲"
+ KPA_motorized_rocket_equipment_1_short:0 "BM-24多連装ロケット砲"
+ 
+ KPA_motorized_rocket_equipment_2:0 "BM-11"
+ KPA_motorized_rocket_equipment_2_short:0 "BM-11"
+ 
+ KPA_motorized_rocket_equipment_3:0 "M-1985"
+ KPA_motorized_rocket_equipment_3_short:0 "M-1985"
+ 
+ KPA_motorized_rocket_equipment_4:0 "M-1992"
+ KPA_motorized_rocket_equipment_4_short:0 "M-1992"
+ 
+ KPA_motorized_rocket_equipment_5:0 "KN-10"
+ KPA_motorized_rocket_equipment_5_short:0 "KN-10"
+
+
+ 
+ KPA_sam_carrier_equipment_2:0 "9K35 ストレラ-10"
+ KPA_sam_carrier_equipment_2_short:0 "9K35 ストレラ-10"
+ KPA_sam_carrier_equipment_2_desc:0 ""
+ 
+ KPA_sam_carrier_equipment_3:0 "M2018 HT-16PCJ"
+ KPA_sam_carrier_equipment_3_short:0 "M2018 HT-16PCJ"
+ KPA_sam_carrier_equipment_3_desc:0 ""
+ 
+ KPA_sam_carrier_equipment_4:0 "HQ-17"
+ KPA_sam_carrier_equipment_4_short:0 "HQ-17"
+ KPA_sam_carrier_equipment_4_desc:0 ""
+ 
+ #Long-range SAM
+ 
+ KPA_sam_long_range_1:0 "S-75"
+ KPA_sam_long_range_2:0 "S-125"
+ KPA_sam_long_range_3:0 "S-200"
+ KPA_sam_long_range_4:0 "KN-06"
+ 
+ #ПТРК
+ KPA_atgm_equipment_2:0 "火鳥-1"
+ KPA_atgm_equipment_2_short:0 "火鳥-1"
+ KPA_atgm_equipment_2_desc:0 ""
+ 
+ KPA_atgm_equipment_3:0 "火鳥-2"
+ KPA_atgm_equipment_3_short:0 "火鳥-2"
+ KPA_atgm_equipment_3_desc:0 ""
+ 
+ KPA_atgm_equipment_4:0 "火鳥-2M"
+ KPA_atgm_equipment_4_short:0 "火鳥-2M"
+ KPA_atgm_equipment_4_desc:0 ""
+ 
+ KPA_atgm_equipment_5:0 "火鳥-3"
+ KPA_atgm_equipment_5_short:0 "火鳥-3"
+ KPA_atgm_equipment_5_desc:0 ""
+ 
+ 

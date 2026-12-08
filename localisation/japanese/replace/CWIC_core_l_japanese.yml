@@ -1,0 +1,893 @@
+﻿l_japanese:
+
+ INDOCHINESE_WAR:0 "ベトナムの地理的要因により、部隊のここでの通行は不可能である"
+ water_modifier_arctic_waters_name:0 "北極海域"
+ GDP_TOPBAR:0 "国家のGDPは、§Y工場§!、§C生産効率§!、§G税収§!の量、およびその他様々な細かな要素によって決定される。"
+ CIV_FACTORIES:0 "国内で利用可能な民需工場の数。様々なプロジェクトに民間建設能力を提供し、GDPに貢献する。"
+ MIL_FACTORIES:0 "国内で利用可能な軍需工場の数。軍事生産能力を提供し、GDPに貢献する。"
+ DOCK_FACTORIES:0 "国内で利用可能な造船所の数。造船能力を提供し、GDPに貢献する。"
+ OFFICE_PARKS:0 "国内で利用可能なオフィスパークの数。GDPに大きく貢献する。"
+ AGRI_COMPLEXES:0 "国内で利用可能な農業コンプレックスの数。食料生産を提供し、GDPに貢献する。"
+ REFINERIES:0 "国内で利用可能な製油所の数。精製能力を提供し、GDPに貢献する。"
+ OUR_TOTAL_GDP:0 "我が国の総GDP"
+ 
+ MONEY_EDUCATION:0 "£politics_education_reform 教育"
+ MONEY_SECURITY:0 "£politics_slavery 内政"
+ MONEY_SERVICES:0 "£politics_healthcare 公共支出"
+ 
+ MONEY_MILITARY:0 "£politics_army_training 軍事費"
+ MONEY_INDUSTRY:0 "£industrial_sub 産業"
+ MONEY_AGRICULTURAL:0 "£food 農業"
+ MONEY_TAX:0 "£budget_gold 課税"
+ MONEY_COMMERCIAL:0 "£politics_unemplsub 社会サービス"
+ 
+ PIE_CHART_MIL:0 "£dollarsmall [?ROOT.land_army_expenditure|R2]B"
+ 
+ PIE_CHART_ARMY:0 "§R海軍予算§!"
+ PIE_CHART_NAVY:0 "§R海軍予算§!"
+ PIE_CHART_AIRFORCE:0 "§R空軍予算§!"
+ 
+ PIE_CHART_INDUSTRY:0 "§R産業収入§!"
+ PIE_CHART_AGRI:0 "§R農業収入§!"
+ PIE_CHART_TAXES:0 "§R税収収入§!"
+ PIE_CHART_SERVICES:0 "§Rサービス収入§!"
+ 
+ PIE_CHART_TOTAL_INCOME:0 "£dollar3 [?ROOT.display_income|G2]B"
+ PIE_CHART_TOTAL_EXPORT:0 "£dollar3 [?ROOT.totalexp|R2]B"
+ 
+ PIE_CHART_TOTAL:0 "£dollar3 [?ROOT.IncomeCheck|2+=]B"
+ 
+ TOTAL_PUBLIC:0 "£dollarsmall [?ROOT.public_gui_total|R2]B"
+ TOTAL_DOMESTIC:0 "£dollarsmall [?ROOT.domestic_cost|R2]B"
+ TOTAL_EXPENDITURE:0 "£dollarsmall [?ROOT.edu_cost|R2]B"
+ 
+ TOTAL_SERVICES:0 "£dollarsmall [?ROOT.services_gui_total|G2]B"
+ TAX_SERVICES:0 "£dollarsmall [?ROOT.tax_base|G2]B"
+ TOTAL_AGRI:0 "£dollarsmall [?ROOT.FARM_DISPLAY|G2]B"
+ TOTAL_INDUSTRY:0 "£dollarsmall [?ROOT.industry_gui_total|G2]B"
+ TOTAL_GDP:0 "GDP:    £dollarsmall [?ROOT.grossdomesticproduct|C2]B"
+ 
+ ARMY_UPKEEP:0 "§g陸軍維持費:§!"
+ NAVY_UPKEEP:0 "§b海軍維持費:§!"
+ AF_UPKEEP:0 "§O空軍維持費:§!"
+ 
+ IND_PIE:0 "§g所得税:§! $[?ROOT.total_personal_income_tax|G2]B"
+ AGRI_PIE:0 "§b法人税:§! $[?ROOT.total_corporate_tax|G2]B"
+ TAX_PIE:0 "§O貿易:§! $[?ROOT.trade_income|G2]B"
+ SERVICE_PIE:0 "§P観光:§! $[?ROOT.TI_Display|G2]B"
+ 
+ EDU_PIE:0 "§O教育:§! $[?education_expenditure|R2]B"
+ SEC_PIE:0 "§P警察:§! $[?policing_expenditure|R2]B"
+ PUB_PIE:0 "§b社会保障:§! $[?welfare_expenditure|R2]B"
+ HEA_PIE:0 "§1医療:§! $[?healthcare_expenditure|R2]B"
+ PUB_SERV_PIE:0 "§4公共サービス:§! $[?public_services_expenditure|R2]B"
+ MIL_PIE:0 "§g軍事:§! $[?military_total_exp|R2]B"
+ expense_text:0 "§Oその他:§! $[?domestic_cost|R2]B"
+ trade_cost_text:0 "§R輸入:§! $[?resource_cost|R2]B"
+ 
+##PIE TOOLTIPS
+ INDUSTRY_PIE_POP:0 "産業収入"
+ AGRI_PIE_POP:0 "農業収入"
+ TAX_PIE_POP:0 "税収"
+ SERVICES_PIE_POP:0 "サービス収入"
+ 
+##GDP Chart
+ GDP_CHART_CURRENT:0 "現在のGDP:       £dollar3 [?ROOT.grossdomesticproduct|G2]B"
+ GDP_CHART_GROWTH:0 "GDP成長率: [?ROOT.gdp_growth_curr|G2]%  (前年比)"
+ GDP_growth_short:0 "GDP成長率："
+ GDP_growth_short_value:0 "[?ROOT.gdp_growth_curr|G2]%"
+ FY_START:0 "§C会計年度§!開始日：5月28日"
+ 
+ GDP_CIV:0 "£industry 民需工場：     [?ROOT.num_of_civilian_factories|G0]"
+ GDP_MIL:0 "£military 軍需工場：     [?ROOT.num_of_military_factories|G0]"
+ GDP_NAVAL:0 "£politics_naval_training 造船所： [?ROOT.num_of_naval_factories|G0]"
+ GDP_OFFICE:0 "£capitalist オフィスビル：    [?ROOT.officeparknumber|G0]"
+ GDP_AGRI:0 "£food 農業：      [?ROOT.farmnumber|G0]"
+ GDP_REFINERY:0 "£icon_oil_small 鉱物加工施設：     [?ROOT.refinerynumber|G0]"
+ GDP_SECTOR_TOTAL:0 "合計：   £dollar3 [?ROOT.grossdomesticproduct_fake|G2]"
+ 
+ GDP_MACRO:0 "£growth マクロ経済学"
+ NATIONAL_PROD:0 "国家生産性：x[?ROOT.inc_productivity|G3]"
+ 
+ DOOMED_TEXT:0 " 唯一の勝利の方程式は、戦わないことだ……"
+
+##Difficulty Quotes
+
+##### NAVAL MODIFIERS [FUNCTIONAL] #####
+ water_modifier_shipping_channel_name:0 "混雑した海運航路"
+ water_modifier_dense_thermal_layers_name:0 "濃密な水温躍層"
+ weather_unpredictable_storms_name:0 "予測不可能な嵐"
+##### NAVAL MODIFIERS [COSMETIC] #####
+ water_modifier_whale_infestation_name:0 "クジラの大発生"
+ water_modifier_posadist_dolphin_infestation_name:0 "ポサディスト・イルカ秘密基地"
+ 
+ Econ_Details_1_Title:0 "月間インフレ率：§Y[?.CWIC_inflation_mom|%]§!"
+ Econ_Details_2_Title:0 "闇市場の圧力：§R[?.CWIC_black_market_pressure|%]§!"
+ Econ_Details_3_Title:0 "外貨準備高：§C[?.CWIC_fx_reserves]§!B"
+ Econ_Details_4_Title:0 "債務返済対GDP比：§Y[?.CWIC_debt_service_gdp_ratio|%]§!"
+ Econ_Details_5_Title:0 "財政赤字対GDP比：§Y[?.CWIC_deficit_gdp_ratio|%]§!"
+ Econ_Details_6_Title:0 "資源採掘部門：§Y[?.Rentier_Economic_Check|%]§!"
+
+ Econ_Details_1_TT:0 "§Y月間インフレ率§!\n経済全体における一般的な物価水準の月平均上昇率を表します。インフレ率が高まると購買力が低下し、放置すればインフレ危機やスタグフレーションを引き起こす要因となります。"
+
+ Econ_Details_2_TT:0 "§Y闇市場の圧力§!\n公式の流通経路外で行われている経済活動の割合を測定します。闇市場の圧力が高いと、政府の経済統制力が低下し、インフレ、金融、および統治の各危機のリスクが増大します。"
+
+ Econ_Details_3_TT:0 "§Y外貨準備高§!\n輸入の資金調達、自国通貨の防衛、および対外債務の履行に使用できる、国の外国通貨および準備資産の蓄積を表します。準備高が低いと、貿易および金融危機に対する脆弱性が高まります。"
+
+ Econ_Details_4_TT:0 "§Y債務返済対GDP比§!\n政府債務の返済に必要とされる年間経済生産の割合を示します。債務返済の増大は財政の柔軟性を低下させ、財政危機や債務の罠に陥る可能性を高めます。"
+
+ Econ_Details_5_TT:0 "§Y財政赤字対GDP比§!\n全体的な経済規模に対する政府の年間予算赤字の割合を測定します。恒常的な大規模な赤字は資金調達の必要性を増大させ、最終的に財政危機や金融危機を引き起こす可能性があります。"
+
+ Econ_Details_6_TT:0 "§Y資源採掘部門§!\n石油、天然ガス、石炭、鉱業などの採掘産業によって生み出される国家GDPの割合を表します。資源採掘部門に過度に依存する経済は、資源の呪い、コモディティ価格の変動、および外部ショックに対してより脆弱になります。\n\n採掘部門の規模がGDPの約§Y45%§!を超える経済は、統治および経済状況が悪化した場合、§Y資源の呪い§!危機の対象となり始めます。"
+ 
+ productivity_entry_title: "[ProductivityGetIcon]: [ProductivityGetVar] [ProductivityGetDriftMagnitude] [GetProductivityModifier]"
+ productivity_details_0: "[?modifier@productivity_factor|%=2+]"
+ productivity_details_1: "[?modifier@workforce_ratio|%2+]"
+ productivity_details_2: "[?modifier@industrial_park_income_bonus|%=2+]"
+ productivity_details_3: "[?modifier@military_factory_income_bonus|%=2+]"
+ productivity_details_4: "[?modifier@office_park_income_bonus|=%2+]"
+ productivity_details_5: "[?modifier@foundry_district_income_bonus|%=2+]"
+ productivity_details_6: "[?modifier@metallurgy_plant_income_bonus|%=2+]"
+ productivity_details_7: "[?modifier@other_resources_income_bonus|%=2+]"
+ productivity_details_8: "[?modifier@dockyard_income_bonus|%=2+]"
+ productivity_details_var_0: "[?productivity_array^productivity_i|%=2+]"
+ productivity_details_var_1: "[?productivity_array^productivity_i|%2+]"
+ productivity_increase: "§G>>§!"
+ productivity_decrease: "§R>>§!"
+ productivity_stable: "§g-§!"
+ productivity_get_direction: "[ProductivityGetDriftText]"
+ productivity_details_icon_0: "生産性"
+ productivity_details_icon_1: "労働力比率"
+ productivity_details_icon_2: "民間生産性"
+ productivity_details_icon_3: "軍事生産性"
+ productivity_details_icon_4: "オフィス生産性"
+ productivity_details_icon_5: "鋳造生産性"
+ productivity_details_icon_6: "冶金生産性"
+ productivity_details_icon_7: "資源収入"
+ productivity_details_icon_8: "造船所生産性"
+ ##### TOP DISPLAY #####
+ core_food:0 "£budget_education: [?ROOT.resource@rubber|+=0]"
+ core_omnom:0 "§Y食料生産§!\n--------------\n[?ROOT.foodProdTotalDisplayTradeExempt|G0] 生産\n[?ROOT.foodImports|G0] 輸入\n=[?ROOT.FoodProdTotalDisplay|G0] 合計£resources_strip|3 収入\n--------------\n[?food_consumption|R0] 消費\n[?ROOT.foodExport|R0] 輸出\n=[?ROOT.modifier@country_resource_cost_rubber|R0] 合計£resources_strip|3 支出\n--------------\n[?ROOT.FoodFromPuppets|+=0] 追加（傀儡国等）\n--------------\n[?ROOT.resource@rubber|+=0]£resources_strip|3 収支"
+ food_warning_tooltip:0 "[FOOD_PENALTY]"
+
+ core_space_race:0 "£space_race_texticon [?currentbudget]B"
+ core_space_race_tooltip:0 "§Y現在の宇宙予算§! [?currentbudget]B\n--------------\nクリックして§Y宇宙開発競争§!インターフェースを表示"
+
+ un_open_tooltip:0 "§Y国際連合§!\n現在の国際連合の決議と投票を確認します。"
+ #wmd_open_tooltip:0 "Click to view the Weapons of Mass Destruction screen"
+ NUCLEAR_BOMB:0 "大量破壊兵器"
+ NUCLEAR_PRODUCTION_ETA:0 "次回の核爆弾は $PROGRESS|1G%$ 完了しており、およそ $DAYS|G$ 日後に完成する予定です。"
+ NUCLEAR_PRODUCTION_STOPPED:0 "次回の核爆弾は $PROGRESS|1G%$ 完了していますが、現在は生産されていません。備蓄：$NUM_COMPLETED|H$"
+ NUCLEAR_PRODUCTION_NONE:0 "現在、核爆弾は一切生産されていません。"
+
+ core_gdp:0 "GDP：[?ROOT.grossdomesticproduct|C2]B"
+ core_gdp_instant:0 "GDP：[?ROOT.grossdomesticproduct|C3]B\nGDP成長率：[?ROOT.gdp_growth_curr|G2]%"
+ core_gdp_gr:0 "GDP成長率：[?ROOT.gdp_growth_curr|G2]%"
+ core_gdp_delayed:0 "民需工場：       $[?civindvalue|G3]B\n軍需工場：       $[?milvalue|G3]B\n造船所：          $[?dockvalue|G3]B\nオフィスビル：              $[?ofpvalue|G3]T\n農業： $[?farmvalue|G3]T\n鉱物採掘：     $[?refineryvalue|G3]T"
+
+ core_cash:0 "財政収支：[?currentMoney|+1]B"
+ core_debt_instant:0 "国債：[?currentDebt|R2]B（§G-§![?currentDebtPayments|G2]B）"
+ core_debt:0 "§GINCOME§!\n所得税：     $[?ui_income_tax|G2]B\n法人税：  $[?total_corporate_tax|G2]B\n貿易：          $[?trade_income|G2]B\n観光：        $[?TI_Display|G2]B\n--------------\n§REXPENSES§!\n教育：      $[?education_expenditure|R2]B\n治安：       $[?policing_expenditure|R2]B\n公共サービス：$[?public_services_expenditure|R2]B\n軍事：       $[?military_total_exp|R2]B\n債務返済： $[?currentDebtPayments|R2]B\nその他：  $[?custom_expenses|R2]B\n--------------\n§YBALANCE§!：$[?display_balance|+=2]B"
+ 
+ food_famine_extreme:0 "§R国内の大部分が飢餓に陥っています！§!\n生産性 §R[?ROOT.food_penalty_production|2]%§!\n建設速度 §R-[?ROOT.food_penalty_construction|2]%§!"
+ food_famine:0 "§R国全体が飢饉に見舞われています！§!\n生産性 §R[?ROOT.food_penalty_production|2]%§!\n建設速度 §R-[?ROOT.food_penalty_construction|2]%§!"
+ food_shortages:0 "§R我が国は食料不足に苦しんでいます！§!\n生産性 §R[?ROOT.food_penalty_production|2]%§!\n建設速度 §R-[?ROOT.food_penalty_construction|2]%§!"
+ food_highprices:0 "§R我が国は食料高騰に苦しんでいます！§!\n生産性 §R[?ROOT.food_penalty_production|2]%§!\n建設速度 §R-[?ROOT.food_penalty_construction|2]%§!"
+ debttogdp:0 "債務対GDP比：[?.GDP_Debt_Ratio|R2%]"
+ total_pop:0 "人口：[?max_manpower_k|Y0]"
+ fpp_text:0 "国威発揚：[?foreignPowerProjection|1Y]"
+ hdi_text:0 "人間開発指数(HDI)：[?National_HDI|Y]"
+ corruption_text:0 "腐敗度：[?CorruptionLevel|-%0]"
+ corruptionloss_text: "腐敗：[?ROOT.CorruptLoss|R2]B"
+ telecoms_headsup:0 "通信網：§B近日公開§!"
+ grid_headsup:0 "送電網：§B近日公開§!"
+ 
+ peacekeeper_occupation:0 "平和維持作戦"
+ peacekeeper_occupation_desc:0 "国連またはその他の独立した中立的平和維持軍を使用して地域を管理します。これにより駐屯軍の必要性がなくなり、地域の占領による恩恵は一切受けられなくなります。"
+ 
+ upgrade_per_month_fast:0 "§G2§!"
+ upgrade_per_month_nominal:0 "§G1.5§!"
+ upgrade_per_month_slow:0 "§G1§!"
+ upgrade_per_month_marathon:0 "§G0.5§!"
+
+ #chemical weapons
+ Chemical_Weapon_Button_tooltip:0 "§Gクリック§!してこの州に対して化学兵器を使用する"
+ Chemical_Weapon_Button_delayed:0 ""
+
+ Credit_Rating_Progress_Positive_TT:0 "§Y信用格付けの進捗が向上§!\n§Y[?Credit_Progress_Adjuster]%§!の割合で、§Yより高い§!信用格付けに向けた進捗が§G向上§!します。"
+
+ Credit_Rating_Progress_Negative_TT:0 "§Y信用格付けの進捗が低下§!\n\n§Y[?Credit_Progress_Adjuster]%§!の割合で、§Yより低い§!信用格付けに向けた進捗が§R低下§!します。"
+
+ Credit_Rating_Increase_TT:0 "§Y信用格付けが上方修正§!\n国家の支払い能力と返済規律に対する市場の信頼が高まるにつれ、財政の信用度が向上します。\n\n§G新しい信用格付け:§! [GetCreditRatingGFX]"
+
+ Credit_Rating_Decrease_TT:0 "§Y信用格付けが下方修正§!\n財政安定性の悪化、赤字の拡大、または債務返済の負担が投資家の信頼を損なっています。\n\n§R新しい信用格付け:§! [GetCreditRatingGFX]"
+
+ # Literate
+ NEP_Ed_Literate_Inc_TT:0 "§Y識字率が向上§!\n識字人口: §G+[?literate_change|1]%§!。"
+ NEP_Ed_Literate_Dec_TT:0 "§Y識字率が低下§!\n識字人口: §R−[?literate_change|1]%§!。"
+
+ # Primary
+ NEP_Ed_Primary_Inc_TT:0 "§Y初等教育が向上§!\n初等教育修了人口: §G+[?primary_change|1]%§!。"
+ NEP_Ed_Primary_Dec_TT:0 "§Y初等教育が低下§!\n初等教育修了人口: §R−[?primary_change|1]%§!。"
+
+ # Secondary (High School)
+ NEP_Ed_Secondary_Inc_TT:0 "§Y中等教育が向上§!\n中等教育修了人口: §G+[?secondary_change|1]%§!。"
+ NEP_Ed_Secondary_Dec_TT:0 "§Y中等教育が低下§!\n中等教育修了人口: §R−[?secondary_change|1]%§!。"
+
+ # College
+ NEP_Ed_College_Inc_TT:0 "§Y高等教育が向上§!\n高等教育修了人口: §G+[?college_change|1]%§!。"
+ NEP_Ed_College_Dec_TT:0 "§Y高等教育が低下§!\n高等教育修了人口: §R−[?college_change|1]%§!。"
+
+ cwic_tt_req_cg_basic_tier_1:0 "§Y基本消費財（1950年代基準）§! 必要条件:\n民需産業能力: §Y6§!"
+ cwic_tt_req_cg_basic_tier_2:0 "§Y基本消費財（1960年代基準）§! 必要条件:\n民需産業能力: §Y12§!\n管理能力: §Y6§!"
+ cwic_tt_req_cg_basic_tier_3:0 "§Y基本消費財（1970年代基準）§! 必要条件:\n民需産業能力: §Y18§!\n管理能力: §Y12§!\n精密製造能力: §Y8§!"
+ cwic_tt_req_cg_basic_tier_4:0 "§Y基本消費財（1980年代基準）§! 必要条件:\n民需産業能力: §Y24§!\n管理能力: §Y16§!\n精密製造能力: §Y12§!"
+ cwic_tt_req_cg_basic_tier_5:0 "§Y基本消費財（1990年代基準）§! 必要条件:\n民需産業能力: §Y30§!\n管理能力: §Y20§!\n精密製造能力: §Y16§!"
+ 
+ cwic_tt_req_cg_durable_tier_1:0 "§Y耐久消費財（1950年代基準）§! 必要条件:\n精密製造能力: §Y6§!"
+ cwic_tt_req_cg_durable_tier_2:0 "§Y耐久消費財（1960年代基準）§! 必要条件:\n精密製造能力: §Y12§!\n管理能力: §Y6§!"
+ cwic_tt_req_cg_durable_tier_3:0 "§Y耐久消費財（1970年代基準）§! 必要条件:\n精密製造能力: §Y18§!\n管理能力: §Y12§!"
+ cwic_tt_req_cg_durable_tier_4:0 "§Y耐久消費財（1980年代基準）§! 必要条件:\n精密製造能力: §Y24§!\n管理能力: §Y16§!"
+ cwic_tt_req_cg_durable_tier_5:0 "§Y耐久消費財（1990年代基準）§! 必要条件:\n精密製造能力: §Y30§!\n管理能力: §Y20§!"
+ 
+ cwic_tt_req_cg_vehicles_tier_1:0 "§Y自動車（1950年代基準）§! 必要条件:\n自動車産業能力: §Y6§!\n精密製造能力: §Y6§!"
+ cwic_tt_req_cg_vehicles_tier_2:0 "§Y自動車（1960年代基準）§! 必要条件:\n自動車産業能力: §Y12§!\n精密製造能力: §Y12§!\n管理能力: §Y6§!"
+ cwic_tt_req_cg_vehicles_tier_3:0 "§Y自動車（1970年代基準）§! 必要条件:\n自動車産業能力: §Y18§!\n精密製造能力: §Y18§!\n管理能力: §Y12§!"
+ cwic_tt_req_cg_vehicles_tier_4:0 "§Y自動車（1980年代基準）§! 必要条件:\n自動車産業能力: §Y24§!\n精密製造能力: §Y24§!\n管理能力: §Y16§!"
+ cwic_tt_req_cg_vehicles_tier_5:0 "§Y自動車（1990年代基準）§! 必要条件:\n自動車産業能力: §Y30§!\n精密製造能力: §Y30§!\n管理能力: §Y20§!"
+ 
+ cwic_tt_req_cg_consumer_electronics_tier_1:0 "§Y家電製品（1950年代基準）§! 必要条件:\n家電産業能力: §Y6§!\n精密製造能力: §Y6§!"
+ cwic_tt_req_cg_consumer_electronics_tier_2:0 "§Y家電製品（1960年代基準）§! 必要条件:\n家電産業能力: §Y12§!\n精密製造能力: §Y12§!\n管理能力: §Y6§!"
+ cwic_tt_req_cg_consumer_electronics_tier_3:0 "§Y家電製品（1970年代基準）§! 必要条件:\n家電産業能力: §Y18§!\n精密製造能力: §Y18§!\n管理能力: §Y12§!"
+ cwic_tt_req_cg_consumer_electronics_tier_4:0 "§Y家電製品（1980年代基準）§! 必要条件:\n家電産業能力: §Y24§!\n精密製造能力: §Y24§!\n管理能力: §Y16§!"
+ cwic_tt_req_cg_consumer_electronics_tier_5:0 "§Y家電製品（1990年代基準）§! 必要条件:\n家電産業能力: §Y30§!\n精密製造能力: §Y30§!\n管理能力: §Y20§!"
+ 
+ cwic_tt_cap_light_industry_add_1:0 "民需産業能力: §G+1§!"
+ cwic_tt_cap_light_industry_add_2:0 "民需産業能力: §G+2§!"
+ cwic_tt_cap_light_industry_add_3:0 "民需産業能力: §G+3§!"
+ 
+ wic_tt_cap_precision_manufacturing_add_1:0 "精密製造能力: §G+1§!"
+ wic_tt_cap_precision_manufacturing_add_2:0 "精密製造能力: §G+2§!"
+ wic_tt_cap_precision_manufacturing_add_3:0 "精密製造能力: §G+3§!"
+ 
+ cwic_tt_cap_automotive_add_1:0 "自動車産業能力: §G+1§!"
+ cwic_tt_cap_automotive_add_2:0 "自動車産業能力: §G+2§!"
+ cwic_tt_cap_automotive_add_3:0 "自動車産業能力: §G+3§!"
+ 
+ cwic_tt_cap_electronics_add_1:0 "家電産業能力: §G+1§!"
+ cwic_tt_cap_electronics_add_2:0 "家電産業能力: §G+2§!"
+ cwic_tt_cap_electronics_add_3:0 "家電産業能力: §G+3§!"
+  
+ cwic_tt_cap_management_add_1:0 "管理能力: §G+1§!"
+ cwic_tt_cap_management_add_2:0 "管理能力: §G+2§!"
+ cwic_tt_cap_management_add_3:0 "管理能力: §G+3§!"
+
+ CG_QUALITY_NONE:0 "現在の選択: §Y未選択§!"
+ CG_QUALITY_PREWAR:0 "現在の選択: §Y戦前基準§!"
+ CG_QUALITY_1950S:0 "現在の選択: §Y1950年代基準§!"
+ CG_QUALITY_1960S:0 "現在の選択: §Y1960年代基準§!"
+ CG_QUALITY_1970S:0 "現在の選択: §Y1970年代基準§!"
+ CG_QUALITY_1980S:0 "現在の選択: §Y1980年代基準§!"
+ CG_QUALITY_1990S:0 "現在の選択: §Y1990年代基準§!"
+
+ CG_QUALITY_MENU_NONE:0 "品質の選択"
+ CG_QUALITY_MENU_PREWAR:0 "戦前品質"
+ CG_QUALITY_MENU_1950S:0 "1950年代品質"
+ CG_QUALITY_MENU_1960S:0 "1960年代品質"
+ CG_QUALITY_MENU_1970S:0 "1970年代品質"
+ CG_QUALITY_MENU_1980S:0 "1980年代品質"
+ CG_QUALITY_MENU_1990S:0 "1990年代品質"
+
+ cwic_cg_basic_level_0_title:0 "基本消費財（戦前基準）"
+ cwic_cg_basic_level_0_desc:0 "第二次世界大戦前の工業手法を用いて生産される基本消費財。手作業や地域限定のサプライチェーンに大きく依存しており、多様性、品質、規模の面で限界がある。最低限の生存の必要性には適しているが、現代の都市社会には不十分である。\n\n§Y主な例:§!\n- 簡素な衣類および繊維製品\n- 基本的な家庭用器具\n- 石鹸および衛生用品\n- 地元で生産された家具\n- 手工具および容器"
+ cwic_cg_basic_level_1_title:0 "基本消費財（1950年代標準）"
+ cwic_cg_basic_level_1_desc:0 "初期の大量生産技術を用いて製造された戦後の基本物資。供給量と一貫性が大幅に向上し、初期の都市化や労働参加を支えている。\n\n§Y主な例：§!\n- 大量生産された衣類\n- 標準化された家庭用品\n- 衛生・清潔用品の改善\n- パッケージ化された食品容器\n- 手頃な価格の家具"
+ cwic_cg_basic_level_2_title:0 "基本消費財（1960年代標準）"
+ cwic_cg_basic_level_2_desc:0 "多様性の拡大と流通網の改善。大衆消費社会の台頭を反映し、基本物資が広く手頃な価格で入手可能かつ標準化される。\n\n§Y主な例：§!\n- ブランド化された消費財の定番品\n- 繊維および織物の改良\n- より安全な家庭用製品\n- プラスチック製家庭用品\n- 全国規模の小売流通網"
+ cwic_cg_basic_level_3_title:0 "基本消費財（1970年代標準）"
+ cwic_cg_basic_level_3_desc:0 "日用品に対するより高い品質への期待。管理体制の改善と精密な投入資源に支えられ、生産においては耐久性、安全性、パッケージングが重視される。\n\n§Y主な例：§!\n- 規制された消費者の安全財\n- パッケージとラベルの改良\n- 長持ちする家庭用品\n- 現代の衛生製品"
+ cwic_cg_basic_level_4_title:0 "基本消費財（1980年代標準）"
+ cwic_cg_basic_level_4_desc:0 "厳格な品質管理と物流の統合を備えた、高度に標準化された効率的な生産。信頼性と安定した供給が期待される。\n\n§Y主な例：§!\n- 高品質な衛生用品\n- 信頼性の高い家庭用消耗品\n- 国内および国際ブランドの製品\n- ジャストインタイムの小売供給"
+ cwic_cg_basic_level_5_title:0 "基本消費財（1990年代標準）"
+ cwic_cg_basic_level_5_desc:0 "基本消費財のグローバル化した生産と流通。品質への期待は高く、不足は急速に経済的および政治的影響へとつながる。\n\n§Y主な例：§!\n- グローバルな消費者ブランド\n- 高品質なパッケージ製品\n- 最適化されたサプライチェーン\n- 幅広い消費者の選択肢と入手可能性"
+ 
+ cwic_cg_durable_level_0_title:0 "耐久消費財（戦前標準）"
+ cwic_cg_durable_level_0_desc:0 "限定的な標準化のもと、少量生産された耐久消費財。家電製品や機械類は高価かつ信頼性に欠け、人口の大半にとって手の届かないものである。\n\n§Y主な例：§!\n- 手作業で組み立てられた家電製品\n- 機械工具\n- 限られた家庭用機械\n- 修理の頻繁に要する設備"
+ cwic_cg_durable_level_1_title:0 "耐久消費財（1950年代標準）"
+ cwic_cg_durable_level_1_desc:0 "初期の大量生産された家電や家庭用機械が登場するが、信頼性や効率は依然として不均一である。\n\n§Y主な例：§!\n- 冷蔵庫と洗濯機\n- 基本的な家庭用電化製品\n- 初期消費者向け機械\n- 電化された家庭用機器"
+ cwic_cg_durable_level_2_title:0 "耐久消費財（1960年代標準）"
+ cwic_cg_durable_level_2_desc:0 "耐久消費財の生産が急拡大する。家電製品が一般的な家庭用品となり、家事労働を軽減し生活の質を向上させる。\n\n§Y主な例：§!\n- 広く普及した家庭用電化製品\n- 暖房・冷房設備の改良\n- 消費者向け電動工具"
+ cwic_cg_durable_level_3_title:0 "耐久消費財（1970年代標準）"
+ cwic_cg_durable_level_3_desc:0 "耐久性、効率、安全基準の向上。耐久消費財は生産性と家庭の近代化の中心となる。\n\n§Y主な例：§!\n- 省エネルギー家電\n- より安全な電気機器\n- 標準化された交換部品"
+ cwic_cg_durable_level_4_title:0 "耐久消費財（1980年代標準）"
+ cwic_cg_durable_level_4_desc:0 "長い耐用年数を誇る、信頼性の高い標準化された耐久消費財。製造においては効率と品質管理が重視される。\n\n§Y主な例：§!\n- 高信頼性家電\n- モジュール式家庭用機器\n- 長寿命の消費者向け機械"
+ cwic_cg_durable_level_5_title:0 "耐久消費財（1990年代標準）"
+ cwic_cg_durable_level_5_desc:0 "高度な製造業とグローバルなサプライチェーンを備えた、完全に近代化された耐久消費財の生産。\n\n§Y主な例：§!\n- デジタル制御家電\n- モジュール式で修理可能な機器\n- 世界中から調達された部品\n- アフターサービスへの期待"
+ 
+ cwic_cg_vehicles_level_0_title:0 "車両（戦前標準）"
+ cwic_cg_vehicles_level_0_desc:0 "車両の生産は限られており、高価で、技術的に時代遅れである。民間輸送は公共インフラや非自動車の選択肢に大きく依存している。\n\n§Y主な例：§!\n- 少数生産の自動車\n- 戦前のトラックとバス\n- 限られた自家用車保有"
+ cwic_cg_vehicles_level_1_title:0 "車両（1950年代標準）"
+ cwic_cg_vehicles_level_1_desc:0 "戦後の車両生産が急速に拡大し、民間の自動車やトラックの入手性が向上する。\n\n§Y主な例：§!\n- 大量生産された自動車\n- 小型トラックとバス\n- 初期ハイウェイ対応車両"
+ cwic_cg_vehicles_level_2_title:0 "車両（1960年代標準）"
+ cwic_cg_vehicles_level_2_desc:0 "モータリゼーションが加速する。車両は物流、通勤、経済統合の中心となる。\n\n§Y主な例：§!\n- 広範な自家用車所有\n- 商業用配送車\n- 拡張する道路網"
+ cwic_cg_vehicles_level_3_title:0 "車両（1970年代標準）"
+ cwic_cg_vehicles_level_3_desc:0 "車両が広く普及し、信頼性も向上している。安全性と燃費が重要な考慮事項となる。\n\n§Y主な例：§!\n- 安全基準の向上\n- より効率的なエンジン\n- 特殊商業用車両"
+ cwic_cg_vehicles_level_4_title:0 "車両（1980年代標準）"
+ cwic_cg_vehicles_level_4_desc:0 "高度な製造技術による、高度に標準化された車両生産。\n\n§Y主な例：§!\n- 高品質な消費者向け車両\n- 統合された物流フリート\n- 信頼性の高い大量輸送車両"
+ cwic_cg_vehicles_level_5_title:0 "車両（1990年代標準）"
+ cwic_cg_vehicles_level_5_desc:0 "グローバルなサプライチェーンと大衆による所有を特徴とする現代の車両生産。\n\n§Y主な例：§!\n- 世界中で生産される自動車\n- 高度な物流フリート\n- 車両アクセスに対する高い期待"
+ 
+ cwic_cg_consumer_electronics_level_1_title:0 "家電・民生用電子機器（1950年代標準）"
+ cwic_cg_consumer_electronics_level_1_desc:0 "初期の民生用電子機器が商業的に実用化され、都市部や中産階級の家庭に集中している。\n\n§Y主な例：§!\n- ラジオ\n- 初期テレビ\n- 基本的な家庭用電気機器\n- シンプルなオーディオ機器"
+ cwic_cg_consumer_electronics_level_2_title:0 "家電・民生用電子機器（1960年代標準）"
+ cwic_cg_consumer_electronics_level_2_desc:0 "民生用電子機器が社会に急速に普及し、一般的な家庭用品となる。\n\n§Y主な例：§!\n- テレビの普及\n- ラジオおよびオーディオシステムの改良\n- 家庭用通信機器"
+ cwic_cg_consumer_electronics_level_3_title:0 "家電・民生用電子機器（1970年代標準）"
+ cwic_cg_consumer_electronics_level_3_desc:0 "電子機器が日常生活、文化、生産性において果たす役割を増している。\n\n§Y主な例：§!\n- カラーテレビ\n- 消費者向けオーディオシステム\n- 初期型電卓\n- ホームエンターテインメント機器\n- 初期型ビデオゲームシステム"
+ cwic_cg_consumer_electronics_level_4_title:0 "家電・民生用電子機器（1980年代標準）"
+ cwic_cg_consumer_electronics_level_4_desc:0 "高度な民生用電子機器の広く行き渡った所有。電子機器は現代の生活水準に不可欠である。\n\n§Y主な例：§!\n- パーソナルコンピュータ\n- ビデオプレイヤー\n- 家庭用ビデオゲーム機\n- 高度な家庭用電子機器\n- デジタル消費者向けデバイス"
+ cwic_cg_consumer_electronics_level_5_title:0 "家電・民生用電子機器（1990年代標準）"
+ cwic_cg_consumer_electronics_level_5_desc:0 "デジタル技術と接続性を中心とした、高度に発達した民生用電子機器エコシステム。\n\n§Y主な例：§!\n- パーソナルコンピューティングおよび周辺機器\n- デジタルメディア機器\n- 家庭用ビデオゲームシステム\n- 消費者向けネットワーク機器\n- 基本的な家庭用品としての電子機器"
+
+ cwic_cg_basic_shortage_0:0 "基本消費財：均衡した供給"
+ cwic_cg_basic_shortage_0_desc:0 "基本消費財の供給は社会のニーズを満たすか、あるいはそれを上回っている。家庭は日常の必需品に信頼性の高いアクセスを確保しており、労働参加、社会の安定、および効果的な統治を支えている。"
+
+ cwic_cg_basic_shortage_1:0 "基本消費財：軽度の不足"
+ cwic_cg_basic_shortage_1_desc:0 "基本消費財の供給における小さな乖離が表面化しつつある。まだ混乱を招くほどではないものの、これらの不足は行政への信頼を低下させ、日常生活に負担をかけている。"
+
+ cwic_cg_basic_shortage_2:0 "基本消費財：顕著な不足"
+ cwic_cg_basic_shortage_2_desc:0 "社会全体で基本消費財の不足が目立ち始めている。家庭は必需品の確実な入手に苦慮しており、生産性が低下し、社会の結束が損なわれている。"
+
+ cwic_cg_basic_shortage_3:0 "基本消費財：深刻な不足"
+ cwic_cg_basic_shortage_3_desc:0 "基本消費財の深刻な不足が家計に重い負担を課している。介護需要の高まりとともに労働参加率は低下し、国家は秩序を維持するために社会保障費を増やさざるを得ない。"
+
+ cwic_cg_basic_shortage_4:0 "基本消費財：危機的不足"
+ cwic_cg_basic_shortage_4_desc:0 "生活必需品の深刻な不足が広範にわたり日常生活を混乱させている。大衆の不満が高まり、生産性は崩壊し、福祉および治安維持コストが急速に急増している。"
+
+ cwic_cg_basic_shortage_5:0 "基本消費財：組織的崩壊"
+ cwic_cg_basic_shortage_5_desc:0 "基本消費財の供給が崩壊した。広範な欠乏が労働参加率を著しく低下させ、社会を不安定化させ、国家機関に極度の負担を強いている。"
+
+ cwic_cg_durable_shortage_0:0 "耐久消費財：十分な供給"
+ cwic_cg_durable_shortage_0_desc:0 "家電製品や家庭用機械などの耐久消費財が容易に入手可能である。これにより、生産性、家計の効率性、および安定した経済成長が支えられている。"
+
+ cwic_cg_durable_shortage_1:0 "耐久消費財：軽度な不足"
+ cwic_cg_durable_shortage_1_desc:0 "耐久消費財の軽度な不足は利便性と効率性を低下させるが、まだ深刻な経済的脅威にはなっていない。"
+
+ cwic_cg_durable_shortage_2:0 "耐久消費財：顕著な不足"
+ cwic_cg_durable_shortage_2_desc:0 "耐久消費財の顕著な不足は家庭の効率性と産業生産性を阻害し、経済パフォーマンスを減速させている。"
+
+ cwic_cg_durable_shortage_3:0 "耐久消費財：深刻な不足"
+ cwic_cg_durable_shortage_3_desc:0 "耐久消費財の深刻な不足は経済全体の生産性を損なっている。経済運営に対する大衆の信頼が損なわれ始めている。"
+
+ cwic_cg_durable_shortage_4:0 "耐久消費財：極度の不足"
+ cwic_cg_durable_shortage_4_desc:0 "耐久消費財の極度の不足は産業出力を損ない、公共サービスを圧迫し、経済的安定を維持するためのコストを増大させている。"
+
+ cwic_cg_durable_shortage_5:0 "耐久消費財：産業的混乱"
+ cwic_cg_durable_shortage_5_desc:0 "耐久消費財セクターが崩壊している。産業生産性は大打撃を受けており、国家はより深い経済的崩壊を防ぐために増大するコストに直面している。"
+
+ cwic_cg_vehicles_shortage_0:0 "車両：十分な供給"
+ cwic_cg_vehicles_shortage_0_desc:0 "車両の供給は民間および経済の需要を満たしており、建設、物流、および効果的な国家行政を支えている。"
+
+ cwic_cg_vehicles_shortage_1:0 "車両：軽度な不足"
+ cwic_cg_vehicles_shortage_1_desc:0 "軽度な車両不足は物流と建設をわずかに減速させるが、依然として管理可能な範囲内にある。"
+
+ cwic_cg_vehicles_shortage_2:0 "車両：顕著な不足"
+ cwic_cg_vehicles_shortage_2_desc:0 "顕著な車両不足は物流網を混乱させ、建設を遅らせ、公共サービス提供のコストを増加させている。"
+
+ cwic_cg_vehicles_shortage_3:0 "車両：深刻な不足"
+ cwic_cg_vehicles_shortage_3_desc:0 "深刻な車両不足は建設、物流、および国家の統治範囲を著しく損なっている。移動性が崩壊するにつれて、治安維持および公共サービスのコストが上昇している。"
+
+ cwic_cg_vehicles_shortage_4:0 "車両：極度の不足"
+ cwic_cg_vehicles_shortage_4_desc:0 "車両の極度の不足は建設と物流を麻痺させている。国家は領土全域での秩序維持とサービス提供に苦闘している。"
+
+ cwic_cg_vehicles_shortage_5:0 "車両：移動性の崩壊"
+ cwic_cg_vehicles_shortage_5_desc:0 "民間車両の供給が崩壊した。移動性の欠如により、経済活動、建設、および国家権力が厳しく制限されている。"
+
+ cwic_cg_consumer_electronics_shortage_1:0 "家電製品：軽度な不足"
+ cwic_cg_consumer_electronics_shortage_1_desc:0 "家電製品の軽度な不足は利便性を低下させ、現代の生活水準に対する信頼をわずかに損なっている。"
+
+ cwic_cg_consumer_electronics_shortage_2:0 "家電製品：顕著な不足"
+ cwic_cg_consumer_electronics_shortage_2_desc:0 "家電製品の顕著な不足は教育、情報アクセス、およびサービス業の効率を阻害している。"
+
+ cwic_cg_consumer_electronics_shortage_3:0 "家電製品：深刻な不足"
+ cwic_cg_consumer_electronics_shortage_3_desc:0 "家電製品の深刻な不足は教育システム、サービス産業、および現代の経済活動を混乱させ、大衆の不満を増大させている。"
+
+ cwic_cg_consumer_electronics_shortage_4:0 "家電製品：極度の不足"
+ cwic_cg_consumer_electronics_shortage_4_desc:0 "家電製品の極度の不足はサービス経済を著しく損ね、近代統治の正統性を弱めている。"
+
+ cwic_cg_consumer_electronics_shortage_5:0 "家電製品：デジタル崩壊"
+ cwic_cg_consumer_electronics_shortage_5_desc:0 "家電製品の生態系が崩壊した。教育、サービス、および情報アクセスが深刻に劣化し、重大な政治的・経済的結果をもたらしている。"
+
+ cap_automotive_desc:0 "自動車、トラック、装甲プラットフォームを含む、民間および軍用車両の生産に特化した産業能力を表す。自動車生産能力が高いほど、国家の車両製造規模の拡大、機械化部隊の維持、および輸送集約型経済の支援能力が向上する。"
+ cap_electronics_desc:0 "電子部品、制御システム、およびコンピューティングハードウェアを設計・製造するための産業的および技術的能力を表す。電子機器能力は、高度な生産チェーン、最新兵器システム、通信インフラ、および技術的近代化に影響を与える。"
+ cap_light_industry_desc:0 "繊維製品、家庭用品、基本工具、小規模な工業製品など、消費者向けおよび低強度製造セクターの能力を表す。軽工業能力は、民間消費、国内市場、および経済的安定を支える。"
+ cap_management_desc:0 "複雑な産業システムを調整する国家の行政、組織、および物流上の能力を表す。経営能力は、経済全体において資源、労働、および生産ネットワークがどれほど効率的に指揮され維持されるかに影響を与える。"
+ cap_precision_manufacturing_desc:0 "工作機械、高度な部品、特殊な製造プロセスを含む、高精度かつ高品質な産業生産の能力を表す。精密製造能力は、航空宇宙産業、電子機器、高度兵器、および現代の産業サプライチェーンにとって極めて重要である。"
+ 
+ cap_automotive:0 "自動車生産能力"
+ cap_electronics:0 "電子機器能力"
+ cap_light_industry:0 "軽工業能力"
+ cap_management:0 "経営能力"
+ cap_precision_manufacturing:0 "精密製造能力"
+ 
+ CWIC_infl_env_deflation_1:0 "デフレ環境（軽度）"
+ CWIC_infl_env_deflation_1_desc:0 "物価は下降する傾向にある。不足が限定的で予算が均衡している場合であっても、インフレは上昇に苦しむ。信用条件は安定して見えるかもしれないが、価格設定力の弱さは需要の足かせとなり、時間の経過とともに債務負担がより重く感じられるようになる。"
+ 
+ CWIC_infl_env_deflation_2:0 "デフレ環境（強い）"
+ CWIC_infl_env_deflation_2_desc:0 "持続的なデフレ圧力が期待値をゼロ以下に固定化させている。家計や企業は支出を先送りし、金融引き締めが過大な影響をもたらす。この環境からの脱却は、意図的な政策転換や力強い需要の回復なしには困難である。"
+ 
+ CWIC_infl_env_deflation_3:0 "デフレ環境（深い）"
+ CWIC_infl_env_deflation_3_desc:0 "深いデフレが経済を支配している。政策立案者が景気刺激策を試みても物価は下落し、負債の実質的な重みが増大する。大規模な構造改革がなければ、経済は低成長・低需要の均衡状態にとどまり続ける。"
+ 
+ CWIC_infl_env_very_stable_1:0 "非常に安定したインフレ環境（1%）"
+ CWIC_infl_env_very_stable_1_desc:0 "物価上昇はゼロ近傍に固定され、ショックは急速に減衰する。この環境は、強力な信頼性と効率的な流通網を反映している。不足や多額の赤字財政時にはインフレが上昇する可能性はあるが、再び安定に向かう傾向がある。"
+ 
+ CWIC_infl_env_stable_2:0 "安定したインフレ環境（2%）"
+ CWIC_infl_env_stable_2_desc:0 "強固な金融の信認を伴う標準的な低インフレのベースライン。適度な成長、予測可能な物価設定、および限定的なインデックス化により、圧力が抑制されている。大規模なショックが起きてもインフレは変動しうるが、システムは自然に安定へと引き戻される。"
+ 
+ CWIC_infl_env_mild_4:0 "穏やかなインフレ環境（4%）"
+ CWIC_infl_env_mild_4_desc:0 "物価が顕著ではあるが管理可能なペースで上昇している。この環境は、急成長する経済、積極的な財政政策、および部分的なインデックス化に適している。インフレはまだ不安定化を招くものではないが、繰り返される不足や赤字はより高い階層へと押し上げる可能性がある。"
+ 
+ CWIC_infl_env_noticeable_8:0 "顕著なインフレ環境（8%）"
+ CWIC_infl_env_noticeable_8_desc:0 "インフレが定常的な計画要因となる。家計や企業は物価上昇を予想し、モメンタムを減速させるためにより強力な金融引き締めが必要となる。供給ショックや予算の緊張は、より広範な物価上昇へと急速に波及する。"
+ 
+ CWIC_infl_env_moderate_10:0 "緩やかなインフレ環境（10%）"
+ CWIC_infl_env_moderate_10_desc:0 "二桁インフレが日常茶飯事となる。賃金交渉や調達コストがより敏感になり、予算計画には頻繁な調整が求められる。信頼できる安定化策がなければ、わずかなショックでもインフレの持続を引き起こす可能性がある。"
+ 
+ CWIC_infl_env_high_15:0 "高インフレ環境（15%）"
+ CWIC_infl_env_high_15_desc:0 "高インフレは購買力を侵食し、政治的圧力を高める。資金調達のギャップや流通の問題が急速に拡大する。安定化は可能であるが、通常は持続的な引き締め、財政改革、および不足圧力の軽減が必要となる。"
+ 
+ CWIC_infl_env_serious_25:0 "深刻なインフレ環境 (25%)"
+ CWIC_infl_env_serious_25_desc:0 "物価が急速に高騰し、人々のインフレ期待の錨が外れる。指数連動制が広がり、財政は制御不能となり、外部ショックが大きな変動を引き起こす。経済運営は最適化から封じ込めへと移行し、社会秩序の混乱リスクが高まる。"
+ 
+ CWIC_infl_env_crisis_50:0 "インフレ危機環境 (50%)"
+ CWIC_infl_env_crisis_50_desc:0 "インフレ危機により通常の経済計算が阻害される。通貨への信頼が弱まり、税収の確実性が低下し、物資不足の影響がより深刻化する。断固とした安定化措置が講じられなければ、経済はハイパーインフレの動学へと陥る危険性がある。"
+ 
+ CWIC_infl_env_hyper_light_100:0 "ハイパーインフレ環境 (100%)"
+ CWIC_infl_env_hyper_light_100_desc:0 "ハイパーインフレが人々の行動を支配し始める。物価は1年以内に倍増し、大衆は急速な消費や非公式市場（闇市）へと走る。安定化には構造改革、信頼性の高い政策、そしてしばしば多大な政治的コストが求められる。"
+ 
+ CWIC_infl_env_hyper_hard_200:0 "深刻なハイパーインフレ環境 (200%)"
+ CWIC_infl_env_hyper_hard_200_desc:0 "深刻なハイパーインフレは価格シグナルを破壊し、国家の行政能力を損なう。家計は通貨から逃避し、契約は破綻し、基本的な行政運営さえ困難になる。回復には通常、ラディカルな改革、緊急統制、そして新たな信頼の錨が必要となる。"
+
+ CWIC_FINANCE_MACRO_DEBUG_TT:0 "マクロデバッグ\n\nインフレ率 (月次): [?CWIC_inflation_mom]\nインフレバイアス (月次): [?CWIC_inflation_bias_mom]\nCPI指数: [?CWIC_cpi_index]\nインフレ段階ID: [?CWIC_infl_tier_id]\nインフレ環境ID: [?CWIC_inflation_env_id]\n\n闇市圧力: [?CWIC_black_market_pressure]\n闇市段階ID: [?CWIC_black_market_tier_id]\n税逃れ倍率: [?CWIC_bm_tax_leak_mult]\n生産性ペナルティ: [?CWIC_bm_productivity_penalty]\n安定度ペナルティ: [?CWIC_bm_stability_penalty]\n\n有効な統制 (0/1):\n  軽度な資本統制: [?CWIC_disp_cap_light]\n  重度な資本統制: [?CWIC_disp_cap_heavy]\n  価格統制: [?CWIC_disp_price_controls]\n  二重為替レート: [?CWIC_disp_dual_fx]"
+
+ CANCEL_RESOURCE_IMPORT_OIL:0 "§Gクリック§!して§C石油§!の輸入を中止する"
+ CANCEL_RESOURCE_IMPORT_ALUMINUM:0 "§Gクリック§!して§C軽金属§!の輸入を中止する"
+ CANCEL_RESOURCE_IMPORT_FOOD:0 "§Gクリック§!して§C食料§!の輸入を中止する"
+ CANCEL_RESOURCE_IMPORT_RARE_EARTH:0 "§Gクリック§!して§C建設用金属§!の輸入を中止する"
+ CANCEL_RESOURCE_IMPORT_STEEL:0 "§Gクリック§!して§C希土類§!の輸入を中止する"
+ CANCEL_RESOURCE_IMPORT_NUCLEAR:0 "§Gクリック§!して§C核物質§!の輸入を中止する"
+ CANCEL_RESOURCE_IMPORT_ELECTRICITY:0 "§Gクリック§!して§C電力§!の輸入を中止する"
+ CANCEL_RESOURCE_IMPORT_BASIC:0 "§Gクリック§!して§C基礎消費財§!の輸入を中止する"
+ CANCEL_RESOURCE_IMPORT_DURABLE:0 "§Gクリック§!して§C耐久消費財§!の輸入を中止する"
+ CANCEL_RESOURCE_IMPORT_VEHICLE:0 "§Gクリック§!して§C車両§!の輸入を中止する"
+ CANCEL_RESOURCE_IMPORT_ELECTRONICS:0 "§Gクリック§!して§C家電・電子機器§!の輸入を中止する"
+
+ CWIC_fx_policy:0 "為替レート政策"
+ CWIC_fx_policy_desc:0 "為替相場制を定め、外貨準備を管理する。ペッグ制はインフレ期待の錨となり得るが、ペッグの防衛には外貨準備が消耗し、持続的な圧力の下では破綻する恐れがある。"
+
+ CWIC_currency_policy:0 "通貨・金融政策"
+ CWIC_currency_policy_desc:0 "金融ツールを用いてインフレを安定させ、通貨発行益（シニョリッジ）により政府運営を賄い、通貨改革を実行する。それぞれの選択肢は、短期的な救済と引き換えに長期的な信頼性をトレードオフにする。"
+
+ CWIC_IMF_Credit_Programs:0 "IMFクレジットプログラム"
+ CWIC_IMF_Credit_Programs_desc:0 "市場からの資金調達が困難になった際、IMFの安定化プログラムを利用する。IMFの支援は信頼性の回復と資金提供をもたらすが、政策の柔軟性に対する条件や制限が課される。"
+
+ CWIC_black_market:0 "闇市対策・取締り"
+ CWIC_black_market_desc:0 "統制と物資不足により、商取引が非公式なチャネルへと流出するおそれがある。取締まりや合法化、ピンポイントの摘発により闇市の圧力を軽減できるが、短期的な混乱を招く可能性がある。"
+
+ CWIC_capital_controls:0 "資本・価格統制"
+ CWIC_capital_controls_desc:0 "統制の導入または緩和を行い、インフレや資本逃避を管理する。統制は短期的に物価を抑え市場を安定させるが、歪みを生み出し、長期的に闇市の圧力を高めることになる。"
+
+ CWIC_adopt_currency_peg:0 "通貨ペッグ制の採用"
+ CWIC_adopt_currency_peg_desc:0 "通貨を安定した基準に固定し、ペッグ防衛のために外貨準備を投入する。ペッグ制はインフレの勢いを弱められるが、持続的な圧力で外貨準備が枯渇すれば破綻する可能性がある。"
+
+ CWIC_float_currency:0 "変動相場制への移行"
+ CWIC_float_currency_desc:0 "通貨を市場の動向に適応させる。変動相場制は外貨準備の消耗を抑え、ショックの吸収に役立つが、政策の信頼性が低い場合にはインフレを加速させるおそれがある。"
+
+ CWIC_enable_money_printing:0 "通貨発行による財政ファイナンスの許可"
+ CWIC_enable_money_printing_desc:0 "政府の債務の継続的な通貨発行によるファイナンスを可能にする。これにより当面の資金繰りのプレッシャーは軽減されるが、インフレリスクが高まり、経済の非公式化が促進される。"
+
+ CWIC_disable_money_printing:0 "財政ファイナンスの停止"
+ CWIC_disable_money_printing_desc:0 "通貨発行による財政ファイナンスの終了を誓約し、政策の信頼性を回復する。これにより時間とともにインフレ圧力が低下するが、代替の財政資金調達や支出の抑制が求められる場合がある。"
+
+ CWIC_print_money_small:0 "限定的なシニョリッジの発行"
+ CWIC_print_money_small_desc:0 "短期的な債務を賄うために少額の新券を発行する。これは管理可能なインフレおよび闇市リスクを伴う一時的な救済策である。"
+
+ CWIC_print_money_medium:0 "中程度のシニョリッジの発行"
+ CWIC_print_money_medium_desc:0 "財政赤字を埋めるために中等額の新券を発行する。緊急時には有用だが、インフレの勢いを強め、非公式経済を拡大させるおそれがある。"
+
+ CWIC_print_money_large:0 "緊急シニョリッジの発行"
+ CWIC_print_money_large_desc:0 "差し迫った破綻を回避するため、多額の新券を発行する。これは最後の手段であり、インフレリスクと闇市の圧力を急激に増大させる。"
+
+ CWIC_enable_monetary_tightening:0 "金融引き締めの実施"
+ CWIC_enable_monetary_tightening_desc:0 "政策の厳格性を高め、インフレ抑制のために短期的な経済的痛みを甘受する。引き締めはインフレの勢いを低下させるが、生産性を冷え込ませ、社会的安定を圧迫する可能性がある。"
+
+ CWIC_disable_monetary_tightening:0 "金融引き締めの終了"
+ CWIC_disable_monetary_tightening_desc:0 "インフレが安定した後に政策の厳格性を緩め、景気回復を支援する。引き締めを早々に終了させると、インフレが再燃し信頼性が損なわれるおそれがある。"
+
+ CWIC_currency_reform:0 "通貨改革の断行"
+ CWIC_currency_reform_desc:0 "大規模な改革パッケージを通じてデノミネーション（通貨再編）を行い、期待をリセットする。通貨改革は慢性的インフレバイアスを急激に低下させ信頼性を向上させることができるが、契約を混乱させ短期的な経済コストをもたらす。"
+
+ CWIC_request_imf_sba:0 "IMFスタンドバイ協定の要請"
+ CWIC_request_imf_sba_desc:0 "信頼性を回復し資金調達の破綻を防ぐため、IMFの安定化支援を求める。IMFの支援は資金と政策的支援を提供するが、条件が課され、通貨発行による財政ファイナンスが制限される。"
+
+ CWIC_black_market_raids:0 "密輸組織への重点的取締り"
+ CWIC_black_market_raids_desc:0 "主要な密輸ネットワークに対する重点的な摘発作戦を実施する。摘発により闇市の圧力を軽減できるが、生産や物流に一時的な混乱が生じる場合がある。"
+
+ CWIC_black_market_enforcement_campaign:0 "通貨取締りキャンペーン"
+ CWIC_black_market_enforcement_campaign_desc:0 "金融秩序を回復し非公式市場を抑圧するため、広範囲にわたる取締り努力を開始する。これにより、短期的な混乱と引き換えに闇市の圧力を大幅に軽減できる。"
+
+ CWIC_black_market_amnesty:0 "大赦および合法化キャンペーン"
+ CWIC_black_market_amnesty_desc:0 "限定的な大赦を申し出、非公式な経済活動を合法的な経済へと誘導する。これにより闇市の圧力が軽減されるが、価格の正常化に伴い一時的にインフレが加速する可能性がある。"
+
+ CWIC_capital_controls_light:0 "軽度な資本統制の導入"
+ CWIC_capital_controls_light_desc:0 "資本流動に対する限定的な統制を導入し、変動を抑えて急激な資本流出を防ぐ。これらの統制はインフレ圧力を抑制できるが、時間の経過とともに経済の歪みを増大させる。"
+
+ CWIC_capital_controls_heavy:0 "重度な資本統制の導入"
+ CWIC_capital_controls_heavy_desc:0 "資本移動および金融取引に対する厳格な統制を実施する。強力な統制は危機を安定化させることができるが、経済の歪みと闇市の圧力を強く増大させる。"
+
+ CWIC_fx_controls_dual:0 "二重為替レートシステムの採用"
+ CWIC_fx_controls_dual_desc:0 "公式レートと市場レートを分離し、不可欠な輸入の優先や主要セクターの安定化を図る。二重為替は当面の圧力を軽減できるが、しばしば非公式取引や裁定取引（アービトラージ）を拡大させる。"
+
+ CWIC_price_controls_basic:0 "基本的な価格統制の実施"
+ CWIC_price_controls_basic_desc:0 "主要な物資に基本的な価格上限を設定し、生活コストを安定させ、パニック買いを防ぎます。価格統制は短期的にはインフレを抑制できますが、通常は不足感や闇市場を拡大させます。"
+
+ CWIC_capital_controls_lift:0 "統制の解除"
+ CWIC_capital_controls_lift_desc:0 "緊急統制を解除し、市場を正常化させます。統制の解除は長期的な効率性を改善しますが、歪みや闇市場が拡大している場合、短短期的なインフレの跳ね上がりを引き起こす可能性があります。"
+
+ CWIC_internationalize_currency:0 "通貨の国際化"
+ CWIC_internationalize_currency_desc:0 "自国通貨を主要な決済および準備手段として推奨します。準備通貨のステータスを達成するには、大規模な経済規模、低インフレ、および強力な信用信頼性が求められます。成功すれば構造的な資金調達上の優位性がもたらされますが、管理を誤ると信用が失墜し、その特権が失われます。"
+
+ CWIC_global_monetary_order:0 "世界金融秩序"
+ CWIC_global_monetary_order_desc:0 "世界的な石油取引の値付けに使用される通貨の管理権は、構造的な金融上の優位性をもたらします。石油価格設定通貨の発行国は、持続的な対外需要、低い借入コスト、およびより高いマクロ経済の強靭性の恩恵を受けます。支配的な石油通貨への挑戦は世界的な不安定性を招くリスクがありますが、国際金融秩序を再構築する可能性があります。"
+
+ CWIC_challenge_petrodollar:0 "ドルの石油価格設定への挑戦"
+ CWIC_challenge_petrodollar_desc:0 "世界的な石油取引の値付け基準として自国通貨を推進します。成功すれば、この移行により自国通貨の構造的需要が増加し、現在の発行国の金融支配力が弱まります。しかし、このような動きは世界市場のボラティリティと短期的な不安定性を招くリスクがあります。"
+
+ cwic_crisis_fiscal:0 "財政危機"
+ cwic_crisis_economic_contraction:0 "景気収縮"
+ cwic_crisis_inflation:0 "インフレ危機"
+ cwic_crisis_deflation:0 "デフレ危機"
+ cwic_crisis_energy:0 "エネルギー危機"
+ cwic_crisis_trade_external_shock:0 "対外貿易ショック"
+ cwic_crisis_financial_credit:0 "信用危機"
+ cwic_crisis_governance_institutional:0 "統治危機"
+ cwic_crisis_crop_failure:0 "不作"
+ cwic_crisis_food_security_famine:0 "食料安全保障危機"
+
+ cwic_compound_stagflation:0 "スタグフレーション"
+ cwic_compound_debt_trap:0 "債務の罠"
+ cwic_compound_collapse_spiral:0 "崩壊の螺旋"
+ cwic_compound_energy_industrial_shock:0 "エネルギー・産業ショック"
+ cwic_compound_famine_spiral:0 "飢饉の螺旋"
+ cwic_compound_capital_flight:0 "資本逃避"
+ cwic_compound_austerity_trap:0 "緊縮の罠"
+ cwic_compound_resource_curse:0 "資源の呪い"
+ cwic_compound_militarized_economy_lock_in:0 "軍事化経済の固定化"
+
+ CWIC_CRISIS_SEVERITY_NONE:0 "なし"
+ CWIC_CRISIS_SEVERITY_LOW:0 "低"
+ CWIC_CRISIS_SEVERITY_MEDIUM:0 "中"
+ CWIC_CRISIS_SEVERITY_HIGH:0 "高"
+ CWIC_CRISIS_SEVERITY_EXTREME:0 "極度"
+
+ cwic_crisis_unknown:0 "不明な危機"
+
+ CWIC_POTENTIAL_CRISIS_fiscal_LOW_TRIGGERS:0 "§Y財政危機 - 低§!\n§g以下のいずれか:§!\n  §W•§! §Rデフォルト§! または §R市場からの締め出し§!\n  §W•§! 財政赤字が §Y対GDP比4%§! を超過し、緊縮財政の圧力がかかっている\n  §W•§! 債務返済額が §Y対GDP比5%§! を超過している"
+ CWIC_POTENTIAL_CRISIS_fiscal_MEDIUM_TRIGGERS:0 "§Y財政危機 - 中§!\n§g以下のいずれか:§!\n  §W•§! §Rデフォルト§! または §R市場からの締め出し§!\n  §W•§! 財政赤字が §Y対GDP比8%§! を超過し、緊縮財政の圧力がかかっている\n  §W•§! 債務返済額が §Y対GDP比10%§! を超過している\n  §W•§! 信用格付けが §Y5未満§!"
+ CWIC_POTENTIAL_CRISIS_fiscal_HIGH_TRIGGERS:0 "§Y財政危機 - 高§!\n§g以下のいずれか:§!\n  §W•§! §Rデフォルト§! または §R市場からの締め出し§!\n  §W•§! 財政赤字圧力が §Y対GDP比15%§! を超過している\n  §W•§! 信用格付けが §Y4未満§!\n  §W•§! 債務返済額が §Y対GDP比15%§! を超過している\n  §W•§! 現金残高が月々の債務返済額を下回っている"
+ CWIC_POTENTIAL_CRISIS_fiscal_EXTREME_TRIGGERS:0 "§Y財政危機 - 極度§!\n§g以下のいずれか:§!\n  §W•§! §Rデフォルト§!\n  §W•§! 信用格付けが §Y3未満§! での市場からの締め出し\n  §W•§! 財政赤字が §Y対GDP比18%§! を超過している\n  §W•§! 債務返済額が §Y対GDP比20%§! を超過している"
+
+ CWIC_POTENTIAL_CRISIS_economic_contraction_LOW_TRIGGERS:0 "§Y景気収縮 - 低§!\n§g以下のいずれか:§!\n  §W•§! GDP成長率が §R0%§! 未満\n  §W•§! 平滑化されたGDP成長率が §R0%§! 未満\n  §W•§! 月次年率換算GDP成長率が §R0%§! 未満\n  §W•§! 代替条件: 超低インフレを伴う脆弱な信用状況"
+ CWIC_POTENTIAL_CRISIS_economic_contraction_MEDIUM_TRIGGERS:0 "§Y景気収縮 - 中§!\n§g以下のいずれか:§!\n  §W•§! GDP成長率が §R-2%§! 未満\n  §W•§! 平滑化されたGDP成長率が §R-2%§! 未満\n  §W•§! 月次年率換算GDP成長率が §R-2%§! 未満\n  §W•§! 代替条件: 脆弱な信用状況、ほぼゼロのインフレ、およびマイナスの現金残高"
+ CWIC_POTENTIAL_CRISIS_economic_contraction_HIGH_TRIGGERS:0 "§Y景気収縮 - 高§!\n§g以下のいずれか:§!\n  §W•§! GDP成長率が §R-4%§! 未満\n  §W•§! 平滑化されたGDP成長率が §R-4%§! 未満\n  §W•§! 月次年率換算GDP成長率が §R-4%§! 未満\n  §W•§! 代替条件: 非常に弱いインフレを伴う劣悪な信用状況"
+ CWIC_POTENTIAL_CRISIS_economic_contraction_EXTREME_TRIGGERS:0 "§Y景気収縮 - 極度§!\n§g以下のいずれか:§!\n  §W•§! GDP成長率が §R-6%§! 未満\n  §W•§! 平滑化されたGDP成長率が §R-6%§! 未満\n  §W•§! 月次年率換算GDP成長率が §R-6%§! 未満"
+
+ CWIC_POTENTIAL_CRISIS_inflation_LOW_TRIGGERS:0 "§Yインフレ危機 - 低§!\n§g以下のいずれか:§!\n  §W•§! 月次インフレ率が §Y0.5%§! を超過している\n  §W•§! 闇市場の圧力が §Y25%§! を超過している"
+ CWIC_POTENTIAL_CRISIS_inflation_MEDIUM_TRIGGERS:0 "§Yインフレ危機 - 中§!\n§g以下のいずれか:§!\n  §W•§! 月次インフレ率が §Y1.0%§! を超過している\n  §W•§! 闇市場の圧力が §Y50%§! を超過している\n  §W•§! 通貨ペッグが崩壊している"
+ CWIC_POTENTIAL_CRISIS_inflation_HIGH_TRIGGERS:0 "§Yインフレ危機 - 高§!\n§g以下のいずれか:§!\n  §W•§! 月次インフレ率が §Y2.0%§! を超過している\n  §W•§! 闇市場の圧力が §Y75%§! を超過している\n  §W•§! インフレ率が §Y1.2%§! を超過した状態での通貨ペッグ崩壊"
+ CWIC_POTENTIAL_CRISIS_inflation_EXTREME_TRIGGERS:0 "§Yインフレ危機 - 極度§!\n§g以下のいずれか:§!\n  §W•§! 月次インフレ率が §R3.5%§! を超過している\n  §W•§! 闇市場の圧力が §R85%§! を超過した状態での通貨ペッグ崩壊"
+
+ CWIC_POTENTIAL_CRISIS_deflation_LOW_TRIGGERS:0 "§Yデフレ危機 - 低§!\n§g要件:§!\n  §W•§! 月次インフレ率が §Y0.1%§! 未満\n§gおよび以下のいずれか:§!\n  §W•§! 景気収縮（低）\n  §W•§! 金利が §Y1.10§! を超過している"
+ CWIC_POTENTIAL_CRISIS_deflation_MEDIUM_TRIGGERS:0 "§Yデフレ危機 - 中§!\n§g要件:§!\n  §W•§! 月次インフレ率が §Y0%§! 未満\n§gおよび以下のいずれか:§!\n  §W•§! 景気収縮（中）\n  §W•§! 金利が §Y1.20§! を超過し、かつ信用格付けが §Y6未満§!"
+ CWIC_POTENTIAL_CRISIS_deflation_HIGH_TRIGGERS:0 "§Yデフレ危機 - 高§!\n§g要件:§!\n  §W•§! 月次インフレ率が §R-0.2%§! 未満\n§gおよび以下のいずれか:§!\n  §W•§! 景気収縮（高）\n  §W•§! 金利が §Y1.30§! を超過している"
+ CWIC_POTENTIAL_CRISIS_deflation_EXTREME_TRIGGERS:0 "§Yデフレ危機 - 極度§!\n§gすべての要件:§!\n  §W•§! 月次インフレ率が §R-0.4%§! 未満\n  §W•§! 景気収縮（高）"
+
+ CWIC_POTENTIAL_CRISIS_energy_LOW_TRIGGERS:0 "§Yエネルギー危機 - 低§!\n§g以下のいずれか:§!\n  §W•§! 石油収支が §Y0§! 未満\n  §W•§! 発電能力が限られた状態で、電力消費量が §Y10§! を超過している"
+ CWIC_POTENTIAL_CRISIS_energy_MEDIUM_TRIGGERS:0 "§Yエネルギー危機 - 中§!\n§g以下のいずれか:§!\n  §W•§! 石油収支が §Y-10§! 未満\n  §W•§! 化石燃料・原子力発電能力が最小限の状態で、電力消費量が §Y20§! を超過している"
+ CWIC_POTENTIAL_CRISIS_energy_HIGH_TRIGGERS:0 "§Yエネルギー危機 - 高§!\n§g以下のいずれか:§!\n  §W•§! 石油収支が §Y-15§! 未満\n  §W•§! 主要な化石燃料、原子力、または原子炉の能力がない状態で、電力消費量が §Y30§! を超過している"
+ CWIC_POTENTIAL_CRISIS_energy_EXTREME_TRIGGERS:0 "§Yエネルギー危機 - 極度§!\n§g以下のいずれか:§!\n  §W•§! 石油収支が §Y-20§! 未満\n  §W•§! 主要な発電または合成燃料の能力がない状態で、電力消費量が §Y40§! を超過している"
+
+ CWIC_POTENTIAL_CRISIS_trade_external_shock_LOW_TRIGGERS:0 "§Y対外貿易ショック - 低§!\n§g以下のいずれか:§!\n  §W•§! 市場からの締め出し\n  §W•§! 通貨ペッグの崩壊\n  §W•§! 外貨準備高が §Y3未満§!\n  §W•§! 食料輸入量が国内の食料生産量を上回っている"
+ CWIC_POTENTIAL_CRISIS_trade_external_shock_MEDIUM_TRIGGERS:0 "§Y対外貿易ショック - 中§!\n§g以下のいずれか:§!\n  §W•§! 信用格付けが §Y6未満§! での市場からの締め出し\n  §W•§! 外貨準備高が §Y2未満§! でのペッグ崩壊\n  §W•§! 有意な食料輸入依存度"
+ CWIC_POTENTIAL_CRISIS_trade_external_shock_HIGH_TRIGGERS:0 "§Y対外貿易ショック - 高§!\n§g以下のいずれか:§!\n  §W•§! 市場からの締め出しおよびデフォルト\n  §W•§! 外貨準備高が §Y1未満§! でのペッグ崩壊\n  §W•§! 国内生産を上回る重大な食料輸入依存度"
+ CWIC_POTENTIAL_CRISIS_trade_external_shock_EXTREME_TRIGGERS:0 "§Y対外貿易ショック - 極度§!\n§g以下のいずれか:§!\n  §W•§! 市場からの締め出し、デフォルト、およびペッグ崩壊の同時発生\n  §W•§! 外貨準備高が §R0.5未満§!"
+
+ CWIC_POTENTIAL_CRISIS_financial_credit_LOW_TRIGGERS:0 "§Y金融・信用危機 - 低§!\n§g以下のいずれか:§!\n  §W•§! デフォルト\n  §W•§! 市場からの締め出し\n  §W•§! 信用格付けが §Y6未満§!\n  §W•§! 現金残高が月々の債務返済額を下回っている"
+ CWIC_POTENTIAL_CRISIS_financial_credit_MEDIUM_TRIGGERS:0 "§Y金融・信用危機 - 中§!\n§g以下のいずれか:§!\n  §W•§! デフォルト\n  §W•§! 市場からの締め出し\n  §W•§! 信用格付けが §Y5未満§!\n  §W•§! 外貨準備高が §Y2未満§! でのペッグ崩壊"
+ CWIC_POTENTIAL_CRISIS_financial_credit_HIGH_TRIGGERS:0 "§Y金融・信用危機 - 高§!\n§g以下のいずれか:§!\n  §W•§! 信用格付けが §Y4未満§! でのデフォルト\n  §W•§! 信用格付けが §Y4未満§! での市場からの締め出し\n  §W•§! 闇市場の圧力が §Y60%§! を超過した状態でのペッグ崩壊"
+ CWIC_POTENTIAL_CRISIS_financial_credit_EXTREME_TRIGGERS:0 "§Y金融・信用危機 - 極度§!\n§g以下のいずれか:§!\n  §W•§! 信用格付けが §R3未満§! でのデフォルトおよび市場からの締め出し\n  §W•§! 闇市場の圧力が §R75%§! を超過し、かつ外貨準備高が §Y1未満§!"
+
+ CWIC_POTENTIAL_CRISIS_governance_institutional_LOW_TRIGGERS:0 "§Y統治危機 - 低§!\n§g以下のいずれか:§!\n  §W•§! 不安定度指数が §Y1を超過§!\n  §W•§! 平均分離主義が §Y15を超過§!\n  §W•§! 腐敗度が §Y0.4を超過§!\n  §W•§! 活発な反乱活動"
+ CWIC_POTENTIAL_CRISIS_governance_institutional_MEDIUM_TRIGGERS:0 "§Y統治危機 - 中§!\n§g以下のいずれか:§!\n  §W•§! 不安定度指数が §Y1.5を超過§!\n  §W•§! 平均分離主義が §Y25を超過§!\n  §W•§! 腐敗度が §Y0.6を超過§!\n  §W•§! 不安定度が §Y0.75§! を超過した状態での活発な反乱活動"
+ CWIC_POTENTIAL_CRISIS_governance_institutional_HIGH_TRIGGERS:0 "§Y統治危機 - 高§!\n§g以下のいずれか:§!\n  §W•§! 不安定度指数が §Y2を超過§!\n  §W•§! 平均分離主義が §Y35を超過§!\n  §W•§! 腐敗度が §Y0.8を超過§!\n  §W•§! 分離主義が §Y20§! を超過した状態での活発な反乱活動"
+ CWIC_POTENTIAL_CRISIS_governance_institutional_EXTREME_TRIGGERS:0 "§Y統治危機 - 極度§!\n§g以下のいずれか:§!\n  §W•§! 不安定度指数が §R2.35§! 超過\n  §W•§! 分離主義が §R50§! 超過かつ反乱が活発化\n  §W•§! 汚職が §R0.9§! 超過"
+
+ CWIC_POTENTIAL_CRISIS_crop_failure_LOW_TRIGGERS:0 "§Y凶作 - 低§!\n§g以下のいずれか:§!\n  §W•§! 食糧高騰の国民精神／国情フラグが有効\n  §W•§! 農産物産出補正が §Y85%§! 未満"
+ CWIC_POTENTIAL_CRISIS_crop_failure_MEDIUM_TRIGGERS:0 "§Y凶作 - 中§!\n§g以下のいずれか:§!\n  §W•§! 食糧不足の国民精神／国情フラグが有効\n  §W•§! 農産物産出補正が §Y65%§! 未満"
+ CWIC_POTENTIAL_CRISIS_crop_failure_HIGH_TRIGGERS:0 "§Y凶作 - 高§!\n§g以下のいずれか:§!\n  §W•§! 飢饉の国民精神／国情フラグが有効\n  §W•§! 農産物産出補正が §R45%§! 未満"
+ CWIC_POTENTIAL_CRISIS_crop_failure_EXTREME_TRIGGERS:0 "§Y凶作 - 極度§!\n§g以下のいずれか:§!\n  §W•§! 極度な飢饉の国民精神／国情フラグが有効\n  §W•§! 農産物産出補正が §R25%§! 未満"
+
+ CWIC_POTENTIAL_CRISIS_food_security_famine_LOW_TRIGGERS:0 "§Y食糧安全保障危機 - 低§!\n§g以下のいずれか:§!\n  §W•§! 食糧高騰の国民精神／国情フラグが有効\n  §W•§! 国内食糧生産量が消費需要を下回る\n  §W•§! 食糧ペナルティが §Y0§! 超過"
+ CWIC_POTENTIAL_CRISIS_food_security_famine_MEDIUM_TRIGGERS:0 "§Y食糧安全保障危機 - 中§!\n§g以下のいずれか:§!\n  §W•§! 食糧不足の国民精神／国情フラグが有効\n  §W•§! 食糧収支の総合計が §Rマイナス§!\n  §W•§! 食糧ペナルティが §Y0.2§! 超過"
+ CWIC_POTENTIAL_CRISIS_food_security_famine_HIGH_TRIGGERS:0 "§Y食糧安全保障危機 - 高§!\n§g以下のいずれか:§!\n  §W•§! 飢饉の国民精神／国情フラグが有効\n  §W•§! 食糧ペナルティが §R0.8§! 超過"
+ CWIC_POTENTIAL_CRISIS_food_security_famine_EXTREME_TRIGGERS:0 "§Y食糧安全保障危機 - 極度§!\n§g以下のいずれか:§!\n  §W•§! 極度な飢饉の国民精神／国情フラグが有効\n  §W•§! 食糧ペナルティが §R3§! 超過"
+
+ CWIC_POTENTIAL_CRISIS_stagflation_LOW_TRIGGERS:0 "§Yスタグフレーション - 低§!\n§g必要な条件:§!\n  §W•§! インフレ危機（低）\n  §W•§! 経済収縮（低）"
+ CWIC_POTENTIAL_CRISIS_stagflation_MEDIUM_TRIGGERS:0 "§Yスタグフレーション - 中§!\n§g必要な条件:§!\n  §W•§! インフレ危機（中）\n  §W•§! 経済収縮（中）"
+ CWIC_POTENTIAL_CRISIS_stagflation_HIGH_TRIGGERS:0 "§Yスタグフレーション - 高§!\n§g必要な条件:§!\n  §W•§! インフレ危機（高）\n  §W•§! 経済収縮（高）\n  §W•§! エネルギー危機（中）以上"
+ CWIC_POTENTIAL_CRISIS_stagflation_EXTREME_TRIGGERS:0 "§Yスタグフレーション - 極度§!\n§g必要な条件:§!\n  §W•§! インフレ危機（極度）\n  §W•§! 経済収縮（高）\n  §W•§! エネルギー危機（高）"
+
+ CWIC_POTENTIAL_CRISIS_debt_trap_LOW_TRIGGERS:0 "§Y債務の罠 - 低§!\n§g必要な条件:§!\n  §W•§! 財政危機（低）\n  §W•§! 金融・信用危機（低）"
+ CWIC_POTENTIAL_CRISIS_debt_trap_MEDIUM_TRIGGERS:0 "§Y債務の罠 - 中§!\n§g必要な条件:§!\n  §W•§! 財政危機（中）\n  §W•§! 金融・信用危機（中）"
+ CWIC_POTENTIAL_CRISIS_debt_trap_HIGH_TRIGGERS:0 "§Y債務の罠 - 高§!\n§g必要な条件:§!\n  §W•§! 財政危機（高）\n  §W•§! 金融・信用危機（中）以上\n  §W•§! 貿易ショック（中）以上"
+ CWIC_POTENTIAL_CRISIS_debt_trap_EXTREME_TRIGGERS:0 "§Y債務の罠 - 極度§!\n§g必要な条件:§!\n  §W•§! 財政危機（極度）\n  §W•§! 金融・信用危機（高）\n  §W•§! 貿易ショック（高）"
+
+ CWIC_POTENTIAL_CRISIS_collapse_spiral_LOW_TRIGGERS:0 "§Y崩壊の螺旋 - 低§!\n§g必要な条件:§!\n  §W•§! 統治危機（中）\n  §W•§! 経済収縮（中）\n  §W•§! マクロ経済危機（中）が3つ以上"
+ CWIC_POTENTIAL_CRISIS_collapse_spiral_MEDIUM_TRIGGERS:0 "§Y崩壊の螺旋 - 中§!\n§g必要な条件:§!\n  §W•§! 統治危機（高）\n  §W•§! 経済収縮（中）\n  §W•§! マクロ経済危機（中）が3つ以上"
+ CWIC_POTENTIAL_CRISIS_collapse_spiral_HIGH_TRIGGERS:0 "§Y崩壊の螺旋 - 高§!\n§g必要な条件:§!\n  §W•§! 統治危機（高）\n  §W•§! 経済収縮（高）\n  §W•§! マクロ経済危機（高）が2つ以上"
+ CWIC_POTENTIAL_CRISIS_collapse_spiral_EXTREME_TRIGGERS:0 "§Y崩壊の螺旋 - 極度§!\n§g必要な条件:§!\n  §W•§! 統治危機（極度）\n  §W•§! 経済収縮（高）\n  §W•§! マクロ経済危機（高）が3つ以上"
+
+ CWIC_POTENTIAL_CRISIS_energy_industrial_shock_LOW_TRIGGERS:0 "§Yエネルギー・産業ショック - 低§!\n§g必要な条件:§!\n  §W•§! エネルギー危機（低）\n  §W•§! 経済収縮（低）"
+ CWIC_POTENTIAL_CRISIS_energy_industrial_shock_MEDIUM_TRIGGERS:0 "§Yエネルギー・産業ショック - 中§!\n§g必要な条件:§!\n  §W•§! エネルギー危機（中）\n  §W•§! 経済収縮（中）"
+ CWIC_POTENTIAL_CRISIS_energy_industrial_shock_HIGH_TRIGGERS:0 "§Yエネルギー・産業ショック - 高§!\n§g必要な条件:§!\n  §W•§! エネルギー危機（高）\n  §W•§! 経済収縮（中）\n  §W•§! インフレ危機（中）以上"
+ CWIC_POTENTIAL_CRISIS_energy_industrial_shock_EXTREME_TRIGGERS:0 "§Yエネルギー・産業ショック - 極度§!\n§g必要な条件:§!\n  §W•§! エネルギー危機（極度）\n  §W•§! 経済収縮（高）\n  §W•§! インフレ危機（高）"
+
+ CWIC_POTENTIAL_CRISIS_famine_spiral_LOW_TRIGGERS:0 "§Y飢饉の螺旋 - 低§!\n§g必要な条件:§!\n  §W•§! 凶作（低）\n  §W•§! 食糧安全保障危機（低）"
+ CWIC_POTENTIAL_CRISIS_famine_spiral_MEDIUM_TRIGGERS:0 "§Y飢饉の螺旋 - 中§!\n§g必要な条件:§!\n  §W•§! 凶作（中）\n  §W•§! 食糧安全保障危機（中）"
+ CWIC_POTENTIAL_CRISIS_famine_spiral_HIGH_TRIGGERS:0 "§Y飢饉の螺旋 - 高§!\n§g必要な条件:§!\n  §W•§! 凶作（高）\n  §W•§! 食糧安全保障危機（高）\n  §W•§! 貿易ショック（中）以上"
+ CWIC_POTENTIAL_CRISIS_famine_spiral_EXTREME_TRIGGERS:0 "§Y飢饉の螺旋 - 極度§!\n§g必要な条件:§!\n  §W•§! 凶作（極度）\n  §W•§! 食糧安全保障危機（高）\n  §W•§! 貿易ショック（高）"
+
+ CWIC_POTENTIAL_CRISIS_capital_flight_LOW_TRIGGERS:0 "§Y資本逃避 - 低§!\n§g必要な条件:§!\n  §W•§! 金融・信用危機（低）\n§gかつ、以下のいずれか:§!\n  §W•§! インフレ危機（低）\n  §W•§! 統治危機（低）\n  §W•§! 貿易ショック（低）"
+ CWIC_POTENTIAL_CRISIS_capital_flight_MEDIUM_TRIGGERS:0 "§Y資本逃避 - 中§!\n§g必要な条件:§!\n  §W•§! 金融・信用危機（中）\n§gかつ、以下のいずれか:§!\n  §W•§! インフレ危機（中）\n  §W•§! 統治危機（中）\n  §W•§! 貿易ショック（中）"
+ CWIC_POTENTIAL_CRISIS_capital_flight_HIGH_TRIGGERS:0 "§Y資本逃避 - 高§!\n§g必要な条件:§!\n  §W•§! 金融・信用危機（高）\n§gかつ、以下のいずれか:§!\n  §W•§! インフレ危機（中）\n  §W•§! 統治危機（高）\n  §W•§! 貿易ショック（高）"
+ CWIC_POTENTIAL_CRISIS_capital_flight_EXTREME_TRIGGERS:0 "§Y資本逃避 - 極度§!\n§g必要な条件:§!\n  §W•§! 金融・信用危機（極度）\n§gかつ、以下のいずれか:§!\n  §W•§! インフレ危機（高）\n  §W•§! 統治危機（高）\n  §W•§! 貿易ショック（高）"
+
+ CWIC_POTENTIAL_CRISIS_austerity_trap_LOW_TRIGGERS:0 "§Y緊縮財政の罠 - 低§!\n§g必要な条件:§!\n  §W•§! 財政危機（低）\n  §W•§! 経済収縮（低）\n  §W•§! 緊縮財政の追跡中、またはIMFプログラムへの関与"
+ CWIC_POTENTIAL_CRISIS_austerity_trap_MEDIUM_TRIGGERS:0 "§Y緊縮財政の罠 - 中§!\n§g必要な条件:§!\n  §W•§! 財政危機（中）\n  §W•§! 経済収縮（中）\n  §W•§! 緊縮財政の圧力、またはIMFプログラムへの関与"
+ CWIC_POTENTIAL_CRISIS_austerity_trap_HIGH_TRIGGERS:0 "§Y緊縮財政の罠 - 高§!\n§g必要な条件:§!\n  §W•§! 財政危機（高）\n  §W•§! 経済収縮（中）\n  §W•§! 緊縮財政の圧力、IMFプログラムへの関与、または市場からの締め出し"
+ CWIC_POTENTIAL_CRISIS_austerity_trap_EXTREME_TRIGGERS:0 "§Y緊縮財政の罠 - 極度§!\n§g必要な条件:§!\n  §W•§! 財政危機（極度）\n  §W•§! 経済収縮（高）\n  §W•§! IMFプログラムへの関与、または市場からの締め出し"
+
+ CWIC_POTENTIAL_CRISIS_resource_curse_LOW_TRIGGERS:0 "§Y資源の呪い - 低§!\n§g必要な条件:§!\n  §W•§! 一次産品依存、または外資系多国籍企業（MNC）の存在\n  §W•§! 統治危機（低）\n  §W•§! エネルギー・貿易の変動性（低）\n  §W•§! レント収入経済チェックが §Y45%§! 超過の場合も対象"
+ CWIC_POTENTIAL_CRISIS_resource_curse_MEDIUM_TRIGGERS:0 "§Y資源の呪い - 中§!\n§g必要な条件:§!\n  §W•§! 統治危機（中）\n  §W•§! レント収入経済チェックが §Y55%§! 超過\n  §W•§! 一次産品収入、または多国籍企業の存在\n  §W•§! エネルギー・貿易の変動性（中）"
+ CWIC_POTENTIAL_CRISIS_resource_curse_HIGH_TRIGGERS:0 "§Y資源の呪い - 高§!\n§g必要な条件:§!\n  §W•§! 統治危機（高）\n  §W•§! レント収入経済チェックが §Y60%§! 超過\n  §W•§! 外資系多国籍企業の存在感がより高いこと\n  §W•§! エネルギー・貿易の変動性（高）"
+ CWIC_POTENTIAL_CRISIS_resource_curse_EXTREME_TRIGGERS:0 "§Y資源の呪い - 極度§!\n§g必要な条件:§!\n  §W•§! 統治危機（極度）\n  §W•§! レント収入経済チェックが §R75%§! 超過\n  §W•§! 主要な外資系多国籍企業の存在\n  §W•§! エネルギー・貿易の変動性（高）"
+
+ CWIC_POTENTIAL_CRISIS_militarized_economy_lock_in_LOW_TRIGGERS:0 "§Y軍事化経済の固定化 - 低§!\n§g必要な条件:§!\n  §W•§! 統治危機（低）\n  §W•§! 貿易・エネルギー危機（低）\n  §W•§! 軍事負担が §YGDP比4%§! 超過、または戦時経済体制への移行"
+ CWIC_POTENTIAL_CRISIS_militarized_economy_lock_in_MEDIUM_TRIGGERS:0 "§Y軍事化経済の固定化 - 中§!\n§g必要な条件:§!\n  §W•§! 統治危機（中）\n  §W•§! 貿易・エネルギー危機（中）\n  §W•§! 軍事負担が §YGDP比6%§! 超過、または戦時経済体制への移行"
+ CWIC_POTENTIAL_CRISIS_militarized_economy_lock_in_HIGH_TRIGGERS:0 "§Y軍事化経済の固定化 - 高§!\n§g必要な条件:§!\n  §W•§! 統治危機（高）\n  §W•§! 貿易・エネルギー危機（高）\n  §W•§! 軍事負担が §YGDP比8%§! 超過、または戦時経済体制への移行"
+ CWIC_POTENTIAL_CRISIS_militarized_economy_lock_in_EXTREME_TRIGGERS:0 "§Y軍事化経済の固定化 - 極度§!\n§g必要な条件:§!\n  §W•§! 統治危機（極度）\n  §W•§! 貿易・エネルギー危機（高）\n  §W•§! 軍事負担が §RGDP比10%§! 超過、戦時経済体制への移行、または活発な反乱"
+
+ CWIC_POTENTIAL_CRISIS_NO_TRIGGER_TEXT:0 "§R利用可能なトリガーデータがありません。§!"
+
+ CWIC_ACTIVE_CRISIS_fiscal_LOW_DESC:0 "§Y重要度: 低§!\n政府財政はますます圧迫されつつある。増大する義務的支出と財政柔軟性の低下により、投資や長期的な計画立案に制限が生じ始めている。"
+ CWIC_ACTIVE_CRISIS_fiscal_MEDIUM_DESC:0 "§Y重要度: 中§!\n予算の圧迫が国家の遂行能力をますます制限している。債務負担や財政上の義務が膨らむにつれて、公的支出の選択肢はより困難なものとなっている。"
+ CWIC_ACTIVE_CRISIS_fiscal_HIGH_DESC:0 "§O深刻度：高§!\n政府の財政状況が経済安定に対する重大な脅威となっています。債務返済に利用可能な資源が消費されているため、不可欠な投資が遅れています。"
+ CWIC_ACTIVE_CRISIS_fiscal_EXTREME_DESC:0 "§R深刻度：極端§!\n国家は深刻な財政破綻に直面しています。財政義務が公的財政を圧迫し、経済および政治的安定の双方を脅かしています。"
+
+ CWIC_ACTIVE_CRISIS_economic_contraction_LOW_DESC:0 "§Y深刻度：低§!\n経済成長が鈍化し、投資家心理が弱まっています。企業や消費者の間で慎重姿勢が強まっています。"
+ CWIC_ACTIVE_CRISIS_economic_contraction_MEDIUM_DESC:0 "§Y深刻度：中§!\n生産、雇用、投資の減少に伴い、経済が縮小しています。経済の勢いは複数のセクターでマイナスに転じています。"
+ CWIC_ACTIVE_CRISIS_economic_contraction_HIGH_DESC:0 "§O深刻度：高§!\n深刻な景気後退が進行中です。生産高の低下と労働参加率の低下により、広範な経済的困窮が生じています。"
+ CWIC_ACTIVE_CRISIS_economic_contraction_EXTREME_DESC:0 "§R深刻度：極端§!\n経済が崩壊状態にあります。生産活動が急激に縮小しており、回復には大規模な構造的介入が必要となります。"
+
+ CWIC_ACTIVE_CRISIS_inflation_LOW_DESC:0 "§Y深刻度：低§!\n物価が通常より速いペースで上昇しており、購買力の低下と経済全体のコスト増加を招いています。"
+ CWIC_ACTIVE_CRISIS_inflation_MEDIUM_DESC:0 "§Y深刻度：中§!\nインフレが重要な経済懸念となりつつあります。家計や企業は、急激な物価上昇への適応に苦慮しています。"
+ CWIC_ACTIVE_CRISIS_inflation_HIGH_DESC:0 "§O深刻度：高§!\n持続的なインフレが投資決定をゆがめ、通貨への信頼を損なっています。経済計画の策定がますます困難になっています。"
+ CWIC_ACTIVE_CRISIS_inflation_EXTREME_DESC:0 "§R深刻度：極端§!\nハイパーインフレが経済を不安定化させています。通貨価値が急速に低下し、通常の市場活動が崩壊しつつあります。"
+
+ CWIC_ACTIVE_CRISIS_deflation_LOW_DESC:0 "§Y深刻度：低§!\n物価の下落により、消費者や企業の支出見送りが促されています。経済活動が減速し始めています。"
+ CWIC_ACTIVE_CRISIS_deflation_MEDIUM_DESC:0 "§Y深刻度：中§!\nデフレ圧力が投資を減少させ、経済成長を押し下げています。企業の間で事業拡大に対する消極姿勢が強まっています。"
+ CWIC_ACTIVE_CRISIS_deflation_HIGH_DESC:0 "§O深刻度：高§!\n深刻なデフレサイクルが定着しつつあります。物価下落、需要の低迷、投資の減少が互いに悪影響を及ぼしています。"
+ CWIC_ACTIVE_CRISIS_deflation_EXTREME_DESC:0 "§R深刻度：極端§!\n経済が破壊的なデフレ・スパイラルに陥っています。生産、投資、消費者信頼感が同時に崩壊しつつあります。"
+
+ CWIC_ACTIVE_CRISIS_energy_LOW_DESC:0 "§Y深刻度：低§!\nエネルギー供給が逼迫しつつあり、経済全体のコスト増と効率低下を招いています。"
+ CWIC_ACTIVE_CRISIS_energy_MEDIUM_DESC:0 "§Y深刻度：中§!\n恒常的なエネルギー不足が工業生産を混乱させ、経済成長を制限しています。"
+ CWIC_ACTIVE_CRISIS_energy_HIGH_DESC:0 "§O深刻度：高§!\n大規模なエネルギー不足が産業とインフラの両方を制約しています。経済活動はエネルギーの供給状況に大きく左右されるようになっています。"
+ CWIC_ACTIVE_CRISIS_energy_EXTREME_DESC:0 "§R深刻度：極端§!\n国家のエネルギーシステムが危機に瀕しています。広範な不足が生産、輸送、経済の安定を深刻に損なっています。"
+
+ CWIC_ACTIVE_CRISIS_trade_external_shock_LOW_DESC:0 "§Y深刻度：低§!\n貿易フローの混乱が国内市場に影響を及ぼし始めています。輸出入の信頼性が低下しています。"
+ CWIC_ACTIVE_CRISIS_trade_external_shock_MEDIUM_DESC:0 "§Y深刻度：中§!\n貿易の混乱により、主要な商品や市場へのアクセスが制限されています。経済パフォーマンスは外部環境による制約を強めています。"
+ CWIC_ACTIVE_CRISIS_trade_external_shock_HIGH_DESC:0 "§O深刻度：高§!\n大規模な貿易ショックが国内の生産と投資に打撃を与えています。サプライチェーンの不安定化が進んでいます。"
+ CWIC_ACTIVE_CRISIS_trade_external_shock_EXTREME_DESC:0 "§R深刻度：極端§!\n国の対外経済関係が崩壊しました。貿易の混乱は現在、国家の安定に対する重大な脅威となっています。"
+
+ CWIC_ACTIVE_CRISIS_financial_credit_LOW_DESC:0 "§Y深刻度：低§!\n資金調達が厳しくなりつつあります。投資および融資活動が減速し始めています。"
+ CWIC_ACTIVE_CRISIS_financial_credit_MEDIUM_DESC:0 "§Y深刻度：中§!\n信用市場の緊張が高まっています。企業や個人にとって資金調達の確保がより困難になっています。"
+ CWIC_ACTIVE_CRISIS_financial_credit_HIGH_DESC:0 "§O深刻度：高§!\n金融システムが激しい圧力にさらされています。融資活動が急減し、投資が悪化しています。"
+ CWIC_ACTIVE_CRISIS_financial_credit_EXTREME_DESC:0 "§R深刻度：極端§!\n金融システムが危機に陥っています。信用フローがほぼ停止し、経済全体を脅かしています。"
+
+ CWIC_ACTIVE_CRISIS_governance_institutional_LOW_DESC:0 "§Y深刻度：低§!\n制度的有効性が低下しています。政治的および行政的脆弱性が目立つようになっています。"
+ CWIC_ACTIVE_CRISIS_governance_institutional_MEDIUM_DESC:0 "§Y深刻度：中§!\n統治上の問題により、経済的および社会的課題に対処する国家の能力が損なわれています。"
+ CWIC_ACTIVE_CRISIS_governance_institutional_HIGH_DESC:0 "§O深刻度：高§!\n制度の機能不全により、国家の能力が大幅に低下しています。政府に対する国民の信頼が失われつつあります。"
+ CWIC_ACTIVE_CRISIS_governance_institutional_EXTREME_DESC:0 "§R深刻度：極端§!\n国家は深刻な統治危機に直面しています。諸機関は権威と基本的な行政機能を維持するのに苦闘しています。"
+
+ CWIC_ACTIVE_CRISIS_crop_failure_LOW_DESC:0 "§Y深刻度::低§!\n農業生産高が予想水準を下回りました。食料市場に圧力がかかり始めています。"
+ CWIC_ACTIVE_CRISIS_crop_failure_MEDIUM_DESC:0 "§Y深刻度：中§!\n甚大な作物被害により食料供給が減少し、農村部の経済的ストレスが増大しています。"
+ CWIC_ACTIVE_CRISIS_crop_failure_HIGH_DESC:0 "§O深刻度：高§!\n農業生産が深刻な打撃を受けています。食料供給と農村部の生活が多大なプレッシャーにさらされています。"
+ CWIC_ACTIVE_CRISIS_crop_failure_EXTREME_DESC:0 "§R深刻度：極端§!\n壊滅的な農業崩壊が進行中です。食料生産が危険なほど低い水準まで落ち込んでいます。"
+
+ CWIC_ACTIVE_CRISIS_food_security_famine_LOW_DESC:0 "§Y深刻度：低§!\n食料の安定供給が揺らいでいます。物価上昇と供給圧力が消費者に影響を与えています。"
+ CWIC_ACTIVE_CRISIS_food_security_famine_MEDIUM_DESC:0 "§Y深刻度：中§!\n食料不足が経済的生産性と社会的安定に影響を及ぼし始めています。"
+ CWIC_ACTIVE_CRISIS_food_security_famine_HIGH_DESC:0 "§O深刻度：高§!\n人口の大部分が十分な食料の確保に苦しんでいます。経済および社会情勢が急速に悪化しています。"
+ CWIC_ACTIVE_CRISIS_food_security_famine_EXTREME_DESC:0 "§R深刻度：極端§!\n国家は深刻な飢饉の危機に見舞われています。食料不足は国家の存続に対する中心的な脅威となりつつあります。"
+
+ CWIC_ACTIVE_CRISIS_stagflation_LOW_DESC:0 "§Y深刻度：低§!\n経済成長が弱まる一方でインフレが高止まりしています。政策立案者は安定と成長のバランスを取ることに困難を増しています。"
+ CWIC_ACTIVE_CRISIS_stagflation_MEDIUM_DESC:0 "§Y深刻度：中§!\nインフレと停滞が互いを悪化させています。消費者と企業の双方が経済状況の悪化に直面しています。"
+ CWIC_ACTIVE_CRISIS_stagflation_HIGH_DESC:0 "§O深刻度：高§!\n持続的なインフレと経済の弱さが相まって、回復が深刻に制限されています。従来の政策手段の効果が薄れています。"
+ CWIC_ACTIVE_CRISIS_stagflation_EXTREME_DESC:0 "§R深刻度：極端§!\n経済は根深いスタグフレーションに陥っています。成長が停滞する一方でインフレが安定を脅かし続けています。"
+
+ CWIC_ACTIVE_CRISIS_debt_trap_LOW_DESC:0 "§Y深刻度：低§!\n債務負担が経済の柔軟性を制限し始めています。既存の義務の履行により多くの資源が割かれています。"
+ CWIC_ACTIVE_CRISIS_debt_trap_MEDIUM_DESC:0 "§Y深刻度：中§!\n債務コストの上昇が投資を圧迫し、長期的な成長ポテンシャルを低下させています。"
+ CWIC_ACTIVE_CRISIS_debt_trap_HIGH_DESC:0 "§O深刻度：高§!\n債務返済の必要性により、生産的な支出が圧迫されています。経済の立て直しがますます困難になっています。"
+ CWIC_ACTIVE_CRISIS_debt_trap_EXTREME_DESC:0 "§R深刻度：極端§!\n経済が持続不可能な債務負担に捕らわれています。金融の安定と発展の双方が深刻な脅威にさらされています。"
+
+ CWIC_ACTIVE_CRISIS_collapse_spiral_LOW_DESC:0 "§Y低度の深刻度§!\n複数の危機が相互に連鎖し始めている。経済および体制のレジリエンス（回復力）が低下している。"
+ CWIC_ACTIVE_CRISIS_collapse_spiral_MEDIUM_DESC:0 "§Y中度の深刻度§!\n相互に関連する危機が国家の衰退を加速させている。大規模な介入がなければ、回復はますます困難になりつつある。"
+ CWIC_ACTIVE_CRISIS_collapse_spiral_HIGH_DESC:0 "§OH高度の深刻度§!\n経済的、政治的、社会的失策が互いに悪影響を及ぼし合っている。国家は状況を安定させる能力を失いつつある。"
+ CWIC_ACTIVE_CRISIS_collapse_spiral_EXTREME_DESC:0 "§R極度の深刻度§!\n国家はシステミック・コラプス（体系的崩壊）を経験している。複数の重要なシステムが同時に崩壊しつつある。"
+
+ CWIC_ACTIVE_CRISIS_energy_industrial_shock_LOW_DESC:0 "§Y低度の深刻度§!\nエネルギー不足が工場、交通、産業計画に支障をきたし始めている。生産自体は継続しているものの、効率低下が拡大している。"
+ CWIC_ACTIVE_CRISIS_energy_industrial_shock_MEDIUM_DESC:0 "§Y中度の深刻度§!\n信頼性の低いエネルギー供給によって産業活動が制約されている。建設、製造、物流の混乱リスクが高まっている。"
+ CWIC_ACTIVE_CRISIS_energy_industrial_shock_HIGH_DESC:0 "§O深刻な度合い§!\nエネルギー不足が重大な産業ショックを引き起こしています。持続的な供給制約により、生産、投資、経済の協調が急速に悪化しています。"
+ CWIC_ACTIVE_CRISIS_energy_industrial_shock_EXTREME_DESC:0 "§R極端な度合い§!\nエネルギー破綻によって産業経済が麻痺しています。生産チェーンが崩壊しつつあり、回復には大規模なエネルギーシステムの安定化が必要となります。"
+
+ CWIC_ACTIVE_CRISIS_famine_spiral_LOW_DESC:0 "§Y軽度§!\n食糧不足がより広範な経済の弱体化と連動し始めています。生産性と安定性の双方が損なわれ始めています。"
+ CWIC_ACTIVE_CRISIS_famine_spiral_MEDIUM_DESC:0 "§Y中等度§!\n食糧難が経済の衰退を加速させています。不足は労働生産性を低下させ、社会秩序への圧力を増大させています。"
+ CWIC_ACTIVE_CRISIS_famine_spiral_HIGH_DESC:0 "§O深刻な度合い§!\n食糧危機が自己増殖的になっています。飢餓、不安定化、経済の崩壊が互いに悪影響を及ぼし合っています。"
+ CWIC_ACTIVE_CRISIS_famine_spiral_EXTREME_DESC:0 "§R極端な度合い§!\n壊滅的な飢餓の連鎖が進行中です。食糧難が労働力の喪失、社会の崩壊、そして深刻な経済崩壊を引き起こしています。"
+
+ CWIC_ACTIVE_CRISIS_capital_flight_LOW_DESC:0 "§Y軽度§!\n投資家が国外への資金逃避を開始しています。信認の低下に伴い、国内投資が弱まっています。"
+ CWIC_ACTIVE_CRISIS_capital_flight_MEDIUM_DESC:0 "§Y中等度§!\n資本流出が加速しています。企業や金融機関は国内経済への資金維持をますます敬遠するようになっています。"
+ CWIC_ACTIVE_CRISIS_capital_flight_HIGH_DESC:0 "§O深刻な度合い§!\n大規模な資本逃避が投資を枯渇させ、金融の安定を損なっています。信認の崩壊により回復が困難になりつつあります。"
+ CWIC_ACTIVE_CRISIS_capital_flight_EXTREME_DESC:0 "§R極端な度合い§!\n破滅的なペースで資本が逃避しています。経済の投資が枯渇し、金融管理能力が急速に悪化しています。"
+
+ CWIC_ACTIVE_CRISIS_austerity_trap_LOW_DESC:0 "§Y軽度§!\n財政健全化が成長を抑制し始めています。予算安定化の取り組みが投資と需要を鈍化させています。"
+ CWIC_ACTIVE_CRISIS_austerity_trap_MEDIUM_DESC:0 "§Y中等度§!\n緊縮財政が経済回復の重荷となっています。安定回復を目的とした削減が、生産性と経済の勢いをも弱めています。"
+ CWIC_ACTIVE_CRISIS_austerity_trap_HIGH_DESC:0 "§O深刻な度合い§!\n経済は財政的圧力と景気収縮の板挟みに陥っています。緊縮策は信認の回復に失敗する一方で、景気後退を深刻化させています。"
+ CWIC_ACTIVE_CRISIS_austerity_trap_EXTREME_DESC:0 "§R極端な度合い§!\n過度な緊縮財政が逆効果となっています。公的支出の削減が成長を崩壊させ、安定性を損ない、意味のある回復を阻んでいます。"
+
+ CWIC_ACTIVE_CRISIS_resource_curse_LOW_DESC:0 "§Y軽度§!\n資源採掘依存が経済全体をゆがめ始めています。資源収入が多様化を阻み、レント追求行動を強化しています。"
+ CWIC_ACTIVE_CRISIS_resource_curse_MEDIUM_DESC:0 "§Y中等度§!\n経済は資源レントに依存する傾向を強めています。生産的発展、研究開発、制度の質が損なわれています。"
+ CWIC_ACTIVE_CRISIS_resource_curse_HIGH_DESC:0 "§O深刻な度合い§!\n資源依存が構造的な弱点となっています。資源による富が汚職、ボラティリティ、多様化の欠如を助長しています。"
+ CWIC_ACTIVE_CRISIS_resource_curse_EXTREME_DESC:0 "§R極端な度合い§!\n国家は資源依存の罠に深く陥っています。制度、イノベーション、そしてバランスの取れた発展が資源レントのために犠牲にされています。"
+
+ CWIC_ACTIVE_CRISIS_militarized_economy_lock_in_LOW_DESC:0 "§Y軽度§!\n軍事的優先事項が民間活動を圧迫し始めています。軍需生産は強化されるものの、民需の効率性は低下しています。"
+ CWIC_ACTIVE_CRISIS_militarized_economy_lock_in_MEDIUM_DESC:0 "§Y中等度§!\n経済はますます軍事の要請を中心に組織されています。民間への投資、研究、生産性が抑制されています。"
+ CWIC_ACTIVE_CRISIS_militarized_economy_lock_in_HIGH_DESC:0 "§O深刻な度合い§!\n軍事化が経済に深く組み込まれています。軍事生産が拡大する一方で、民間の発展や長期的なレジリエンスは低下しています。"
+ CWIC_ACTIVE_CRISIS_militarized_economy_lock_in_EXTREME_DESC:0 "§R極端な度合い§!\n経済は永続的な軍事化に固定されています。軍事能力を維持するため、民間の成長、イノベーション、生活水準が犠牲にされています。"
+
+ CWIC_ACTIVE_CRISIS_NO_DESCRIPTION:0 "§R説明はありません。§!"
+
+
+ CWIC_POTENTIAL_CRISIS_FISCAL_DESC:0 "§R政府財政が持続不可能になったときに財政危機が発生します。過度な財政赤字、債務負担、または債務返済コストにより、国家の開発資金調達や課題への対応能力が低下します。"
+
+ CWIC_POTENTIAL_CRISIS_ECONOMIC_CONTRACTION_DESC:0 "§R経済収縮は経済活動の低下を示します。生産、投資、雇用の落ち込みは、成長を縮小させ、国家の繁栄を弱める可能性があります。"
+
+ CWIC_POTENTIAL_CRISIS_INFLATION_DESC:0 "§Rインフレは、経済全体で物価が持続的に上昇するときに発生します。適度なインフレは成長を伴うことがありますが、過度なインフレは購買力と経済の安定を損ないます。"
+
+ CWIC_POTENTIAL_CRISIS_DEFLATION_DESC:0 "§Rデフレは、経済全体で物価が下落するときに発生します。持続的なデフレは投資と消費を抑制し、しばしば景気減速を悪化させます。"
+
+ CWIC_POTENTIAL_CRISIS_ENERGY_DESC:0 "§Rエネルギー危機は、エネルギー需要が供給可能量を上回るときに発生します。産業生産、輸送、そして経済成長のすべてが安定したエネルギーの確保に深く依存しています。"
+
+ CWIC_POTENTIAL_CRISIS_TRADE_EXTERNAL_SHOCK_DESC:0 "§R対外貿易ショックは、国際市場、輸入、輸出、または外国為替システムが混乱したときに発生します。貿易依存度の高い経済ほど特に脆弱です。"
+
+ CWIC_POTENTIAL_CRISIS_FINANCIAL_CREDIT_DESC:0 "§R信用危機は、資金調達へのアクセスが制限されたときに発生します。脆弱な銀行システム、デフォルト、金融不安定性は投資と経済成長を著しく低下させる可能性があります。"
+
+ CWIC_POTENTIAL_CRISIS_GOVERNANCE_INSTITUTIONAL_DESC:0 "§R統治危機は、制度が有効性や正当性を失うときに発生します。腐敗、分離主義、反乱、そして不安定さは国家の統治能力を損なう可能性があります。"
+
+ CWIC_POTENTIAL_CRISIS_CROP_FAILURE_DESC:0 "§R凶作は農業生産における重大な混乱を表します。干ばつ、紛争、環境破壊、または不作は食糧生産と農村収入を減少させる可能性があります。"
+
+ CWIC_POTENTIAL_CRISIS_FOOD_SECURITY_FAMINE_DESC:0 "§R食糧安全保障危機は、国民が十分な食料供給の確保に苦しむときに発生します。持続的な不足は生産性を低下させ、不安定性を高め、飢餓を引き起こす可能性があります。"
+
+ CWIC_POTENTIAL_CRISIS_STAGFLATION_DESC:0 "§Rスタグフレーションは、低成長と持続的なインフレが同時に発生する現象です。一方の問題に対処する政策がもう一方を悪化させることが多いため、解決が非常に困難です。"
+
+ CWIC_POTENTIAL_CRISIS_DEBT_TRAP_DESC:0 "§R債務の罠は、債務負担が肥大化し、投資、成長、経済的柔軟性を制限するようになったときに発生します。開発ではなく債務返済に資源がますます割かれるようになります。"
+
+ CWIC_POTENTIAL_CRISIS_COLLAPSE_SPIRAL_DESC:0 "§R崩壊の連鎖は、複数の危機が互いを増幅し合うときに発生します。経済、政治、社会の問題が複雑に絡み合い、回復をますます困難にします。"
+
+ CWIC_POTENTIAL_CRISIS_ENERGY_INDUSTRIAL_SHOCK_DESC:0 "§Rエネルギー・産業ショックは、エネルギー不足が産業生産に大きな混乱をもたらすときに発生します。製造業、インフラ、投資がますます制約を受けます。"
+
+ CWIC_POTENTIAL_CRISIS_FAMINE_SPIRAL_DESC:0 "§R飢餓の連鎖は、食糧不足がより広範な経済の衰退を加速させるときに発生します。生産性の低下と不安定性の悪化が食糧危機をさらに深刻化させます。"
+
+ CWIC_POTENTIAL_CRISIS_CAPITAL_FLIGHT_DESC:0 "§R資本逃避は、投資家が資金や資産を海外へ移動させるときに発生します。投資の減少は経済成長を弱め、金融システムを不安定化させる可能性があります。"
+
+ CWIC_POTENTIAL_CRISIS_AUSTERITY_TRAP_DESC:0 "§R緊縮の罠は、歳出削減を通じて財政安定を取り戻そうとする取り組みが成長を抑圧し、経済状況を悪化させるときに発生します。"
+
+ CWIC_POTENTIAL_CRISIS_RESOURCE_CURSE_DESC:0 "§R資源の呪いは、資源採掘産業への過度な依存によって引き起こされる経済の歪みを指します。資源の富は多様化を阻み、制度を弱体化させる可能性があります。"
+
+ CWIC_POTENTIAL_CRISIS_MILITARIZED_ECONOMY_LOCK_IN_DESC:0 "§R軍事化された経済は、軍事生産と支出に深く依存するようになります。防衛生産が拡大する一方、民間の発展や長期的な経済のレジリエンスはしばしば損なわれます。"
+
+ CWIC_POTENTIAL_CRISIS_UNKNOWN_DESC:0 "§Rこの危機タイプに関する情報はありません。"
+
+ CWIC_ACTIVE_CRISIS_TOOLTIP:0 "§Y[CWIC_ACTIVE_CRISIS_TITLE]§!\n§g深刻度:§! [CWIC_ACTIVE_CRISIS_SEVERITY]\n\n§Y次の深刻度への移行条件:§!\n[CWIC_ACTIVE_CRISIS_NEXT_SEVERITY_TRIGGERS]\n\n§Y現在の効果:§!\n[CWIC_ACTIVE_CRISIS_CURRENT_EFFECTS]\n\n§Y現在の状況:§!\n[CWIC_ACTIVE_CRISIS_DESCRIPTION]"
+ CWIC_ACTIVE_CRISIS_NO_HIGHER_SEVERITY:0 "§Rこの危機はすでに最高深刻度に達しています。§!"
+ CWIC_ACTIVE_CRISIS_NO_NEXT_TRIGGER_DATA:0 "§R次の深刻度への移行トリガーデータはありません。§!"
+ CWIC_ACTIVE_CRISIS_NO_EFFECT_DATA:0 "§R効果データはありません。§!"
+
+ CWIC_POTENTIAL_CRISIS_TOOLTIP:0 "§Y[CWIC_POTENTIAL_CRISIS_TITLE]§!\n\n§Y概要:§!\n[CWIC_POTENTIAL_CRISIS_DESCRIPTION]\n\n§Y低深刻度の要件:§!\n[CWIC_POTENTIAL_CRISIS_LOW_TRIGGERS]\n\n§Y低深刻度の効果:§!\n[CWIC_POTENTIAL_CRISIS_LOW_EFFECTS]"
+ CWIC_POTENTIAL_CRISIS_NO_EFFECT_DATA:0 "§R効果データはありません。§!"
+
+ cwic_crisis_fiscal_low_effects_tt:0 "  §W•§! 政治力獲得: §R-0.03§!\n  §W•§! 安定度: §R-2%§!\n  §W•§! 消費財工場ファクター: §R+1%§!"
+ cwic_crisis_fiscal_medium_effects_tt:0 "  §W•§! 政治力獲得: §R-0.06§!\n  §W•§! 安定度: §R-4%§!\n  §W•§! 民需工場係数: §R+3%§!"
+ cwic_crisis_fiscal_high_effects_tt:0 "  §W•§! 政治力獲得: §R-0.1§!\n  §W•§! 安定度: §R-7%§!\n  §W•§! 民需工場係数: §R+6%§!\n  §W•§! 民需工場建設速度: §R-10%§!"
+ cwic_crisis_fiscal_extreme_effects_tt:0 "  §W•§! 政治力獲得: §R-0.15§!\n  §W•§! 安定度: §R-12%§!\n  §W•§! 民需工場係数: §R+10%§!\n  §W•§! 民需工場建設速度: §R-20%§!"
+ cwic_crisis_economic_contraction_low_effects_tt:0 "  §W•§! オフィスパーク収入: §R-3%§!\n  §W•§! 労働力比率: §R-1%§!\n  §W•§! 生産性: §R-2.5%§!\n  §W•§! 民需工場建設速度: §R-3%§!\n  §W•§! 安定度: §R-1%§!"
+ cwic_crisis_economic_contraction_medium_effects_tt:0 "  §W•§! オフィスパーク収入: §R-10%§!\n  §W•§! 労働力比率: §R-2%§!\n  §W•§! 生産性: §R-5%§!\n  §W•§! 民需工場建設速度: §R-6%§!\n  §W•§! 安定度: §R-3%§!"
+ cwic_crisis_economic_contraction_high_effects_tt:0 "  §W•§! オフィスパーク収入: §R-15%§!\n  §W•§! 労働力比率: §R-4%§!\n  §W•§! 生産性: §R-10%§!\n  §W•§! 民需工場建設速度: §R-10%§!\n  §W•§! 安定度: §R-5%§!\n  §W•§! 工場生産力: §R-3%§!"
+ cwic_crisis_economic_contraction_extreme_effects_tt:0 "  §W•§! オフィスパーク収入: §R-20%§!\n  §W•§! 労働力比率: §R-7%§!\n  §W•§! 生産性: §R-15%§!\n  §W•§! 民需工場建設速度: §R-15%§!\n  §W•§! 安定度: §R-8%§!\n  §W•§! 工場生産力: §R-6%§!"
+ cwic_crisis_inflation_low_effects_tt:0 "  §W•§! 民需工場係数: §R+2.5%§!\n  §W•§! 賃金: §G+2%§!\n  §W•§! 安定度: §R-2%§!"
+ cwic_crisis_inflation_medium_effects_tt:0 "  §W•§! 民需工場係数: §R+5%§!\n  §W•§! 賃金: §G+5%§!\n  §W•§! 安定度: §R-5%§!\n  §W•§! オフィスパーク収入: §R-5%§!"
+ cwic_crisis_inflation_high_effects_tt:0 "  §W•§! 民需工場係数: §R+10%§!\n  §W•§! 賃金: §G+8%§!\n  §W•§! 安定度: §R-7.5%§!\n  §W•§! オフィスパーク収入: §R-10%§!\n  §W•§! 民需工場建設速度: §R-3%§!\n  §W•§! 最大生産効率: §R-10%§!"
+ cwic_crisis_inflation_extreme_effects_tt:0 "  §W•§! 民需工場係数: §R+15%§!\n  §W•§! 賃金: §G+12%§!\n  §W•§! 安定度: §R-15%§!\n  §W•§! オフィスパーク収入: §R-15%§!\n  §W•§! 民需工場建設速度: §R-6%§!\n  §W•§! 最大生産効率: §R-15%§!"
+ cwic_crisis_deflation_low_effects_tt:0 "  §W•§! オフィスパーク収入: §R-2%§!\n  §W•§! 民需工場建設速度: §R-2%§!\n  §W•§! 生産性: §R-1%§!\n  §W•§! 賃金: §R-1%§!"
+ cwic_crisis_deflation_medium_effects_tt:0 "  §W•§! オフィスパーク収入: §R-5%§!\n  §W•§! 民需工場建設速度: §R-5%§!\n  §W•§! 生産性: §R-3%§!\n  §W•§! 賃金: §R-5%§!\n  §W•§! 安定度: §R-1%§!"
+ cwic_crisis_deflation_high_effects_tt:0 "  §W•§! オフィスパーク収入: §R-9%§!\n  §W•§! 民需工場建設速度: §R-8%§!\n  §W•§! 生産性: §R-5%§!\n  §W•§! 賃金: §R-10%§!\n  §W•§! 安定度: §R-3%§!\n  §W•§! 工場生産力: §R-2%§!"
+ cwic_crisis_deflation_extreme_effects_tt:0 "  §W•§! オフィスパーク収入: §R-15%§!\n  §W•§! 民需工場建設速度: §R-15%§!\n  §W•§! 生産性: §R-10%§!\n  §W•§! 賃金: §R-15%§!\n  §W•§! 安定度: §R-5%§!\n  §W•§! 工場生産力: §R-5%§!"
+ cwic_crisis_energy_low_effects_tt:0 "  §W•§! 生産性: §R-3%§!\n  §W•§! 工場生産力: §R-3%§!\n  §W•§! 民需工場建設速度: §R-2%§!"
+ cwic_crisis_energy_medium_effects_tt:0 "  §W•§! 生産性: §R-6%§!\n  §W•§! 工場生産力: §R-7%§!\n  §W•§! 民需工場建設速度: §R-5%§!\n  §W•§! オフィスパーク収入: §R-2%§!"
+ cwic_crisis_energy_high_effects_tt:0 "  §W•§! 生産性: §R-10%§!\n  §W•§! 工場生産力: §R-12%§!\n  §W•§! 民需工場建設速度: §R-8%§!\n  §W•§! オフィスパーク収入: §R-4%§!\n  §W•§! 安定度: §R-2%§!"
+ cwic_crisis_energy_extreme_effects_tt:0 "  §W•§! 生産性: §R-15%§!\n  §W•§! 工場生産力: §R-18%§!\n  §W•§! 民需工場建設速度: §R-12%§!\n  §W•§! オフィスパーク収入: §R-7%§!\n  §W•§! 安定度: §R-5%§!"
+ cwic_crisis_trade_external_shock_low_effects_tt:0 "  §W•§! オフィスパーク収入: §R-3%§!\n  §W•§! 生産性: §R-2%§!\n  §W•§! 民需工場建設速度: §R-2%§!"
+ cwic_crisis_trade_external_shock_medium_effects_tt:0 "  §W•§! オフィスパーク収入: §R-7%§!\n  §W•§! 生産性: §R-5%§!\n  §W•§! 民需工場建設速度: §R-4%§!\n  §W•§! 工場生産力: §R-3%§!"
+ cwic_crisis_trade_external_shock_high_effects_tt:0 "  §W•§! オフィスパーク収入: §R-12%§!\n  §W•§! 生産性: §R-8%§!\n  §W•§! 民需工場建設速度: §R-7%§!\n  §W•§! 工場生産力: §R-6%§!\n  §W•§! 安定度: §R-2%§!"
+ cwic_crisis_trade_external_shock_extreme_effects_tt:0 "  §W•§! オフィスパーク収入: §R-18%§!\n  §W•§! 生産性: §R-12%§!\n  §W•§! 民需工場建設速度: §R-10%§!\n  §W•§! 工場生産力: §R-10%§!\n  §W•§! 安定度: §R-5%§!"
+ cwic_crisis_financial_credit_low_effects_tt:0 "  §W•§! オフィスパーク収入: §R-3%§!\n  §W•§! 民需工場建設速度: §R-4%§!\n  §W•§! 生産性: §R-2%§!"
+ cwic_crisis_financial_credit_medium_effects_tt:0 "  §W•§! オフィスパーク収入: §R-7%§!\n  §W•§! 民需工場建設速度: §R-8%§!\n  §W•§! 生産性: §R-5%§!\n  §W•§! 工場生産力: §R-3%§!"
+ cwic_crisis_financial_credit_high_effects_tt:0 "  §W•§! オフィスパーク収入: §R-12%§!\n  §W•§! 民需工場建設速度: §R-12%§!\n  §W•§! 生産性: §R-8%§!\n  §W•§! 工場生産力: §R-6%§!\n  §W•§! 安定度: §R-2%§!"
+ cwic_crisis_financial_credit_extreme_effects_tt:0 "  §W•§! オフィスパーク収入: §R-18%§!\n  §W•§! 民需工場建設速度: §R-18%§!\n  §W•§! 生産性: §R-12%§!\n  §W•§! 工場生産力: §R-10%§!\n  §W•§! 安定度: §R-5%§!"
+ cwic_crisis_governance_institutional_low_effects_tt:0 "  §W•§! 政治力獲得: §R-0.04§!\n  §W•§! 安定度: §R-3%§!\n  §W•§! 生産性: §R-2%§!"
+ cwic_crisis_governance_institutional_medium_effects_tt:0 "  §W•§! 政治力獲得: §R-0.08§!\n  §W•§! 安定度: §R-6%§!\n  §W•§! 生産性: §R-4%§!\n  §W•§! 民需工場建設速度: §R-3%§!"
+ cwic_crisis_governance_institutional_high_effects_tt:0 "  §W•§! 政治力獲得: §R-0.12§!\n  §W•§! 安定度: §R-10%§!\n  §W•§! 生産性: §R-7%§!\n  §W•§! 民需工場建設速度: §R-6%§!\n  §W•§! オフィスパーク収入: §R-3%§!"
+ cwic_crisis_governance_institutional_extreme_effects_tt:0 "  §W•§! 政治力獲得: §R-0.18§!\n  §W•§! 安定度: §R-15%§!\n  §W•§! 生産性: §R-10%§!\n  §W•§! 民需工場建設速度: §R-10%§!\n  §W•§! オフィスパーク収入: §R-6%§!"
+ cwic_crisis_crop_failure_low_effects_tt:0 "  §W•§! 農業生産高: §R-5%§!\n  §W•§! 食料収入: §R-3%§!\n  §W•§! 安定度: §R-1%§!"
+ cwic_crisis_crop_failure_medium_effects_tt:0 "  §W•§! 農業生産高: §R-10%§!\n  §W•§! 食料収入: §R-6%§!\n  §W•§! 安定度: §R-3%§!\n  §W•§! 生産性: §R-2%§!"
+ cwic_crisis_crop_failure_high_effects_tt:0 "  §W•§! 農業生産高: §R-18%§!\n  §W•§! 食料収入: §R-10%§!\n  §W•§! 安定度: §R-6%§!\n  §W•§! 生産性: §R-4%§!"
+ cwic_crisis_crop_failure_extreme_effects_tt:0 "  §W•§! 農業生産高: §R-30%§!\n  §W•§! 食料収入: §R-15%§!\n  §W•§! 安定度: §R-10%§!\n  §W•§! 生産性: §R-6%§!"
+ cwic_crisis_food_security_famine_low_effects_tt:0 "  §W•§! 食料需要: §R+3%§!\n  §W•§! 食料収入: §R-5%§!\n  §W•§! 安定度: §R-2%§!"
+ cwic_crisis_food_security_famine_medium_effects_tt:0 "  §W•§! 食料需要: §R+6%§!\n  §W•§! 食料収入: §R-10%§!\n  §W•§! 安定度: §R-6%§!\n  §W•§! 生産性: §R-2%§!"
+ cwic_crisis_food_security_famine_high_effects_tt:0 "  §W•§! 食料需要: §R+10%§!\n  §W•§! 食料収入: §R-15%§!\n  §W•§! 安定度: §R-12%§!\n  §W•§! 生産性: §R-5%§!\n  §W•§! 労働力比率: §R-2%§!"
+ cwic_crisis_food_security_famine_extreme_effects_tt:0 "  §W•§! 食料需要: §R+15%§!\n  §W•§! 食料収入: §R-25%§!\n  §W•§! 安定度: §R-20%§!\n  §W•§! 生産性: §R-8%§!\n  §W•§! 労働力比率: §R-5%§!"
+ cwic_compound_stagflation_low_effects_tt:0 "  §W•§! 民需工場係数: §R+3%§!\n  §W•§! 賃金: §G+3%§!\n  §W•§! オフィスパーク収入: §R-3%§!\n  §W•§! 民需工場建設速度: §R-2%§!\n  §W•§! 安定度: §R-2%§!"
+ cwic_compound_stagflation_medium_effects_tt:0 "  §W•§! 民需工場係数: §R+6%§!\n  §W•§! 賃金: §G+6%§!\n  §W•§! オフィスパーク収入: §R-6%§!\n  §W•§! 民需工場建設速度: §R-4%§!\n  §W•§! 生産性: §R-2%§!\n  §W•§! 安定度: §R-4%§!"
+ cwic_compound_stagflation_high_effects_tt:0 "  §W•§! 民需工場係数: §R+10%§!\n  §W•§! 賃金: §G+10%§!\n  §W•§! オフィスパーク収入: §R-10%§!\n  §W•§! 民需工場建設速度: §R-7%§!\n  §W•§! 生産性: §R-4%§!\n  §W•§! 安定度: §R-8%§!"
+ cwic_compound_stagflation_extreme_effects_tt:0 "  §W•§! 民需工場係数: §R+15%§!\n  §W•§! 賃金: §G+15%§!\n  §W•§! オフィスパーク収入: §R-15%§!\n  §W•§! 民需工場建設速度: §R-10%§!\n  §W•§! 生産性: §R-7%§!\n  §W•§! 安定度: §R-12%§!"
+ cwic_compound_debt_trap_low_effects_tt:0 "  §W•§! 民需工場建設速度: §R-2%§!\n  §W•§! オフィスパーク収入: §R-2%§!\n  §W•§! 民需工場係数: §R+2%§!\n  §W•§! 安定度: §R-1%§!"
+ cwic_compound_debt_trap_medium_effects_tt:0 "  §W•§! 民需工場建設速度： §R-4%§!\n  §W•§! オフィスパーク収入： §R-4%§!\n  §W•§! 消費財工場係数： §R+4%§!\n  §W•§! 安定度： §R-3%§!\n  §W•§! 政治力獲得： §R-0.03§!"
+ cwic_compound_debt_trap_high_effects_tt:0 "  §W•§! 民需工場建設速度： §R-7%§!\n  §W•§! オフィスパーク収入： §R-7%§!\n  §W•§! 消費財工場係数： §R+7%§!\n  §W•§! 安定度： §R-7%§!\n  §W•§! 政治力獲得： §R-0.05§!"
+ cwic_compound_debt_trap_extreme_effects_tt:0 "  §W•§! 民需工場建設速度： §R-10%§!\n  §W•§! オフィスパーク収入： §R-10%§!\n  §W•§! 消費財工場係数： §R+10%§!\n  §W•§! 安定度： §R-12%§!\n  §W•§! 政治力獲得： §R-0.08§!"
+ cwic_compound_collapse_spiral_low_effects_tt:0 "  §W•§! 政治力獲得： §R-0.05§!\n  §W•§! 安定度： §R-4%§!\n  §W•§! 生産性： §R-3%§!\n  §W•§! 民需工場建設速度： §R-3%§!"
+ cwic_compound_collapse_spiral_medium_effects_tt:0 "  §W•§! 政治力獲得： §R-0.1§!\n  §W•§! 安定度： §R-8%§!\n  §W•§! 生産性： §R-6%§!\n  §W•§! 民需工場建設速度： §R-6%§!\n  §W•§! オフィスパーク収入： §R-4%§!"
+ cwic_compound_collapse_spiral_high_effects_tt:0 "  §W•§! 政治力獲得： §R-0.15§!\n  §W•§! 安定度： §R-14%§!\n  §W•§! 生産性： §R-10%§!\n  §W•§! 民需工場建設速度： §R-10%§!\n  §W•§! オフィスパーク収入： §R-8%§!\n  §W•§! 労働力比率： §R-3%§!"
+ cwic_compound_collapse_spiral_extreme_effects_tt:0 "  §W•§! 政治力獲得： §R-0.22§!\n  §W•§! 安定度： §R-22%§!\n  §W•§! 生産性： §R-15%§!\n  §W•§! 民需工場建設速度： §R-15%§!\n  §W•§! オフィスパーク収入： §R-12%§!\n  §W•§! 労働力比率： §R-6%§!"
+ cwic_compound_energy_industrial_shock_low_effects_tt:0 "  §W•§! 工場生産効率： §R-5%§!\n  §W•§! 生産性： §R-4%§!\n  §W•§! 民需工場建設速度： §R-3%§!"
+ cwic_compound_energy_industrial_shock_medium_effects_tt:0 "  §W•§! 工場生産効率： §R-10%§!\n  §W•§! 生産性： §R-7%§!\n  §W•§! 民需工場建設速度： §R-5%§!\n  §W•§! オフィスパーク収入： §R-3%§!"
+ cwic_compound_energy_industrial_shock_high_effects_tt:0 "  §W•§! 工場生産効率： §R-16%§!\n  §W•§! 生産性： §R-12%§!\n  §W•§! 民需工場建設速度： §R-9%§!\n  §W•§! オフィスパーク収入： §R-6%§!\n  §W•§! 安定度： §R-4%§!"
+ cwic_compound_energy_industrial_shock_extreme_effects_tt:0 "  §W•§! 工場生産効率： §R-25%§!\n  §W•§! 生産性： §R-18%§!\n  §W•§! 民需工場建設速度： §R-14%§!\n  §W•§! オフィスパーク収入： §R-10%§!\n  §W•§! 安定度： §R-8%§!"
+ cwic_compound_famine_spiral_low_effects_tt:0 "  §W•§! 食糧消費需要： §R+5%§!\n  §W•§! 食糧収入： §R-8%§!\n  §W•§! 安定度： §R-5%§!\n  §W•§! 生産性： §R-3%§!"
+ cwic_compound_famine_spiral_medium_effects_tt:0 "  §W•§! 食糧消費需要： §R+10%§!\n  §W•§! 食糧収入： §R-15%§!\n  §W•§! 安定度： §R-10%§!\n  §W•§! 生産性： §R-7%§!"
+ cwic_compound_famine_spiral_high_effects_tt:0 "  §W•§! 食糧消費需要： §R+18%§!\n  §W•§! 食糧収入： §R-25%§!\n  §W•§! 安定度： §R-18%§!\n  §W•§! 生産性： §R-12%§!\n  §W•§! 労働力比率： §R-4%§!"
+ cwic_compound_famine_spiral_extreme_effects_tt:0 "  §W•§! 食糧消費需要： §R+28%§!\n  §W•§! 食糧収入： §R-35%§!\n  §W•§! 安定度： §R-28%§!\n  §W•§! 生産性： §R-18%§!\n  §W•§! 労働力比率： §R-8%§!"
+ cwic_compound_capital_flight_low_effects_tt:0 "  §W•§! オフィスパーク収入： §R-3%§!\n  §W•§! 民需工場建設速度： §R-3%§!\n  §W•§! 生産性： §R-2%§!\n  §W•§! 安定度： §R-1%§!"
+ cwic_compound_capital_flight_medium_effects_tt:0 "  §W•§! オフィスパーク収入： §R-7%§!\n  §W•§! 民需工場建設速度： §R-6%§!\n  §W•§! 生産性： §R-4%§!\n  §W•§! 安定度： §R-3%§!\n  §W•§! 政治力獲得： §R-0.02§!"
+ cwic_compound_capital_flight_high_effects_tt:0 "  §W•§! オフィスパーク収入： §R-12%§!\n  §W•§! 民需工場建設速度： §R-10%§!\n  §W•§! 生産性： §R-7%§!\n  §W•§! 安定度： §R-6%§!\n  §W•§! 政治力獲得： §R-0.05§!"
+ cwic_compound_capital_flight_extreme_effects_tt:0 "  §W•§! オフィスパーク収入： §R-18%§!\n  §W•§! 民需工場建設速度： §R-15%§!\n  §W•§! 生産性： §R-10%§!\n  §W•§! 安定度： §R-10%§!\n  §W•§! 政治力獲得： §R-0.08§!"
+ cwic_compound_austerity_trap_low_effects_tt:0 "  §W•§! 消費財工場係数： §R+2%§!\n  §W•§! 民需工場建設速度： §R-3%§!\n  §W•§! 生産性： §R-2%§!\n  §W•§! 安定度： §R-1%§!"
+ cwic_compound_austerity_trap_medium_effects_tt:0 "  §W•§! 消費財工場係数： §R+4%§!\n  §W•§! 民需工場建設速度： §R-6%§!\n  §W•§! 生産性： §R-4%§!\n  §W•§! 安定度： §R-3%§!\n  §W•§! オフィスパーク収入： §R-3%§!"
+ cwic_compound_austerity_trap_high_effects_tt:0 "  §W•§! 消費財工場係数： §R+7%§!\n  §W•§! 民需工場建設速度： §R-10%§!\n  §W•§! 生産性： §R-7%§!\n  §W•§! 安定度： §R-6%§!\n  §W•§! オフィスパーク収入： §R-6%§!\n  §W•§! 政治力獲得： §R-0.03§!"
+ cwic_compound_austerity_trap_extreme_effects_tt:0 "  §W•§! 消費財工場係数： §R+10%§!\n  §W•§! 民需工場建設速度： §R-15%§!\n  §W•§! 生産性： §R-10%§!\n  §W•§! 安定度： §R-10%§!\n  §W•§! オフィスパーク収入： §R-10%§!\n  §W•§! 政治力獲得： §R-0.06§!"
+ cwic_compound_resource_curse_low_effects_tt:0 "  §W•§! オフィスパーク収入： §R-2%§!\n  §W•§! 生産性： §R-2%§!\n  §W•§! 民需工場建設速度： §G+2%§!\n  §W•§! 研究速度： §R-1%§!\n  §W•§! 安定度： §R-1%§!"
+ cwic_compound_resource_curse_medium_effects_tt:0 "  §W•§! オフィスパーク収入： §R-5%§!\n  §W•§! 生産性： §R-4%§!\n  §W•§! 民需工場建設速度： §G+5%§!\n  §W•§! 研究速度： §R-5%§!\n  §W•§! 安定度： §R-3%§!"
+ cwic_compound_resource_curse_high_effects_tt:0 "  §W•§! オフィスパーク収入： §R-9%§!\n  §W•§! 生産性： §R-7%§!\n  §W•§! 民需工場建設速度： §G+8%§!\n  §W•§! 研究速度： §R-10%§!\n  §W•§! 安定度： §R-6%§!\n  §W•§! 政治力獲得： §R-0.03§!"
+ cwic_compound_resource_curse_extreme_effects_tt:0 "  §W•§! オフィスパーク収入： §R-15%§!\n  §W•§! 生産性： §R-10%§!\n  §W•§! 民需工場建設速度： §G+12%§!\n  §W•§! 研究速度： §R-15%§!\n  §W•§! 安定度： §R-10%§!\n  §W•§! 政治力獲得： §R-0.05§!"
+ cwic_compound_militarized_economy_lock_in_low_effects_tt:0 "  §W•§! 人的資源獲得係数： §G+2%§!\n  §W•§! 軍需工場建設速度： §G+5%§!\n  §W•§! 消費財工場係数： §R+3%§!\n  §W•§! 生産性： §R-2%§!\n  §W•§! オフィスパーク収入： §R-2%§!\n  §W•§! 陸軍支出： §R+2.5%§!\n  §W•§! 海軍支出： §R+2.5%§!\n  §W•§! 空軍支出： §R+2.5%§!\n  §W•§! 戦略軍支出： §R+2.5%§!"
+ cwic_compound_militarized_economy_lock_in_medium_effects_tt:0 "  §W•§! 人的資源獲得係数： §G+4%§!\n  §W•§! 軍需工場建設速度： §G+10%§!\n  §W•§! 消費財工場係数： §R+5%§!\n  §W•§! 建設速度： §R-4%§!\n  §W•§! 生産性： §R-4%§!\n  §W•§! オフィスパーク収入： §R-4%§!\n  §W•§! 研究速度： §R-2%§!\n  §W•§! 陸軍支出： §R+5%§!\n  §W•§! 海軍支出： §R+5%§!\n  §W•§! 空軍支出： §R+5%§!\n  §W•§! 戦略軍支出： §R+5%§!"
+ cwic_compound_militarized_economy_lock_in_high_effects_tt:0 "  §W•§! 人的資源獲得係数： §G+6%§!\n  §W•§! 軍需工場建設速度： §G+16%§!\n  §W•§! 消費財工場係数： §R+8%§!\n  §W•§! 建設速度： §R-7%§!\n  §W•§! 生産性： §R-7%§!\n  §W•§! オフィスパーク収入： §R-7%§!\n  §W•§! 研究速度： §R-4%§!\n  §W•§! 安定度： §R-3%§!\n  §W•§! 陸軍支出： §R+10%§!\n  §W•§! 海軍支出： §R+10%§!\n  §W•§! 空軍支出： §R+10%§!\n  §W•§! 戦略軍支出： §R+10%§!"
+ cwic_compound_militarized_economy_lock_in_extreme_effects_tt:0 "  §W•§! 人的資源獲得係数： §G+10%§!\n  §W•§! 軍需工場建設速度： §G+25%§!\n  §W•§! 消費財工場係数： §R+12%§!\n  §W•§! 建設速度： §R-10%§!\n  §W•§! 生産性： §R-10%§!\n  §W•§! オフィスパーク収入： §R-10%§!\n  §W•§! 研究速度： §R-6%§!\n  §W•§! 安定度： §R-6%§!\n  §W•§! 陸軍支出： §R+15%§!\n  §W•§! 海軍支出： §R+15%§!\n  §W•§! 空軍支出： §R+15%§!\n  §W•§! 戦略軍支出： §R+15%§!"

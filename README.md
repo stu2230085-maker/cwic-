@@ -17,12 +17,17 @@ Hearts of Iron IV の大型 MOD **Cold War Iron Curtain: A World Divided (CWIC)*
 └── README.md
 ```
 
-## 新しいファイルの翻訳手順
+## 翻訳ステータス
 
-1. `original/english/` から翻訳したい `*_l_english.yml` ファイルを選ぶ。
-2. `localisation/japanese/replace/` にコピーし、ファイル名を **`*_l_japanese.yml`** に変更する。
-3. ファイルの1行目を `l_english:` から **`l_japanese:`** に書き換える。
-4. `"..."` の中身を日本語に翻訳し、**UTF-8 with BOM** で保存する。
+- `localisation/japanese/replace/` に全 **643 ファイル（計 245,693 エントリ / 243,756 ユニークキー）** の日本語化ファイルを配置済みです。
+- Steam ワークショップ版 CWIC 本体の英語原文（233,344 ユニークキー）に対するキー網羅率 **100%**、全ファイル **UTF-8 with BOM**・`l_japanese:` ヘッダ・構文チェック通過済みです。
+- 今後は実機プレイでの言い回し・固有名詞の校正や、CWIC 本体のアップデートに伴う差分翻訳を Pull Request ベースで進めていきます。
+
+## 新しいファイルの翻訳・校正手順
+
+1. `original/english/` に原文 `*_l_english.yml` があります（差分比較・原文確認用）。
+2. `localisation/japanese/replace/` 内の対応する `*_l_japanese.yml` を編集して校正します。
+3. 未翻訳の新規ファイルが本体に追加された場合は、`localisation/japanese/replace/` にコピーし、ファイル名を **`*_l_japanese.yml`**、1行目を **`l_japanese:`** に変更して翻訳し、**UTF-8 with BOM** で保存してください。
 
 ## 翻訳・編集時の注意点（重要）
 

@@ -1,0 +1,103 @@
+﻿l_japanese:
+
+#Luxembourg
+
+ LUX_infantry_equipment_0:0 "FN モデル1949"
+ LUX_infantry_equipment_0_short:0 "FN-49"
+ LUX_infantry_equipment_0_desc:0 "1930年代初頭にまで遡る設計を持つFN-49は、10発マガジンを備えた半自動ライフルおよび選択射撃式自動ライフルの両方で使用可能である。\n当時のライフルと比較してその高い製造品質と信頼性は高く評価されたが、第二次世界大戦での使用には間に合わず、その後多くの軍が選択射撃式戦闘ライフルへの移行を開始していたため、市場での販売台数は限られていた。選択射撃式自動ライフルとして生産されたFN-49の数は不明であるが、小さな10発箱型マガジンによりフルオート機能の有用性は制限されていた。"
+
+ LUX_infantry_equipment_1:0 "FN FAL自動小銃"
+ LUX_infantry_equipment_1_short:0 "FN FAL"
+ LUX_infantry_equipment_1_desc:0 "FN FALは、歴史上最も生産された銃の一つである。冷戦期における多くのNATO諸国および西側諸国の軍隊の間での普及と広範な使用により、「自由世界の右腕」という称号が与えられた。"
+
+ LUX_infantry_equipment_2:0 "FN CAL 自動小銃"
+ LUX_infantry_equipment_2_short:0 "FN CAL"
+ LUX_infantry_equipment_2_desc:0 "CAL（Carabine Automatique Légère）は、ベルギーのファブリック・ナショナル（FN）社が製造した銃器である。同社が生産した初めての5.56mmライフルであり、同社の非常に成功したFN FALに似ているが、独自の設計であった。FALとは異なり商業的には失敗に終わったが、その開発は比較的成功を収めたFN FNCへとつながった。"
+
+ LUX_infantry_equipment_3:0 "ステアー AUG A1"
+ LUX_infantry_equipment_3_short:0 "ステアー AUG A1"
+ LUX_infantry_equipment_3_desc:0 "ステアー AUG（独: Armee-Universal-Gewehr、意：軍用汎用小銃）は、1960年代にシュタイアー・ダイムラー・プフ社によって設計され、現在はシュタイアー・マンリッヒャーGmbH & Co KG社によって製造されている、5.56×45mm NATO弾を使用するオーストリアのブルパップ方式アサルトライフルである。このライフルは既存プラットフォームへの最初の大規模なアップグレードであり、A1に指定されている。"
+
+ LUX_infantry_equipment_4:0 "ステアー AUG A2"
+ LUX_infantry_equipment_4_short:0 "ステアー AUG A2"
+ LUX_infantry_equipment_4_desc:0 "ステアー AUG（独: Armee-Universal-Gewehr、意：軍用汎用小銃）は、1960年代にシュタイアー・ダイムラー・プフ社によって設計され、現在はシュタイアー・マンリッヒャーGmbH & Co KG社によって製造されている、5.56×45mm NATO弾を使用するオーストリアのブルパップ方式アサルトライフルである。このライフルは既存プラットフォームへの最初の大規模なアップグレードであり、A1に指定されている。"
+
+########## START OF LUX
+
+ LUX_lt_equipment_4:0 "アイシェン主力戦車"
+ LUX_lt_equipment_4_short:0 "アイシェン MBT"
+ LUX_lt_equipment_4_desc:0 "全長わずか6メートル、全幅3メートルのこの車両は、第二次世界大戦期のM24チャーフィーとほぼ同じサイズであるが、選択された装甲の厚さに応じて24〜32米トン（21.8トン〜29トン）の間でわずかに重くなっている。"
+
+ LUX_motorized_equipment_1:0 "GMC CCKW 6x6"
+ LUX_motorized_equipment_1_short:0 "CCKW 6x6"
+ LUX_motorized_equipment_2:0 "REO M35 6x6"
+ LUX_motorized_equipment_2_short:0 "M35 6x6"
+ LUX_motorized_equipment_2_desc:0 "M35は、1944年にREO社によって設計された2.5トン6x6トラックである。1950年から1988年までのアメリカのあらゆる紛争において広範囲に使用された。M35はOA-331エンジンを搭載し、5速/2レンジのトランスミッション、およびリーフスプリング式サスペンションを備えたビームアクスルを採用している。5,000ポンドの積載能力を持ち、時速58マイルで300マイルの走行が可能で、燃費は8マイル/ガロンである。アメリカおよび世界中の多くの同盟国によって広く運用された。戦後にGMC CCKWの後継として製造され、より頑丈で高速な車両を提供することを目的としていた。"
+ LUX_motorized_equipment_3:0 "REO M35A1 6x6"
+ LUX_motorized_equipment_3_short:0 "M35A1 6x6"
+ LUX_motorized_equipment_3_desc:0 "M35は、1944年にREO社によって設計された2.5トン6x6トラックである。1950年から1988年までのアメリカのあらゆる紛争において広範囲に使用された。M35はOA-331エンジンを搭載し、5速/2レンジのトランスミッション、およびリーフスプリング式サスペンションを備えたビームアクスルを採用している。5,000ポンドの積載能力を持ち、時速58マイルで300マイルの走行が可能で、燃費は8マイル/ガロンである。アメリカおよび世界中の多くの同盟国によって広く運用された。戦後にGMC CCKWの後継として製造され、より頑丈で高速な車両を提供することを目的としていた。"
+ LUX_motorized_equipment_4:0 "ランドローバー 101汎用 4x4"
+ LUX_motorized_equipment_4_short:0 "ランドローバー 101GS 4x4"
+ LUX_motorized_equipment_5:0 "UNIMOG U1350L 4x4"
+ LUX_motorized_equipment_5_short:0 "UNIMOG U1350L 4x4"
+
+ LUX_mechanized_equipment_1:0 "ブレン・キャリア Mk.I"
+ LUX_mechanized_equipment_1_short:0 "ブレン・キャリア Mk.I"
+ LUX_mechanized_equipment_2:0 "ブレン・キャリア Mk.II"
+ LUX_mechanized_equipment_2_short:0 "ブレン・キャリア Mk.II"
+ LUX_mechanized_equipment_3:0 "ロイド・キャリア"
+ LUX_mechanized_equipment_3_short:0 "ロイド・キャリア"
+
+ LUX_atgm_carrier_equipment_0:0 "ウィリス MB（ENTAC搭載）"
+ LUX_atgm_carrier_equipment_0_short:0 "ウィリス MB（ENTAC搭載）"
+ LUX_atgm_carrier_equipment_0_desc:0 "後部にENTACミサイルポッドを搭載したベルギー製ウィリスMBジープ"
+ LUX_atgm_carrier_equipment_1:0 "1/4トン 4x4 汎用トラック M151A1 TOW"
+ LUX_atgm_carrier_equipment_1_short:0 "M151A1 TOW"
+ LUX_atgm_carrier_equipment_1_desc:0 "主として車両により重い積載物を運ばせることを目的とした、リアサスペンションの軽微な変更を伴うバージョン。フロントフェンダーへの方向指示器の追加。リアサスペンションの基本部分は変更されておらず、コーナリング時のハンドリングの問題も同様である。"
+ LUX_atgm_carrier_equipment_2:0 "1/4トン 4x4 汎用トラック M151A2 I-TOW"
+ LUX_atgm_carrier_equipment_2_short:0 "M151A2 I-TOW"
+ LUX_atgm_carrier_equipment_2_desc:0 "A2では、高速コーナリング時の安全性を大幅に向上させた大幅に改良されたリアサスペンションが採用された。M151はセミトレーリングアーム式サスペンションを持つに至った。方向指示器の改良など、多くの小規模なアップグレードが行われている。A2は、フロントフェンダー上の大きなコンビネーション方向指示器/ブラックアウト灯によって識別できる。フロントフェンダーは、平らなフロントフェンダーを持っていた初期のA1とは異なり、大型のライトを取り付けるように改造されていた。"
+ LUX_atgm_carrier_equipment_3:0 "AMジェネラル HMMWV M1045A2 TOW2"
+ LUX_atgm_carrier_equipment_3_short:0 "M1045A2 TOW2"
+ LUX_atgm_carrier_equipment_3_desc:0 "M1045/M1045A1 TOWミサイルキャリア、追加装甲、ウインチなし"
+ LUX_atgm_carrier_equipment_4:0 "AMジェネラル HMMWV M1046A1 TOW2"
+ LUX_atgm_carrier_equipment_4_short:0 "M1046A1 TOW2"
+ LUX_atgm_carrier_equipment_4_desc:0 "M1046/M1046A1 TOWミサイルキャリア、追加装甲、ウインチ付き"
+
+ LUX_atgm_equipment_0:0 "DTAT 対戦車有線誘導弾 ENTAC"
+ LUX_atgm_equipment_0_short:0 "ENTAC"
+ LUX_atgm_equipment_0_desc:0 "このミサイルは、民間企業のSS.10と同時期にフランス政府機関であるDTAT（Direction Technique des Armements Terrestres）によって開発された。"
+ LUX_atgm_equipment_1:0 "ノール SS.11"
+ LUX_atgm_equipment_1_short:0 "SS.11"
+ LUX_atgm_equipment_1_desc:0 "SS.10（Nord-5203）の改良型であるNord-5210の開発は1953年に開始された。このミサイルは、車両、艦艇、ヘリコプターから運用するための、携帯可能なSS.10の重量型バージョンとして意図されていた。ミサイルはSS.11という制式名称でフランス陸軍に採用された。世界で初めてヘリコプターに搭載された対戦車ミサイル（アルエットIIに搭載）として使用された。"
+ LUX_atgm_equipment_2:0 "MBDA 軽歩兵対戦車ミサイル「ミラン」F1"
+ LUX_atgm_equipment_2_short:0 "ミラン F1"
+ LUX_atgm_equipment_2_desc:0 "ミランは、1960年代に遡るフランスと西ドイツの共同ミサイル開発プログラムであるユーロミサイルの製品である。発射機とミサイルの2つの主要コンポーネントで構成されるミランシステムは、視線半自動指令誘導（SACLOS）指令誘導システムを利用している。"
+ LUX_atgm_equipment_3:0 "MBDA 軽歩兵対戦車ミサイル「ミラン」F2"
+ LUX_atgm_equipment_3_short:0 "ミラン F2"
+ LUX_atgm_equipment_3_desc:0 "ミランはユーロミサイルの製品である。F2型は、貫通力を高めるためのスタンドオフプローブ付き単一成形炸薬弾頭を備えている。1960年代に遡るフランスと西ドイツの共同ミサイル開発プログラム。発射機とミサイルの2つの主要コンポーネントで構成されるミランシステムは、視線半自動指令誘導（SACLOS）指令誘導システムを利用している。"
+ LUX_atgm_equipment_4:0 "MBDA 軽歩兵対戦車ミサイル「ミラン」F3"
+ LUX_atgm_equipment_4_short:0 "ミラン F3"
+ LUX_atgm_equipment_4_desc:0 "ミランはユーロミサイルの製品である。F3型はタンデム成形炸薬弾頭と電子ビーコンを備えている。1960年代に遡るフランスと西ドイツの共同ミサイル開発プログラム。発射機とミサイルの2つの主要コンポーネントで構成されるミランシステムは、視線半自動指令誘導（SACLOS）指令誘導システムを利用している。"
+
+ LUX_direct_fire_gun_equipment_1:0 "オードナンス QF 6ポンド砲"
+ LUX_direct_fire_gun_equipment_1_short:0 "QF 6ポンド砲"
+ LUX_direct_fire_gun_equipment_2:0 "M27 無反動砲"
+ LUX_direct_fire_gun_equipment_2_short:0 "M27 無反動砲"
+ LUX_direct_fire_gun_equipment_3:0 "M40 無反動砲"
+ LUX_direct_fire_gun_equipment_3_short:0 "M40 無反動砲"
+
+ LUX_medium_tank_destroyer_equipment_1:0 "ブレンキャリア 装甲型 6ポンド砲搭載"
+ LUX_medium_tank_destroyer_equipment_1_short:0 "ブレンキャリア 6ポンド砲型"
+ LUX_medium_tank_destroyer_equipment_2:0 "ジープ ウィリス オーバーランド 1/4トン 4x4 M27無反動砲搭載"
+ LUX_medium_tank_destroyer_equipment_2_short:0 "ウィリス MB M27 RR"
+ LUX_medium_tank_destroyer_equipment_3:0 "1/4トン 4x4 汎用トラック M151 M40無反動砲搭載"
+ LUX_medium_tank_destroyer_equipment_3_short:0 "M151 M40 RR"
+
+ LUX_light_artillery_equipment_1:0 "オードナンスタ QF 25ポンド砲"
+ LUX_light_artillery_equipment_1_short:0 "QF 25ポンド砲"
+ LUX_light_artillery_equipment_2:0 "M101A1 105mm榴弾砲"
+ LUX_light_artillery_equipment_2_short:0 "M101A1 105mm榴弾砲"
+
+ ########## END OF LUX
+ 

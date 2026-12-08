@@ -1,0 +1,21 @@
+﻿l_japanese:
+ ###Tooltips
+ KOR_improve_force_situation_TT:0 "我が軍の§R総合戦力§!を向上させる。"
+ KOR_improve_army_situation_TT:0 "我が軍の§G陸軍§!を向上させる。"
+ KOR_improve_navy_situation_TT:0 "我が軍の§B海軍§!を向上させる。"
+ KOR_improve_airforce_situation_TT:0 "我が軍の§Y空軍§!を向上させる。"
+ 
+ ###National Assembly seat variables
+ KOR_naseat_pos_tt:0 "最大 $RIGHT|+$ 名の国会議員が政府を§G支持§!する。"
+ KOR_naseat_neg_tt:0 "最大 $RIGHT|+$ 名の国会議員が§R野党§!に回る。"
+ ###Election GUI
+ REGION_1_INFO_TT:0 "§C京畿道§!\n\nクリックして§Y地域詳細§!を表示。"
+ REGION_2_INFO_TT:0 "§Cソウル§!\n\nクリックして§Y地域詳細§!を表示。"
+ REGION_3_INFO_TT:0 "§C江原道§!\n\nクリックして§Y地域詳細§!を表示。"
+ REGION_4_INFO_TT:0 "§C慶尚北道§!\n\nクリックして§Y地域詳細§!を表示。"
+ REGION_5_INFO_TT:0 "§C忠清北道§!\n\nクリックして§Y地域詳細§!を表示。"
+ REGION_6_INFO_TT:0 "§C忠清南道§!\n\nクリックして§Y地域詳細§!を表示。"
+ REGION_7_INFO_TT:0 "§C全羅北道§!\n\nクリックして§Y地域詳細§!を表示。"
+ REGION_8_INFO_TT:0 "§C慶尚南道§!\n\nクリックして§Y地域詳細§!を表示。"
+ REGION_9_INFO_TT:0 "§C全羅南道§!\n\nクリックして§Y地域詳細§!を表示。"
+ REGION_10_INFO_TT:0 "§C済州道§!\n\nクリックして§Y地域詳細§!を表示。"

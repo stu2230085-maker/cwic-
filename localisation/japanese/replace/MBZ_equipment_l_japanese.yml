@@ -1,0 +1,122 @@
+﻿l_japanese:
+
+ #Mozambique infantry equipment
+ MBZ_infantry_equipment_0:0 "Karabiner 98k エスピガルダ 8mmモーゼル m/938"
+ MBZ_infantry_equipment_0_short:0 "モーゼル m/938"
+ MBZ_infantry_equipment_0_desc:0 "モーゼル・ヴェルゲイロは、ポルトガル陸軍の歩兵将校ホセ・アルベルト・ヴェルゲイロによって1904年に設計され、ドイツ兵器弾薬製造 (DWM) によって製造されたボルトアクションライフルである。ゲヴェア1888およびマンリッヒャー・シェーンアーに由来する新しいボルトシステムを導入し、モーゼル98ライフルを基に開発された。ポルトガル国外では「ポルトガル・モーゼル」とも呼ばれていた。"
+
+ MBZ_infantry_equipment_1:0 "アヴトマット・カラシニコヴァ 1947年型"
+ MBZ_infantry_equipment_1_short:0 "AK-47"
+ MBZ_infantry_equipment_1_desc:0 "AK-47は、ミハイル・カラシニコフによって1947年にソビエト連邦で開発された全自動アサルトライフルである。ただし実戦配備は1948年からで、この時は固定ストック版が量産に回された。1949年初頭、AK-47は前線部隊への大量配備のためソ連軍に制式採用された。ロングストローク・ガスピストン、セレクター／セーフティ、自動トリガーおよびチャンバー機構を備え、全体的な設計がさらに改良されたAK-47は、SKSからの大幅なアップグレードであった。AK-47は、長年にわたり世界で最も信頼性が高く、保守・取扱・習熟が容易な兵器のひとつとみなされることになった。"
+
+ MBZ_infantry_equipment_2:0 "モダナイズド・アヴトマット・カラシニコヴァ"
+ MBZ_infantry_equipment_2_short:0 "AKM"
+ MBZ_infantry_equipment_2_desc:0 "AKMは、1950年代後半にミハイル・カラシニコフによって開発され、1959年にソビエト陸軍に採用されたAK-47の近代化改修型である。近代化を進める軍の要求に合わせ、兵器の大部分が最適化および再設計された。大量生産に適するように多くの部品が簡素化され、削り出しのスチール製レシーバーは、生産効率を高めるためにU字型のスチールプレス製へと変更された。また、これらの簡素化の結果として重量が約30%軽減され、兵器自体が非常に軽量になった。さらに、強度を高めるための補強が施され、ボルトキャリアの動きをスムーズにするためのガイドレールが追加された。AKMは多数の共産圏諸国によって即座にあらゆる場所で使用され、そのライフサイクルを通じて紛争用に製造された。最も特筆すべきはチェコスロバキア侵攻であり、ここでは両陣営で使用された。"
+
+########## NEW MBZ ARMOR
+
+ MBZ_mbt_equipment_2:0 "T-54"
+ MBZ_mbt_equipment_2_short:0 "T-54"
+ MBZ_mbt_equipment_2_desc:0 "T-54戦車は、歴史上最も多く生産された戦車である。1946年にKMBDによって設計された。100mmライフル砲を搭載し、装甲厚は205mmから60mmまでさまざまである。エンジンは38.88リッターV型12気筒ディーゼルエンジンを使用し、トーションバー式サスペンションを採用、最高48 km/hの速度を発揮できた。世界50カ国以上の軍隊で使用され、全ソ連圏およびそれに付随するすべての紛争を通じて生産が行われた。"
+ MBZ_mbt_equipment_3:0 "T-55"
+ MBZ_mbt_equipment_3_short:0 "T-55"
+ MBZ_mbt_equipment_3_desc:0 "T-55は、T-54戦車の改良型である。OKB-520は、NBC防護の向上、より最適化されたエンジンの搭載、砲塔形状の改善、さらに改良型射撃統制装置や光学機器などの補助装備の追加によってT-55の設計を修正した。さらに、T-54が7.62mm SGMT機関銃を使用していたのに対し、T-55は12.7mm DShK重機関銃をより頻繁に使用し、より高い火力を獲得した一方で、弾薬の積載量は制限された。T-55はT-54と同数の軍隊で使用され、通常T-54が参加したすべての紛争に投入された。"
+
+ MBZ_mechanized_equipment_3:0 "BTR-40"
+ MBZ_mechanized_equipment_3_short:0 "BTR-40"
+ MBZ_mechanized_equipment_4:0 "BTR-40B"
+ MBZ_mechanized_equipment_4_short:0 "BTR-40B"
+ MBZ_mechanized_equipment_5:0 "BTR-60P"
+ MBZ_mechanized_equipment_5_short:0 "BTR-60P"
+ MBZ_mechanized_equipment_6:0 "BTR-60PB"
+ MBZ_mechanized_equipment_6_short:0 "BTR-60PB"
+
+ MBZ_mechanized_heavy_equipment_1:0 "BTR-152"
+ MBZ_mechanized_heavy_equipment_1_short:0 "BTR-152"
+
+ MBZ_mechanized_heavy_equipment_4:0 "BMP-1P"
+ MBZ_mechanized_heavy_equipment_4_short:0 "BMP-1P"
+
+ MBZ_motorized_equipment_2:0 "ZiL-151 6x6"
+ MBZ_motorized_equipment_2_short:0 "ZiL-151 6x6"
+ MBZ_motorized_equipment_3:0 "Star 266 6x6"
+ MBZ_motorized_equipment_3_short:0 "Star 266 6x6"
+ MBZ_motorized_equipment_4:0 "URAL-375 6x6"
+ MBZ_motorized_equipment_4_short:0 "URAL-375 6x6"
+
+ ########## END OF MBZ ARMOR
+ ########### NEW ART MBZ
+
+ MBZ_motorized_rocket_equipment_2:0 "BM-21「グラード」"
+ MBZ_motorized_rocket_equipment_2_short:0 "BM-21「グラード」"
+ MBZ_motorized_rocket_equipment_3:0 "RM-70"
+ MBZ_motorized_rocket_equipment_3_short:0 "RM-70"
+
+ MBZ_light_artillery_equipment_2:0 "M-46"
+ MBZ_light_artillery_equipment_2_short:0 "M-46"
+ MBZ_light_artillery_equipment_3:0 "2A18 D-30"
+ MBZ_light_artillery_equipment_3_short:0 "D-30"
+ MBZ_light_artillery_equipment_4:0 "2A18 D-30A"
+ MBZ_light_artillery_equipment_4_short:0 "D-30A"
+
+ MBZ_artillery_equipment_1:0 "ML-20 152 mm榴弾砲"
+ MBZ_artillery_equipment_1_short:0 "ML-20 152 mm榴弾砲"
+ MBZ_artillery_equipment_2:0 "M-47"
+ MBZ_artillery_equipment_2_short:0 "M-47"
+ MBZ_artillery_equipment_3:0 "D-20"
+ MBZ_artillery_equipment_3_short:0 "D-20"
+
+ MBZ_auto_cannon_equipment_1:0 "KS-19 100 mm対空砲"
+ MBZ_auto_cannon_equipment_1_short:0 "KS-19"
+ MBZ_auto_cannon_equipment_2:0 "S-60"
+ MBZ_auto_cannon_equipment_2_short:0 "S-60"
+ MBZ_auto_cannon_equipment_3:0 "ZU-23-2"
+ MBZ_auto_cannon_equipment_3_short:0 "ZU-23-2"
+
+ MBZ_spaag_equipment_2:0 "ZSU-57-2"
+ MBZ_spaag_equipment_2_short:0 "ZSU-57-2"
+
+ ########## END OF MBZ
+
+ #Mozambique air force
+
+#Preceding portugal gfx leading up
+
+ #MBZ_jet_multirole_equipment_1:0 ""
+ #MBZ_jet_multirole_equipment_1_desc:0 ""
+ MBZ_jet_multirole_equipment_2:0 "ミコヤン・グレヴィッチ MiG-15"
+ MBZ_jet_multirole_equipment_2_desc:0 "冷戦期を代表する最も象徴的な戦闘機のひとつであるミコヤン・グレヴィッチ MiG-15「ファゴット」は、1947年に就役した。MiG-15はその登場以降、朝鮮戦争をはじめとする多くの紛争に投入され、アメリカのF-86セイバーやF9Fパンサーの好敵手となった。韓中国境の一部地域では、その出没の多さから「MiGアレイ」の俗称で呼ばれた。1万8000機を超えるMiG-15が製造され、ソ連や東欧諸国をはじめとする多くの国で運用された。大半の機体は1950年代に退役したが、現在も一部が北朝鮮空軍で現役にとどまっている。"
+ MBZ_jet_multirole_equipment_2_short:0 "MiG-15"
+ MBZ_jet_multirole_equipment_3:0 "ミコヤン・グレヴィッチ MiG-17"
+ MBZ_jet_multirole_equipment_3_desc:0 "MiG-15「ファゴット」の直接の継承機。1952年以降、MiG-17「フレスコ」は1万機以上が生産された。中国人民解放軍空軍（PLAAF）ではライセンス生産され、瀋陽 J-5と称された。アフリカ、ヨーロッパ、アジアにまたがる20カ国で運用され、初の実戦投入は1958年、台湾海峡上空で中国人民解放軍のMiG機が中華民国のF-86セイバーと交戦したときであった。しかし、MiG-17が主に活躍したのはベトナム戦争であり、北ベトナム空軍（NVAF）や中国人民解放軍空軍において28機の空戦勝利を挙げた。MiG-17は非常に優秀であり、ベトナム戦争におけるはるかに近代的な超音速アメリカ軍機であるファントムII戦闘機に対しても渡り合うことができた。1970年代おおむね退役したが、一部のアフリカ諸国や北朝鮮では現在も限定的に現役である。"
+ MBZ_jet_multirole_equipment_3_short:0 "MiG-17"
+ MBZ_jet_multirole_equipment_4:0 "ミコヤン・グレヴィッチ MiG-19"
+ MBZ_jet_multirole_equipment_4_desc:0 "MiG-19は、ソ連の量産機として初めて水平飛行で超音速飛行が可能な機体であった。米国の「センチュリー・シリーズ」戦闘機における同等機としてはノースアメリカン F-100 スーパーセイバーが挙げられるが、北ベトナム上空では主に、より近代的なマクドネル・ダグラス F-4 ファントムIIやリパブリック F-105 サンダーチーフと交戦した。"
+ MBZ_jet_multirole_equipment_4_short:0 "MiG-19"
+ #MBZ_jet_multirole_equipment_5:0 ""
+ #MBZ_jet_multirole_equipment_5_desc:0 "" 
+ MBZ_jet_multirole_equipment_6:0 "MiG-21MF"
+ MBZ_jet_multirole_equipment_6_desc:0 "全天候迎撃機の量産型。R11F2-300ターボジェットエンジンを搭載し、第7生産バッチからはRP-21レーダー（最初の6バッチは旧式のTsD-30Tレーダー、別名RP-9-21を使用）が装備された。さらに、兵器管制システムがF-13型から改修され、赤外線誘導型のK-13に加え、RS-2US（別名K-5MS）ビームライディング空対空ミサイルの運用が可能となった。"
+ MBZ_jet_multirole_equipment_6_short:0 "MiG-21MF"
+ MBZ_jet_multirole_equipment_7:0 "ミコヤン・グレヴィッチ MiG-21bis"
+ MBZ_jet_multirole_equipment_7_short:0 "MiG-21bis"
+ MBZ_jet_multirole_equipment_7_desc:0 "MiG-21の最終発展型であり、ツマンスキー R25-300ターボジェットエンジンと、従来の型から数多くの改良が施されている。ソ連防空軍（PVO）向けのMiG-21bisにはラズールGCIシステム（「フィッシュベッドL」）が装備され、ソ連空軍向けにはポニョトILSシステム（「フィッシュベッドN」）が装備された。"
+
+ MBZ_jet_light_equipment_2:0 "ミコヤン・グレヴィッチ MiG-15UTI"
+ MBZ_jet_light_equipment_2_short:0 "MiG-15UTI"
+ MBZ_jet_light_equipment_2_desc:0 "1949年4月6日、OKB-155チームはMiG-15戦闘機の練習機型の開発を正式に任された。MiG-15UTIの試作機は、第1工場により1949年3月から5にかけて製造された。UTI MiG-15の教官席は、胴体前方の燃料タンクを縮小することで設置された。両方の加圧キャビンには射出座席とパイロメカニカル式射出キャノピーが装備されていた。機体の特殊装備としては、ASP-1N自動照準器、RSI-6K送受信無線機、マーカー付きRPKO-10M方向探知機、SPU-2Mインターコム、KP-14酸素装置、AFA-IMカメラで構成されていた。武装は、80発の弾薬を持つ23mm機関砲NR-23が1門と、150発の弾薬を持つUBK-E機関銃が1門であった。"
+ MBZ_jet_light_equipment_3:0 "L-29 デルフィン"
+ MBZ_jet_light_equipment_3_short:0 "L-29 デルフィン"
+ MBZ_jet_light_equipment_3_desc:0 "アエロ L-29 デルフィン（英語: Dolphin、NATOコードネーム：マヤ）は、チェコスロバキアの航空機メーカーであるアエロ・ヴォドホディが開発・製造した軍用ジェット練習機である。計画の過程で、3,000機を超えるL-29 デルフィン練習機が生産された。このうち約2,000機がソ連に引き渡されたと報じられており、ソ連空軍の標準練習機として使用された。"
+ MBZ_jet_light_equipment_4:0 "アエロ L-39 アルバトロス"
+ MBZ_jet_light_equipment_4_short:0 "L-39 アルバトロス"
+ MBZ_jet_light_equipment_4_desc:0 "アエロ L-39 アルバトロスは、チェコスロバキアのアエロ・ヴォドホディが開発した高性能ジェット練習機である。1960年代に、主力練習機であるアエロ L-29 デルフィンの後継機として設計された。ターボファンエンジンを装備した最初の練習機である。本機は軍用練習機として幅広い国々に輸出された。"
+
+ #MBZ_transport_plane_equipment_1:0 ""
+ #MBZ_transport_plane_equipment_1_short:0 ""
+ MBZ_transport_plane_equipment_2:0 "An-2"
+ MBZ_transport_plane_equipment_2_short:0 "An-2"
+ #MBZ_transport_plane_equipment_3:0 ""
+ #MBZ_transport_plane_equipment_3_short:0 ""
+ MBZ_transport_plane_equipment_4:0 "アントノフ An-12"
+ MBZ_transport_plane_equipment_4_short:0 "An-12"

@@ -1,0 +1,8 @@
+﻿l_japanese:
+ #Thanks Mito for teaching me this hack
+ ## Im gonna hate this - 20/9/2025
+ experience_gain_navy_factor_tooltip: "£navy_experience 海軍経験値獲得: $RIGHT|+=%$"
+ experience_gain_army_factor_tooltip: "£army_experience 陸軍経験値獲得: $RIGHT|+=%$"
+ stability_factor_tooltip: "£stability_texticon 安定度: $RIGHT|+=%$"
+ drift_defence_factor_tooltip: "防諜力: $RIGHT|+=%$"
+ production_speed_industrial_complex_factor_tooltip: "£civ_factory §Y工業団地§!建設速度: $RIGHT|+=%$"

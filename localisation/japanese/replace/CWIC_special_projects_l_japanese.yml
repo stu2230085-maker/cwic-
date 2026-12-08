@@ -1,0 +1,11 @@
+﻿l_japanese:
+ space_facility:0 "宇宙施設"
+ space_facility_desc:0 "宇宙施設"
+ specialization_space_short:0 "宇宙"
+ specialization_space:0 "宇宙開発"
+ sp_air_wood_and_metal_vessel_frames:0 "木製および金属製の船体フレーム"
+ sp_air_wood_and_metal_vessel_frames_desc:0 "木製および金属製の船体フレーム"
+ space_race.1.d:0 "まだ地球のみ"
+ space_race.2.d:0 "選択されたミッションを持つ地球"
+ space_race.3.d:0 "選択されたミッションと選択された宇宙船を持つ地球"
+ space_race.4.d:0 "選択されたミッション、選択された機体、選択されたエンジンを持つ地球"

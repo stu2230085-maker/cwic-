@@ -1,0 +1,639 @@
+﻿l_japanese:
+#### Decisions ####
+ mission_click_cooldown:0 "最近ミッションを開始しました"
+ payload_req_tt:0 "重量: [?modifier@space_mission_weight|Y0]Kg < 容量: $RIGHT|Y0$Kg。"
+ cost_req_tt:0 "コスト: [?modifier@space_mission_cost|Y]B < 予算: $RIGHT|Y$B。"
+ risk_payload_req_tt:0 "ペイロード信頼性: [?modifier@space_mission_payload_reliability|Y0%%] < $RIGHT|Y0%%$。"
+ risk_booster_req_tt:0 "ブースター信頼性: [?modifier@space_mission_booster_reliability|Y0%%] < $RIGHT|Y0%%$。"
+ risk_upper_stage_req_tt:0 "上段信頼性: [?modifier@space_mission_upper_stage_reliability|Y0%%] < $RIGHT|Y0%%$。"
+ duration_req_tt:0 "総時間:  [?total_time|0Y] 日 > $RIGHT|Y0$ 日。"
+ ongoing_flight: "アクティブな宇宙ミッションはありません"
+ calculate_launch_parameters:0 "打ち上げパラメータの計算。"
+ SPACE_MISSION_part1:0 "建造フェーズ"
+ SPACE_MISSION_part2:0 "打ち上げフェーズ"
+ SPACE_MISSION_part3:0 "ミッション運用フェーズ"
+ space_mission_payload_weight:0 "ペイロード重量"
+ space_mission_payload_reliability:0 "ペイロード信頼性"
+ space_mission_booster_reliability:0 "ブースター信頼性"
+ space_mission_upper_stage_reliability:0 "上段信頼性"
+ space_mission_cost:0 "ミッション費用"
+ space_mission_lift_capacity:0 "ブースター推力容量"
+ space_mission_weight:0 "ロケット重量"
+ space_mission_reliability:0 "ロケット信頼性"
+ space_mission_mission_length:0 "ミッション期間"
+ space_mission_building_length:0 "建設期間"
+ mission:0 "ミッション"
+ booster:0 "ブースター"
+ upper_stages:0 "上段ロケット"
+ launch_mission:0 "ミッション開始"
+ space_missions:0 "宇宙ミッション"
+ space_upper_stage_size:0 "上段サイズ"
+ space_booster_size:0 "ブースターサイズ"
+ #ideas#
+ Vanguard:0 "ヴァンガード"
+ Vanguard_desc:0 "ヴァンガード宇宙計画で使用された初期のアメリカ製液体燃料ロケットブースター。"
+
+ Lambda_45_booster:0 "ラムダ45"
+ Lambda_45_booster_desc:0 "初期の人工衛星打ち上げで知られる日本の固体燃料ブースター。"
+
+ Long_March_1_booster:0 "長征1号"
+ Long_March_1_booster_desc:0 "長征ロケットファミリーの中国製液体燃料ブースター。"
+
+ R_7_booster:0 "R-7"
+ R_7_booster_desc:0 "ソビエト連邦を代表する液体燃料ブースターであり、多くの宇宙ミッションの基礎となった。"
+
+ Emeraude:0 "エメラウド"
+ Emeraude_desc:0 "中型宇宙打ち上げ機向けに設計されたフランス製ブースター。"
+
+ Algol:0 "アルゴル"
+ Algol_desc:0 "いくつかのアメリカ製打ち上げ機の第1段として使用された固体ロケットモーター。"
+
+ Jupiter_Booster:0 "ジュピター"
+ Jupiter_Booster_desc:0 "アメリカ初期の宇宙開発における大型液体燃料ブースター。"
+
+ Nippon_1_Booster:0 "ニッポン1"
+ Nippon_1_Booster_desc:0 "初期の国産打ち上げ機設計に使用された日本製ブースター。"
+
+ Long_March_2_Booster:0 "長征2号"
+ Long_March_2_Booster_desc:0 "より重いペイロードに対応する、改良された中国製液体燃料ブースター。"
+
+ R_7_Vostok_Booster:0 "R-7 ボストーク"
+ R_7_Vostok_Booster_desc:0 "人類初の宇宙飛行士を打ち上げるために使用された改良型R-7ブースター。"
+
+ Atlas_Booster:0 "アトラス"
+ Atlas_Booster_desc:0 "多数の打ち上げ成功実績を持つアメリカの液体燃料ブースター。"
+
+ Tsyklon:0 "ツィクロン"
+ Tsyklon_desc:0 "中型宇宙ミッションに使用された信頼性の高いソ連製ブースター。"
+
+ Ariane_1_Booster:0 "アリアン1"
+ Ariane_1_Booster_desc:0 "欧州宇宙機関（ESA）初の アリアンシリーズ液体燃料ブースター。"
+
+ Redstone_Booster:0 "レッドストーン"
+ Redstone_Booster_desc:0 "宇宙打ち上げ用に転用された初期のアメリカ製弾道ミサイルブースター。"
+
+ Delta_Booster:0 "デルタ"
+ Delta_Booster_desc:0 "宇宙ミッションで幅広く使用された多用途のアメリカ製ロケットブースター。"
+
+ MU_3_Booster:0 "M-U (MU-3)"
+ MU_3_Booster_desc:0 "日本の的中型液体燃料ブースター。"
+
+ Nippon_2_Booster:0 "ニッポン2"
+ Nippon_2_Booster_desc:0 "大型ペイロードに対応可能な高度な日本製ブースター。"
+
+ Vega_Booster:0 "ヴェガ"
+ Vega_Booster_desc:0 "多様なペイロードに対応する欧州の小型打ち上げ機ブースター。"
+
+ R_7_Soyuz_Booster:0 "R-7 ソユーズ"
+ R_7_Soyuz_Booster_desc:0 "ソユーズ打ち上げ機向けに改良されたソ連製ブースター。"
+
+ Titan_II_Booster:0 "タイタンII"
+ Titan_II_Booster_desc:0 "ミサイルおよび宇宙の両方で応用されるデュアルユースのアメリカ製中型ブースター。"
+
+ UR_700:0 "N1 (ニュートロン)"
+ UR_700_desc:0 "月面探査などのために設計されたソ連の超大型ブースター。"
+ 
+ N1:0 "N1"
+ N1_desc:0 "月面探査用に設計されたソ連の超大型ブースター。"
+
+ Saturn_Ib:0 "サターンIb"
+ Saturn_Ib_desc:0 "アポロ計画の一翼を担ったアメリカ製大型ブースター。"
+
+ Saturn_5:0 "サターンV"
+ Saturn_5_desc:0 "宇宙飛行士を月に送り届けた伝説的なアメリカ製超大型ブースター。"
+
+ Delta_4:0 "デルタIV"
+ Delta_4_desc:0 "現代のアメリカ製大型ロケットブースター。"
+
+ Titan_3:0 "タイタンIII"
+ Titan_3_desc:0 "様々なミッションで使用された多用途のアメリカ製中型〜大型ブースター。"
+
+ Proton:0 "プロトン"
+ Proton_desc:0 "豊富な飛行実績を持つソ連の大型打ち上げ機ブースター。"
+
+ Atlas_3:0 "アトラスIII"
+ Atlas_3_desc:0 "アトラス・ロケットファミリーの一部であるアメリカの大型打ち上げ用ブースター。"
+
+ MU_5:0 "MU-5"
+ MU_5_desc:0 "ペイロード積載量を強化した日本のブースター。"
+
+ Long_March_5_Booster:0 "長征5号"
+ Long_March_5_Booster_desc:0 "野心的な宇宙ミッションに向けた、中国の最新大型打ち上げ用ブースター。"
+
+ Zenit_RD_171:0 "ゼニト RD-171"
+ Zenit_RD_171_desc:0 "高推力で知られるウクライナの液体燃料ブースター。"
+
+ Ariane_5_Booster:0 "アリアン5"
+ Ariane_5_Booster_desc:0 "確かな飛行実績を持つヨーロッパの大型打ち上げ用ブースター。"
+
+ Atlas_5:0 "アトラスV"
+ Atlas_5_desc:0 "多様な構成を持つ、先進的なアメリカの大型打ち上げ用ブースター。"
+
+ H_2A:0 "H-IIA"
+ H_2A_desc:0 "日本の大型液体燃料ブースター。"
+
+ Titan_4:0 "タイタンIV"
+ Titan_4_desc:0 "戦略的ペイロードに使用されるアメリカの大型ブースター。"
+
+ Viking:0 "ヴァイキング"
+ Viking_desc:0 "ペイロードをさらに高軌道へと打ち上げるために使用された初期のアメリカ製上段ロケット。"
+
+ Lambda_45_upper_stage:0 "ラムダ45"
+ Lambda_45_upper_stage_desc:0 "小型ペイロードの軌道投入用に設計された日本の上段ロケット。"
+
+ Long_March_1_upper_stage:0 "長征1号"
+ Long_March_1_upper_stage_desc:0 "ペイロードに追加の速度を与える中国製上段ロケット。"
+
+ R_7_upper_stage:0 "R-7"
+ R_7_upper_stage_desc:0 "ミッション能力を向上させるために設計されたソ連製上段ロケット。"
+
+ Topaze:0 "トパーズ"
+ Topaze_desc:0 "中規模ペイロードの輸送に使用されるフランス製上段ロケット。"
+
+ Able:0 "エイブル"
+ Able_desc:0 "信頼性とリフト能力が向上したアメリカ製上段ロケット。"
+
+ Jupiter_Upper_stage:0 "ジュピター"
+ Jupiter_Upper_stage_desc:0 "ジュピター・ブースターのミッションを強化するために設計された上段ロケット。"
+
+ Nippon_1_Upper_Stage:0 "ニッポン1"
+ Nippon_1_Upper_Stage_desc:0 "軌道投入効率を高めるための日本の上段ロケット。"
+
+ Scout:0 "スカウト"
+ Scout_desc:0 "信頼性が中程度のアメリカ製軽量上段ロケット。"
+
+ Star_37:0 "スター37"
+ Star_37_upper_stage_desc:0 "精密な軌道修正を行うためのおおアメリカ製固体ロケットモーター上段。"
+
+ Redstone_Upper_Stage:0 "レッドストーン"
+ Redstone_Upper_Stage_desc:0 "上段ロケットへの適用のためにレッドストーン・ミサイルから派生。"
+
+ Ariane_1_Upper_Stage:0 "アリアン1"
+ Ariane_1_Upper_Stage_desc:0 "ペイロード輸送の向上のためのヨーロッパ製上段ロケット。"
+
+ R_7_Vostok_Upper_Stage:0 "R-7 ボストーク"
+ R_7_Vostok_Upper_Stage_desc:0 "ボストーク打ち上げ機を補完するソ連製上段ロケット。"
+
+ Long_March_2_Upper_Stage:0 "長征2号"
+ Long_March_2_Upper_Stage_desc:0 "軌道投入の強化のための中国製上段ロケット。"
+
+ Delta_Upper_Stage:0 "デルタ"
+ Delta_Upper_Stage_desc:0 "多様なミッションに対して高い信頼性を持つアメリカ製上段ロケット。"
+
+ Nippon_2_Upper_Stage:0 "ニッポン2"
+ Nippon_2_Upper_Stage_desc:0 "性能が向上した先進的な日本の上段ロケット。"
+
+ MU_3_Upper_Stage:0 "M-U (MU-3)"
+ MU_3_Upper_Stage_desc:0 "信頼性とコストのバランスが取れた日本の上段ロケット。"
+
+ Delta_K:0 "デルタ-K"
+ Delta_K_desc:0 "デルタIVロケットで使用されるアメリカの極低温上段ロケット。"
+
+ Centaur_C:0 "セントール C"
+ Centaur_C_desc:0 "多彩な燃料オプションを持つ、高性能なアメリカ製上段ロケット。"
+
+ R_7_Soyuz_Upper_Stage:0 "R-7 ソユーズ"
+ R_7_Soyuz_Upper_Stage_desc:0 "ソユーズ・ミッションで使用されるソ連製上段ロケット。"
+
+ Titan_II_Upper_Stage:0 "タイタンII"
+ Titan_II_Upper_Stage_desc:0 "タイタンIIロケットで使用されるアメリカ製上段ロケット。"
+
+ Blok_D:0 "ブロックD"
+ Blok_D_desc:0 "月面ミッション用に設計されたソ連製上段ロケット。"
+
+ Agena:0 "アジェナ"
+ Agena_desc:0 "多くの宇宙ミッションで使用された多目的のアメリカ製上段ロケット。"
+
+ LK_700:0 "LK-700"
+ LK_700_desc:0 "月面ミッション用に設計された大型のソ連製上段ロケット。"
+
+ L3:0 "L3"
+ L3_desc:0 "月面ミッション用に設計された大型のソ連製上段ロケット。"
+
+ Long_March_2F:0 "長征2号F"
+ Long_March_2F_desc:0 "有人宇宙飛行で使用される中国製上段ロケット。"
+
+ Saturn_4b:0 "サターンIVB"
+ Saturn_4b_desc:0 "大型ペイロード向けサターン・ファミリーの一部であるアメリカ製上段ロケット。"
+
+ Saturn_2:0 "サターンII"
+ Saturn_2_desc:0 "サターン・シリーズから改良された大型打ち上げ用上段ロケット。"
+
+ Centaur_D:0 "セントール D"
+ Centaur_D_desc:0 "性能が向上した、セントール上段ロケットの改良型。"
+
+ Long_March_3:0 "長征3号"
+ Long_March_3_desc:0 "静止衛星打ち上げ用の中国製上段ロケット。"
+
+ Athena:0 "アテナ"
+ Athena_desc:0 "中規模ペイロード用の多目的アメリカ製上段ロケット。"
+
+ Mu_5_Upper_Stage:0 "MU-5"
+ Mu_5_Upper_Stage_desc:0 "より大きなペイロード容量向けに設計された日本の上段ロケット。"
+
+ Blok_DM_2:0 "ブロックDM-2"
+ Blok_DM_2_desc:0 "軌道機動力を強化するために改良されたソ連製上段ロケット。"
+
+ Buran:0 "ブラン"
+ Buran_desc:0 "大きなペイロード搭載量を備えたソ連の再使用型宇宙船。"
+ 
+ Sea_Dragon:0 "シードラゴン"
+ Sea_Dragon_desc:0 "大きなペイロード搭載量を備えたアメリカの宇宙船。"
+
+ Hermes:0 "エルメス"
+ Hermes_desc:0 "有人ミッション向けに設計された欧州の再使用型宇宙船。"
+
+ Space_Shuttle:0 "スペースシャトル"
+ Space_Shuttle_desc:0 "人員輸送と貨物配送を組み合わせたアメリカの再使用型宇宙船。"
+
+ Hope:0 "希望"
+ Hope_desc:0 "有人ミッション用の日本の再使用型宇宙船コンセプト。"
+
+ Centaur_G:0 "セントー G"
+ Centaur_G_desc:0 "燃料容量を拡張した高度なセントー上段ロケット。"
+
+ DCSS:0 "DCSS（デルタ極低温上段）"
+ DCSS_desc:0 "重量級のペイロードに対応するアメリカの極低温上段ロケット。"
+
+ Long_March_5_Upper_Stage:0 "長征5号"
+ Long_March_5_Upper_Stage_desc:0 "高度なミッション向けの中国の大型打ち上げ用上段ロケット。"
+ 
+ Zenit_RD_8:0 "ゼニット RD-8"
+ Zenit_RD_8_desc:0 "ゼニット打ち上げロケットで使用される高推力のソ連製液体燃料上段ロケット。信頼性と汎用性の高さで知られている。"
+
+ Ariane_5_Upper_Stage:0 "アリアン5"
+ Ariane_5_Upper_Stage_desc:0 "強力かつ効率的な軌道投入能力を提供する、欧州のアリアン5ロケットの上段。"
+
+ H_2A_Upper_stage:0 "H-IIA"
+ H_2A_Upper_stage_desc:0 "正確なペイロードの展開と宇宙ミッションにおける高い信頼性を追求して設計された、日本のH-IIAロケット上段。"
+
+ SRBS_2x:0 "固体ロケットブースター x2"
+ SRBS_2x_desc:0 "小型打ち上げロケットのリフト能力を強化する一対の固体ロケットブースター。"
+
+ SRBS_4x:0 "固体ロケットブースター x4"
+ SRBS_4x_desc:0 "中型ロケットの推力とペイロード容量を増加させる4基の固体ロケットブースター。"
+
+ SRBS_6x:0 "固体ロケットブースター x6"
+ SRBS_6x_desc:0 "重量級ペイロードの打ち上げに向けて、大幅な追加推力を提供する6基の固体ロケットブースター。"
+
+ SRBS_8x:0 "固体ロケットブースター x8"
+ SRBS_8x_desc:0 "大型打ち上げロケットで最大のリフト性能を発揮するために使用される8基の固体ロケットブースター。"
+
+ Long_March_2_4x:0 "長征2号固体ロケットブースター x4"
+ Long_March_2_4x_desc:0 "ペイロード能力の向上を図るため、長征2号打ち上げロケットを補助する4基の固体ロケットブースター。"
+
+ Delta_2x:0 "デルタ固体ロケットブースター x2"
+ Delta_2x_desc:0 "デルタ打ち上げロケットの推力と信頼性を高める2基の固体ロケットブースター。"
+
+ Titan_3C_2x:0 "タイタン 3C固体ロケットブースター x2"
+ Titan_3C_2x_desc:0 "タイタン 3Cロケットのリフト能力を向上させるために使用される2基の固体ロケットブースター。"
+
+#Missions
+ mission_early_satellite:0 "[test_text]"
+ mission_early_satellite_desc:0 "限られたペイロードと中程度の信頼性により、初期の軌道能力を確立するための基本的な衛星打ち上げ。"
+
+ mission_improved_satellite:0 "改良型衛星"
+ mission_improved_satellite_desc:0 "バッテリーと指向性アンテナを改良し、ペイロード容量と通信機能を高めた高度な衛星ミッション。"
+
+ mission_manned_suborbital:0 "有人弾道飛行"
+ mission_manned_suborbital_desc:0 "弾道高度に達し、中程度の信頼性で有人宇宙飛行システムをテストする有人飛行。"
+
+ mission_manned_orbital:0 "有人軌道飛行"
+ mission_manned_orbital_desc:0 "安定した軌道を達成する有人宇宙飛行ミッション。高度な生命維持技術と通信技術が求められる。"
+
+ mission_lunar_flyby:0 "月フライバイ"
+ mission_lunar_flyby_desc:0 "月の近傍を通過し、強化された通信・電源システムでデータを収集する探査機ミッション。"
+
+ mission_lunar_orbiter:0 "月周回衛星"
+ mission_lunar_orbiter_desc:0 "長期間にわたって月の表面をマッピングし研究するために設計された、月周回ミッション。"
+
+ mission_venus_mission:0 "金星探査"
+ mission_venus_mission_desc:0 "ヒートシールドと大気プローブを使用して金星の大気と地表の条件を調査するミッション。"
+ 
+ mission_unmanned_mars_flyby:0 "無人火星フライバイ"
+ mission_unmanned_mars_flyby_desc:0 "メタン燃料電池とブロードバンド通信を備え、火星のフライバイを実行するロボットミッション。"
+
+ mission_cosmonaut_module:0 "宇宙飛行士モジュール"
+ mission_cosmonaut_module_desc:0 "人間の生命維持と宇宙飛行のために装備され、短期ミッションを支援する有人モジュール。"
+
+ mission_unmanned_mars_orbital_probe:0 "無人火星周回プローブ"
+ mission_unmanned_mars_orbital_probe_desc:0 "高度な通信および電源システムを備え、火星を遠隔から研究する周回プローブ。"
+
+ mission_advanced_satellite:0 "先進衛星"
+ mission_advanced_satellite_desc:0 "高度な誘導技術とバッテリー技術を特徴とする、高性能な衛星ミッション。"
+
+ mission_lunar_landing:0 "月面着陸"
+ mission_lunar_landing_desc:0 "長期間の運用に向けたソーラーパネルと通信を必要とする、月面への着陸ミッション。"
+
+ mission_moon_capsule:0 "月面カプセル"
+ mission_moon_capsule_desc:0 "大気圏再突入技術とヒートシールドを備えた、月ミッション用の有人カプセル。"
+
+ mission_interplanetary_probe:0 "惑星間探査機"
+ mission_interplanetary_probe_desc:0 "高度なソーラーパネルと静止軌道ネットワークに依存し、地球軌道の先でのミッション用に設計された長期探査機。"
+
+ mission_planetary_lander:0 "惑星着陸機"
+ mission_planetary_lander_desc:0 "自律航法と熱制御を備え、惑星表面に着陸機を展開するミッション。"
+
+ mission_space_station:0 "宇宙ステーション"
+ mission_space_station_desc:0 "太陽光発電と通信アレイを備えた宇宙ステーションを組み立て、維持するためのミッション。"
+
+ mission_space_station_module:0 "宇宙ステーションモジュール"
+ mission_space_station_module_desc:0 "軌道上での組み立てや長期的なステーション拡張のために設計されたモジュール型コンポーネントミッション。"
+
+ mission_orbital_telescope:0 "軌道望遠鏡"
+ mission_orbital_telescope_desc:0 "最先端の光学系を用いて深宇宙を研究するため、軌道上に高度な望遠鏡を展開する。"
+
+ mission_jupiter_probe:0 "木星探査機"
+ mission_jupiter_probe_desc:0 "核推進および深宇宙通信を用いて木星を研究する長距離ミッション。"
+
+ mission_pluto_probe:0 "冥王星探査機"
+ mission_pluto_probe_desc:0 "高度な推進・通信システムを備え、冥王星の遠隔環境を探索するミッション。"
+
+ mission_outer_solar_system_probe:0 "太陽系外縁部探査機"
+ mission_outer_solar_system_probe_desc:0 "核推進を装備し、太陽系外縁部への長期ミッション向けに設計された探査機。"
+
+ mission_space_telescope:0 "宇宙望遠鏡"
+ mission_space_telescope_desc:0 "長期観測とデータ収集に最適化された、軌道上の大型望遠鏡ミッション。"
+
+ mission_asteroid_explorer:0 "小惑星探査機"
+ mission_asteroid_explorer_desc:0 "自律航法と採掘技術を組み合わせ、小惑星をターゲットとした探査ミッション。"
+
+ mission_comet_probe:0 "彗星探査機"
+ mission_comet_probe_desc:0 "自律航法と高度なセンサーを使用して彗星を研究する長期ミッション。"
+
+ mission_mars_explorer:0 "火星探査機"
+ mission_mars_explorer_desc:0 "高度な通信および生命維持システムを用いて火星を探索するミッション。"
+
+ mission_planetary_rovers:0 "惑星探査ローバー"
+ mission_planetary_rovers_desc:0 "自律航法とロボット工学を使用して惑星表面を探索する、ロボットローバーの展開。"
+
+ mission_mars_helicopter:0 "火星ヘリコプター"
+ mission_mars_helicopter_desc:0 "火星の空中探索用に設計された軽量回転翼機ミッション。"
+
+ mission_lunar_outpost:0 "月面基地"
+ mission_lunar_outpost_desc:0 "モジュール型居住施設と高度な生命維持を備えた、月面上の永久基地の確立。"
+
+ mission_exoplanet_observer:0 "系外惑星観測機"
+ mission_exoplanet_observer_desc:0 "深宇宙通信と高度な光学系を使用して系外惑星を観測するミッション。"
+
+ mission_space_cargo_ship:0 "宇宙貨物船"
+ mission_space_cargo_ship_desc:0 "重量物運搬およびモジュール型宇宙船の組み立て用に設計された貨物ミッション。"
+
+ mission_space_mining:0 "宇宙採掘"
+ mission_space_mining_desc:0 "自律航法と採掘技術を用いて、宇宙資源を採掘する長期ミッション。"
+
+ mission_solar_explorer:0 "太陽探査機"
+ mission_solar_explorer_desc:0 "耐熱シールドとソーラーセイル技術を使用して太陽を研究するミッション。"
+
+ mission_manned_mars_landing:0 "有人火星着陸"
+ mission_manned_mars_landing_desc:0 "高度な推進とレーザー通信を必要とする、有人での火星着陸ミッション。"
+
+ mission_jupiter_mission:0 "木星探査"
+ mission_jupiter_mission_desc:0 "核推進と生命維持を備えた、木星への有人または無人ミッション。"
+
+ mission_jupiter_moon_mission:0 "木星衛星探査"
+ mission_jupiter_moon_mission_desc:0 "高度な生命維持と自律航法を使用して木星の衛星を探索するミッション。"
+
+ mission_saturn_moon_mission:0 "土星衛星探査"
+ mission_saturn_moon_mission_desc:0 "高度な推進と生命維持を備え、土星の衛星をターゲットとしたミッション。"
+
+ mission_outer_spacecraft:0 "外宇宙宇宙船"
+ mission_outer_spacecraft_desc:0 "長期航行のためにイオンプラズマ推進と深宇宙通信を備えた宇宙船ミッション。"
+
+ mission_mars_outpost:0 "火星基地"
+ mission_mars_outpost_desc:0 "高度な生命維持とモジュール型居住施設を備えた、火星上の永久基地の確立。"
+
+ mission_venus_outpost:0 "金星基地"
+ mission_venus_outpost_desc:0 "大気プローブとモジュール型居住施設を備えた、金星上の研究基地を確立するミッション。"
+
+# Moon Landing
+ unmanned_fly_by:0 "無人フライバイ"
+ unmanned_hard_landing:0 "無人硬着陸"
+ unmanned_soft_landing:0 "無人軟着陸"
+ lunar_rover:0 "月面ローバー"
+ manned_fly_by:0 "有人フライバイ"
+ manned_soft_landing:0 "有人軟着陸（アポロ11号）"
+# Tooltips
+ money_100_TT:0 "£dollarsmall£§Y100B§!以上を利用可能"
+# Events
+
+
+ CWIC_SP_FLAG_LOCALIZATION_HEADER: "宇宙計画フラグ局所化"
+
+ # Country flags used by space special project prerequisites and module availability.
+ cwic_sp_completed_sp_cargo_orbital: "軌道貨物宇宙船の特別計画完了"
+ cwic_sp_completed_sp_crew_jupiter_mission: "有人木星ミッションの特別計画完了"
+ cwic_sp_completed_sp_crew_jupiter_moon: "木星衛星遠征の特別計画完了"
+ cwic_sp_completed_sp_crew_lunar_capsule: "有人月面ミッション計画の特別計画完了"
+ cwic_sp_completed_sp_crew_mars_landing: "有人火星着陸計画の特別計画完了"
+ cwic_sp_completed_sp_crew_multi_person_module: "複数人乗り軌道乗員モジュールの特別計画完了"
+ cwic_sp_completed_sp_crew_orbital_capsule: "有人軌道カプセルの特別計画完了"
+ cwic_sp_completed_sp_crew_outer_spacecraft: "太陽系外縁部有人宇宙船の特別計画完了"
+ cwic_sp_completed_sp_crew_saturn_moon: "土星衛星遠征の特別計画完了"
+ cwic_sp_completed_sp_crew_suborbital_capsule: "有人弾道飛行カプセルの特別計画完了"
+ cwic_sp_completed_sp_explorer_mars: "火星表面探査機の特別計画完了"
+ cwic_sp_completed_sp_explorer_solar: "太陽探査機の特別計画完了"
+ cwic_sp_completed_sp_helicopter_mars: "火星大気ヘリコプター特別計画が完了しました"
+ cwic_sp_completed_sp_lander_lunar: "無人月面着陸機特別計画が完了しました"
+ cwic_sp_completed_sp_lander_planetary: "惑星着陸プラットフォーム特別計画が完了しました"
+ cwic_sp_completed_sp_lv_fra_ariane1: "アリアン1ロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_fra_ariane5: "アリアン5ロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_fra_diamant: "ディアマンロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_fra_vega: "ヴェガ小型ロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_jap_h2a: "H-IIAロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_jap_lambda: "ラムダ4Sロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_jap_mu3: "M-3ロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_jap_mu5: "M-5ロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_jap_nippon1: "日本I型ロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_jap_nippon2: "日本II型ロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_prc_lm1: "長征1号ロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_prc_lm2: "長征2号ロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_prc_lm2f: "長征2F有人仕様ロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_prc_lm5: "長征5号ロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_sov_n1: "N1月面ロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_sov_proton: "プロトンロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_sov_r7: "R-7軌道ロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_sov_soyuz: "ソユーズロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_sov_tsyklon: "ツィクロンロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_sov_ur700: "UR-700大型ロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_sov_vostok: "ボストークロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_sov_zenit: "ゼニートロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_usa_athena: "アテナ小型ロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_usa_atlas_agena: "アトラス・アジェナロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_usa_atlas_iii: "アトラスIIIロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_usa_atlas_v: "アトラスVロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_usa_delta: "デルタロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_usa_delta_iv: "デルタIVロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_usa_jupiter: "ジュピターロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_usa_redstone: "レッドストーンロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_usa_saturn_ib: "サターンIBロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_usa_saturn_v: "サターンV大型ロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_usa_scout: "スカウト／アルゴル小型ロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_usa_titan_ii: "タイタンIIロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_usa_titan_iii: "タイタンIIIロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_usa_titan_iv: "タイタンIVロケット特別計画が完了しました"
+ cwic_sp_completed_sp_lv_usa_vanguard: "ヴァンガードロケット特別計画が完了しました"
+ cwic_sp_completed_sp_mining_space: "宇宙資源採掘システム特別計画が完了しました"
+ cwic_sp_completed_sp_observer_exoplanet: "系外惑星観測所特別計画が完了しました"
+ cwic_sp_completed_sp_orbiter_fra_hermes: "エルメス再使用型宇宙往還機特別計画が完了しました"
+ cwic_sp_completed_sp_orbiter_jap_hope: "HOPE再使用型宇宙往還機特別計画が完了しました"
+ cwic_sp_completed_sp_orbiter_sov_buran: "ブラン再使用型オービター特別計画が完了しました"
+ cwic_sp_completed_sp_orbiter_usa_shuttle: "スペースシャトル・オービター特別計画が完了しました"
+ cwic_sp_completed_sp_outpost_lunar: "月面永久前哨基地特別計画が完了しました"
+ cwic_sp_completed_sp_outpost_mars: "火星永久前哨基地特別計画が完了しました"
+ cwic_sp_completed_sp_outpost_venus: "金星永久前哨基地特別計画が完了しました"
+ cwic_sp_completed_sp_payload_advanced_satellite: "高度人工衛星特別計画が完了しました"
+ cwic_sp_completed_sp_payload_early_satellite: "初期人工衛星特別計画が完了しました"
+ cwic_sp_completed_sp_payload_improved_satellite: "改良型人工衛星特別計画が完了しました"
+ cwic_sp_completed_sp_probe_asteroid: "小惑星探査機特別計画が完了しました"
+ cwic_sp_completed_sp_probe_comet: "彗星探査機特別計画が完了しました"
+ cwic_sp_completed_sp_probe_interplanetary: "惑星間探査機バス特別計画が完了しました"
+ cwic_sp_completed_sp_probe_jupiter: "木星探査機特別計画が完了しました"
+ cwic_sp_completed_sp_probe_lunar_flyby: "月フライバイ探査機特別計画が完了しました"
+ cwic_sp_completed_sp_probe_lunar_orbiter: "月周回衛星特別計画が完了しました"
+ cwic_sp_completed_sp_probe_mars_flyby: "火星フライバイ探査機特別計画が完了しました"
+ cwic_sp_completed_sp_probe_mars_orbiter: "火星周回探査機特別計画が完了しました"
+ cwic_sp_completed_sp_probe_outer_solar_system: "太陽系外縁部探査機特別計画が完了しました"
+ cwic_sp_completed_sp_probe_pluto: "冥王星探査機特別計画が完了しました"
+ cwic_sp_completed_sp_probe_venus: "金星探査機特別計画が完了しました"
+ cwic_sp_completed_sp_rover_planetary: "惑星ローバープラットフォーム特別計画が完了しました"
+ cwic_sp_completed_sp_stage_generic_srb2: "大型固体ロケットブースター統合特別計画が完了しました"
+ cwic_sp_completed_sp_stage_generic_srb4: "4基ブースター・クラスター統合特別計画完了"
+ cwic_sp_completed_sp_stage_generic_srb6: "6基ブースター・クラスター統合特別計画完了"
+ cwic_sp_completed_sp_stage_generic_srb8: "8基ブースター・クラスター統合特別計画完了"
+ cwic_sp_completed_sp_stage_prc_lm3: "長征3号極低温ステージ特別計画完了"
+ cwic_sp_completed_sp_stage_sov_blok_d: "ブロックD月遷移ステージ特別計画完了"
+ cwic_sp_completed_sp_stage_sov_blok_dm2: "ブロックDM-2上段ステージ特別計画完了"
+ cwic_sp_completed_sp_stage_usa_able: "エイブル上段ステージ特別計画完了"
+ cwic_sp_completed_sp_stage_usa_centaur_c: "セントールC極低温ステージ特別計画完了"
+ cwic_sp_completed_sp_stage_usa_centaur_d: "セントールD極低温ステージ特別計画完了"
+ cwic_sp_completed_sp_stage_usa_centaur_g: "セントールG極低温ステージ特別計画完了"
+ cwic_sp_completed_sp_stage_usa_delta_k: "デルタK上段ステージ特別計画完了"
+ cwic_sp_completed_sp_stage_usa_star37: "スター37キックステージ特別計画完了"
+ cwic_sp_completed_sp_station_modular_expansion: "モジュール式軌道ステーション拡張特別計画完了"
+ cwic_sp_completed_sp_station_orbital_lab: "軌道研究所特別計画完了"
+ cwic_sp_completed_sp_telescope_orbital: "軌道望遠鏡特別計画完了"
+ cwic_sp_completed_sp_telescope_space: "大型宇宙望遠鏡特別計画完了"
+ cwic_space_module_able_unlocked: "エイブル特別計画完了"
+ cwic_space_module_agena_unlocked: "アジェナ特別計画完了"
+ cwic_space_module_algol_unlocked: "アルゴル特別計画完了"
+ cwic_space_module_ariane_1_booster_unlocked: "アリアン1ブースター特別計画完了"
+ cwic_space_module_ariane_1_upper_stage_unlocked: "アリアン1上段ステージ特別計画完了"
+ cwic_space_module_ariane_5_booster_unlocked: "アリアン5ブースター特別計画完了"
+ cwic_space_module_ariane_5_upper_stage_unlocked: "アリアン5上段ステージ特別計画完了"
+ cwic_space_module_athena_unlocked: "アテナ特別計画完了"
+ cwic_space_module_atlas_3_unlocked: "アトラスIIIブースター特別計画完了"
+ cwic_space_module_atlas_5_unlocked: "アトラスVブースター特別計画完了"
+ cwic_space_module_atlas_booster_unlocked: "アトラスブースター特別計画完了"
+ cwic_space_module_blok_d_unlocked: "ブロックD月遷移ステージ特別計画完了"
+ cwic_space_module_blok_dm_2_unlocked: "ブロックDM-2上段ステージ特別計画完了"
+ cwic_space_module_buran_unlocked: "ブラン再使用型オービター特別計画が完了しました"
+ cwic_space_module_centaur_c_unlocked: "セントールC特別計画完了"
+ cwic_space_module_centaur_d_unlocked: "セントールD特別計画完了"
+ cwic_space_module_centaur_g_unlocked: "セントールG特別計画完了"
+ cwic_space_module_dcss_unlocked: "デルタ極低温第2ステージ特別計画完了"
+ cwic_space_module_delta_2x_unlocked: "デルタ2基ブースター構成特別計画完了"
+ cwic_space_module_delta_4_unlocked: "デルタIVブースター特別計画完了"
+ cwic_space_module_delta_booster_unlocked: "デルタ・ブースター特別計画完了"
+ cwic_space_module_delta_k_unlocked: "デルタK上段ステージ特別計画完了"
+ cwic_space_module_delta_upper_stage_unlocked: "デルタ上段ステージ特別計画完了"
+ cwic_space_module_emeraude_unlocked: "エメラルド特別計画完了"
+ cwic_space_module_h_2a_unlocked: "H-IIAブースター特別計画完了"
+ cwic_space_module_h_2a_upper_stage_unlocked: "H-IIA上段ステージ特別計画完了"
+ cwic_space_module_hermes_unlocked: "エルメス宇宙往還機特別計画完了"
+ cwic_space_module_hope_unlocked: "HOPE宇宙往還機特別計画完了"
+ cwic_space_module_jupiter_booster_unlocked: "ジュピター・ブースター特別計画完了"
+ cwic_space_module_jupiter_upper_stage_unlocked: "ジュピター上段ステージ特別計画完了"
+ cwic_space_module_lambda_45_booster_unlocked: "ラムダ45ブースター特別計画完了"
+ cwic_space_module_lambda_45_upper_stage_unlocked: "ラムダ45上段ステージ特別計画完了"
+ cwic_space_module_lk_700_unlocked: "LK-700上段ステージ特別計画完了"
+ cwic_space_module_long_march_1_booster_unlocked: "長征1号ブースター特別計画完了"
+ cwic_space_module_long_march_1_upper_stage_unlocked: "長征1号上段ステージ特別計画完了"
+ cwic_space_module_long_march_2_4x_unlocked: "長征2号4基ブースター構成特別計画完了"
+ cwic_space_module_long_march_2_booster_unlocked: "長征2号ブースター特別計画完了"
+ cwic_space_module_long_march_2_upper_stage_unlocked: "長征2号上段ステージ特別計画完了"
+ cwic_space_module_long_march_2f_unlocked: "長征2F特別計画完了"
+ cwic_space_module_long_march_3_unlocked: "長征3号極低温ステージ特別計画完了"
+ cwic_space_module_long_march_5_booster_unlocked: "長征5号ブースター特別計画完了"
+ cwic_space_module_long_march_5_upper_stage_unlocked: "長征5号上段ステージ特別計画完了"
+ cwic_space_module_mission_advanced_satellite_unlocked: "高度人工衛星特別計画が完了しました"
+ cwic_space_module_mission_asteroid_explorer_unlocked: "小惑星探査機特別計画が完了しました"
+ cwic_space_module_mission_comet_probe_unlocked: "彗星探査機特別計画が完了しました"
+ cwic_space_module_mission_cosmonaut_module_unlocked: "多人数乗員モジュール特別計画完了"
+ cwic_space_module_mission_early_satellite_unlocked: "初期人工衛星特別計画が完了しました"
+ cwic_space_module_mission_exoplanet_observer_unlocked: "系外惑星観測所特別計画が完了しました"
+ cwic_space_module_mission_improved_satellite_unlocked: "改良型人工衛星特別計画が完了しました"
+ cwic_space_module_mission_interplanetary_probe_unlocked: "惑星間探査機バス特別計画が完了しました"
+ cwic_space_module_mission_jupiter_mission_unlocked: "有人木星ミッションの特別計画完了"
+ cwic_space_module_mission_jupiter_moon_mission_unlocked: "木星衛星遠征の特別計画完了"
+ cwic_space_module_mission_jupiter_probe_unlocked: "木星探査機特別計画が完了しました"
+ cwic_space_module_mission_lunar_flyby_unlocked: "月周回飛行ミッション特別計画完了"
+ cwic_space_module_mission_lunar_landing_unlocked: "無人月面着陸ミッション特別計画完了"
+ cwic_space_module_mission_lunar_orbiter_unlocked: "月周回衛星ミッション特別計画完了"
+ cwic_space_module_mission_lunar_outpost_unlocked: "月面永久前哨基地特別計画が完了しました"
+ cwic_space_module_mission_manned_mars_landing_unlocked: "有人火星着陸計画の特別計画完了"
+ cwic_space_module_mission_manned_orbital_unlocked: "有人軌道飛行ミッション特別計画完了"
+ cwic_space_module_mission_manned_suborbital_unlocked: "有人弾道飛行ミッション特別計画完了"
+ cwic_space_module_mission_mars_explorer_unlocked: "火星表面探査機の特別計画完了"
+ cwic_space_module_mission_mars_helicopter_unlocked: "火星大気ヘリコプター特別計画が完了しました"
+ cwic_space_module_mission_mars_outpost_unlocked: "火星永久前哨基地特別計画が完了しました"
+ cwic_space_module_mission_moon_capsule_unlocked: "有人月面ミッション計画の特別計画完了"
+ cwic_space_module_mission_orbital_telescope_unlocked: "軌道望遠鏡特別計画完了"
+ cwic_space_module_mission_outer_solar_system_probe_unlocked: "太陽系外縁部探査機特別計画が完了しました"
+ cwic_space_module_mission_outer_spacecraft_unlocked: "太陽系外縁部有人宇宙船の特別計画完了"
+ cwic_space_module_mission_planetary_lander_unlocked: "惑星着陸プラットフォーム特別計画が完了しました"
+ cwic_space_module_mission_planetary_rovers_unlocked: "惑星ローバープラットフォーム特別計画が完了しました"
+ cwic_space_module_mission_pluto_probe_unlocked: "冥王星探査機特別計画が完了しました"
+ cwic_space_module_mission_saturn_moon_mission_unlocked: "土星衛星遠征の特別計画完了"
+ cwic_space_module_mission_solar_explorer_unlocked: "太陽探査機の特別計画完了"
+ cwic_space_module_mission_space_cargo_ship_unlocked: "軌道貨物宇宙船の特別計画完了"
+ cwic_space_module_mission_space_mining_unlocked: "宇宙資源採掘システム特別計画が完了しました"
+ cwic_space_module_mission_space_station_module_unlocked: "モジュール式宇宙ステーションモジュール特別計画完了"
+ cwic_space_module_mission_space_station_unlocked: "軌道研究所特別計画完了"
+ cwic_space_module_mission_space_telescope_unlocked: "大型宇宙望遠鏡特別計画完了"
+ cwic_space_module_mission_unmanned_mars_flyby_unlocked: "火星フライバイ探査ミッション特別計画完了"
+ cwic_space_module_mission_unmanned_mars_orbital_probe_unlocked: "火星周回探査ミッション特別計画完了"
+ cwic_space_module_mission_venus_mission_unlocked: "金星探査ミッション特別計画完了"
+ cwic_space_module_mission_venus_outpost_unlocked: "金星永久前哨基地特別計画が完了しました"
+ cwic_space_module_mu_3_booster_unlocked: "M-3ブースター特別計画完了"
+ cwic_space_module_mu_3_upper_stage_unlocked: "M-3上段ステージ特別計画完了"
+ cwic_space_module_mu_5_unlocked: "Mu-5ブースター特別計画完了"
+ cwic_space_module_mu_5_upper_stage_unlocked: "Mu-5上段特別計画完了"
+ cwic_space_module_n1_unlocked: "N1特別計画完了"
+ cwic_space_module_nippon_1_booster_unlocked: "ニッポン1ブースター特別計画完了"
+ cwic_space_module_nippon_1_upper_stage_unlocked: "ニッポン1上段特別計画完了"
+ cwic_space_module_nippon_2_booster_unlocked: "ニッポン2ブースター特別計画完了"
+ cwic_space_module_nippon_2_upper_stage_unlocked: "ニッポン2上段特別計画完了"
+ cwic_space_module_proton_unlocked: "プロトン特別計画完了"
+ cwic_space_module_r_7_booster_unlocked: "R-7ブースター特別計画完了"
+ cwic_space_module_r_7_soyuz_booster_unlocked: "R-7ソユーズブースター特別計画完了"
+ cwic_space_module_r_7_soyuz_upper_stage_unlocked: "R-7ソユーズ上段特別計画完了"
+ cwic_space_module_r_7_upper_stage_unlocked: "R-7上段特別計画完了"
+ cwic_space_module_r_7_vostok_booster_unlocked: "R-7ボストークブースター特別計画完了"
+ cwic_space_module_r_7_vostok_upper_stage_unlocked: "R-7ボストーク上段特別計画完了"
+ cwic_space_module_redstone_booster_unlocked: "レッドストーンブースター特別計画完了"
+ cwic_space_module_redstone_upper_stage_unlocked: "レッドストーン上段特別計画完了"
+ cwic_space_module_saturn_2_unlocked: "サターンII段特別計画完了"
+ cwic_space_module_saturn_4b_unlocked: "サターンIVB段特別計画完了"
+ cwic_space_module_saturn_5_unlocked: "サターンVブースター特別計画完了"
+ cwic_space_module_saturn_ib_unlocked: "サターンIBブースター特別計画完了"
+ cwic_space_module_scout_unlocked: "スカウト特別計画完了"
+ cwic_space_module_space_shuttle_unlocked: "スペースシャトル・オービター特別計画が完了しました"
+ cwic_space_module_srbs_2x_unlocked: "双発固体ロケットブースター特別計画完了"
+ cwic_space_module_srbs_4x_unlocked: "4基固体ロケットブースター特別計画完了"
+ cwic_space_module_srbs_6x_unlocked: "6基固体ロケットブースター特別計画完了"
+ cwic_space_module_srbs_8x_unlocked: "8基固体ロケットブースター特別計画完了"
+ cwic_space_module_star_37_unlocked: "スター37特別計画完了"
+ cwic_space_module_titan_3_unlocked: "タイタンIIIブースター特別計画完了"
+ cwic_space_module_titan_3c_2x_unlocked: "タイタンIIICデュアルブースター構成特別計画完了"
+ cwic_space_module_titan_4_unlocked: "タイタンIVブースター特別計画完了"
+ cwic_space_module_titan_ii_booster_unlocked: "タイタンIIブースター特別計画完了"
+ cwic_space_module_titan_ii_upper_stage_unlocked: "タイタンII上段特別計画完了"
+ cwic_space_module_topaze_unlocked: "トパーズ特別計画完了"
+ cwic_space_module_tsyklon_unlocked: "ツィクロン特別計画完了"
+ cwic_space_module_ur_700_unlocked: "UR-700特別計画完了"
+ cwic_space_module_vanguard_unlocked: "ヴァンガード特別計画完了"
+ cwic_space_module_vega_booster_unlocked: "ベガブースター特別計画完了"
+ cwic_space_module_viking_unlocked: "ヴァイキング特別計画完了"
+ cwic_space_module_zenit_rd_171_unlocked: "ゼニト RD-171ブースター特別計画完了"
+ cwic_space_module_zenit_rd_8_unlocked: "ゼニト RD-8上段特別計画完了"

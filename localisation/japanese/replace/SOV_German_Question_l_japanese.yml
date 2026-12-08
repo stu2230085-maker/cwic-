@@ -1,0 +1,115 @@
+﻿l_japanese:
+ # ---- Entry event ----
+ germanquestion.1.t:0 "ドイツ問題"
+ germanquestion.1.d:0 "ドイツの占領は永遠には続かない。[WGR.capital.GetCapitalVictoryPointName]では、[?WGR.country_leader.GetName]が連邦共和国を再軍備と西側ブロックへと突き動かし、東側では[?DDR.country_leader.GetName]同志がソ連軍の盾のもとで社会主義を築き上げている。モスクワはドイツ問題にどう答えるかを決定しなければならない。統一と中立を提案する外交文書を送るか、あるいはドイツ民族の分断を完全に固めるか。我々が何を選ぼうとも、世界が注目している。"
+ germanquestion.1.a:0 "西側列強への書簡を起草する"
+ germanquestion.1.b:0 "ドイツの運命はいずれ決定される。"
+
+ # ---- Root / fork ----
+ SOV_sn_the_german_question:0 "ドイツ問題"
+ SOV_sn_the_german_question_desc:0 "4カ国、ひとつの分断された国家。この10年のソ連の対独政策を定める時が来た――我々の条件で統一を果たすための真摯な試みか、あるいは社会主義的東部の恒久的な固定化か。"
+ SOV_sn_the_german_question_tt:0 "ソ連の対独政策における二つの道を開く"
+
+ SOV_sn_manage_the_division:0 "書簡を棚上げする"
+ SOV_sn_manage_the_division_desc:0 "西側列強が真に中立なドイツを受け入れることは決してなく、我々もドイツ民主共和国を彼らの善意に賭けるつもりはない。我々は現状のまま分断を管理し、ドイツの我々の半分を固めていく――歴史的な道である。"
+
+ SOV_sn_pursue_the_note:0 "スターリン・ノートを発出する"
+ SOV_sn_pursue_the_note_desc:0 "ワシントンに通告を送る。外国軍の駐留しない、統一され中立で民主的なドイツの提案である。西側列強にその正体を暴かせよう――彼らが誠実に交渉するのか、それともドイツを分割したまま我々に対抗して武装させ続ける意図を露わにするのか。"
+
+ # ---- Path A: Historical ----
+ SOV_sn_the_note_rejected:0 "拒絶されたノート"
+ SOV_sn_the_note_rejected_desc:0 "予想通り、西側は我々の提案ではなく[WGR.capital.GetCapitalVictoryPointName]および欧州防衛共同体条約を選択した。西ドイツはそのブロック内で再軍備を行うだろう。誰が平和を拒んだのか、世界よ記憶せよ。"
+ SOV_sn_the_note_rejected_tt:0 "プロパガンダの勝利：分断の責任は西側にある"
+
+ SOV_sn_the_new_course:0 "新路線"
+ SOV_sn_the_new_course_desc:0 "スターリンが去った今、モスクワは[?DDR.country_leader.GetName]の性急な社会主義化の推進に手綱をかける。集団化の割り当てや東ドイツ労働者への圧力を緩和し、不満が沸騰する前に抑え込むのだ。"
+
+ SOV_sn_crush_the_june_uprising:0 "6月起義を鎮圧する"
+ SOV_sn_crush_the_june_uprising_desc:0 "東ベルリンの労働者たちが街頭に繰り出している。「新方針」の導入は遅すぎた。ソ連軍はドイツ民主共和国の秩序を回復する――手厳しい教訓ではあるが、社会主義国家は存続するのだ。"
+ SOV_sn_crush_the_june_uprising_tt:0 "ソ連軍が6月17日の蜂起を鎮圧し、DDRは動揺しつつも安泰となる"
+
+ SOV_sn_grant_ddr_sovereignty:0 "DDRに主権を付与する"
+ SOV_sn_grant_ddr_sovereignty_desc:0 "ソ連管理委員会を解散し、賠償を取りやめる。ドイツ民主共和国は主権を持つ社会主義国家および対等なパートナーとなり、もはや占領地区ではなくなる。"
+ SOV_sn_grant_ddr_sovereignty_tt:0 "DDRが主権を持つ同盟国として承認される"
+
+ SOV_sn_found_the_warsaw_pact:0 "ワルシャワ条約機構を創設する"
+ SOV_sn_found_the_warsaw_pact_desc:0 "西ドイツがNATOに加盟した。我々はそれに相応して、社会主義諸国を結ぶ友好協力相互援助条約を締結し、その創設メンバーにドイツ民主共和国を加える。"
+ SOV_sn_found_the_warsaw_pact_tt:0 "DDRがソ連主導の同盟に加入する"
+
+ SOV_sn_adenauer_in_moscow:0 "[?WGR.country_leader.GetName]がモスクワを訪問する"
+ SOV_sn_adenauer_in_moscow_desc:0 "西ドイツ首相自らがクレムリンを訪れる。我々は[WGR.capital.GetCapitalVictoryPointName]との外交関係を樹立し、ドイツ国民へのジェスチャーとして、我々の手元に残っていた最後のドイツ人捕虜を解放する。"
+ SOV_sn_adenauer_in_moscow_tt:0 "[WGR.capital.GetCapitalVictoryPointName]との関係が始まり、最後のドイツ人捕虜が帰国する"
+
+ SOV_sn_treaty_on_relations:0 "DDRとの関係に関する条約"
+ SOV_sn_treaty_on_relations_desc:0 "関係条約に署名する。ドイツ民主共和国は自らの内政および外交政策を自由に決定する。ソ連軍は駐留を続けるが、占領者としてではなく同盟国としてである。二つのドイツの秩序が完成する。"
+ SOV_sn_treaty_on_relations_tt:0 "DDRの完全な主権獲得、ドイツの分断の定着"
+
+ # ---- Path B: Ahistorical response ----
+ SOV_sn_a_reunified_germany:0 "再統一されたドイツ"
+ SOV_sn_a_reunified_germany_desc:0 "あり得ないことが起きた。4カ国が合意し、ドイツが再びひとつの国家となったのだ。今やモスクワは、この事態をどう扱うかを決定しなければならない。会議からどのようなドイツが誕生したかが、その後のあらゆる選択を形作る。"
+ SOV_sn_a_reunified_germany_tt:0 "ソ連の政策は、ノートがもたらしたドイツに適応する"
+
+ SOV_sn_welcome_socialist_camp:0 "社会主義陣営へようこそ"
+ SOV_sn_welcome_socialist_camp_desc:0 "赤旗がライヒスタークの上に翻る。統一された社会主義ドイツがワルシャワ条約機構および社会主義経済共同体にその一員として加わる――戦後最大の戦利品である。"
+ SOV_sn_welcome_socialist_camp_tt:0 "統一社会主義ドイツがソ連同盟に加入する"
+
+ SOV_sn_arsenal_of_socialism:0 "社会主義の武器庫"
+ SOV_sn_arsenal_of_socialism_desc:0 "ルール地方――ヨーロッパ最大の重工業密集地――が今や労働者の大義のために奉仕する。ドイツの産業を社会主義経済に統合し、ブロックの武器庫を鍛え上げるのだ。"
+ SOV_sn_arsenal_of_socialism_tt:0 "ドイツの重工業が社会主義経済のために活用される"
+
+ SOV_sn_beacon_to_the_west:0 "西側への道標"
+ SOV_sn_beacon_to_the_west_desc:0 "統一され繁栄する社会主義ドイツは、運動が求めうる最高のプロパガンダである。その手本はフランスとイタリアの労働者たちを熱狂させるだろう。"
+ SOV_sn_beacon_to_the_west_tt:0 "フランスとイタリアで共産党が急成長する"
+
+ SOV_sn_guarantee_neutrality:0 "中立を保証する"
+ SOV_sn_guarantee_neutrality_desc:0 "ドイツは一体化し、非武装化され、非同盟である。我々の現在の任務はその状態を維持すること――再統一されたドイツがいかなる西側同盟にも決して加盟しないという拘束力ある保証である。"
+ SOV_sn_guarantee_neutrality_tt:0 "ドイツが永久にNATOから締め出される"
+
+ SOV_sn_spirit_of_rapallo:0 "ラパッロの精神"
+ SOV_sn_spirit_of_rapallo_desc:0 "1922年のように、二つのアウトサイダーが接近する。[WGR.capital.GetCapitalVictoryPointName]での投票結果がどうあろうとも、緊密な貿易と技術協力が中立国ドイツを静かにモスクワへと結びつけるだろう。"
+ SOV_sn_spirit_of_rapallo_tt:0 "中立国ドイツが着実にソビエト連邦へと傾斜する"
+
+ SOV_sn_peace_dividend:0 "平和の配当"
+ SOV_sn_peace_dividend_desc:0 "ドイツ戦線を守る必要がなくなり、NATOの要石が引き抜かれたことで、ソビエト連邦は息をつくことができる。占領軍を再配置し、より平穏なヨーロッパの果実を収穫するのだ。"
+ SOV_sn_peace_dividend_tt:0 "世界緊張度が低下し、ソ連国内の情勢が安定する"
+ SOV_sn_peace_dividend_threat:0 "平和の配当"
+
+ SOV_sn_a_costly_gamble:0 "代償の大きすぎる賭け"
+ SOV_sn_a_costly_gamble_desc:0 "ブルジョア政党が全ドイツ選挙で圧勝した。我々は統一に賭け、西側にひとつの強力かつ敵対的なドイツを与えてしまった――そして政治局での清算が待ち受けている。しかし母なる祖国は結束を固める。オーダー川のほとりに復活したドイツほど、ソ連国民を団結させるものはない。モスクワはその全力を挙げてこの脅威の封じ込めに向かう。"
+ SOV_sn_a_costly_gamble_tt:0 "賭けは裏目に出た：敵対的な統一ドイツの誕生"
+
+ SOV_sn_fortify_the_frontier:0 "新たな国境線を要塞化する"
+ SOV_sn_fortify_the_frontier_desc:0 "オーダー川のほとりの統一ドイツは、我々が過小評価していた脅威である。国境を要塞化し、私たち以上に復活したドイツを恐れるポーランド人を結集させよう。"
+ SOV_sn_fortify_the_frontier_tt:0 "西部国境が軍事化され、ポーランドとの絆が深まる"
+
+ SOV_sn_underground_struggle:0 "地下闘争"
+ SOV_sn_underground_struggle_desc:0 "もし私たちが投票箱でドイツに勝てないのなら、工場と街頭で勝ち取ってみせ非合法化された共産主義者に資金を提供し、統一ドイツの内部で階級闘争を絶やすな。"
+ SOV_sn_underground_struggle_tt:0 "統一ドイツ国内で共産主義者の煽動が拡大"
+
+ # ---- Path B alternate-history flavor news events ----
+ # (i) Socialist Germany
+ germanquestion.2.t:0 "[GetNewspaperHeader]国会議事堂に翻る赤旗"
+ germanquestion.2.d:0 "成し遂げられた。アーヘンからオーデル川まで、北海からアルプスまで、単一のドイツ労働者国家が国会議事堂の上に赤き旗を掲げた。[WGR.capital.GetCapitalVictoryPointName]のブルジョワジーは外国へと逃亡するか、あるいは膝を屈した。そして同志[?DDR.country_leader.GetName]がベルリンから統一国家に向けて演説を行う中、アレクサンダー広場を埋め尽くした群衆は視界の届かない彼方まで広がっている。自由選挙がドイツを自らの陣営へと引き渡すと賭けていた西側の列強は、ヨーロッパ最大の工業国が代わりに社会主義の懐へと滑り落ちた理由を自国民に説明せざるを得ない有様である。パリやローマでは共産党が凱旋行進を行い、ワシントンでは早くも責任追及が始まっている。マルクスとエンゲルスはこの地で彼らの福音を書き記した——そして今、それが初めて説かれた場所で、ついにそれが成就されたのだ。"
+ germanquestion.2.a:0 "ドイツのプロレタリアートは選んだ！"
+
+ germanquestion.3.t:0 "[GetNewspaperHeader]ヨーロッパの鍛冶場"
+ germanquestion.3.d:0 "ルール地方の溶鉱炉——クルップ、ティッセン、かつてドイツの戦争機械を2度にわたって武装させた大軍需工場の数々は、今や社会主義共同体のために鋼鉄を注ぎ出しているかつてロンドンやニューヨークの株主に服従していたカルテルに代わり、ラインラントの石炭と鉄は労働者の計画経済に奉仕する。ドイツ人技術者たちがマグニトゴルスクで青写真に目を凝らす一方、ソ連の計画立案者たちはエッセンとヴォルフスブルクの誇るべき精密さを研究している。それは支配者たちによって長年にわたり互いに敵対させられてきた、大陸の2大工業民族の結婚であり——資本家たちが想像すら敢えてしなかったものを、彼らは共に築き上げるのだ。五カ年計画はその鍛冶場を見出した。"
+ germanquestion.3.a:0 "革命のための鋼鉄。"
+
+ # (ii) Neutral Germany
+ germanquestion.4.t:0 "[GetNewspaperHeader]第三のドイツ"
+ germanquestion.4.d:0 "赤くもなく、NATOでもない、再統一されたドイツは今やヨーロッパの真ん中に単立している——武装解除され、非同盟を掲げ、どの隣国をも警戒の眼差しで見つめながら。[WGR.capital.GetCapitalVictoryPointName]の政治家たちは「ブロック間の架け橋」について、東西の双方と貿易を行い、どちらの命令も受けない国家について大言壮語を吐いている。ワシントンでは将軍たちが、ソビエトの潮流に立ち向かうはずだった連邦国防軍の師団が配置されるはずだった戦線に開いた、痛々しい隙間を呪っている。苦心して組み立てられた大西洋同盟は、その要石が静かに取り外されていることに気づく。一方、モスクワは多くを語らず——ただ微笑んでいる。"
+ germanquestion.4.a:0 "西側の壁に開いた穴。"
+
+ germanquestion.5.t:0 "[GetNewspaperHeader]ラパッロの精神の帰還"
+ germanquestion.5.d:0 "1922年、戦後秩序の2つのけ者同士が静かなイタリアのリゾート地で互いを見出したラパッロの時のように、モスクワとベルリンは再び急接近している。貿易使節団がクレムリンと国会議事堂の間を往復し、ウラルやライン川沿いに合弁事業が立ち上がり、ソ連の穀物や鉱石がその見返りに西へと流れる一方で、ドイツの技術者たちは青写真を携えて東へと流れていく。いかなる条約もこの中立ドイツを社会主義陣営に縛り付けてはいない——その大臣たちはあらゆる機会をとらえて慎重にそう主張している。しかし、すべての調印された契約、すべての工作機械の木箱、ライプツィヒの貿易見本市におけるすべての静かな握手は、そこからさらに少しだけ西側を引き離していく。中立とは、ただの始まりに過ぎないことをモスクワは理解している。"
+ germanquestion.5.a:0 "条約ではなく、鉄と石炭によって結ばれる。"
+
+ # (iii) Western Germany
+ germanquestion.6.t:0 "[GetNewspaperHeader]政治局の清算"
+ germanquestion.6.d:0 "クレムリンの壁の裏での責任追及は、苦々しくも長きにわたっている。我々はドイツ民主主義共和国そのものを投票箱に賭けた——そして、10年間にわたりマーシャル・プランのドル資金で肥え太ったドイツのブルジョワジーは、[WGR.capital.GetCapitalVictoryPointName]における自分たちの主人のために忠実に投票したのである。今や、2つの国家が存在していた場所に、強力かつ徹底的に敵対的な単一のドイツがその産業を温存し、その怨念を研ぎ澄ませて立ちふさがっている一方、SED（社会主義統一党）の同志たちはモスクワのホテルの部屋からマニフェストの草案を書いている。中央委員会の回廊では、この賭けを助言した者たちの名を記した覚書がすでに回覧されている。同志たちよ、誰かがこれの責任を取ることになるだろう。"
+ germanquestion.6.a:0 "重大な誤算。"
+
+ germanquestion.7.t:0 "[GetNewspaperHeader]工場に潜む亡霊"
+ germanquestion.7.d:0 "彼らは党を非合法化したが、[WGR.capital.GetCapitalVictoryPointName]いかなる布告も階級闘争そのものを非合法化することはできない。ルール地方や北部の港湾、ハンブルクの造船所やザールの炭鉱では、細胞組織が影の中で再組織されている——夜勤でのサボタージュ、一束のビラ、組立ラインに沿って燃え上がり、警察のワゴン車が到着する前に消え去るワイルドキャット・ストライキ。統一ライヒはその省庁の頭上に黒・赤・金の三色旗を翻すかもしれないが、その工場床の下では、古き赤旗は巻き下ろされておらず——ただ折りたたまれ、隠され、手から手へと受け渡されながら、その時を待っている。闘争は忍耐強い、それだけの余裕があるのだ。"
+ germanquestion.7.a:0 "闘争は地下で続く。"

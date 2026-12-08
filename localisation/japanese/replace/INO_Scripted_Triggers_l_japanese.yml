@@ -1,0 +1,6 @@
+﻿l_japanese:
+#trigger 
+ PKI_MAJORITY_TT: "PKIの支持率が §G+50%§! になる"
+ PKI_MAJORITY_TT_NOT: "PKIの支持率が §R-50%§! になる"
+ ISLAMIST_PARTY_TRIGGER_TT: "イスラム主義政府を保有している"
+ ISLAMIST_PARTY_TRIGGER_TT_NOT: "イスラム主義政府を保有している"

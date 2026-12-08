@@ -1,0 +1,16 @@
+﻿l_japanese:
+ # ---- from France.txt ----
+ ALG_Comp.1.a2:0 "これで緊張が和らぐことを願おう"
+ ALG_Comp.1.t2:0 "国民投票の提案"
+ ALG_Comp.2.a2:0 "これは間違いだったかもしれない……"
+ ALG_Comp.2.t2:0 "ピエ・ノワール国民投票"
+ ALG_Comp.3.a2:0 "まさか……"
+ ALG_Comp.3.t2:0 "[GetNewspaperHeader]アルジェリアのクーデター"
+ ALG_Comp.4.a2:0 "アルジェリアはいつまで持ちこたえられるか？"
+ ALG_Comp.4.t2:0 "[GetNewspaperHeader]フランス、アルジェリアとの国交断絶"
+ ALG_Comp.5.a2:0 "フランスにとっての激動の十年"
+ ALG_Comp.5.t2:0 "[GetNewspaperHeader]ルネ・コティの辞任"
+ ALG_Comp.6.a2:0 "来るべき戦争で彼らが必要になるだろう"
+ ALG_Comp.6.t2:0 "フランス外人部隊の移転"
+ ALG_Comp.7.a2:0 "長年待ち望まれた一連の改革"
+ ALG_Comp.7.t2:0 "憲法改正国民投票"

@@ -1,0 +1,42 @@
+﻿l_japanese:
+ # ============================================================================
+ #  TEMPORARY - localisation for the Soviet branch test decisions.
+ #  Delete alongside common/decisions/SOVTEST_branch_tests.txt and
+ #  common/decisions/categories/SOVTEST_branch_test_categories.txt.
+ # ============================================================================
+
+ SOVTEST_branch_tests:0 "[TEST] ソ連の派生ルート"
+ SOVTEST_branch_tests_desc:0 "一時的なテスト用ディシジョン。それぞれ、allow_branchがチェックしているステートを正確に設定することで、ソ連の分岐ルートのいずれかを強制的に出現させます。リリース前にこれら3つのファイルを削除してください。"
+
+ SOVTEST_show_stalin_notes:0 "[TEST] 表示：スターリン・ノート（ドイツ問題）"
+ SOVTEST_show_stalin_notes_desc:0 "§YSOV_german_question_active§!を設定し、レッド・ボン（Red Bonn）のフラグをクリアします。\nスターリン覚書の分岐がそのスロットに出現し、レッド・ボンは非表示になります。"
+
+ SOVTEST_show_red_bonn:0 "[TEST] 表示：赤いボン（1949年KPD勝利）"
+ SOVTEST_show_red_bonn_desc:0 "§YSOV_WGR49_kpd_victory§!を設定し、スターリン覚書のフラグをクリアします。\nレッド・ボンが同じスロットに出現し、スターリン覚書の分岐は非表示になります。\n\nなお、これは§YSoviet§!（ソ連）の分岐を表示するだけであり、西ドイツを実際に共産主義にするわけではありません。"
+
+ SOVTEST_show_greek_historical:0 "[TEST] 表示：ギリシャ、パーセンテージ協定の維持"
+ SOVTEST_show_greek_historical_desc:0 "§YSOV_Followed_Percentage_Agreements§!を設定します。\n歴史的なギリシャ介入ルートが出現します。その後の国家方針には依然として§Y1953年§!と存続しているギリシャが必要となることに注意してください。"
+
+ SOVTEST_show_greek_intervention:0 "[TEST] 表示：ギリシャ、介入"
+ SOVTEST_show_greek_intervention_desc:0 "§YSOV_Rejected_Percentage_Agreements§!を設定します。\n介入ルートが出現します。その下にある成功および失敗のサブ分岐は依然としてPDG・ギリシャ戦争の実際の状態を読み取るため、その戦争が実際に決着するまでロックされたままとなります。"
+
+ SOVTEST_show_china_prc_victory:0 "[TEST] 表示：中国、中華人民共和国の勝利"
+ SOVTEST_show_china_prc_victory_desc:0 "§YCCW_Over§!と§YROC_taiwan§!を設定し、§YSOV_PRC_Losing_CCW§!をクリアします。\n中国共産党勝利ルートがアンロックされます。中国のルートはどちらにせよゲーム開始時から表示されています。"
+
+ SOVTEST_show_china_manchuria:0 "[TEST] 表示：中国、国民党の勝利"
+ SOVTEST_show_china_manchuria_desc:0 "§YCCW_Over§!、§YROC_Victory§!、§YSOV_PRC_Losing_CCW§!を設定します。\n満州ルートが出現します。\n\nなお、これは§YSoviet§!（ソ連）の分岐を切り替えるだけであり、PRC_Lose_CCWを実行するわけではないため、マップは変更されず、中国共産党は依然として通常の領土を保持しています。"
+
+ SOVTEST_show_korea_wartime:0 "[TEST] 表示：朝鮮、戦時ルート"
+ SOVTEST_show_korea_wartime_desc:0 "§YSOV_korea_question_active§!と§Ykorean_war_begun§!を設定し、停戦フラグをクリアします。\n戦時の朝鮮分岐が出現し、和平解決分岐は非表示になります。"
+
+ SOVTEST_show_korea_division:0 "[TEST] 表示: 朝鮮、史実通りの分断"
+ SOVTEST_show_korea_division_desc:0 "停戦フラグを設定し、南部から§Ylost_in_korean_war§!をクリアします。\n戦時分岐が退役し、代わりに分断ルートが出現します。\n\n両方の韓国が存在する必要があります。"
+
+ SOVTEST_show_korea_north_wins:0 "[TEST] 表示: 朝鮮、北の勝利"
+ SOVTEST_show_korea_north_wins_desc:0 "停戦フラグを設定し、南部に§Ylost_in_korean_war§!を付与します。\n北部勝利ルートが出現します。\n\n両方の韓国が存在する必要があります。これは§YSoviet§!（ソ連）の分岐を切り替えるだけであり、マップは変更されません。"
+
+ SOVTEST_show_korea_south_wins:0 "[TEST] 表示: 朝鮮、南の勝利"
+ SOVTEST_show_korea_south_wins_desc:0 "§R破壊的です。§!南部勝利ルートは朝鮮人民軍（KPA）が存在しないことを要求するため、実際にはこれを南部へと§R併合§!します。\n\nこれを使用する前にセーブしてください。"
+
+ SOVTEST_reset_all_branches:0 "[TEST] すべての分岐フラグをリセット"
+ SOVTEST_reset_all_branches_desc:0 "上記のディシジョンによって設定されたすべてのフラグをクリアし、§YCCW_Started§!を復元して、ツリーを1949年の状態に戻します。\n\n南側勝利テストによる併合は§R取り消されません§!。"

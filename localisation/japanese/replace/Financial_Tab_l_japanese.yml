@@ -1,0 +1,333 @@
+﻿l_japanese:
+ SPHERE_LEADER_TITLE_ECON: "[local_sphere_leader.GetAdjective] Sphere"
+
+ ECON_SYSTEM_PALACE_ECONOMY: "§Y宮廷経済§!"
+ ECON_SYSTEM_FEUDALISM: "§Y封建制§!"
+ ECON_SYSTEM_RENTIER_STATE: "§W利権国家§!"
+ ECON_SYSTEM_PETROSTATE: "§Y石油国家§!"
+ ECON_SYSTEM_COLONIAL: "§Y植民地経済§!"
+ ECON_SYSTEM_FORDIST_CAPITALIST: "§Yフォード主義資本主義§!"
+ ECON_SYSTEM_POST_FORDIST_CAPITALIST: "§Yポスト・フォード主義資本主義§!"
+ ECON_SYSTEM_KEYNESIAN: "§Yケインジアン経済§!"
+ ECON_SYSTEM_NEO_KEYNESIAN: "§Y新ケインジアン経済§!"
+ ECON_SYSTEM_DIRGISME: "§Y国家統制主義§!"
+ ECON_SYSTEM_NEO_DIRGISME: "§C新国家統制主義§!"
+ ECON_SYSTEM_STATE_CAPITALIST: "§C国家資本主義§!"
+ ECON_SYSTEM_SOCIALIST_MARKET_ECONOMY: "§R社会主義市場経済§!"
+ ECON_SYSTEM_MARKET_SOCIALIST: "§R市場社会主義§!"
+ ECON_SYSTEM_PARTICIPATORY_ECONOMY: "§Y参加型経済§!"
+ ECON_SYSTEM_CENTRAL_STATE_PLANNING: "§R中央計画経済§!"
+ ECON_SYSTEM_CYBERNETIC_SOCIALIST: "§Rサイバネティック社会主義§!"
+ ECON_SYSTEM_SOCIAL_CORPORATIST: "§Y社会コーポラティズム§!"
+ ECON_SYSTEM_TRIPARTITE_CORPORATIST: "§B三者協調コーポラティズム§!"
+ ECON_SYSTEM_ORDOLIBERAL_CAPITALIST: "§C秩序自由主義資本主義§!"
+ ECON_SYSTEM_SOCIAL_MARKET: "§O社会市場経済§!"
+ ECON_SYSTEM_CONSUMER_SOCIALIST: "§O消費社会主義§!"
+ ECON_SYSTEM_ADVANCED_CONSUMER_SOCIALIST: "§O高度消費社会主義§!"
+ ECON_SYSTEM_DRUG_CARTEL: "§B麻薬カルテル§!"
+ ECON_SYSTEM_WAR_ECONOMY: "§Y戦時経済§!"
+
+ ECON_SYSTEM_EDUCATION_TT: "[!Education_Exp_click]"
+ ECON_SYSTEM_POLICING_TT: "[!Policing_Exp_click]"
+ ECON_SYSTEM_SERVICES_TT: "[!Public_Services_Exp_click]"
+ ECON_SYSTEM_WELFARE_TT: "[!Welfare_Exp_click]"
+ ECON_SYSTEM_HEALTHCARE_TT: "[!Healthcare_Exp_click]"
+ ECON_SYSTEM_ARMY_TT: "[!Army_Exp_click]"
+ ECON_SYSTEM_NAVY_TT: "[!Navy_Exp_click]"
+ ECON_SYSTEM_AIR_TT: "[!Air_Exp_click]"
+ ECON_SYSTEM_STRATEGIC_TT: "[!Strategic_Forces_Exp_click]"
+ ECON_SYSTEM_SPACE_TT: "[!Space_Exp_click]"
+
+ ECON_SYSTEM_UPPER_CLASS_TAX_TT: "[!Taxes_Inc_click]"
+ ECON_SYSTEM_UPPER_MIDDLE_CLASS_TAX_TT: "[!Taxes_Slider_Upper_Middle_Inc_click]"
+ ECON_SYSTEM_LOWER_MIDDLE_CLASS_TAX_TT: "[!Taxes_Slider_Lower_Middle_Inc_click]"
+ ECON_SYSTEM_LOWER_CLASS_TAX_TT: "[!Taxes_Slider_Lower_Inc_click]"
+
+ ECON_SYSTEM_INCREASE_UPPER_TAX_TT: "§Y上位層の税率§!を§G5%引き上げる§!\n\n§Y民間政策§!は§Y4年§!に1回変更できます。"
+ ECON_SYSTEM_DECREASE_UPPER_TAX_TT: "§Y上位層の税率§!を§R5%引き下げる§!\n\n§Y民間政策§!は§Y4年§!に1回変更できます。"
+
+ ECON_SYSTEM_INCREASE_UPPER_MIDDLE_TAX_TT: "§Y[GetEconSystemCorporateClassName]の税率§!を§G5%引き上げる§!\n\n§Y民間政策§!は§Y4年§!に1回変更できます。"
+ ECON_SYSTEM_DECREASE_UPPER_MIDDLE_TAX_TT: "§Y[GetEconSystemCorporateClassName]の税率§!を§R5%引き下げる§!\n\n§Y民間政策§!は§Y4年§!に1回変更できます。"
+
+ ECON_SYSTEM_INCREASE_LOWER_MIDDLE_TAX_TT: "§Y中位層の税率§!を§G5%引き上げる§!\n\n§Y民間政策§!は§Y4年§!に1回変更できます。"
+ ECON_SYSTEM_DECREASE_LOWER_MIDDLE_TAX_TT: "§Y中位層の税率§!を§R5%引き下げる§!\n\n§Y民間政策§!は§Y4年§!に1回変更できます。"
+
+ ECON_SYSTEM_INCREASE_LOWER_TAX_TT: "§Y下位層の税率§!を§G5%引き上げる§!\n\n§Y民間政策§!は§Y4年§!に1回変更できます。"
+ ECON_SYSTEM_DECREASE_LOWER_TAX_TT: "§Y下位層の税率§!を§R5%引き下げる§!\n\n§Y民間政策§!は§Y4年§!に1回変更できます。"
+
+ ECON_SYSTEM_INCREASE_SERVICES_TT: "§Y公共サービスへの資金配分§!を§G増額§!する\n\nこれにより§Y公共サービス支出§!が§G5%増加§!します。\n\n§Y民間政策§!は§Y2年§!に1回変更できます。"
+ ECON_SYSTEM_DECREASE_SERVICES_TT: "§Y公共サービスへの資金配分§!を§R減額§!する\n\nこれにより§Y公共サービス支出§!が§R5%減少§!します。\n\n§Y民間政策§!は§Y2年§!に1回変更できます。"
+
+ ECON_SYSTEM_INCREASE_HEALTHCARE_TT: "§Y医療への資金配分§!を§G増額§!する\n\nこれにより§Y医療支出§!が§G5%増加§!します。\n\n§Y民間政策§!は§Y2年§!に1回変更できます。"
+ ECON_SYSTEM_DECREASE_HEALTHCARE_TT: "§Y医療への資金配分§!を§R減額§!する\n\nこれにより§Y医療支出§!が§R5%減少§!します。\n\n§Y民間政策§!は§Y2年§!に1回変更できます。"
+
+ ECON_SYSTEM_INCREASE_EDUCATION_TT: "§Y教育への資金配分§!を§G増額§!する\n\nこれにより§Y教育支出§!が§G5%増加§!します。\n\n§Y民間政策§!は§Y2年§!に1回変更できます。"
+ ECON_SYSTEM_DECREASE_EDUCATION_TT: "§Y教育への資金配分§!を§R減額§!する\n\nこれにより§Y教育支出§!が§R5%減少§!します。\n\n§Y民間政策§!は§Y2年§!に1回変更できます。"
+
+ ECON_SYSTEM_INCREASE_POLICING_TT: "§Y警察への資金配分§!を§G増額§!する\n\nこれにより§Y治安維持支出§!が§G5%増加§!します。\n\n§Y民間政策§!は§Y2年§!に1回変更できます。"
+ ECON_SYSTEM_DECREASE_POLICING_TT: "§Y警察への資金配分§!を§R減額§!する\n\nこれにより§Y治安維持支出§!が§R5%減少§!します。\n\n§Y民間政策§!は§Y2年§!に1回変更できます。"
+
+ ECON_SYSTEM_INCREASE_WELFARE_TT: "§Y福祉への資金配分§!を§G増額§!する\n\nこれにより§Y福祉支出§!が§G5%増加§!します。\n\n§Y民間政策§!は§Y2年§!に1回変更できます。"
+ ECON_SYSTEM_DECREASE_WELFARE_TT: "§Y福祉への資金配分§!を§R減額§!する\n\nこれにより§Y福祉支出§!が§R5%減少§!します。\n\n§Y民間政策§!は§Y2年§!に1回変更できます。"
+
+ ECON_SYSTEM_INCREASE_ARMY_TT: "§Y陸軍への資金配分§!を§G増額§!する\n\nこれにより§Y陸軍支出§!が§G5%増加§!します。\n\n§Y軍事政策§!は§Y2年§!に1回変更できます。"
+ ECON_SYSTEM_DECREASE_ARMY_TT: "§Y陸軍への資金配分§!を§R減額§!する\n\nこれにより§Y陸軍支出§!が§R5%減少§!します。\n\n§Y軍事政策§!は§Y2年§!に1回変更できます。"
+
+ ECON_SYSTEM_INCREASE_NAVY_TT: "§Y海軍への資金配分§!を§G増額§!する\n\nこれにより§Y海軍支出§!が§G5%増加§!します。\n\n§Y軍事政策§!は§Y2年§!に1回変更できます。"
+ ECON_SYSTEM_DECREASE_NAVY_TT: "§Y海軍への資金配分§!を§R減額§!する\n\nこれにより§Y海軍支出§!が§R5%減少§!します。\n\n§Y軍事政策§!は§Y2年§!に1回変更できます。"
+
+ ECON_SYSTEM_INCREASE_AIR_TT: "§Y空軍への資金配分§!を§G増額§!する\n\nこれにより§Y空軍支出§!が§G5%増加§!します。\n\n§Y軍事政策§!は§Y2年§!に1回変更できます。"
+ ECON_SYSTEM_DECREASE_AIR_TT: "§Y空軍への資金配分§!を§R減額§!する\n\nこれにより§Y空軍支出§!が§R5%減少§!します。\n\n§Y軍事政策§!は§Y2年§!に1回変更できます。"
+
+ ECON_SYSTEM_INCREASE_STRATEGIC_TT: "§Y戦略軍への資金配分§!を§G増額§!する\n\nこれにより§Y戦略軍支出§!が§G5%増加§!します。\n\n§Y軍事政策§!は§Y2年§!に1回変更できます。"
+ ECON_SYSTEM_DECREASE_STRATEGIC_TT: "§Y戦略軍への資金配分§!を§R減額§!する\n\nこれにより§Y戦略軍支出§!が§R5%減少§!します。\n\n§Y軍事政策§!は§Y2年§!に1回変更できます。"
+
+ ECON_SYSTEM_INCREASE_SPACE_TT: "§Y宇宙開発への資金配分§!を§G増額§!する\n\nこれにより§Y宇宙開発支出§!が§G5%増加§!します。\n\n§Y宇宙開発資金配分§!は§Y年§!に1回変更できます。"
+ ECON_SYSTEM_DECREASE_SPACE_TT: "§Y宇宙開発への資金配分§!を§R減額§!する\n\nこれにより§Y宇宙開発支出§!が§R5%減少§!します。\n\n§Y宇宙開発資金配分§!は§Y年§!に1回変更できます。"
+
+ finance_open_tooltip: "§Y財政タブ§!\n国家の財政詳細の確認、ならびに財政政策の調整やローン情報の管理を行います。"
+
+ ECON_SYSTEM_PALACE_ECONOMY_DESC: "\n\n£Economy_Palace_Economy_pic\n\n\n\n\n\n\n\n\n富のかなりの部分が中央集権的な政府（宮廷）の管理下に流れ込み、そこから一般住民へと分配される経済体制。"
+ ECON_SYSTEM_FEUDALISM_DESC: "\n\n£Economy_Feudalism_pic\n\n\n\n\n\n\n\n\n土地の保有と引き換えに行われる奉仕や労働の関係性に基づいて社会構造が成り立つ経済体制。"
+ ECON_SYSTEM_RENTIER_STATE_DESC: "\n\n£Economy_Rentier_State_pic\n\n\n\n\n\n\n\n\n国家収入の全部または一部を、外国の個人、企業、政府が支払う地代や利潤などのレントに依存している国家。一般にレント収益国家として知られています。"
+ ECON_SYSTEM_PETROSTATE_DESC: "\n\n£Economy_Petrostate_pic\n\n\n\n\n\n\n\n\n\n石油やガスの採掘と輸出に依存しており、通常は特権階級の手に極端に集中した政治的・経済的権力が握られている経済体制。"
+ ECON_SYSTEM_COLONIAL_DESC: "\n\n£Economy_Colonial_Economy_pic\n\n\n\n\n\n\n\n\n\n一般に戦略的・経済的発展のために国が人々や地域を支配し、通常は資源や労働力の搾取に行き着く経済体制。"
+ ECON_SYSTEM_FORDIST_CAPITALIST_DESC: "\n\n£Economy_Fordist_Capitalist_pic\n\n\n\n\n\n\n\n\n標準化された製品の大量生産、組立ラインの導入、および高水準の賃金に焦点を当てた経済体制。"
+ ECON_SYSTEM_POST_FORDIST_CAPITALIST_DESC: "Janus消費者選択とアイデンティティの多様化、情報技術の向上、サービス産業およびホワイトカラー部門の台頭を特徴とする経済体制。"
+ ECON_SYSTEM_KEYNESIAN_DESC: "\n\n£Economy_Keynesian_pic\n\n\n\n\n\n\n\n\nジョン・メイナード・ケインズにちなんで名付けられた経済体制。通常は政府による規制を強化し、経済生産量とインフレを安定させるための金融・財政政策に焦点を当てています。"
+ ECON_SYSTEM_NEO_KEYNESIAN_DESC: "市場の失敗における国家の継続的な介入主義、ならびに自由貿易の促進とより競争的な労働市場を特徴とする経済体制。"
+ ECON_SYSTEM_DIRGISME_DESC: "\n\n£Economy_Dirigisme_pic\n\n\n\n\n\n\n\n\n国家が強力な指導的役割を果たし、指示的計画、国家主導の投資、および国家の経済目標を達成するための市場手段の活用を行う経済体制。"
+ ECON_SYSTEM_NEO_DIRGISME_DESC: " dirigismeと同様の多くの国家介入主義政策を持ちつつも、より高度な国際貿易、統合、およびグローバル化が存在する経済体制。"
+ ECON_SYSTEM_STATE_CAPITALIST_DESC: "\n\n£Economy_State_Capitalism_pic\n\n\n\n\n\n\n\n\n国家が事業や商業的経済活動を行い、生産手段が国有企業として国営化されている経済体制。"
+ ECON_SYSTEM_SOCIALIST_MARKET_ECONOMY_DESC: "\n\n£Economy_Socialist_Market_Economy_pic\n\n\n\n\n\n\n\n\n公的所有と国有企業が優勢を占める枠組みの中にある市場経済からなる経済体制。"
+ ECON_SYSTEM_MARKET_SOCIALIST_DESC: "\n\n£Economy_Market_Socialist_pic\n\n\n\n\n\n\n\n\n市場経済の枠組みの中で生産手段の公的所有を伴う経済体制、あるいは労働者所有、国有、および私有の企業が混在している経済体制。"
+ ECON_SYSTEM_PARTICIPATORY_ECONOMY_DESC: "労働者評議会や消費者評議会などの生産手段の共有を含み、参加型の意思決定を主要な経済メカニズムとする経済体制。"
+ ECON_SYSTEM_CENTRAL_STATE_PLANNING_DESC: "\n\n£Economy_Central_State_Planning_pic\n\n\n\n\n\n\n\n\n中央国家機関によって商品・サービスの流通、あるいは資本財の投資・生産・配分が管理・計画される経済システム。"
+ ECON_SYSTEM_CYBERNETIC_SOCIALIST_DESC: "中央国家計画を基盤としつつも、分権化され、経済インプットの正確な配分を管理するためのコンピューターや、経済に関するリアルタイム情報を活用する経済システム。"
+ ECON_SYSTEM_SOCIAL_CORPORATIST_DESC: "\n\n£Economy_Social_Corporatist_pic\n\n\n\n\n\n\n\n\n国家レベルでの労働者と経営者の代表による団体交渉を含み、資本と労働の社会的人間関係に基づく経済システム。"
+ ECON_SYSTEM_TRIPARTITE_CORPORATIST_DESC: "混合経済と、労働運動、経営者団体、中央政府の三者間接触を基盤とし、対等な社会的パートナーとして経済政策を策定する経済システム。"
+ ECON_SYSTEM_ORDOLIBERAL_CAPITALIST_DESC: "フリーマーケットがその目的を達成することを政府が確実に保証する必要性を強調しつつも、福祉国家やケインズ経済学を唱道しない経済システム。"
+ ECON_SYSTEM_SOCIAL_MARKET_DESC: "自由市場資本主義システムと、有益な社会政策および規制を組み合わせ、公正な市場競争と福祉国家を確立する経済システム。"
+ ECON_SYSTEM_CONSUMER_SOCIALIST_DESC: "社会主義と中央計画の核心的信条に従いつつ、消費財の入手可能性や新規住宅建設にも注意を払う経済システム。"
+ ECON_SYSTEM_ADVANCED_CONSUMER_SOCIALIST_DESC: "従来の消費社会主義の信条を取り入れつつ、技術革新や国際貿易と結びつけて消費者の選択肢と入手可能性を向上させる経済システム。"
+ ECON_SYSTEM_DRUG_CARTEL_DESC: "組織犯罪組織、あるいは支配権を争う一連の組織犯罪組織による、市場の絶対的な統制に基づく経済システム。"
+ ECON_SYSTEM_WAR_ECONOMY_DESC: "継続中の紛争における正統性と継続的な能力を維持するため、主に重要資源および通貨の保持に基づく経済システム。"
+
+ ECON_SYSTEM_PALACE_ECONOMY_DESC2: "富のかなりの部分が中央集権的管理（宮廷）の統制下に入り、そこから一般住民へと流出する経済システム。"
+ ECON_SYSTEM_FEUDALISM_DESC2: "役務や労働の対価として土地を保有することに由来する関係を中心に社会を構築する経済システム。"
+ ECON_SYSTEM_RENTIER_STATE_DESC2: "外国の個人、企業、または政府が支払う地代から国家収入の全部または一部を得る国家は、一般に「持租国家（レントエアー・ステート）」として知られている。"
+ ECON_SYSTEM_PETROSTATE_DESC2: "石油やガスの採掘と輸出に依存する経済システムであり、通常、エリート層の手に高度に集中した政治的・経済的権力が存在している。"
+ ECON_SYSTEM_COLONIAL_DESC2: "国家が、主に戦略的および経済的発展のために人々や地域を統制し、通常は資源や労働力の搾取に行き着く経済システム。"
+ ECON_SYSTEM_FORDIST_CAPITALIST_DESC2: "標準化された製品の大量生産、流れ作業の採用、およびより高い賃金に焦点を当てた経済システム。"
+ ECON_SYSTEM_POST_FORDIST_CAPITALIST_DESC2: "Janus消費者選択とアイデンティティの多様化、情報技術の向上、サービス産業およびホワイトカラー部門の台頭を特徴とする経済体制。"
+ ECON_SYSTEM_KEYNESIAN_DESC2: "ジョン・メイナード・キンズにちなんで名付けられた経済システムであり、経済生産高とインフレを安定させるための金融・財政政策に焦点を当て、通常は政府規制が強化されている。"
+ ECON_SYSTEM_NEO_KEYNESIAN_DESC2: "市場の失敗における国家の継続的な介入主義、ならびに自由貿易の促進とより競争的な労働市場を特徴とする経済体制。"
+ ECON_SYSTEM_DIRGISME_DESC2: "指示的計画、国家主導の投資、および国家の経済目標を達成するための市場手段の活用を含め、国家が強力な指導的役割を果たす経済システム。"
+ ECON_SYSTEM_NEO_DIRGISME_DESC2: " dirigismeと同様の多くの国家介入主義政策を持ちつつも、より高度な国際貿易、統合、およびグローバル化が存在する経済体制。"
+ ECON_SYSTEM_STATE_CAPITALIST_DESC2: "国家が事業および商業的経済活動を行い、生産手段が国有企業として国有化されている経済システム。"
+ ECON_SYSTEM_SOCIALIST_MARKET_ECONOMY_DESC2: "公的所有と国有企業が優勢を占める市場経済からなる経済システム。"
+ ECON_SYSTEM_MARKET_SOCIALIST_DESC2: "市場経済の枠組みにおける生産手段の公有制を含む経済システム、あるいは労働者所有、国有、民営の各企業が混在している経済システム。"
+ ECON_SYSTEM_CENTRAL_STATE_PLANNING_DESC2: "中央国家機関によって商品・サービスの流通、あるいは資本財の投資・生産・配分が管理・計画される経済システム。"
+ ECON_SYSTEM_CYBERNETIC_SOCIALIST_DESC2: "中央国家計画を基盤としつつも、分権化され、経済インプットの正確な配分を管理するためのコンピューターや、経済に関するリアルタイム情報を活用する経済システム。"
+ ECON_SYSTEM_SOCIAL_CORPORATIST_DESC2: "国家レベルでの労働者と経営者の代表による団体交渉を含み、資本と労働の社会的人間関係に基づく経済システム。"
+ ECON_SYSTEM_TRIPARTITE_CORPORATIST_DESC2: "混合経済と、労働運動、経営者団体、中央政府の三者間接触を基盤とし、対等な社会的パートナーとして経済政策を策定する経済システム。"
+ ECON_SYSTEM_ORDOLIBERAL_CAPITALIST_DESC2: "フリーマーケットがその目的を達成することを政府が確実に保証する必要性を強調しつつも、福祉国家やケインズ経済学を唱道しない経済システム。"
+ ECON_SYSTEM_SOCIAL_MARKET_DESC2: "自由市場資本主義システムと、有益な社会政策および規制を組み合わせ、公正な市場競争と福祉国家を確立する経済システム。"
+ ECON_SYSTEM_CONSUMER_SOCIALIST_DESC2: "社会主義と中央計画の核心的信条に従いつつ、消費財の入手可能性や新規住宅建設にも注意を払う経済システム。"
+ ECON_SYSTEM_ADVANCED_CONSUMER_SOCIALIST_DESC2: "従来の消費社会主義の信条を取り入れつつ、技術革新や国際貿易と結びつけて消費者の選択肢と入手可能性を向上させる経済システム。"
+ ECON_SYSTEM_DRUG_CARTEL_DESC2: "組織犯罪組織、あるいは支配権を争う一連の組織犯罪組織による、市場の絶対的な統制に基づく経済システム。"
+ ECON_SYSTEM_WAR_ECONOMY_DESC2: "継続中の紛争における正統性と継続的な能力を維持するため、主に重要資源および通貨の保持に基づく経済システム。"
+
+ CLASSNAME_UPPER_COMMUNIST: "ブルジョワジー"
+ CLASSNAME_UPPER_PREINDUSTRIAL: "支配階級"
+ CLASSNAME_UPPER_NORMAL: "上流階級"
+ 
+ CLASSNAME_MIDDLE_COMMUNIST: "中流階級"
+ CLASSNAME_MIDDLE_PREINDUSTRIAL: "市民層"
+ CLASSNAME_MIDDLE_NORMAL: "中流階級"
+ 
+ CLASSNAME_LOWER_COMMUNIST: "プロレタリアート"
+ CLASSNAME_LOWER_PREINDUSTRIAL: "平民"
+ CLASSNAME_LOWER_NORMAL: "下流階級"
+ 
+ CLASSNAME_UNDER_COMMUNIST: "ルンペンプロレタリアート"
+ CLASSNAME_UNDER_PREINDUSTRIAL: "下流階級"
+ CLASSNAME_UNDER_NORMAL: "アンダークラス"
+ 
+ CLASSNAME_CORPORATE_COMMUNIST: "企業"
+ CLASSNAME_CORPORATE_PREINDUSTRIAL: "ビジネス"
+ CLASSNAME_CORPORATE_NORMAL: "企業組織"
+ 
+ CLASSNAME_CAPITALIST_COMMUNIST: "資本家"
+ CLASSNAME_CAPITALIST_PREINDUSTRIAL: "貴族"
+ CLASSNAME_CAPITALIST_NORMAL: "資本家"
+ 
+ CLASSNAME_RENTIER_COMMUNIST: "投機家"
+ CLASSNAME_RENTIER_PREINDUSTRIAL: "地主"
+ CLASSNAME_RENTIER_NORMAL: "投資家"
+ 
+ CLASSNAME_SOLDIER_COMMUNIST: "兵士"
+ CLASSNAME_SOLDIER_PREINDUSTRIAL: "兵士"
+ CLASSNAME_SOLDIER_NORMAL: "兵士"
+ 
+ CLASSNAME_FARMER_COMMUNIST: "農民"
+ CLASSNAME_FARMER_PREINDUSTRIAL: "農民"
+ CLASSNAME_FARMER_NORMAL: "農業従事者"
+ 
+ CLASSNAME_LABORER_COMMUNIST: "労働者"
+ CLASSNAME_LABORER_PREINDUSTRIAL: "職人"
+ CLASSNAME_LABORER_NORMAL: "肉体労働者"
+ 
+ CLASSNAME_WORKER_COMMUNIST: "労働貴族"
+ CLASSNAME_WORKER_PREINDUSTRIAL: "芸術職人"
+ CLASSNAME_WORKER_NORMAL: "労働者"
+ 
+ CLASSNAME_BUREAUCRAT_COMMUNIST: "官僚"
+ CLASSNAME_BUREAUCRAT_PREINDUSTRIAL: "事務員"
+ CLASSNAME_BUREAUCRAT_NORMAL: "官僚"
+ 
+ CLASSNAME_ARTISAN_COMMUNIST: "小市民階級"
+ CLASSNAME_ARTISAN_PREINDUSTRIAL: "商人"
+ CLASSNAME_ARTISAN_NORMAL: "起業家"
+
+ UPPER_CLASS_BREAKDOWN_CAPITALIST: "[ROOT.GetEconSystemCapitalsitName]: [?.capitalist_sum_class_calc|0%] "
+ UPPER_CLASS_BREAKDOWN_RENTIER: "[GetEconSystemRentierName]: [?.rentier_sum_class_calc|0%]"
+
+ MIDDLE_CLASS_BREAKDOWN_ARTISAN: "[GetEconSystemArtisanName]: [?.artisan_sum_class_calc|0%] "
+ MIDDLE_CLASS_BREAKDOWN_BUREAUCRAT: "[GetEconSystemBureaucratName]: [?.bureaucrat_sum_class_calc|0%] "
+ MIDDLE_CLASS_BREAKDOWN_WORKER: "[GetEconSystemWorkerName]: [?.worker_sum_class_calc|0%] "
+
+ LOWER_CLASS_BREAKDOWN_LABORER: "[GetEconSystemLaborerName]: [?.labourer_sum_class_calc|0%]"
+ LOWER_CLASS_BREAKDOWN_FARMER: "[GetEconSystemFarmerName]: [?.farmer_sum_class_calc|0%]"
+ LOWER_CLASS_BREAKDOWN_SOLDIER: "[GetEconSystemSoldierName]: [?.soldier_sum_class_calc|0%]"
+
+ LOWER_CLASS_BREAKDOWN_TITLE: "[GetEconSystemLowerClassName]の内訳"
+ MIDDLE_CLASS_BREAKDOWN_TITLE: "[GetEconSystemMiddleClassName]の内訳"
+ UPPER_CLASS_BREAKDOWN_TITLE: "[GetEconSystemUpperClassName]の内訳"
+ CORPORATE_CLASS_BREAKDOWN_TITLE: "[GetEconSystemCorporateClassName] セクター概要"
+
+ CORPORATE_GDP_CONTRIBUTION_TITLE: "[GetEconSystemCorporateClassName]: [?.corporate_gdp_contribution|0%]"
+ UPPER_GDP_CONTRIBUTION_TITLE: "[GetEconSystemUpperClassName]: [?.upper_class_gdp_contribution|0%]"
+ MIDDLE_GDP_CONTRIBUTION_TITLE: "[GetEconSystemMiddleClassName]: [?.middle_class_gdp_contribution|0%]"
+ LOWER_GDP_CONTRIBUTION_TITLE: "[GetEconSystemLowerClassName]: [?.lower_class_gdp_contribution|0%]"
+ UNDER_GDP_CONTRIBUTION_TITLE: "[GetEconSystemUnderClassName]: [?.under_class_gdp_contribution|0%]"
+
+ UPPER_POP_CONTRIBUTION_TITLE: "[GetEconSystemUpperClassName]: [?.total_upper_class_pop_calc|0%]"
+ MIDDLE_POP_CONTRIBUTION_TITLE: "[GetEconSystemMiddleClassName]: [?.total_middle_class_pop_calc|0%]"
+ LOWER_POP_CONTRIBUTION_TITLE: "[GetEconSystemLowerClassName]: [?.total_lower_class_pop_calc|0%]"
+ UNDER_POP_CONTRIBUTION_TITLE: "[GetEconSystemUnderClassName]: [?.total_under_class_pop_calc|0%]"
+
+ CORPORATE_CONTRIBUTOR_CIV: "民間産業：[?.civilian_sector_calc|0%]"
+ CORPORATE_CONTRIBUTOR_SRV: "サービス業：[?.service_sector_calc|0%]"
+ CORPORATE_CONTRIBUTOR_MIL: "製造業：[?.mill_sector_calc|0%]"
+ CORPORATE_CONTRIBUTOR_AGR: "農業: [?.food_sector_calc|0%]"
+ CORPORATE_CONTRIBUTOR_RGO: "採掘: [?.rgo_sector_calc|0%]"
+ CORPORATE_CONTRIBUTOR_MIC: "軍事工業: [?.mic_sector_calc|0%]"
+
+ UPPER_CLASS_AVERAGE_TITLE: "平均所得: §Y[?.total_upper_class_income_calc]K§!"
+ UPPER_CLASS_TOTAL_TITLE: "総所得: §Y[?.total_upper_class_income_display]B§!"
+
+ MIDDLE_CLASS_AVERAGE_TITLE: "平均所得: §Y[?.total_middle_class_income_calc]K§!"
+ MIDDLE_CLASS_TOTAL_TITLE: "総所得: §Y[?.total_middle_class_income_display]B§!"
+
+ LOWER_CLASS_AVERAGE_TITLE: "平均所得: §Y[?.total_lower_class_income_calc]K§!"
+ LOWER_CLASS_TOTAL_TITLE: "総所得: §Y[?.total_lower_class_income_display]B§!"
+
+ GDP_CAPITA_TITLE: "一人当たり国内総生産: §Y[?.grossdomesticproductcapita]K§!"
+ WORKFORCE_PARTICIPATION_RATE_TITLE: "労働参加率: §Y[?.modifier@workforce_ratio|0%]§!"
+
+ WORKFORCE_OVERVIEW_TT: ""
+
+ Free_Market_Economy0: "自由市場経済"
+ Free_Market_Economy: "自由市場経済"
+ Free_Market_Economy2: "自由市場経済"
+ Free_Market_Economy3: "自由市場経済"
+ Free_Market_Economy4: "自由市場経済"
+ Free_Market_Economy5: "自由市場経済"
+ Free_Market_Economy6: "自由市場経済"
+ education_gain_rate: "£politics_education_reform 教育改革度上昇率"
+ wage_factor: "賃金水準"
+ workforce_ratio: "労働参加"
+ productivity_factor: "労働生産性"
+ food_income_bonus: "農業所得"
+ office_park_income_bonus: "オフィスパーク収入"
+ industrial_park_income_bonus: "工業団地所得"
+ military_factory_income_bonus: "軍需工場収入"
+ metallurgy_plant_income_bonus: "冶金所得"
+ foundry_district_income_bonus: "鋳造地区所得"
+ other_resources_income_bonus: "その他資源所得"
+ dockyard_income_bonus: "造船所所得"
+
+ convert_to_rentier: "レントエーカー経済へ移行"
+ convert_to_normal_economic_axis_system: "経済の近代化"
+ convert_to_petrostate: "石油国家の確立"
+
+ average_development_1_TT: "平均§Y州開発度§!が少なくとも§Y工業化済§!"
+ average_development_2_TT: "平均§Y州開発度§!が少なくとも§Y発展済§!"
+ average_development_3_TT: "平均§Y州開発度§!が少なくとも§Y現代的§!"
+ Economic_Diversification_Req_TT: "§Y農業t§!および§Y資源採掘t§!がGDPに占める[GetEconSystemCorporateClassName]の割合が§Y60%§!未満"
+ Economic_Diversification_Lacking_Req_TT: "§Y農業t§!および§Y資源採掘t§!がGDPに占める[GetEconSystemCorporateClassName]の割合が少なくとも§Y70%§!"
+ Oil_Export_Petrostate_Req_TT: "石油輸出品が少なくとも§Y75§!"
+
+ ECON_MODIFIER_TOOLTIP_LINE_1: "\n§Y農業工業団地建設: [?.economic_modifier_agri_industrial_complex_building_speed|+%]"
+ ECON_MODIFIER_TOOLTIP_LINE_2: "\n§Y工業団地建設: [?.economic_modifier_industrial_complex_building_speed|+%]"
+ ECON_MODIFIER_TOOLTIP_LINE_3: "\n§Y州インフラ建設: [?.economic_modifier_infrastructure_building_speed|+%]"
+ ECON_MODIFIER_TOOLTIP_LINE_4: "\n§Y都市インフラ建設速度: [?.economic_modifier_state_infrastructure_building_speed|+%]"
+ ECON_MODIFIER_TOOLTIP_LINE_5: "\n§Y水利インフラ建設速度: [?.economic_modifier_water_infrastructure_building_speed|+%]"
+ ECON_MODIFIER_TOOLTIP_LINE_6: "\n§Y鉄道建設速度: [?.economic_modifier_railway_building_speed|+%]"
+ ECON_MODIFIER_TOOLTIP_LINE_7: "\n§Yオフィスパーク建設速度: [?.economic_modifier_office_park_construction_speed|+%]"
+ ECON_MODIFIER_TOOLTIP_LINE_8: "\n§Y研究速度: [?.economic_modifier_research_speed|+%]"
+ ECON_MODIFIER_TOOLTIP_LINE_9: "\n§Y生産効率上限ボーナス: [?.economic_modifier_production_eff_growth|+%]"
+ ECON_MODIFIER_TOOLTIP_LINE_10: "\n§Y核物質輸出率: [?.economic_modifier_market_resources|+%]"
+ ECON_MODIFIER_TOOLTIP_LINE_11: "\n§Y食料輸出率: [?.economic_modifier_market_resources|+%]"
+ ECON_MODIFIER_TOOLTIP_LINE_12: "\n§Y石油輸出率: [?.economic_modifier_market_resources|+%]"
+ ECON_MODIFIER_TOOLTIP_LINE_13: "\n§Y建設用金属輸出率: [?.economic_modifier_market_resources|+%]"
+ ECON_MODIFIER_TOOLTIP_LINE_14: "\n§Yレアアース輸出率: [?.economic_modifier_market_resources|+%]"
+ ECON_MODIFIER_TOOLTIP_LINE_15: "\n§Y軽金属輸出率: [?.economic_modifier_market_resources|+%]"
+ ECON_MODIFIER_TOOLTIP_LINE_16: "\n§Y電力消費量: [?.economic_modifier_electricity_consumption|+%]"
+ ECON_MODIFIER_TOOLTIP_LINE_17: "\n§Y食料消費補正: [?.economic_modifier_food_consumption|+%]"
+ ECON_MODIFIER_TOOLTIP_LINE_18: "\n§Y農業生産補正: [?.economic_modifier_agricultural_income|+%]"
+ ECON_MODIFIER_TOOLTIP_LINE_19: "\n§Yオフィスパーク所得ボーナス: [?.economic_modifier_office_park_income|+%]"
+ ECON_MODIFIER_TOOLTIP_LINE_20: "\n§Y教育支出: [?.economic_modifier_education_spending|+%]"
+ ECON_MODIFIER_TOOLTIP_LINE_21: "\n§Y福祉支出: [?.economic_modifier_welfare_spending|+%]"
+ ECON_MODIFIER_TOOLTIP_LINE_22: "\n§Y徴税効率: [?.economic_modifier_tax_efficiacy|+%]"
+ ECON_MODIFIER_TOOLTIP_LINE_23: "\n§Y兵器工廠所得ボーナス: [?.economic_modifier_arms_factory_income|+%]"
+ ECON_MODIFIER_TOOLTIP_LINE_24: "\n§Y徴兵係数: [?.economic_modifier_conscription_factor|+%]"
+ ECON_MODIFIER_TOOLTIP_LINE_25: "\n§Y安定度係数: [?.economic_modifier_stability_factor|+%]"
+ ECON_MODIFIER_TOOLTIP_LINE_26: "\n§Y戦争協力度係数: [?.economic_modifier_war_support_factor|+%]"
+ ECON_MODIFIER_TOOLTIP_LINE_27: "\n§Y税収弾力性: [?.economic_modifier_war_support_factor|+%]"
+
+ ECONOMIC_OVERVIEW_MODIFIER_TT: "現在の経済システム補正:\n[GetEconSystemModifier1][GetEconSystemModifier2][GetEconSystemModifier3][GetEconSystemModifier4][GetEconSystemModifier5][GetEconSystemModifier6][GetEconSystemModifier7][GetEconSystemModifier8][GetEconSystemModifier9][GetEconSystemModifier10][GetEconSystemModifier11][GetEconSystemModifier12][GetEconSystemModifier13][GetEconSystemModifier14][GetEconSystemModifier15][GetEconSystemModifier16][GetEconSystemModifier17][GetEconSystemModifier18][GetEconSystemModifier19][GetEconSystemModifier20][GetEconSystemModifier21][GetEconSystemModifier22][GetEconSystemModifier23][GetEconSystemModifier24][GetEconSystemModifier25][GetEconSystemModifier26]"
+
+ CreditRatingAdjust.1.t:0 "信用格付けが向上"
+ CreditRatingAdjust.1.d:0 "国際的な貸し手や金融機関が、我が国の財政状況の好転に注目している。債務の返済、準備金の維持、および財務上の義務を果たす能力が強化されたことで、政府の信用力に対する信頼感が高まった。\n\n国の信用格付けが1段階向上した。"
+ CreditRatingAdjust.1.a:0 "素晴らしいニュースだ。"
+
+ CreditRatingAdjust.2.t:0 "信用格付けが低下"
+ CreditRatingAdjust.2.d:0 "国際的な貸し手や金融機関の間で、我が国の財政状況に対する懸念が高まっている。膨らむ債務、弱体化する準備金、債務不履行、あるいは政治的不安定により、政府の財務上の義務を果たす能力への信頼が低下した。\n\n国の信用格付けが1段階低下した。"
+ CreditRatingAdjust.2.a:0 "不運なことだ。"
+
+ Credit_Rating_Increase_TT:0 "§G信用格付けが1段階上昇します。§!"
+ Credit_Rating_Decrease_TT:0 "§R信用格付けが1段階低下します。§!"
+
+ #[GetEconSystemCorporateClassName]
+ #[GetEconSystemUnderClassName]
+ #[GetEconSystemLowerClassName]
+ #[GetEconSystemMiddleClassName]
+ #[GetEconSystemUpperClassName]
+
+ #[GetEconSystemArtisanName]
+ #[GetEconSystemBureaucratName]
+ #[GetEconSystemWorkerName]
+ #[GetEconSystemLaborerName]
+ #[GetEconSystemFarmerName]
+ #[GetEconSystemSoldierName]
+ #[GetEconSystemRentierName]
+ #[GetEconSystemCapitalsitName]
+
+ #[GetEconSystemCorporateClassName]
+ #[GetEconSystemUnderClassName]
+ #[GetEconSystemLowerClassName]
+ #[GetEconSystemMiddleClassName]
+ #[GetEconSystemUpperClassName]
+ 

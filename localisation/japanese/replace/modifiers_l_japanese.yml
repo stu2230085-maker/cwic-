@@ -2699,3 +2699,12 @@
  modifier_state_production_rocket_site_factor_desc:0 "この州の§Y$rocket_site$§!の建設速度を補正する。"
  modifier_state_production_nuclear_reactor_factor:0 "§Y$nuclear_reactor$§!の建設速度"
  modifier_state_production_nuclear_reactor_factor_desc:0 "この州の§Y$nuclear_reactor$§!の建設速度を補正する。"
+
+# Added from CWIC original English localisation
+ TERRAIN_SUPPLY_FLOW_REDUCTION: "補給流量の削減: $RIGHT|-=%1$"
+ modifier_production_speed_rail_way_factor:0 "§Y鉄道§!建設速度"
+ modifier_production_speed_supply_node_factor:0 "§Y補給廠§!建設速度"
+ MODIFIER_LAND_DOCTRINE_COST_FACTOR:0 "陸軍ドクトリンコスト"
+ WAR_SUPPORT_AT_WAR_CURRENTLY_TITLE:0 "\n\n戦争中の効果:"
+ communism_drift_from_guarantees: "独立保証による外国の共産主義の成長"
+ MODIFIER_GUARANTEE_OTHER_IDEOLOGIES: "他イデオロギーの独立保証が可能"

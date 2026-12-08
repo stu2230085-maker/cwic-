@@ -1,0 +1,69 @@
+﻿l_japanese:
+ 
+ ROM_ww_capitals:0 "エリサベタ級"
+ ROM_ww_capitals_short:0 "エリサベタ級"
+ ROM_ww_capitals_desc:0 "「エリサベタ」型巡洋艦（Crucisatorul）。"
+
+ ROM_battle_hull_light_0:0 "ヴィフォール級"
+ ROM_battle_hull_light_0_short:0 "ヴィフォール級"
+ ROM_battle_hull_light_0_desc:0 "「ヴィフォール」型軽巡洋艦（Distrugătoare）は1945年10月12日にルーマニアに返還され、元の艦名に復帰した。その後、近代化改装の開始前に駆逐艦戦隊に配属された。1952年に駆逐艦師団が第418駆逐艦師団に改称された際、「ムラシュティ」は「D12」に改名された。本艦は1961年4月に退役し、その後除籍されるまで運用が続けられた。"
+ 
+ ROM_battle_hull_light_4:0 "999型計画"
+ ROM_battle_hull_light_4_short:0 "999型計画"
+ ROM_battle_hull_light_4_desc:0 "999型ヘリコプター巡洋艦（Crucisatoare uşor Portelicopter）。本艦の建造は1978年3月1日にマンガリアの「2・マイ」軍事造船所で開始された。1984年には海上公試が開始された。この軍艦は当初、共産主義政権によって軽巡洋艦に分類され、ルーマニアの歴史的州にちなんで「ムンテニア」と命名された。ニコラエ・チャウシェスク自身が1986年8月2日に命名式を行った。兵装を除いて完全なルーマニア国内の設計によるプロジェクトであり、兵装はライセンス生産品またはソ連製であった。本艦はトップヘビーが過度であり、平穏な水面下であっても安定性に問題を抱えていた。"
+ 
+ ROM_screen_hull_heavy_0:0 "レゲレ・フェルディナンド級"
+ ROM_screen_hull_heavy_0_short:0 "レゲレ・フェルディナンド級"
+ ROM_screen_hull_heavy_0_desc:0 "「レゲレ・フェルディナンド」型駆逐艦（Distrugatoare）。1946年の改修後、同名の「スミュル（Smeul）」としてルーマニア海軍に編入された。1954年以降は「E-1」の艦番号が割り当てられた。1958年から1959年にかけて艦隊から除籍され、1960年に解体された。"
+ ROM_screen_hull_heavy_1:0 "204E型計画"
+ ROM_screen_hull_heavy_1_short:0 "204E型計画"
+ ROM_screen_hull_heavy_1_desc:0 "204E型コルベット（NATOコードネーム：「ポティ」）。これらはガスタービンエンジンを搭載した初のソ連製軍艦であり、非常に浅い喫水を実現するため、トンネル内に2基のプロペラが設置されていた。連装57mm砲塔を備え、自衛戦闘を行った。1968年12月5日にルーマニアへ譲渡され、1968年に同海軍に就役した。"
+ ROM_screen_hull_heavy_2:0 "1048型計画"
+ ROM_screen_hull_heavy_2_short:0 "1048型計画"
+ ROM_screen_hull_heavy_2_desc:0 "アドミラル・ペトレ・バルブネ亚努級コルベット 1048型計画（NATOコードネーム：「テタルI」）。ソ連海軍のコニ級フリゲートをベースとしつつ、対潜水艦戦（ASW）能力を維持したままルーマニアで小型化設計された。ソ連製の兵装とセンサーが設計に組み込まれている。本級の満載排水量は1,440トン（1,420ロングトン）、全長92.4メートル、全幅11.7メートル、喫水3メートルである。4基のディーゼルエンジンで4軸を駆動し、15,000キロワット（20,000馬力）を発揮する。"
+ ROM_screen_hull_heavy_3:0 "1048M型計画"
+ ROM_screen_hull_heavy_3_short:0 "1048M型計画"
+ ROM_screen_hull_heavy_3_desc:0 "リア・アドミラル・エウスタティウ・セバスティアン級コルベット 1048M型計画（NATOコードネーム：「テタルII」）は、ルーマニア海軍が黒海での任務に使用している2隻のコルベットのシリーズである。排水量1,385トンで、後部にヘリコプター甲板を備え、主兵装として76mm砲、魚雷発射管、対潜ロケット発射機を搭載している。"
+ #ROM_screen_hull_heavy_4:0 "Type 22 frigate"
+ #ROM_screen_hull_heavy_4_short:0 "Type 22 frigate"
+ #ROM_screen_hull_heavy_4_desc:0 "Regele Ferdinand is a Type 22 frigate of the Romanian Naval Forces, formerly a Royal Navy ship named HMS Coventry. She was originally intended to be named Boadicea but was named Coventry in honour of the previous Coventry, a Type 42 destroyer sunk in the Falklands War. Following service in the Royal Navy she was sold to the Romanian Navy in 2003." 
+ 
+ ROM_screen_hull_medium_0:0 "ヴィフォール級"
+ ROM_screen_hull_medium_0_short:0 "ヴィフォール級"
+ ROM_screen_hull_medium_0_desc:0 "「ヴィフォール」型水雷艇（Torpiloare）。1945年10月12日にルーマニアへ返還され、1945年11月6日にソ連海軍から除籍。1946年に近代化改装を受け、1946年に駆逐艦（Torpilorul）としてルーマニア海軍に編入、1948年より警備艦（Escortorul）となり、1959年に除籍されて1960年に金属として解体された。"
+ ROM_screen_hull_medium_1:0 "ナルカ級"
+ ROM_screen_hull_medium_1_short:0 "ナルカ級"
+ ROM_screen_hull_medium_1_desc:0 "「ナルカ」型水雷艇（Torpiloare）。1945年10月12日にルーマニアへ返還され、1945年11月6日にソ連海軍から除籍。1946年に近代化改装を受け、1946年に駆逐艦（Torpilorul）としてルーマニア海軍に編入、1948年より警備艦（Escortorul）となり、1959年に除籍されて1962年に金属として解体された。"
+ ROM_screen_hull_medium_2:0 "122bis II型計画"
+ ROM_screen_hull_medium_2_short:0 "122bis II型計画"
+ ROM_screen_hull_medium_2_desc:0 "1954年9月10日にゼレノドリスクの第340造船所にて起工、1954年11月13日に進水、1955年5月11日にソ連海軍黒海艦隊に就役し、1955年11月10日に除籍。同年11月10日にルーマニアへ譲渡され、1955年12月24日にマンガリアで同海軍に就役した。"
+ ROM_screen_hull_medium_3:0 "1241RE型"
+ ROM_screen_hull_medium_3_short:0 "1241RE型"
+ ROM_screen_hull_medium_3_desc:0 "1241RE型計画のミサイル艇（Nave Purtatoare de Rachete）（NATOコードネーム：「タランツールI」）。アンドロポフ（1989年よりルイビンスク）のヴィンペル造船所にて起工・進水。ルーマニアへの譲渡およびテストのため、1989年12月28日にソ連海軍黒海艦隊へ一時編入された後、1990年9月12日にソ連海軍から除籍されてルーマニアへ引き渡され、1992年1月12日に同海軍に就役した。"
+ ROM_screen_hull_medium_4:0 "883/3型計画"
+ ROM_screen_hull_medium_4_short:0 "883/3型計画"
+ ROM_screen_hull_medium_4_desc:0 "883/3型計画の警備艦（Escortoare）（NATOコードネーム：「クロイトル」）。"
+ 
+ 
+ # Submarine Hulls #
+ 
+ ROM_sub_hull_ww:0 "デルフィヌル級"
+ ROM_sub_hull_ww_short:0 "デルフィヌル級"
+ ROM_sub_hull_ww_desc:0 "「デルフィヌル」型潜水艦（Submarinul）。1927年にフィウーメのカンティエリ・ナヴァلي・デル・クアルナロ造船所でルーマニア海軍向けに起工（引き渡し予定日は1928年12月7日）、1930年6月22日に進水した。1945年10月2日にガラツィでルーマニアに返還され、潜水艦（Submarinul）として就役。1958年1月1日にルーマニア海軍から除籍され、1959年に解体された。"
+
+ ROM_sub_hull_small_single_0:0 "298型計画"
+ ROM_sub_hull_small_single_0_short:0 "298型計画"
+ ROM_sub_hull_small_single_0_desc:0 "1938年にガラツの「サンティエル・ナバル・ガラツ」で起工され、1941年5月5日に進水した。1951年6月24日にルーマニアへ返還され、潜水艦（Submarinul）として就役したが、1959年に退役し解体された。"
+ 
+ ROM_sub_hull_small_single_3:0 "デルフィヌル級"
+ ROM_sub_hull_small_single_3_short:0 "デルフィヌル"
+ ROM_sub_hull_small_single_3_desc:0 "デルフィヌル（Delfinul、「イルカ」の意）は、ルーマニア海軍のキロ級潜水艦である。1985年8月に就役した。"
+ 
+
+ ROM_sub_hull_large_single_0:0 "S2計画 マルシュイヌル"
+ ROM_sub_hull_large_single_0_short:0 "マルシュイヌル級"
+ ROM_sub_hull_large_single_0_desc:0 "1938年にガラツの「サンティエル・ナバル・ガラツ」で起工され、1941年5月25日に進水、1943年9月にルーマニア海軍に編入された。1949年1月12日より中型潜水艦。"
+ 
+ 
+
+ 

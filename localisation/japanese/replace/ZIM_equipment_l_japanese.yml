@@ -1,0 +1,183 @@
+﻿l_japanese:
+
+ #Zimbabwe/Rhodesia ZIM
+ ZIM_infantry_equipment_0: "リー・エンフィールド・ライフル No.5 Mk I ジャングル・カービン"
+ ZIM_infantry_equipment_0_short: "小銃 No.5 Mk I"
+ ZIM_infantry_equipment_0_desc: "No.5 Mk I ライフルは、イギリス軍のリー・エンフィールド No.4 Mk Iの派生型である。太平洋戦争でのジャングル戦の経験から、イギリス軍は制式採用されていたボルトアクション式の.303口径No.4ライフルよりも短く軽量なライフルの必要性を痛感した。しかし実戦配備されたのはマレー危機などの戦後植民地紛争であり、そこで「ジャングル・カービン」という通称で広く知られるようになった。"
+
+ ZIM_infantry_equipment_1: "L1A1自動小銃"
+ ZIM_infantry_equipment_1_short: "L1A1"
+ ZIM_infantry_equipment_1_desc: "L1A1は、ベルギー製FN FAL戦闘小銃の英国版である。ライセンス生産され、多数の英連邦諸国で使用された。英国は連合小銃委員会が開発した改良点を取り入れたFN FALの独自の派生型を生産し、L1A1自動小銃（SLR）として制式採用した。本兵器は、ロイヤル・スモール・アームズ・ファクトリー・エンフィールド、バーミンガム・小火器会社、ロイヤル・オーディナンス・ファクトリーおよびROFファザーカーリーによって製造された。生産終了後、交換部品はパーカー・ヘイル社によって製造された。SLRは1954年から1994年頃までイギリス軍で運用され、1985年以降はL85A1に置き換えられた。"
+
+ ZIM_infantry_equipment_2: "L1A1 自動小銃 ポリマー仕様"
+ ZIM_infantry_equipment_2_short: "L1A1(p)"
+ ZIM_infantry_equipment_2_desc: "C1の改良型。"
+ 
+ ########## NEW ZIM ARMOR
+ ZIM_lt_equipment_1: "M3 スチュアート"
+ ZIM_lt_equipment_1_short: "M3 スチュアート"
+ ZIM_lt_equipment_2: "T17E1 スタッグハウンド"
+ ZIM_lt_equipment_2_short: "T17E1 スタッグハウンド"
+ ZIM_lt_equipment_3: "フェレット Mk.1"
+ ZIM_lt_equipment_3_short: "フェレット Mk.1"
+ ZIM_lt_equipment_4: "エランド 90"
+ ZIM_lt_equipment_4_short: "エランド 90"
+
+ ZIM_mbt_equipment_3: "T-55"
+ ZIM_mbt_equipment_3_short: "T-55"
+ ZIM_mbt_equipment_3_desc: "T-55は、T-54戦車の改良型である。OKB-520は、NBC防護の向上、より最適化されたエンジンの搭載、砲塔形状の改善、さらに改良型射撃統制装置や光学機器などの補助装備の追加によってT-55の設計を修正した。さらに、T-54が7.62mm SGMT機関銃を使用していたのに対し、T-55は12.7mm DShK重機関銃をより頻繁に使用し、より高い火力を獲得した一方で、弾薬の積載量は制限された。T-55はT-54と同数の軍隊で使用され、通常T-54が参加したすべての紛争に投入された。"
+ ZIM_mbt_equipment_4: "T-55LD"
+ ZIM_mbt_equipment_4_short: "T-55LD"
+ ZIM_mbt_equipment_4_desc: "T-55は、T-54戦車の改良型である。OKB-520は、NBC防護の向上、より最適化されたエンジンの搭載、砲塔形状の改善、さらに改良型射撃統制装置や光学機器などの補助装備の追加によってT-55の設計を修正した。さらに、T-54が7.62mm SGMT機関銃を使用していたのに対し、T-55は12.7mm DShK重機関銃をより頻繁に使用し、より高い火力を獲得した一方で、弾薬の積載量は制限された。T-55はT-54と同数の軍隊で使用され、通常T-54が参加したすべての紛争に投入された。"
+
+ ZIM_mechanized_equipment_1: "ブレン・キャリア Mk.I"
+ ZIM_mechanized_equipment_1_short: "ブレン・キャリア Mk.I"
+ ZIM_mechanized_equipment_2: "ブレン・キャリア Mk.II"
+ ZIM_mechanized_equipment_2_short: "ブレン・キャリア Mk.II"
+ ZIM_mechanized_equipment_3: "ロイド・キャリア"
+ ZIM_mechanized_equipment_3_short: "ロイド・キャリア"
+ ZIM_mechanized_equipment_4: "FV603 サラセン"
+ ZIM_mechanized_equipment_4_short: "FV603 サラセン"
+ ZIM_mechanized_equipment_5: "IWM社 レパード警備車両"
+ ZIM_mechanized_equipment_5_short: "レパード"
+ ZIM_mechanized_equipment_5_desc: "レパード警備車両は、1964年から1979年のローデシア紛争においてローデシア政府および一般市民によって使用された、珍しい対人・対地雷防御装甲兵員輸送車（APC）である。V字型車体を採用することで、地雷攻撃に対する基本的かつ必要な防御力を提供した。"
+ ZIM_mechanized_equipment_6: "ZC社 バレット兵員輸送車"
+ ZIM_mechanized_equipment_6_short: "バレット"
+ ZIM_mechanized_equipment_7: "ZC社 クロコダイル兵員輸送車"
+ ZIM_mechanized_equipment_7_short: "クロコダイル"
+ ZIM_mechanized_equipment_8: "KE社 対地雷戦闘兵員輸送車"
+ ZIM_mechanized_equipment_8_short: "MPCV"
+
+ ZIM_motorized_equipment_1: "フォード F15 CMP 4x4"
+ ZIM_motorized_equipment_1_short: "F15 CMP 4x4"
+ ZIM_motorized_equipment_2: "ベッドフォード RL 4x4"
+ ZIM_motorized_equipment_2_short: "ベッドフォード RL 4x4"
+ ZIM_motorized_equipment_3: "ベッドフォード MK 4x4"
+ ZIM_motorized_equipment_3_short: "ベッドフォード MK 4x4"
+ ZIM_motorized_equipment_4: "メルセデス・ベンツ L1517 MAPキャブ 4.5 フラットバック 4x4"
+ ZIM_motorized_equipment_4_short: "MB MAP 4.5 フラットバック 4x4"
+
+ ########## END OF ZIM ARMOR
+ ########### NEW ART ZIM
+
+ ZIM_auto_cannon_equipment_1: "40mm対空機関砲 M1"
+ ZIM_auto_cannon_equipment_1_short: "M1 ボフォース"
+
+ ZIM_light_artillery_equipment_1: "オードナンスタ QF 25ポンド砲"
+ ZIM_light_artillery_equipment_1_short: "QF 25ポンド砲"
+ ZIM_light_artillery_equipment_2: "M101A1 105mm榴弾砲"
+ ZIM_light_artillery_equipment_2_short: "M101A1 105mm榴弾砲"
+ ZIM_light_artillery_equipment_3: "OTOメララ Mod 56"
+ ZIM_light_artillery_equipment_3_short: "OTOメララ Mod 56"
+
+ ZIM_light_sp_artillery_equipment_1: "25ポンド自走砲 セクストン"
+ ZIM_light_sp_artillery_equipment_1_short: "セクストン"
+ ZIM_light_sp_artillery_equipment_2: "スコーピオン 対地雷81mm迫撃砲キャリア"
+ ZIM_light_sp_artillery_equipment_2_short: "スコーピオン 81mm迫撃砲キャリア"
+
+ ZIM_artillery_equipment_1: "BL 5.5インチ砲"
+ ZIM_artillery_equipment_1_short: "BL 5.5インチ砲"
+ ZIM_artillery_equipment_2: "BL 5.5インチ砲 Mk.2"
+ ZIM_artillery_equipment_2_short: "BL 5.5インチ砲 Mk.2"
+
+ ########## END OF ZIM
+
+#Zimbabwe/Rhodesia ZIM
+
+ ZIM_fighter_equipment_0: "グロスター グラディエーター"
+ ZIM_fighter_equipment_0_short: "グラディエーター"
+ ZIM_fighter_equipment_1: "ホーカー ハリケーン Mk.I"
+ ZIM_fighter_equipment_1_short: "ハリケーン Mk.I"
+ ZIM_fighter_equipment_2: "スーパーマリン スピットファイア Mk.Vb"
+ ZIM_fighter_equipment_2_short: "スピットファイア Mk.Vb"
+ ZIM_fighter_equipment_3: "スーパーマリン スピットファイア LF.IXe"
+ ZIM_fighter_equipment_3_short: "スピットファイア LF.IXe"
+
+ ZIM_jet_multirole_equipment_1: "スーパーマリーン スピットファイア Mk.22"
+ ZIM_jet_multirole_equipment_1_short: "スピットファイア Mk.22"
+ #ZIM_jet_multirole_equipment_2: ""
+ #ZIM_jet_multirole_equipment_2_short: ""
+ #ZIM_jet_multirole_equipment_3: ""
+ #ZIM_jet_multirole_equipment_3_short: ""
+ ZIM_jet_multirole_equipment_4: "ホーカー ハンター F.6"
+ ZIM_jet_multirole_equipment_4_short: "ハンター F.6"
+ ZIM_jet_multirole_equipment_5: "ホーカー ハンター F.9"
+ ZIM_jet_multirole_equipment_5_short: "ハンター F.9"
+
+ ZIM_jet_light_equipment_1: "パーシヴァル P.56 プロヴォスト"
+ ZIM_jet_light_equipment_1_short: "P.56 プロヴォスト"
+ ZIM_jet_light_equipment_2: "ランス・セスナ FTB-337G リンクス"
+ ZIM_jet_light_equipment_2_short: "FTB-337G リンクス"
+ ZIM_jet_light_equipment_3: "SIAI-マルケッティ SF.260C"
+ ZIM_jet_light_equipment_3_short: "SF.260C"
+ ZIM_jet_light_equipment_4: "SIAI-マルケッティ SF.260W ジェネット"
+ ZIM_jet_light_equipment_4_short: "SF.260W ジェネット"
+ ZIM_jet_light_equipment_5: "ホーカー・シドレー ホーク Mk.60"
+ ZIM_jet_light_equipment_5_short: "ホーク T1 Mk.60"
+
+ ZIM_CAS_equipment_1: "ホーカー ハインド"
+ ZIM_CAS_equipment_1_short: "ハインド"
+ ZIM_CAS_equipment_2: "ノースアメリカン AT-6C テキサン"
+ ZIM_CAS_equipment_2_short: "AT-6C テキサン"
+ ZIM_CAS_equipment_3: "ホーカー タイフーン Mk.Ib/後期型"
+ ZIM_CAS_equipment_3_short: "タイフーン Mk.Ib/後期型"
+ #ZIM_CAS_equipment_4: ""
+ #ZIM_CAS_equipment_4_short: ""
+
+ ZIM_jet_CAS_equipment_1: "デ・ハビランド ヴァンパイア FB.9"
+ ZIM_jet_CAS_equipment_1_short: "ヴァンパイア FB.9"
+ #ZIM_jet_CAS_equipment_2: ""
+ #ZIM_jet_CAS_equipment_2_short: "Vampire GFX"
+ #ZIM_jet_CAS_equipment_3: ""
+ #ZIM_jet_CAS_equipment_3_short: "Vampire GFX"
+ ZIM_jet_CAS_equipment_4: "ホーカー ハンター FGA.9"
+ ZIM_jet_CAS_equipment_4_short: "ハンター FGA.9"
+
+ ZIM_recon_equipment_0: "オースター オートクラット"
+ ZIM_recon_equipment_0_short: "オースター オートクラット"
+ ZIM_recon_equipment_0_desc: "オースター J/1 オートクラットは、1940年代にレスターシャー州リアーズビーのオースター・エアクラフト・リミテッドによって建造されたイギリスの単発3座高翼ツーリング単葉機である。"
+ 
+ ZIM_tac_bomber_equipment_0: "アームストロング・ホイットワース ホイットレイ"
+ ZIM_tac_bomber_equipment_0_short: "ホイットレイ"
+ ZIM_tac_bomber_equipment_1: "ハンドレページ ハンプデン"
+ ZIM_tac_bomber_equipment_1_short: "ハンプデン"
+ ZIM_tac_bomber_equipment_2: "ブリストル ボーフォート"
+ ZIM_tac_bomber_equipment_2_short: "ボーフォート"
+ ZIM_tac_bomber_equipment_3: "デ・ハビランド モスキート B"
+ ZIM_tac_bomber_equipment_3_short: "モスキート B"
+
+ ZIM_jet_tac_bomber_equipment_1: "イングリッシュ・エレクトリック キャンベラ B.2"
+ ZIM_jet_tac_bomber_equipment_1_short: "キャンベラ B.2"
+ ZIM_jet_tac_bomber_equipment_2: "イングリッシュ・エレクトリック キャンベラ B.2 ローデシア改修型"
+ ZIM_jet_tac_bomber_equipment_2_short: "キャンベラ B.2 改"
+
+ ZIM_strat_bomber_equipment_1: "ハンドレページ ハリファックス"
+ ZIM_strat_bomber_equipment_1_short: "ハリファックス"
+ ZIM_strat_bomber_equipment_2: "アブロ ランカスター"
+ ZIM_strat_bomber_equipment_2_short: "ランカスター"
+
+ ZIM_transport_plane_equipment_1: "ダグラス C-47"
+ ZIM_transport_plane_equipment_1_short: "C-47 ダコタ"
+ ZIM_transport_plane_equipment_2: "カナディア C-4 アルゴノート"
+ ZIM_transport_plane_equipment_2_short: "C-4 アルゴノート"
+ ZIM_transport_plane_equipment_2_desc: "カナディア ノーススターは、トランス・カナダ航空（TCA）向けにダグラス DC-4を1940年代にカナダで独自開発した機体である。ダグラス設計で採用された星型ピストンエンジンの代わりに、ロールス・ロイス・マーリン V12エンジンを使用することで、325 mph（523 km/h）のより高い巡航速度を達成した。1946年導入。"
+ ZIM_transport_plane_equipment_3: "パーシバル ペンブローク C.51"
+ ZIM_transport_plane_equipment_3_short: "ペンブローク C.51"
+ ZIM_transport_plane_equipment_4: "ブリテン・ノーマン BN-2 アイランダー"
+ ZIM_transport_plane_equipment_4_short: "BN-2 アイランダー"
+
+ #Helicopters
+ ZIM_utility_helicopter_equipment_2: "アエロスパシアル SA316 アルエット III"
+ ZIM_utility_helicopter_equipment_2_short: "SA316 アルエット III"
+ ZIM_utility_helicopter_equipment_3: "アエロスパシアル SA319 アルエット III"
+ ZIM_utility_helicopter_equipment_3_short: "SA319 アルエット III"
+ ZIM_utility_helicopter_equipment_4: "アグスタ・ベル AB-205A-1"
+ ZIM_utility_helicopter_equipment_4_short: "AB-205A-1"
+
+ ZIM_attack_helicopter_equipment_1: "アエロスパシアル SA316 アルエット III Kカー"
+ ZIM_attack_helicopter_equipment_1_short: "Kカー"
+
+ ZIM_scout_helicopter_equipment_1: "アエロスパシアル SA 313B アルエット II"
+ ZIM_scout_helicopter_equipment_1_short: "アルエット II"
+ ZIM_scout_helicopter_equipment_2: "アエロスパシアル SA 316B アルエット III"
+ ZIM_scout_helicopter_equipment_2_short: "Gカー"

@@ -1,0 +1,26 @@
+﻿l_japanese:
+
+### Iceland
+
+ ICE_infantry_equipment_0:0 "リー・エンフィールド小銃短機関 No.4 Mk I"
+ ICE_infantry_equipment_0_short:0 "SMLE No.4"
+ ICE_infantry_equipment_0_desc:0 "リー・エンフィールドは、20世紀前半に大英帝国およびイギリス連邦で使用された主力小銃であり、ボルトアクション式の着脱式弾倉を備えた連発銃である。1895年から1957年までイギリス陸軍の制式小銃を務めた。第二次世界大戦中、特に北アフリカ、イタリア、太平洋、ビルマ戦線においてイギリスおよびイギリス連邦軍によって広範に使用された。オーストラリアとインドはこの紛争中もSMLE Mk III*を制式小銃として維持・製造し、同小銃は朝鮮戦争を経て、1950年代後半にL1A1 SLRに置き換えられるまでオーストラリア軍で運用され続けた。"
+
+ ICE_infantry_equipment_1:0 "FN FAL自動小銃"
+ ICE_infantry_equipment_1_short:0 "FN FAL"
+ ICE_infantry_equipment_1_desc:0 "FN FALは、歴史上最も生産された銃の一つである。冷戦期における多くのNATO諸国および西側諸国の軍隊の間での普及と広範な使用により、「自由世界の右腕」という称号が与えられた。"
+ 
+ ICE_infantry_equipment_2:0 "H&K G3"
+ ICE_infantry_equipment_2_short:0 "G3"
+ 
+ ICE_infantry_equipment_3:0 "コングスベルグ Våpenfabrikk AG-3"
+ ICE_infantry_equipment_3_short:0 "AG-3"
+ 
+ ICE_infantry_equipment_4:0 "ディマコ C8"
+ ICE_infantry_equipment_4_short:0 "C8"
+ ICE_infantry_equipment_4_desc:0 "ディマコ C8 カービンシリーズは C7 ファミリーのカービンバリエーションであり、機械的・外観的にもコルト 653 に非常に酷似している。コルト社はカナダ軍向けに最初の C8 をコルト モデル 725 として製造した。C8 はコルト モデル 653 M16A1 カービンと同様に、368 mm（14.5 インチ）の A1 プロファイル銃身を備えている"
+
+########## START OF LUX
+
+########## END OF LUX
+ 

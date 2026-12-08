@@ -1936,3 +1936,13 @@
  RAJ_ECONOMIC_TIES_1950_DESC: ""
  AFG_PAKISTANI_RELATIONS_DESC: "§Y条件：§! §C1950年のクーデター未遂が失敗した§!\n"
  GHA_1951_ELECTIONS_DESC: ""
+
+# Added from CWIC original English localisation
+ VIN_15_PLENUM: "@VIN [1950s] 第15回全体会議"
+ VIN_15_PLENUM_DESC: "北ベトナムが自国の発展とラオスの共産主義者支援を進める中、ベトナム労働党は書記長の任命問題を解決する必要がある。"
+ RULE_OPTION_VIN_VO_NGUYEN_GIAP: "ヴォー・グエン・ザップ"
+ RULE_OPTION_VIN_VO_NGUYEN_GIAP_DESC: "ヴォー・グエン・ザップが書記長に就任する。彼は親ソ連路線の下で自由主義的政策を導入する。"
+ RULE_OPTION_VIN_LE_DUAN: "レ・ズアン"
+ RULE_OPTION_VIN_LE_DUAN_DESC: "レ・ズアンが書記長に就任する。彼はこれまでの自由化政策を撤回し、ベトコンへの支援を開始して戦争を引き起こす。 \n§Yこれは史実のルートです。§!"
+ RULE_OPTION_VIN_TRUONG_CHINH: "チュオン・チン"
+ RULE_OPTION_VIN_TRUONG_CHINH_DESC: "チュオン・チンが書記長に就任する。彼は毛沢東の熱烈な支持者として毛沢東主義的政策を実行し、ベトナムを中国寄りにする。"

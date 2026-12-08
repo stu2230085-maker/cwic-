@@ -1,0 +1,144 @@
+﻿l_japanese:
+  
+ #Bangladesh BAN
+
+ BAN_infantry_equipment_0:0 "リー・エンフィールド小銃短機関 No.4 Mk I"
+ BAN_infantry_equipment_0_short:0 "SMLE No.4"
+ BAN_infantry_equipment_0_desc:0 "リー・エンフィールドは、20世紀前半に大英帝国およびイギリス連邦で使用された主力小銃であり、ボルトアクション式の着脱式弾倉を備えた連発銃である。1895年から1957年までイギリス陸軍の制式小銃を務めた。第二次世界大戦中、特に北アフリカ、イタリア、太平洋、ビルマ戦線においてイギリスおよびイギリス連邦軍によって広範に使用された。オーストラリアとインドはこの紛争中もSMLE Mk III*を制式小銃として維持・製造し、同小銃は朝鮮戦争を経て、1950年代後半にL1A1 SLRに置き換えられるまでオーストラリア軍で運用され続けた。"
+
+ BAN_infantry_equipment_1:0 "ZB-56 アサルトライフル"
+ BAN_infantry_equipment_1_short:0 "ZB-56"
+ BAN_infantry_equipment_1_desc:0 "ZB-56は、1956年に中華人民共和国（PRC）がAK-47をベースに設計した自動アサルトライフルである。開発以来、PRCが関与したすべての戦争で実戦投入されてきた。ZB-56にはAK-47とは異なる点がいくつかある。削り出しレシーバーと完全密閉型の照準器を備えており、銃身もRPKの銃身に似たより太いものが採用されているが、強化トラニオンがない点と、銃口にネジ切りの加工がない点が異なる。また、ZB-56は伝説的な信頼性を誇り、非常に扱いやすいため、世界中の軍隊で現在も使用され続けている。さらに、AK-47よりもわずかに安価に製造できるという利点もある。"
+
+ BAN_infantry_equipment_2:0 "ZB-56-I アサルトライフル"
+ BAN_infantry_equipment_2_short:0 "ZB-56-I"
+ BAN_infantry_equipment_2_desc:0 "AKSのコピーであり、携行性を高めるために下方折りたたみ式のスチール製銃床を備え、銃剣が取り外されている。オリジナルの56式と同様に、1960年中期以降は削り出しレシーバーからプレス製レシーバーへと変更され、56式自動歩槍はロシアのAKMSと同等の存在となった。"
+
+ BAN_infantry_equipment_3:0 "ZB-81 アサルトライフル"
+ BAN_infantry_equipment_3_short:0 "ZB-81"
+ BAN_infantry_equipment_3_desc:0 "ZB-81は、1981年にノリンコ（中国北方工業公司）によって設計された、様々な兵器への派生が可能な自動アサルトライフルである。中越戦争、アフガニスタン紛争、スリランカ内戦など、誕生以来の中華圏のあらゆる紛争に投入されてきた。ZB-81はZB-63をベースに改良されたものであるが、有効射程の長さでは及ばない。しかし、ZB-63よりも高い火力を有し、ドラグノフ、SKS、AK-47の様々な要素が組み込まれている。さらに、AK-47よりも長い耐用年数を持ち、銃身下部へのアタッチメントの装着にも対応している。"
+
+ BAN_infantry_equipment_4:0 "BD 08 アサルトライフル"
+ BAN_infantry_equipment_4_short:0 "BD 08"
+ BAN_infantry_equipment_4_desc:0 "BD-08 アサルトライフルおよびBD-15 軽機関銃は、バングラデシュ造兵廠（Bangladesh Ordnance Factories）によってライセンス生産されている。"
+
+########## NEW BAN ARMOR
+
+ BAN_lt_equipment_4:0 "62式軽戦車"
+ BAN_lt_equipment_4_short:0 "62式軽戦車"
+ BAN_lt_equipment_5:0 "62式近代改修型"
+ BAN_lt_equipment_5_short:0 "62式M"
+
+ BAN_mbt_equipment_4:0 "WZ121（ZTZ-69）"
+ BAN_mbt_equipment_4_short:0 "69式戦車"
+ BAN_mbt_equipment_5:0 "WZ121A（ZTZ-69-I）"
+ BAN_mbt_equipment_5_short:0 "69-I式"
+ BAN_mbt_equipment_6:0 "WZ121A（ZTZ-69-II）"
+ BAN_mbt_equipment_6_short:0 "69-II式"
+ BAN_mbt_equipment_7:0 "WZ120D（ZTZ-59D）"
+ BAN_mbt_equipment_7_short:0 "59D式"
+ BAN_mbt_equipment_8:0 "WZ120G（ZTZ-59G） ドゥルジョイ"
+ BAN_mbt_equipment_8_short:0 "59式ドゥルジョイ"
+ BAN_mbt_equipment_9:0 "ノリンコ MBT-2000"
+ BAN_mbt_equipment_9_short:0 "MBT-2000"
+
+ BAN_mechanized_equipment_7:0 "BTR-70"
+ BAN_mechanized_equipment_7_short:0 "BTR-70"
+ BAN_mechanized_equipment_8:0 "BTR-80"
+ BAN_mechanized_equipment_8_short:0 "BTR-80"
+
+ BAN_motorized_equipment_1:0 "ダッジ T-234「ビルマ」4x4トラック"
+ BAN_motorized_equipment_1_short:0 "フォード F15 CMP 4x4"
+ BAN_motorized_equipment_1_desc:0 "カナダ軍用パターン（CMP）トラックは、第二次世界大戦中、英軍の仕様に準拠して米国の自動車「ビッグスリー」のカナダ支社により、複数のクラスと多数のバージョンで大量生産された、相互互換性のある軍用トラック群である。主に英国連邦同盟国の軍隊で使用されることを主目的としていたが、大英帝国のその他の部隊でも運用された。"
+ BAN_motorized_equipment_2:0 "解放 CA-10"
+ BAN_motorized_equipment_2_short:0 "解放 CA-10"
+ BAN_motorized_equipment_3:0 "いすゞ TSD 2.5トン 6x6トラック"
+ BAN_motorized_equipment_3_short:0 "いすゞ TSD 6x6"
+ BAN_motorized_equipment_4:0 "ルノー TRM 180.11 4X4"
+ BAN_motorized_equipment_4_short:0 "TRM 180.11 4X4"
+ BAN_motorized_equipment_5:0 "BMTF アルニマ・ボリャン 4x4"
+ BAN_motorized_equipment_5_short:0 "アルニマ・ボリャン 4x4"
+ BAN_motorized_equipment_5_desc:0 "アルニマ・ボリャン・トラックは、BMTFが組み立てた、いすゞFSSトラックのブランド変更モデルである。"
+
+ ########### END OF NEW BAN ARMOR
+ ########### NEW ART BAN
+
+ BAN_light_artillery_equipment_1:0 "M101 105mm榴弾砲"
+ BAN_light_artillery_equipment_1_short:0 "M101 105mm榴弾砲"
+ BAN_light_artillery_equipment_2:0 "M101A1 105mm榴弾砲"
+ BAN_light_artillery_equipment_2_short:0 "M101A1 105mm榴弾砲"
+ BAN_light_artillery_equipment_3:0 "OTOメララ Mod 56"
+ BAN_light_artillery_equipment_3_short:0 "OTOメララ Mod 56"
+ BAN_light_artillery_equipment_4:0 "モルティエ 120mm 砲身後座式迫撃砲 F1型"
+ BAN_light_artillery_equipment_4_short:0 "MO-120 RT F1"
+
+ BAN_sp_artillery_equipment_5:0 "ノラ M84B2 152mm榴弾砲"
+ BAN_sp_artillery_equipment_5_short:0 "ノラ M84B2"
+
+ BAN_auto_cannon_equipment_1:0 "37mm M1939自動対空砲（61-K） 65式"
+ BAN_auto_cannon_equipment_1_short:0 "61-K 65式"
+ BAN_auto_cannon_equipment_2:0 "S-60 59式"
+ BAN_auto_cannon_equipment_2_short:0 "S-60 59式"
+ BAN_auto_cannon_equipment_3:0 "ZPU-4 56式"
+ BAN_auto_cannon_equipment_3_short:0 "ZPU-4 56式"
+ #BAN_auto_cannon_equipment_4:0 ""
+ #BAN_auto_cannon_equipment_4_short:0 ""
+ BAN_auto_cannon_equipment_5:0 "エリコン GDF-009（スカイガード・レーダー付き）"
+ BAN_auto_cannon_equipment_5_short:0 "GDF-009 スカイガード"
+
+ ########## END OF BAN
+ #East Pakistan/Bangladesh BAN
+
+ BAN_jet_multirole_equipment_4:0 "ノースアメリカン F-86F-40 セイバー"
+ BAN_jet_multirole_equipment_4_short:0 "F-86F-40 セイバー"
+ BAN_jet_multirole_equipment_4_desc:0 "アフターバーナーを搭載した新型機に対してより高い戦闘効率を発揮できるよう、AIM-9B サイドワインダー・ミサイルを発射するためのハードポイントとランレールを装備するようF-86F セイバーをさらに改良したもの。"
+ BAN_jet_multirole_equipment_5:0 "殲教-6（Shenyang F-6）"
+ BAN_jet_multirole_equipment_5_short:0 "F-6"
+ BAN_jet_multirole_equipment_6:0 "MiG-21MF"
+ BAN_jet_multirole_equipment_6_desc:0 "全天候迎撃機の量産型。R11F2-300ターボジェットエンジンを搭載し、第7生産バッチからはRP-21レーダー（最初の6バッチは旧式のTsD-30Tレーダー、別名RP-9-21を使用）が装備された。さらに、兵器管制システムがF-13型から改修され、赤外線誘導型のK-13に加え、RS-2US（別名K-5MS）ビームライディング空対空ミサイルの運用が可能となった。"
+ BAN_jet_multirole_equipment_6_short:0 "MiG-21MF"
+ BAN_jet_multirole_equipment_7:0 "成都 F-7G"
+ BAN_jet_multirole_equipment_7_short:0 "F-7G"
+ BAN_jet_multirole_equipment_8:0 "成都 F-7MB"
+ BAN_jet_multirole_equipment_8_short:0 "F-7MB"
+ BAN_jet_multirole_equipment_9:0 "成都 F-7BG"
+ BAN_jet_multirole_equipment_9_short:0 "F-7BG"
+ BAN_jet_multirole_equipment_10:0 "成都 F-7BGI"
+ BAN_jet_multirole_equipment_10_short:0 "F-7BGI"
+
+ BAN_mr_stealth_fighter_equipment_1:0 "ミコヤン MiG-29BM"
+ BAN_mr_stealth_fighter_equipment_1_short:0 "MiG-29BM"
+ BAN_mr_stealth_fighter_equipment_1_desc:0 "MiG-29BM/BM2航空機は、基本型のMiG-29の改修型である。空対空および空対地の高精度兵器の運用能力を強化し、より堅実なマルチロール能力を獲得した。また、内部燃料容量の増加により、戦闘行動半径が大幅に拡大している。開発の過程でいくつかの変更が加えられ、再設計された機体は軽量なアルミニウム・リチウム合金製とされ、推力重量比が向上した。インテーク・ランプの形状が見直され、LERX（ストレーキ）内の燃料搭載スペースを確保するために上部インテーク・ルーバーが撤去され、異物吸入（FOD）防止用のメッシュスクリーンが導入されるとともに、空気流量を増やすためインテーク寸法が拡大された。"
+ 
+ BAN_jet_light_equipment_2:0 "フォガ CM.170R マジステール"
+ BAN_jet_light_equipment_2_short:0 "CM.170R マジステール"
+ BAN_jet_light_equipment_2_desc:0 "フォガ・CM.170 マジステールは、フランスの航空機メーカーであるフォガ社が開発・製造した1950年代のフランス製複座ジェット練習機である。産業再編や合併に伴い、製造された時期や場所に応じて、フォガ CM.170 マジステール、ポテ（フォガ）CM.170 マジステール、シュド・アビアシオン（フォガ）CM.170 マジステール、アエロスパシアル（フォガ）CM.170 マジステールなど、さまざまな名称で呼ばれてきた。"
+ BAN_jet_light_equipment_3:0 "セスナ T-37B ツィート"
+ BAN_jet_light_equipment_3_short:0 "T-37B ツィート"
+ BAN_jet_light_equipment_4:0 "沈陽 FT-7P"
+ BAN_jet_light_equipment_4_short:0 "FT-7P"
+ BAN_jet_light_equipment_4_desc:0 "JJ-7の輸出型であり、すべてのディスプレイの表示を中国語から英語に変更している。イランが最初の顧客となり、1986年末に発注が行われた。パキスタンにも多数が引き渡され、胴体長が0.61メートル延長され、内部燃料容量が350リットル増加した。"
+ BAN_jet_light_equipment_5:0 "洪都 JL-8"
+ BAN_jet_light_equipment_5_short:0 "JL-8"
+ BAN_jet_light_equipment_5_desc:0 "洪都 JL-8（南昌 JL-8）は、カラコルム-8（K-8）の通称でも知られ、中華人民共和国の中国南昌飛機製造公司によって設計された複座の中等ジェット練習機兼軽攻撃機である。パキスタンも本計画の共同パートナーであり、主契約者は洪都航空工業集団である。その輸出型であるK-8 カラコルムは、パキスタン空軍向けにパキスタン・エアロノーティカル・コンプレックスで共同生産されている。"
+
+ BAN_jet_CAS_equipment_8:0 "南昌 A-5C"
+ BAN_jet_CAS_equipment_8_short:0 "A-5C"
+
+ BAN_transport_plane_equipment_1:0 "ダグラス C-47 ダコタ"
+ BAN_transport_plane_equipment_1_short:0 "C-47 ダコタ"
+ #BAN_transport_plane_equipment_2:0 ""
+ #BAN_transport_plane_equipment_2_short:0 ""
+ #BAN_transport_plane_equipment_3:0 ""
+ #BAN_transport_plane_equipment_3_short:0 ""
+ BAN_transport_plane_equipment_4:0 "アントノフ An-12"
+ BAN_transport_plane_equipment_4_short:0 "An-12"
+ BAN_transport_plane_equipment_5:0 "ロッキード C-130B ハーキュリーズ"
+ BAN_transport_plane_equipment_5_short:0 "C-130B ハーキュリーズ"
+ BAN_transport_plane_equipment_6:0 "アントノフ An-32"
+ BAN_transport_plane_equipment_6_short:0 "An-32"
+ BAN_transport_plane_equipment_7:0 "Let L-410UVP-E20 ターボレット"
+ BAN_transport_plane_equipment_7_short:0 "L-410UVP-E20 ターボレット"
+
+ BAN_transport_plane_equipment_10:0 "CASA C-295"
+ BAN_transport_plane_equipment_10_short:0 "C-295"

@@ -1,0 +1,146 @@
+﻿l_japanese:
+ # Constants:
+ MAPMODE_CONSTANT: "マップモード"
+
+ # Map Modes:
+ fallout_core_map_mode: "中核州"
+ MAPMODE_FALLOUT_CORE_MAP_MODE: "§Y$fallout_core_map_mode$§! $MAPMODE_CONSTANT$"
+ MAPMODE_FALLOUT_CORE_MAP_MODE_NAME: "$fallout_core_map_mode$"
+ MAPMODE_FALLOUT_CORE_MAP_MODE_DESCRIPTION: "我々の中核州、非中核州、および占領下州を異なる色で表示します。"
+ fallout_core_map_mode_tooltip: "[From.GetFalloutCoreMapModeTooltip]"
+ fallout_core_map_mode_tooltip_delayed: "[From.GetFalloutCoreMapModeTooltipDelayed]"
+
+ fallout_stability_map_mode: "$STABILITY$"
+ MAPMODE_FALLOUT_STABILITY_MAP_MODE: "§Y$fallout_stability_map_mode$§! $MAPMODE_CONSTANT$"
+ MAPMODE_FALLOUT_STABILITY_MAP_MODE_NAME: "$fallout_stability_map_mode$"
+ MAPMODE_FALLOUT_STABILITY_MAP_MODE_DESCRIPTION: "各国の安定度を表示します。"
+ fallout_stability_map_mode_tooltip: "§Y[From.owner.GetNameWithFlag]§! の現在の安定度は §Y[?From.owner:stability|2%]§! です。"
+ fallout_stability_map_mode_tooltip_delayed: "[From.owner.GetFalloutStabilityMapModeTooltipDelayed]"
+
+ fallout_war_support_map_mode: "$WAR_SUPPORT$"
+ MAPMODE_FALLOUT_WAR_SUPPORT_MAP_MODE: "§Y$fallout_war_support_map_mode$§! $MAPMODE_CONSTANT$"
+ MAPMODE_FALLOUT_WAR_SUPPORT_MAP_MODE_NAME: "$fallout_war_support_map_mode$"
+ MAPMODE_FALLOUT_WAR_SUPPORT_MAP_MODE_DESCRIPTION: "各国の戦争協力度を表示します。"
+ fallout_war_support_map_mode_tooltip: "§Y[From.owner.GetNameWithFlag]§! の現在の戦争協力度は §Y[?From.owner:has_war_support|2%]§! です。"
+ fallout_war_support_map_mode_tooltip_delayed: "[From.owner.GetFalloutWarSupportMapModeTooltipDelayed]"
+ 
+
+ # Scripted Localisation:
+ fallout_stability_map_mode_tt: "週ごとに [?temp|2%=+] 変化します。"
+
+ fallout_war_support_map_mode_tt: "$fallout_stability_map_mode_tt$"
+
+ fallout_core_map_mode_tt_core: "§Y[From.GetName]§! は我々の中核州です。"
+ fallout_core_map_mode_tt_claim: "§Y[From.GetName]§! は我々の領有権主張州です。"
+ fallout_core_map_mode_tt_owned: "§Y[From.GetName]§! は我々の非中核州です。"
+ fallout_core_map_mode_tt_occupied: "§Y[From.GetName]§! は我々によって占領されています。"
+ fallout_core_map_mode_tt_claimed: "§Y[From.GetName]§! は現在 §R[From.GetController.GetNameWithFlag]§! によって占領されています。"
+ fallout_core_map_mode_tt_occupied_by_enemy: "§Y[From.GetName]§! は現在 §R[From.GetController.GetNameWithFlag]§! によって占領されています。"
+ fallout_core_map_mode_tt_core_not_owned_but_controlled: "§Y[From.GetName]§! は現在我々によって占領されていますが、所有権は依然として §R[From.owner.GetNameWithFlag]§! にあります。"
+ fallout_core_map_mode_tt_core_not_owned: "§Y[From.GetName]§! の所有者は §Y[From.owner.GetNameWithFlag]§! です。"
+ fallout_core_map_mode_tt_occupied_info: "§Y[From.GetName]§! の元の所有者は §R[From.owner.GetNameWithFlag]§! です。"
+ fallout_core_map_mode_tt_can_core: "現在、§Y[From.GetName]§! を§C中核州§!化することが可能です。"
+  
+ MAPMODE_INFLUENCE_MAP_MODE_NAME:0 "影響力"
+ MAPMODE_INFLUENCE_MAP_MODE:0 "影響力"
+ MAPMODE_INFLUENCE_MAP_MODE_DESCRIPTION:0 "影響力の強さのグラデーションを使用して、各国内におけるあなたの影響力の大きさを表示します。毎週更新されます。"
+
+ influence_map_mode_tooltip:0 "§Y[From.owner.GetNameWithFlag]§!"
+ influence_map_mode_tooltip_delayed:0 "あなたの影響力\n§g灰色§! 影響力なし\n§R赤色§! 低い影響力\n§Y黄色§! 中程度の影響力\n§G緑色§! 高い影響力\n\n主要な影響力行使国\n1  [?FROM.owner:influence_array^0.GetFlag] [?FROM.owner:influence_array^0.GetName]  §Y[?FROM.owner:influence_array_val^0]%§!\n2  [?FROM.owner:influence_array^1.GetFlag] [?FROM.owner:influence_array^1.GetName]  §Y[?FROM.owner:influence_array_val^1]%§!\n3  [?FROM.owner:influence_array^2.GetFlag] [?FROM.owner:influence_array^2.GetName]  §Y[?FROM.owner:influence_array_val^2]%§!"
+
+ 
+ MAPMODE_INFLUENCE_SPHERE_MAP_MODE_NAME:0 "勢力圏"
+ MAPMODE_INFLUENCE_SPHERE_MAP_MODE:0 "勢力圏"
+ MAPMODE_INFLUENCE_SPHERE_MAP_MODE_DESCRIPTION:0 "どの国が§Y勢力圏§!に属しているかを表示し、支配権を及ぼしている主導国を特定します。"
+
+ influence_sphere_map_mode_tooltip:0 "§Y[From.owner.GetNameWithFlag]§! [influence_mapmode_tooltip] $sphere_of_influence$"
+ influence_sphere_map_mode_tooltip_politics:0 "§Y[From.GetNameWithFlag]§! [influence_mapmode_tooltip] §Y影響圏§!"
+ influence_sphere_map_mode_tooltip_delayed:0 "[from.owner.GetSphereDesc]"
+ influence_sphere_map_mode_tooltip_delayed_politics:0 "[from.GetSphereDesc]"
+ 
+ MAPMODE_STATE_RELIGION_MAP_MODE_DESCRIPTION: "州は、多数派宗教の人ロ構成円グラフに見られる色に対応して色分けされます。"
+ MAPMODE_STATE_RELIGION_MAP_MODE: "宗教マップモード $MAPMODE_CONSTANT$"
+ MAPMODE_STATE_RELIGION_MAP_MODE_NAME: "宗教"
+ MAPMODE_STATE_RELIGION_MAP_MODE_tooltip: ""
+ MAPMODE_STATE_RELIGION_MAP_MODE_tooltip_delayed: ""
+
+ MAPMODE_HDI_MAP_MODE_NAME:0 "州HDI $MAPMODE_CONSTANT$"
+ MAPMODE_HDI_MAP_MODE:0 "州HDI"
+ MAPMODE_HDI_MAP_MODE_DESCRIPTION:0 "各州の人類開発指数を表示し、地域の生活水準、教育、経済状況を反映します。"
+
+ hdi_map_mode_tooltip:0 "州HDI: §Y[?From.State_HDI]§! $MAPMODE_CONSTANT$"
+ hdi_map_mode_tooltip_delayed:0 "§Y人類開発指数§!（HDI）は、州内の全体的な生活の質を表します。\n\n§G教育§!、§Y所得§!、§C健康§!の成果のほか、インフラへのアクセスや長期的な発展を反映しています。\n\n§CHDIが高い§!州ほど§G生産性§!、§G安定性§!が高く回復力があり、§RHDIが低い§!州は構造的な弱点や社会的緊張に苦しみます。"
+ 
+ MAPMODE_NATIONAL_HDI_MAP_MODE_NAME:0 "国家HDI"
+ MAPMODE_NATIONAL_HDI_MAP_MODE:0 "国家HDI $MAPMODE_CONSTANT$"
+ MAPMODE_NATIONAL_HDI_MAP_MODE_DESCRIPTION:0 "各国の全体的な人類開発指数を表示します。"
+
+ national_hdi_map_mode_tooltip:0 "国家HDI: §Y[?From.owner:National_HDI]§!"
+ national_hdi_map_mode_tooltip_delayed:0 "§Y国家人類開発指数§!（HDI）は、国全体における平均的な発展レベルを測定します。\n\n戦略的レベルでの§G経済パフォーマンス§!、§C教育能力§!、§Y社会投資§!を要約しています。\n\n§CHDIが非常に高い§!国は、より強力な制度、高い社会的結束、そしてより大きな長期的安定性を持つ傾向があります。"
+
+ is_leader_of_its_sphere: "独自のリーダーです"
+ sphere_of_influence: "§Y影響圏§!"
+ economic_system_tooltip: "[GetEconomyTypeTitle]"
+ economic_system_tooltip_delayed: "[GetEconomyTypeDesc]"
+ GDPPC: "一人当たりGDP:§Y[?.grossdomesticproductcapita|3]K§!"
+ TOPBAR_FACTORY_STATUS_DAMAGED: "工場被害: §R-$COUNT$§!"
+ war_support_during_war: "戦争中の戦争協力度:"
+ custom_map_marker_text: "[THIS.GetName]"
+
+ MAPMODE_LITERACY_MAP_MODE: "識字率マップモード"
+ MAPMODE_LITERACY_MAP_MODE_NAME: "識字率"
+ MAPMODE_LITERACY_MAP_MODE_DESCRIPTION: ""
+ literacy_map_mode_tooltip: "§C[FROM.GetName]§!の§Y識字率§!は§Y[?FROM.literate_educated]%§!です"
+ separatism_map_mode_tooltip: "[GetSeparatismLevel]"
+ separatism_map_mode_tooltip_separatism: "§C[FROM.GetName]§!の§R分離主義§!は§Y[?FROM.separatism]%§!です"
+ separatism_map_mode_tooltip_unrest: "§C[FROM.GetName]§!の§Y不安度§!は§Y[?FROM.separatism]%§!です"
+ separatism_map_mode_tooltip_delayed: ""
+ 
+ MAPMODE_CULTURE_MAP_MODE: "文化"
+ MAPMODE_CULTURE_MAP_MODE_NAME: "文化マップモード"
+ MAPMODE_CULTURE_MAP_MODE_DESCRIPTION: "世界の文化的景観を表示し、優勢なアイデンティティや地域の差異を明らかにします。"
+
+ culture_map_mode_tooltip: "§Y文化マップモード§!\n各州を支配する文化的アイデンティティを明らかにします。"
+ culture_map_mode_tooltip_delayed: "§Hこの州の主要な民族グループは以下の通りです：§!\nマジョリティ文化: §Y[FROM.get_number_0_ethnic]§!\n相当規模の少数派: §Y[FROM.get_number_1_ethnic]§!\n第二の少数派: §Y[FROM.get_number_2_ethnic]§!\n小規模少数派: §Y[FROM.get_number_3_ethnic]§!"
+ 
+ MAPMODE_STATE_POPULATION_MAP_MODE: "州人口マップモード"
+ MAPMODE_STATE_POPULATION_MAP_MODE_NAME: "州人口"
+ MAPMODE_STATE_POPULATION_MAP_MODE_DESCRIPTION: ""
+ state_population_map_mode_tooltip: "§C[FROM.GetName]§!の§Y人口§!は§Y[?FROM.state_population|*]§!です"
+ state_population_map_mode_tooltip_delayed: ""
+
+ MAPMODE_DEVELOPMENT_MAP_MODE: "都市化マップモード"
+ MAPMODE_DEVELOPMENT_MAP_MODE_NAME: "都市化"
+ MAPMODE_DEVELOPMENT_MAP_MODE_DESCRIPTION: ""
+ development_map_mode_tooltip: "§C[FROM.GetName]§!は§Y[FROM.DEVELOPMENT_TIER]§!です"
+ development_map_mode_tooltip_delayed: ""
+ 
+ MAPMODE_STATE_GDP_PER_CAPITA_MAP_MODE: "一人当たりGDPマップモード"
+ MAPMODE_STATE_GDP_PER_CAPITA_MAP_MODE_NAME: "一人当たりGDP"
+ MAPMODE_STATE_GDP_PER_CAPITA_MODE_DESCRIPTION: ""
+ state_gdp_per_capita_map_mode_tooltip: "§Y[FROM.owner.GetNameWithFlag]§!の一人当たり§YGDP§!は§Y$[?FROM.owner:grossdomesticproductcapita|3]k§!です"
+ state_gdp_per_capita_map_mode_tooltip_delayed: ""
+
+ MAPMODE_ECONOMY_TYPE_MAP_MODE: "経済体制マップモード"
+ MAPMODE_ECONOMY_TYPE_MAP_MODE_NAME: "経済体制"
+ MAPMODE_ECONOMY_TYPE_MAP_MODE_DESCRIPTION: ""
+ economy_type_map_mode_tooltip: "§Y[FROM.owner.GetNameWithFlag]§!\n経済体制: §Y[From.owner.GetEconomyTypeTitle]§!"
+ economy_type_map_mode_tooltip_delayed: ""
+ 
+ MAPMODE_INCOME_MAP_MODE: "財政収支マップモード"
+ MAPMODE_INCOME_MAP_MODE_NAME: "財政収支"
+ MAPMODE_INCOME_MAP_MODE_DESCRIPTION: ""
+ income_map_mode_tooltip: "§C[FROM.owner.GetNameWithFlag]§!の§Y財政収支§!は§Y$[?FROM.owner:IncomeCheck|2*]B§!です"
+ income_map_mode_tooltip_delayed: ""
+
+ MAPMODE_MODERNIZEABLE_STATES_MAP_MODE: "近代化可能性マップモード"
+ MAPMODE_MODERNIZEABLE_STATES_MAP_MODE_NAME: "近代化可能"
+ MAPMODE_MODERNIZEABLE_STATES_MAP_MODE_DESCRIPTION: ""
+ modernizeable_states_map_mode_tooltip: "§C[FROM.GetName]§! | HDI: §Y[?FROM.State_HDI]§!\n現在: §Y[From.DEVELOPMENT_TIER]§!"
+ modernizeable_states_map_mode_tooltip_delayed: ""
+
+ MAPMODE_NATIONAL_GDP_MAP_MODE: "国家GDPマップモード"
+ MAPMODE_NATIONAL_GDP_MAP_MODE_NAME: "国家GDP"
+ MAPMODE_NATIONAL_GDP_MAP_MODE_DESCRIPTION: ""
+ national_gdp_map_mode_tooltip: "§C[FROM.owner.GetNameWithFlag]§!の§YGDP§!は§Y$[?FROM.owner:grossdomesticproduct|2]B§!です"
+ national_gdp_map_mode_tooltip_delayed: ""

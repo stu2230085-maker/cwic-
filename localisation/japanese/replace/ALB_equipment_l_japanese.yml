@@ -1,0 +1,218 @@
+﻿l_japanese:
+
+ ## Infantry Equipment
+ ALB_infantry_equipment_0:0 "マンリッカー M1895"
+ ALB_infantry_equipment_0_short:0 "M1895"
+ #ALB_infantry_equipment_0_desc:0 ""
+
+ ALB_infantry_equipment_1:0 "シモノフ自動装填カービン 1945年式"
+ ALB_infantry_equipment_1_short:0 "SKS"
+ ALB_infantry_equipment_1_desc:0 "SKSは、ソ連の小火器設計者セルゲイ・ガヴリロヴィッチ・シモノフによって1945年に設計された半自動ライフルである。"
+
+ ALB_infantry_equipment_2:0 "ASH-78-1"
+ ALB_infantry_equipment_2_short:0 "ASH-78-1"
+ #ALB_infantry_equipment_2_desc:0 "7.62×39mm – produced locally as the ASh78-1 Tip-1."
+
+ ALB_infantry_equipment_3:0 "ASH-82"
+ ALB_infantry_equipment_3_short:0 "ASH-82"
+ #ALB_infantry_equipment_3_desc:0 "Produced locally as the ASh-82 and is a copy of the Norinco produced AKMS copy."
+
+ #ALB_infantry_equipment_4:0 "M4 Carbine"
+ #ALB_infantry_equipment_4_short:0 "M4 Carbine"
+ #ALB_infantry_equipment_4_desc:0 ""
+ 
+########## NEW ALB ARMOR
+
+ ALB_lt_equipment_1:0 "T-60"
+ ALB_lt_equipment_1_short:0 "T-60"
+ ALB_lt_equipment_2:0 "T-70"
+ ALB_lt_equipment_2_short:0 "T-70"
+ ALB_lt_equipment_3:0 "PT-76"
+ ALB_lt_equipment_3_short:0 "PT-76"
+ ALB_lt_equipment_4:0 "63式"
+ ALB_lt_equipment_4_short:0 "63式"
+
+ ALB_ht_equipment_1:0 "IS-2"
+ ALB_ht_equipment_1_short:0 "IS-2"
+ 
+ ALB_mbt_equipment_0:0 "T-34-85"
+ ALB_mbt_equipment_0_short:0 "T-34-85"
+ ALB_mbt_equipment_1:0 "T-34-85M"
+ ALB_mbt_equipment_1_short:0 "T-34-85M"
+ ALB_mbt_equipment_2:0 "T-54"
+ ALB_mbt_equipment_2_short:0 "T-54"
+ ALB_mbt_equipment_2_desc:0 "T-54戦車は、歴史上最も多く生産された戦車である。この戦車は1946年にKMBDによって設計された。100mmライフル砲を搭載し、装甲厚は205mmから60mmまでさまざまである。エンジンは38.88リッターV型12気筒ディーゼルエンジンで、トーションバー式サスペンションを採用し、最高速度48km/hを発揮した。世界中の50以上の軍隊で使用され、ソビエト圏全体およびそれに伴うすべての紛争を通じて生産が続けられた。"
+ ALB_mbt_equipment_3:0 "T-55"
+ ALB_mbt_equipment_3_short:0 "T-55"
+ ALB_mbt_equipment_3_desc:0 "T-55はT-54戦車の改良型である。OKB-520は、NBC防護の向上、より最適化されたエンジンの採用、砲塔形状の改善を行い、さらに改良された火撃統制や光学機器などの補助装備を追加することでT-55の設計を修正した。さらに、T-54が7.62mmSGMT機関銃を使用していたのに対し、T-55は12.7mmDShK重機関銃をより頻繁に使用し、より高い火力を獲得した一方でより多くの弾薬を搭載することは制限された。T-55はT-54と同数の軍隊で使用され、通常、T-54が遭遇したすべての紛争に投入された。"
+ ALB_mbt_equipment_4:0 "59式-I型"
+ ALB_mbt_equipment_4_short:0 "59式-I型"
+
+ ALB_mechanized_equipment_3:0 "BTR-40"
+ ALB_mechanized_equipment_3_short:0 "BTR-40"
+ ALB_mechanized_equipment_4:0 "BTR-40B"
+ ALB_mechanized_equipment_4_short:0 "BTR-40B"
+ ALB_mechanized_equipment_5:0 "531式"
+ ALB_mechanized_equipment_5_short:0 "531式"
+ ALB_mechanized_equipment_6:0 "63式"
+ ALB_mechanized_equipment_6_short:0 "63式"
+ ALB_mechanized_equipment_7:0 "85式"
+ ALB_mechanized_equipment_7_short:0 "85式"
+
+ ALB_mechanized_heavy_equipment_1:0 "BTR-152"
+ ALB_mechanized_heavy_equipment_1_short:0 "BTR-152"
+ ALB_mechanized_heavy_equipment_2:0 "BTR-50PK"
+ ALB_mechanized_heavy_equipment_2_short:0 "BTR-50PK"
+ ALB_mechanized_heavy_equipment_3:0 "MT-LB"
+ ALB_mechanized_heavy_equipment_3_short:0 "MT-LB"
+ ALB_mechanized_heavy_equipment_4:0 "BMP-1P"
+ ALB_mechanized_heavy_equipment_4_short:0 "BMP-1P"
+
+ ALB_motorized_equipment_1:0 "フィアット 626"
+ ALB_motorized_equipment_1_short:0 "フィアット 626"
+ ALB_motorized_equipment_2:0 "ZiL-151"
+ ALB_motorized_equipment_2_short:0 "ZiL-151"
+ ALB_motorized_equipment_3:0 "ジル-157"
+ ALB_motorized_equipment_3_short:0 "ジル-157"
+
+ ########### арта
+
+ ALB_auto_cannon_equipment_1:0 "KS-19 100 mm対空砲"
+ ALB_auto_cannon_equipment_1_short:0 "KS-19"
+ 
+ ALB_auto_cannon_equipment_2:0 "S-60"
+ ALB_auto_cannon_equipment_2_short:0 "S-60"
+
+ ALB_light_artillery_equipment_1:0 "M-30 122 mm榴弾砲"
+ ALB_light_artillery_equipment_1_short:0 "M-30 122 mm榴弾砲"
+
+ ALB_light_sp_artillery_equipment_1:0 "SU-122"
+ ALB_light_sp_artillery_equipment_1_short:0 "SU-122"
+
+ ALB_artillery_equipment_1:0 "ML-20 152 mm榴弾砲"
+ ALB_artillery_equipment_1_short:0 "ML-20 152 mm榴弾砲"
+ ALB_artillery_equipment_2:0 "M-46 130 mmカノン砲"
+ ALB_artillery_equipment_2_short:0 "M-46 130 mmカノン砲"
+ ALB_artillery_equipment_3:0 "D-20 152 mm榴弾砲"
+ ALB_artillery_equipment_3_short:0 "D-20 152 mm榴弾砲"
+
+ ALB_sp_artillery_equipment_1:0 "ISU-152"
+ ALB_sp_artillery_equipment_1_short:0 "ISU-152"
+
+ ALB_direct_fire_gun_equipment_1:0 "D-44 85 mm対戦車砲"
+ ALB_direct_fire_gun_equipment_1_short:0 "D-44 85 mm対戦車砲"
+
+ ALB_medium_tank_destroyer_equipment_1:0 "SU-85"
+ ALB_medium_tank_destroyer_equipment_1_short:0 "SU-85"
+
+ ALB_motorized_rocket_equipment_1:0 "BM-13 カチューシャ"
+ ALB_motorized_rocket_equipment_1_short:0 "カチューシャ"
+ ALB_motorized_rocket_equipment_2:0 "BM-21「グラード」"
+ ALB_motorized_rocket_equipment_2_short:0 "BM-21「グラード」"
+
+ ALB_atgm_equipment_1:0 "3M6 シュメル"
+ ALB_atgm_equipment_1_short:0 "3M6 シュメル"
+ #ALB_atgm_equipment_1_desc:0 ""
+ ALB_atgm_equipment_2:0 "3M14 マリュートカ"
+ ALB_atgm_equipment_2_short:0 "3M14 マリュートカ"
+ #ALB_atgm_equipment_2_desc:0 ""
+
+ ALB_atgm_carrier_equipment_1:0 "2P27 シュメル"
+ ALB_atgm_carrier_equipment_1_short:0 "2P27 シュメル"
+ #ALB_atgm_carrier_equipment_1_desc:0 ""
+ ALB_atgm_carrier_equipment_2:0 "9P133 マリュートカ"
+ ALB_atgm_carrier_equipment_2_short:0 "9P133 マリュートカ"
+ #ALB_atgm_carrier_equipment_2_desc:0 ""
+
+ ALB_sam_carrier_equipment_1:0 "2K12 クープ"
+ ALB_sam_carrier_equipment_1_short:0 "2K12 クープ"
+ #ALB_sam_carrier_equipment_1_desc:0 ""
+ ALB_sam_carrier_equipment_2:0 "9K31 ストレラ-1"
+ ALB_sam_carrier_equipment_2_short:0 "9K31 ストレラ-1"
+ #ALB_sam_carrier_equipment_2_desc:0 ""
+
+ ALB_sam_long_range_0:0 "S-75 ドヴィナ"
+ ALB_sam_long_range_1:0 "S-125 ネヴァ"
+ 
+ #Albanian Air Force
+ 
+ ALB_fighter_equipment_0:0 "アルバニア人民軍空軍"
+ ALB_fighter_equipment_0_short:0 "UPShAF"
+ ALB_fighter_equipment_0_desc:0 "UPShAF空軍は1952年4月に創設され、1万1,000人の人員で構成されていた。空軍の任務は、国の国境で敵を撃退し、国家の領空を防衛することであった。1970年、UPShはソ連製航空機から中国製航空機へと切り替えたが、アルバニアと中国の関係崩壊により、アルバニア人はそれを短期間しか使用しなかった。その結果、UPShは軍事技術により精通したソ連や中国の専門家に依存していたため、整備がさらに困難となった。"
+
+ ALB_fighter_equipment_1:0 "ヤコヴレフ Yak-3"
+ ALB_fighter_equipment_1_short:0 "Yak-3"
+ ALB_fighter_equipment_1_desc:0 "ヤコヴレフ Yak-3は、第二次世界大戦中のソ連の単座単発戦闘機である。頑丈で整備性が高く、パイロットや整備兵の間で非常に人気があった。戦争中にあらゆる参戦国が配備した最小かつ最軽量の戦闘機のひとつであり、高いパワーウェイトレシオにより優れた性能を発揮し、卓越したドッグファイターであることが証明された。"
+ ALB_fighter_equipment_2:0 "ラヴォチキン La-7"
+ ALB_fighter_equipment_2_short:0 "La-7"
+ ALB_fighter_equipment_2_desc:0 "ラヴォチキン La-7は、第二次世界大戦中にラヴォチキン設計局によって開発された、ピストンエンジン式のソ連の単座戦闘機である。La-5の発展・改良型であり、1938年のLaGG-1に端を発する航空機ファミリーの最後を飾る機体である。"
+ ALB_fighter_equipment_3:0 "Yak-9P"
+ ALB_fighter_equipment_3_short:0 "Yak-9P"
+ ALB_fighter_equipment_3_desc:0 "本機はYak-9戦闘機の最後にして最も先進的な型であり、A・S・ヤコヴレフ設計のピストン戦闘機開発の頂点となった。1956年（※1946年）に登場したYak-9P（製品P）は、複合構造を持つYak-9U戦闘機の改良型であった。先代とは異なり、楕円形の先端を持つ全金属製翼を備えていた。この時期までにソ連国内での高強度アルミ合金の製造が確立されており、航空機の運用簡素化と耐用年数の増加につながった。"
+
+ ALB_jet_multirole_equipment_1:0 "Yak-23"
+ ALB_jet_multirole_equipment_1_short:0 "Yak-23"
+ ALB_jet_multirole_equipment_2:0 "ミコヤン・グレヴィッチ MiG-15"
+ ALB_jet_multirole_equipment_2_desc:0 "冷戦期を代表する最も象徴的な戦闘機のひとつであるミコヤン・グレヴィッチ MiG-15「ファゴット」は、1947年に就役した。MiG-15はその登場以降、朝鮮戦争をはじめとする多くの紛争に投入され、アメリカのF-86セイバーやF9Fパンサーの好敵手となった。韓中国境の一部地域では、その出没の多さから「MiGアレイ」の俗称で呼ばれた。1万8000機を超えるMiG-15が製造され、ソ連や東欧諸国をはじめとする多くの国で運用された。大半の機体は1950年代に退役したが、現在も一部が北朝鮮空軍で現役にとどまっている。"
+ ALB_jet_multirole_equipment_2_short:0 "MiG-15"
+ ALB_jet_multirole_equipment_3:0 "ミコヤン・グレヴィッチ MiG-17"
+ ALB_jet_multirole_equipment_3_desc:0 "MiG-15「ファゴット」の直接の継承機。1952年以降、MiG-17「フレスコ」は1万機以上が生産された。中国人民解放軍空軍（PLAAF）ではライセンス生産され、瀋陽 J-5と称された。アフリカ、ヨーロッパ、アジアにまたがる20カ国で運用され、初の実戦投入は1958年、台湾海峡上空で中国人民解放軍のMiG機が中華民国のF-86セイバーと交戦したときであった。しかし、MiG-17が主に活躍したのはベトナム戦争であり、北ベトナム空軍（NVAF）や中国人民解放軍空軍において28機の空戦勝利を挙げた。MiG-17は非常に優秀であり、ベトナム戦争におけるはるかに近代的な超音速アメリカ軍機であるファントムII戦闘機に対しても渡り合うことができた。1970年代おおむね退役したが、一部のアフリカ諸国や北朝鮮では現在も限定的に現役である。"
+ ALB_jet_multirole_equipment_3_short:0 "MiG-17"
+ ALB_jet_multirole_equipment_4:0 "ミコヤン・グレヴィッチ MiG-19"
+ ALB_jet_multirole_equipment_4_desc:0 "MiG-19は、ソ連の量産機として初めて水平飛行で超音速飛行が可能な機体であった。米国の「センチュリー・シリーズ」戦闘機における同等機としてはノースアメリカン F-100 スーパーセイバーが挙げられるが、北ベトナム上空では主に、より近代的なマクドネル・ダグラス F-4 ファントムIIやリパブリック F-105 サンダーチーフと交戦した。"
+ ALB_jet_multirole_equipment_4_short:0 "MiG-19"
+ ALB_jet_multirole_equipment_5:0 "殲教-6（Shenyang F-6）"
+ ALB_jet_multirole_equipment_5_short:0 "F-6"
+ ALB_jet_multirole_equipment_6:0 "殲-7（Chengdu F-7）"
+ ALB_jet_multirole_equipment_6_short:0 "F-7"
+ ALB_jet_multirole_equipment_7:0 "殲-7A（Chengdu F-7A）"
+ ALB_jet_multirole_equipment_7_short:0 "F-7A"
+ ALB_jet_multirole_equipment_8:0 "ミコヤン・グレヴィッチ MiG-21bis"
+ ALB_jet_multirole_equipment_8_short:0 "MiG-21bis"
+ ALB_jet_multirole_equipment_8_desc:0 "ツマンスキー R25-300 ターボジェットエンジンを搭載し、前型から数多くの改良を加えたMiG-21の究極の発展型。ソ連防空軍（PVO）向けのMiG-21bisにはラズールGCIシステムが装備され、ソ連空軍向けにはポリョートILSシステムが装備された。"
+
+
+ ALB_heavy_fighter_equipment_1:0 "ヤコヴレフ Yak-9"
+ ALB_heavy_fighter_equipment_1_short:0 "Yak-9"
+ 
+ ALB_jet_interceptor_equipment_1:0 "ヤコヴレフ Yak-17"
+ ALB_jet_interceptor_equipment_1_desc:0 "Yak-17は、1949年のソ連航空記念日にトゥシノ飛行場で初めて一般公開された。運用において、Yak-17は比較的低い速度と航続距離、および複雑な始動手順を持つ信頼性の低いエンジン（依然としてドイツのユンカース ユモ 004をベースにしていた）など、前身機と同様の欠点の多くを抱えていた。一方で、その操縦性は非常にシンプルであり、Yak-3やYak-9といった人気のプロペラ戦闘機に似ていた。このため、ジェット戦闘機への優れた移行訓練機となった。"
+ ALB_jet_interceptor_equipment_1_short:0 "Yak-17"
+ #ALB_jet_interceptor_equipment_2:0 "Lavochkin La-15"
+ #ALB_jet_interceptor_equipment_2_desc:0 "The Lavochkin La-15 Fantail was introduced to the Soviet Air Force in 1949. While technologically the aircraft was superior to the MiG-15, the lower manufacture cost of the MiG-15 meant that it was favored. The aircraft never saw combat and only limited deployment. The 235 aircraft that were manufactured were decommissioned by 1953. They were stripped of their engines and used in nuclear weapons testing."
+ #ALB_jet_interceptor_equipment_2_short:0 "La-15"
+ ALB_jet_interceptor_equipment_3:0 "ミコヤーン＝グレヴィッチ MiG-17PF"
+ ALB_jet_interceptor_equipment_3_desc:0 "イズムルート・レーダー、3門の23mm NR-23機関砲、VK-1Fエンジンを装備した全天候型戦闘迎撃機型"
+ ALB_jet_interceptor_equipment_3_short:0 "MiG-17PF"
+ 
+ ALB_CAS_equipment_1:0 "Po-2"
+ ALB_CAS_equipment_1_short:0 "Po-2"
+ 
+ ALB_jet_tac_bomber_equipment_2:0 "イリューシン Il-28"
+ ALB_jet_tac_bomber_equipment_2_short:0 "Il-28"
+ ALB_jet_tac_bomber_equipment_3:0 "ハルビン H-5A"
+ ALB_jet_tac_bomber_equipment_3_short:0 "H-5A"
+  
+ ALB_jet_light_equipment_1:0 "ヤコヴレフ Yak-18"
+ ALB_jet_light_equipment_1_short:0 "Yak-18"
+ ALB_jet_light_equipment_2:0 "ミコヤン・グレヴィッチ MiG-15UTI"
+ ALB_jet_light_equipment_2_short:0 "MiG-15UTI"
+ ALB_jet_light_equipment_3:0 "FT-6"
+ ALB_jet_light_equipment_3_short:0 "FT-6"
+
+ ALB_transport_plane_equipment_2:0 "An-2"
+ ALB_transport_plane_equipment_2_short:0 "An-2"
+ ALB_transport_plane_equipment_3:0 "イリュシン Il-14M"
+ ALB_transport_plane_equipment_3_short:0 "Il-14M"
+ ALB_transport_plane_equipment_4:0 "アントノフ An-12"
+ ALB_transport_plane_equipment_4_short:0 "An-12"
+
+ ####Manpats
+
+ ALB_manpats_2:0 "Tip-57"
+ ALB_manpats_2_short:0 "Tip-57"
+ 
+ ####Squad Weapons
+
+ ALB_squad_weapons_3:0 "ASH-78 Tip-2"
+ ALB_squad_weapons_3_short:0 "ASH-78 Tip-2"

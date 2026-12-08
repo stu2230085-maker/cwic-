@@ -1,0 +1,47 @@
+﻿l_japanese:
+ #Decision Category
+ KOR_ministry_of_national_defense:0 "国防部"
+ KOR_ministry_of_national_defense_desc:0 "政府組織法第33条（国防部）\n1. 国防部長官は、国防に関する軍政、軍令、その他の軍事事務を管掌する。\n2. 国防部に次官1名を置くことができる。"
+ KOR_military_faction_management:0 "軍内派閥管理"
+ KOR_military_faction_management_desc:0 "派閥の現在の勢力\n\n大韓民国臨時政府 (KPG): [?KOR.KPG_strength]\n\n韓国光復軍: [?KOR.KLA_strength]\n\n韓国独立軍: [?KOR.KIA_strength]\n\n朝鮮革命軍: [?KOR.KRA_strength]\n\n朝鮮民族青年団: [?KOR.KNC_strength]\n\n南朝鮮国防警備隊: [?KOR.KCN_strength]\n\n朝鮮警備士官学校: [?KOR.KMA_strength]\n\n国民革命軍: [?KOR.NRA_strength]\n\n国民革命軍軍官学校: [?KOR.NRAMA_strength]\n\n日本軍[?KOR.IJA_strength]: \n\n日本軍出身将校: [?KOR.IJO_strength]\n\n日本軍出身人員: [?KOR.IJP_strength]\n\n日本軍転向者: [?KOR.IJT_strength]\n\n満州国軍: [?KOR.MAN_strength]\n\n満州国軍軍官学校: [?KOR.MAA_strength]\n\n東北派: [?KOR.DON_strength]\n\n中南部派: [?KOR.JUN_strength]\n\n西北派: [?KOR.SEO_strength]\n\n中軍派: [?KOR.JGG_strength]\n\n軍事英語学校: [?KOR.MLS_strength]\n\n李承晩忠実派: [?KOR.SRL_strength]"
+ #Decisions
+ ##Ministry of National Defence
+ Reform_Capital_Guard_Command:0 "首都警備司令部の再編"
+ Reform_Capital_Guard_Command_desc:0 "首都警備司令部は我が国の防衛における重要な柱である。とりわけソウルを守護するためには、これは必ずやり遂げなければならない。幸いにも、我が警備司令部はまだ存続している。少しの刺激を与えれば、彼らは目覚めることだろう。"
+ Form_9th_Infantry_Division:0 "第9歩兵師団の編成"
+ Reform_9th_Infantry_Division:0 "第9歩兵師団の再編"
+ Reform_9th_Infantry_Division2:0 "第9歩兵師団の改編"
+ Form_11th_Infantry_Division:0 "第11歩兵師団の編成"
+ Form_12th_Infantry_Division:0 "第12歩兵師団の編成"
+ Form_15th_Infantry_Division:0 "第15歩兵師団の編成"
+ Form_20th_Infantry_Division:0 "第20歩兵師団の編成"
+ Form_21st_Infantry_Division:0 "第21歩兵師団の編成"
+ Form_22nd_Infantry_Division:0 "第22歩兵師団の編成"
+ Form_25th_Infantry_Division:0 "第25歩兵師団の編成"
+ Form_26th_Infantry_Division:0 "第26歩兵師団の編成"
+ Form_27th_Infantry_Division:0 "第27歩兵師団の編成"
+ Form_28th_Infantry_Division:0 "第28歩兵師団の編成"
+ Form_29th_Infantry_Division:0 "第29歩兵師団の編成"
+ Form_30th_Infantry_Division:0 "第30歩兵師団の編成"
+ Form_31st_Infantry_Division:0 "第31歩兵師団の編成"
+ Form_32nd_Infantry_Division:0 "第32歩兵師団の編成"
+ Form_33rd_Infantry_Division:0 "第33歩兵師団の編成"
+ Form_35th_Infantry_Division:0 "第35歩兵師団の編成"
+ Form_36th_Infantry_Division:0 "第36歩兵師団の編成"
+ Form_37th_Infantry_Division:0 "第37歩兵師団の編成"
+ Form_38th_Infantry_Division:0 "第38歩兵師団の編成"
+ Form_39th_Infantry_Division:0 "第39歩兵師団の編成"
+ Form_50th_Infantry_Division:0 "第50歩兵師団の編成"
+ Form_1st_Special_Forces_Group_Airborne:0 "第1空挺特戦団の編成"
+ Form_1st_Marine_Division:0 "第1海兵師団の編成"
+ Form_UNCSB-JSA:0 "国連軍司令部共同警備区域警備大隊の編成"
+ 
+ #######################################1970s#######################################
+ Reform_Capital_Guard_Command2:0 "首都警備司令部を首都機械化歩兵師団へ改編"
+ 
+ #######################################1980s#######################################
+ Form_17th_Infantry_Division:0 "第17歩兵師団の編成"
+ Reform_9th_Infantry_Division3:0 "第9歩兵師団の改編"
+ 
+ #######################################1990s#######################################
+ Form_23rd_Infantry_Division:0 "第23歩兵師団の編成"

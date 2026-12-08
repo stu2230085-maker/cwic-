@@ -1,0 +1,36 @@
+﻿l_japanese:
+
+# === CEFEO (merged from FRE_CEFEO_l_english.yml) ===
+#### Focus tree: The Metropole branch ####
+ FRE_Lobby_the_National_Assembly:0 "国民議会への働きかけ"
+ FRE_Lobby_the_National_Assembly_desc:0 "この戦争はRC4（4号国道）と同じくらいブルボン宮殿でも勝敗が決まる。最も説得力のある順序に整理した地図、写真、損害統計を持って、当社の優秀な参謀大佐たちをパリへ派遣せよ。"
+ FRE_Streamline_Colonial_Logistics:0 "植民地ロジスティクスの合理化"
+ FRE_Streamline_Colonial_Logistics_desc:0 "マルセイユとハイフォンの間で、1丁のライフルは11箇所の補給廠を経由し、3週間の時間を失う。この連鎖を5箇所に短縮すれば、同じ船団で2倍の戦争を支えられる。"
+ FRE_Manage_the_Press_Corps:0 "プレス・コープの管理"
+ FRE_Manage_the_Press_Corps_desc:0 "特派員たちは何かを書き立てるものだ。野戦病院からではなく、ハノイのテラスでブリーフィング担当官を傍らに置いて書かせように手配せよ。"
+ FRE_The_Expeditionary_Budget:0 "遠征軍予算"
+ FRE_The_Expeditionary_Budget_desc:0 "遠征軍の資金を恒久的な防衛予算に埋め込み、単一の投票でそれを廃案にできないようにせよ。議会はこの戦争にうんざりするかもしれないが、下限の支払いは続けざるを得なくなる。"
+ FRE_Court_the_American_Mission:0 "アメリカ使節団への接近"
+ FRE_Court_the_American_Mission_desc:0 "ワシントンは植民地を見るところにドミノ理論を見出す。アメリカの懸念によってフランス兵の費用が賄えるなら、それに越したことはない。"
+ FRE_A_Telegram_to_Paris:0 "パリへの電報"
+ FRE_A_Telegram_to_Paris_desc:0 "簡潔で自信に満ちた電報を1通。状況、要求事項、見通しを記す。最高司令官が署名し、閣議で朗読される。"
+
+#### Focus tree: Brothers in Arms branch ####
+ FRE_Jaunissement:0 "ジャウニッサン作戦（現地化政策）"
+ FRE_Jaunissement_desc:0 "戦争の「黄昏化」：ベトナム人将校の指揮下でベトナムの土地を守るベトナム兵たち。ここは彼らの国であり、彼らの軍隊とすべきである。"
+ FRE_Arm_the_National_Army:0 "国軍の武装化"
+ FRE_Arm_the_National_Army_desc:0 "CEFEO（仏極東遠征軍）の補給廠をサイゴンに開放する。ベトナム国軍に渡す一丁の一丁のライフルが、パリが直接維持する必要のないライフルとなる。"
+ FRE_The_GCMA:0 "GCMA（混合空挺コマンド部隊）"
+ FRE_The_GCMA_desc:0 "混合空挺コマンド部隊（GCMA）：ベト・ミン（ベトナム独立同盟会）の背後で活動するフランス人幹部と高地民族のパルチザン。汚れており、公式には否定可能であり、敵の後方に守備隊を強いる極めて安価な手段である。"
+ FRE_Joint_General_Staff:0 "統合参謀本部"
+ FRE_Joint_General_Staff_desc:0 "1つの作戦室と2つの旗。作戦は後から通告されるのではなく、最初からベトナム国軍と共に立案される。"
+ FRE_Montagnard_Loyalty:0 "モントニャールの忠誠"
+ FRE_Montagnard_Loyalty_desc:0 "高地の人々は低地の共産主義者を好まない。古からの同盟関係を尊重せよ――塩、銀、ライフル、そして敬意を。"
+ FRE_Coordinate_with_Saigon:0 "サイゴンとの連携"
+ FRE_Coordinate_with_Saigon_desc:0 "コーチシナ当局、皇帝政府、そして各軍団は、すでに十分に長い間、3つの異なる戦争を戦ってきた。全員を同じテーブルにつかせよ。"
+
+#### Focus tree: Indochina operations ####
+ FRE_Operation_Pollux:0 "ポルックス作戦"
+ FRE_Operation_Pollux_desc:0 "カストール作戦によってディエンビエンフーの要塞陣地が築かれた。今やその双子となる作戦によって、孤立したライチャウ守備隊を南方に撤退させなければならない。正規大隊は空輸できるが、タイ族のパルチザン部隊、その家族、そして装備は依然としてポールヴィ通りを下る長い行軍に直面している。我々は歴史通りの日程を繰り返すか、機動予備部隊で道路を掩護するか、あるいはほぼ全員を空輸するのに必要な航空機を割くかの選択を迫られている。"
+ FRE_Operation_Atlante:0 "アトランタ作戦"
+ FRE_Operation_Atlante_desc:0 "ナヴァールの計画は、第5戦区におけるベト・ミンの拠点を破壊し、ベトナム国への中部海岸の回復を求めている。この事業には、ディエンビエンフーが北方の予備部隊を要求しているまさにその瞬間に、機動グループ、上陸部隊、航空機、そして若いベトナム国軍が必要となる。両方の野望を追求できるのは書類上の話だけであり、実際の戦場では、その予備部隊がどこに属すべきかを参謀本部は決定しなければならない。"

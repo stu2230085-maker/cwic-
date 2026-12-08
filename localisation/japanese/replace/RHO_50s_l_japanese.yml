@@ -1,0 +1,25 @@
+﻿l_japanese:
+ ###CHARACTER DESC###
+ POLITICS_GODFREY_HUGGINS_DESC: "ゴドフリー・ハギンズは指導者であり、英雄であり、そして間違いなくローデシアにおける著名な人物であった。\n\nハギンズは、イングランド北部ケント州ベクスリーのノール・ロードにある「デーン・コテージ」で生まれた。彼は株式仲介業者の次男であり、長男であった。家族は後に、ロンドンから27マイル離れた町セブノークスに父親が建てた物件「ショア・ハウス」に引っ越した。ハギンズはホーヴの準備学校ブランズウィック・ハウスで教育を受け、その後フォークストンにある同様の学校サザーランド・ハウスに通った。\n\n彼は1924年にローデシア党のメンバーとして政治の世界に入り、新しく設立された自治植民地である南ローデシアの立法議会において、ソールズベリー北部選挙区から無投票で当選した。1932年、ハギンズは、ハワード・アンウィン・モファットが率いるローデシア党政府が公務員の給与を10%削減する法案を提出した際に、同党政府と袂を分かつた。この給与削減は、多数の公務員を抱えるハギンズの選挙区において特に不人気であった。翌年の選挙ですでに予定されていたため避けたいと考えていた早期総選挙を引き起こすことなく政府に反対票を投じることはできなかったため、ハギンズはこの法案に賛成票を投じた。翌日、彼は議場を渡って新しく結成された改革党に合流し、同党から野党党首に任命された。改革党はローデシアの多くの人々から左翼政党と見なされていたが、ハギンズは1933年に政権を掌握した後、慎重に保守的な内閣を提示した。\n\nしかし、代理総督は、議会の任期がまだ何年も残っており、政府が不信任を受けていないことを理由に、議会の解散を拒否した。ハギンズは、9月17日に国民政府の結成を可能にするために改革党の党則を一時停止するよう改革党執行部の過半数を説得した。その後、フィンと共に統一党を結成し、政党の再編に基づいた2度目の議会解散を要請した。今度は、代理総督もこれに同意した。"
+ ###IDEAS###
+ RHO_Booming_Economy: "好景気"
+ RHO_Booming_Economy_desc: "第二次世界大戦の終結は、南ローデシアにおける経済生産高と生産性の著しい急増をもたらした。戦争による大きな打撃を受けた多くの国々とは異なり、南ローデシアは直接的な紛争から概ね免れていたため、この時期に経済が繁栄することができた。\n\n多くのローデシア人が志願して、西部戦線のさまざまな任務に就いた。これらの勇敢な人々の多くは戦後に帰郷したが、彼らの経験と犠牲は国家の誇りと回復力に寄与した。悲しいことに、戦争中に壊滅的な損失と混乱に直面した他の数多くの国々については、同じことを言うことはできない。"
+ ###TOOLTIP###
+ RHO_WHITE_ONLY_TT: "黒人徴募係数：§R-0.30%§!"
+ ###FOCUS###
+ ZIM_The_Rhodesian_Story: "ローデシアの歴史"
+ ZIM_From_Bulawayo_to_Salisbury: "ブラワヨからソールズベリーへ"
+ ZIM_Fund_Educational_Facilities: "教育機関の拡充"
+ ZIM_Federation_Idea: "統一ローデシアの理念"
+ ZIM_Appeal_to_Rhodesian: "ローデシア人に訴えかける"
+ ZIM_Increase_Infrastructure_Spending: "インフラ資金の増額"
+ ZIM_Looking_Towards_Future: "未来を見据えて"
+ ###EVENTS###
+ ###DECISIONS###
+ Rhodesia_Political_Situation_category: "ローデシアの政治情勢"
+ Rhodesia_Political_Situation_category_desc: "\n\n\n\n\n£Rhodesia_Political_1\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n名目上は[ROOT.GetGovernmentTypes]である[ROOT.GetName]は、1923年に大英南アフリカ会社から設立された。1922年の国民投票において、南ローデシアの住民は南アフリカ連邦への併合よりも、大英帝国枠内での責任政府を選ぶことを選択した。\n\nそれ以来、ローデシアはイギリスの他の植民地と同様に統治されてきたが、今や世界全体が冷戦に突入している。ローデシアの政治的立ち位置は、今後良くも悪くも変化していくことだろう。"
+ ###GUI###
+ NATION_TOOLTIP_TT: "[FROM.GetNameWithFlag]"
+ RHODESIA_FEDERAL_SUPPORT_TT: "[GetFederalSubject]"
+ NORTH_RHODESIA_TOOLTIP_DESC_TT: ""
+ stuff_tooltip_tt: "[ZIM.GetFlag] 連邦支持：[?RHO_Federal_System_Likelihood|+2%]\n\n[BAR.GetFlag] 連邦支持：[?RHO_Federal_System_Likelihood|+2%]\n\n[ZAM.GetFlag] 連邦支持：[?RHO_Federal_System_Likelihood|+2%]\n\n[MLW.GetFlag] 連邦支持：[?RHO_Federal_System_Likelihood|+2%]\n\n支持率を50%前後あるいはそれ以上に達成することで、ローデシア・ニヤサランド連邦を結成することが可能となる。"

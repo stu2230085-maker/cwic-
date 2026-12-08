@@ -1,0 +1,25 @@
+﻿l_japanese:
+ 
+ #Events 
+ cw_saf.1.t:0 "1953年総選挙"
+ cw_saf.1.d:0 "投票の時が来た！"
+ cw_saf.1.a:0 "国民党の勝利！"
+ cw_saf.2.t:0 "D・F・マランの辞任"
+ cw_saf.2.d:0 "首相D・F・マランが辞任を選択した"
+ cw_saf.2.a:0 "ヨハネス・ストレイダムが新首相に就任！"
+ cw_saf.3.t:0 "J・G・ストレイダムの死"
+ cw_saf.3.d:0 "首相J・G・ストレイダムが死去した"
+ cw_saf.3.a:0 "ヘンドリック・フルフェルトが新首相に就任！"
+ 
+ #Focuses
+ apartheid_increase_TT:0 "この国家方針は§RApartheid（アパルトヘイト）§!を増加させる"
+ 
+ #ministers#
+ SAF_d_f_malan:0 "D・F・マラン"
+ SAF_d_f_malan_desc:0 "ダニエル・フランソワ・マランは、1954年に国民党（Nasionale Party）に加入して以来、政治の世界に身を置いている。彼にとって重要なのは、イギリスの文化的、政治的、経済的覇権に直面する中で、アフリカーナーが単一の民族共同体として自己主張することである。アフリカーナーの団結は、彼の政治キャリアを通じて一貫した主要テーマであった。"
+ Hilgard_Muller:0 "ヒルガルト・ミュラー"
+ Eric_Louw:0 "エリック・ロウ"
+ Pik_Botha:0 "ピク・ボタ"
+ 
+ #Ideas
+ common_farmer_help:0 "農家支援"

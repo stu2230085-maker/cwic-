@@ -1,0 +1,18 @@
+﻿l_japanese:
+ unit_limit_bonus:0 "  師団制限"
+ cwic_demob_debug_tt: "  師団：[?num_divisions]\n制限：[?CWIC_max_divisions]\nGDP：[?grossdomesticproduct]\n制限超過：[?CWIC_has_exceeded_maximum_divisions]\n戦争中：[?has_war]"
+
+ CWIC_mobilisation_penalty_modifier: "平時過剰拡張"
+ CWIC_mobilisation_penalty_modifier_desc: "この国家は、平時経済が持続的に維持できる数を超える師団を維持している。"
+
+ # --- GUI display strings ---
+ CWIC_div_limit_label: "§Y師団制限§W"
+ CWIC_div_limit_count: "[?CWIC_num_actual_divisions] §H/ §W[?CWIC_max_divisions]"
+ CWIC_div_limit_intel_count: "[?CWIC_num_actual_divisions] §H/ §W[?CWIC_max_divisions]"
+
+ CWIC_div_limit_tooltip: "§Y平時師団制限§W\nあなたの経済は平時に§Y[?CWIC_max_divisions]§W個の師団を維持できます。\n現在配備中：§Y[?CWIC_num_actual_divisions]§W個の師団。\nこの制限を超過すると、§R平時過剰拡張§W補正が適用されます。"
+ CWIC_div_limit_intel_tooltip: "§Y平時師団制限§W\nこの国家の経済は平時に§Y[?CWIC_max_divisions]§W個の師団を維持できます。\n現在配備中：§Y[?CWIC_num_actual_divisions]§W個の師団。"
+
+ # --- Scripted localisation display strings (colour-coded) ---
+ CWIC_div_limit_count_ok: "§G[?CWIC_num_actual_divisions]§W §Y/§W §G[?CWIC_max_divisions]§W"
+ CWIC_div_limit_count_over: "§R[?CWIC_num_actual_divisions]§W §Y/§W [?CWIC_max_divisions]"

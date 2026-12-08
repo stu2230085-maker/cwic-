@@ -1,0 +1,18 @@
+﻿l_japanese:
+
+### Politics ###
+ RYU_USMGR_party: "アメリカ極東軍"
+ RYU_USMGR_party_long: "アメリカ極東軍"
+ RYU_USCAR_party: "琉球列島高等弁務官"
+ RYU_USCAR_party_long: "琉球列島高等弁務官"
+ RYU_Conservative_party: "沖縄自民党"
+ RYU_Conservative_party_long: "沖縄自由民主党"
+ RYU_Social_Democratic_party: "大衆党"
+ RYU_Social_Democratic_party_long: "沖縄社会大衆党"
+ RYU_centrist_party: "無所属"
+ RYU_centrist_party_long: "無所属"
+ RYU_centrist_desc: ""
+
+### Character ###
+ RYU_William_Willis_Eagles: "ウィリアム・ウィリス・イーグルス"
+ RYU_William_Willis_Eagles_char_desc: ""

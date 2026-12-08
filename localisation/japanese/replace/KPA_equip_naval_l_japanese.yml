@@ -1,0 +1,67 @@
+﻿l_japanese:
+ 
+ KPA_screen_hull_heavy_0:0 "39号計画"
+ KPA_screen_hull_heavy_0_short:0 "39号計画"
+ KPA_screen_hull_heavy_0_desc:0 "39型「ライトニング」小型哨戒艇。"
+ KPA_screen_hull_heavy_1:0 "チャホ級"
+ KPA_screen_hull_heavy_1_short:0 "チャホ級"
+ KPA_screen_hull_heavy_1_desc:0 ""
+ KPA_screen_hull_heavy_2:0 "サリウォン級"
+ KPA_screen_hull_heavy_2_short:0 "サリウォン級"
+ KPA_screen_hull_heavy_2_desc:0 "ソ連のフガス級トラール型フリート・マインスイーパーをベースに、1960年代に北朝鮮で建造された艦級。"
+ KPA_screen_hull_heavy_3:0 "ナジン級"
+ KPA_screen_hull_heavy_3_short:0 "ナジン級"
+ KPA_screen_hull_heavy_3_desc:0 "本級は元々旋回式3連装21インチ魚雷発射管を搭載していたが、1980年中頃にオーサ型ミサイル艇から流用された固定式のステュクス・ミサイル発射管へと換装された。"
+ KPA_screen_hull_heavy_4:0 "アムノック級"
+ KPA_screen_hull_heavy_4_short:0 "アムノック級"
+ KPA_screen_hull_heavy_4_desc:0 ""
+ 
+ KPA_screen_hull_medium_0:0 "OD-200"
+ KPA_screen_hull_medium_0_short:0 "OD-200"
+ KPA_screen_hull_medium_0_desc:0 ""
+ KPA_screen_hull_medium_1:0 "オーサ級"
+ KPA_screen_hull_medium_1_short:0 "オーサ級"
+ KPA_screen_hull_medium_1_desc:0 ""
+ KPA_screen_hull_medium_2:0 "シェルシェン級"
+ KPA_screen_hull_medium_2_short:0 "シェルシェン級"
+ KPA_screen_hull_medium_2_desc:0 ""
+ KPA_screen_hull_medium_3:0 "ソジュ級"
+ KPA_screen_hull_medium_3_short:0 "ソジュ級"
+ KPA_screen_hull_medium_3_desc:0 ""
+ KPA_screen_hull_medium_4:0 "ノンゴ級"
+ KPA_screen_hull_medium_4_short:0 "ノンゴ級"
+ KPA_screen_hull_medium_4_desc:0 ""
+ 
+ 
+ 
+ # Submarine Hulls #
+ KPA_sub_hull_small_single_2:0 "ヨノ級"
+ KPA_sub_hull_small_single_2_short:0 "ヨノ級"
+ KPA_sub_hull_small_single_2_desc:0 "."
+ 
+ KPA_sub_hull_small_single_3:0 "サンオ級"
+ KPA_sub_hull_small_single_3_short:0 "サンオ級"
+ KPA_sub_hull_small_single_3_desc:0 "4門の533mm魚雷発射管と16個の機雷を装備しているが、一部は非武装で北朝鮮のコマンド部隊の輸送に使用される。"
+ 
+
+ KPA_sub_hull_large_single_0:0 "ウィスキー級"
+ KPA_sub_hull_large_single_0_short:0 "ウィスキー級"
+ KPA_sub_hull_large_single_0_desc:0 ""
+ 
+ KPA_sub_hull_large_single_1:0 "ロメオ級"
+ KPA_sub_hull_large_single_1_short:0 "ロメオ級"
+ KPA_sub_hull_large_single_1_desc:0 ""
+ 
+ KPA_sub_hull_large_single_2:0 "フォックストロット級"
+ KPA_sub_hull_large_single_2_short:0 "フォックストロット級"
+ KPA_sub_hull_large_single_2_desc:0 ""
+ 
+ KPA_sub_hull_large_single_3:0 "ゴルフ級"
+ KPA_sub_hull_large_single_3_short:0 "ゴルフ級"
+ KPA_sub_hull_large_single_3_desc:0 ""
+ 
+ KPA_sub_hull_large_single_4:0 "シンポ級"
+ KPA_sub_hull_large_single_4_short:0 "シンポ級"
+ KPA_sub_hull_large_single_4_desc:0 ""
+ 
+ 

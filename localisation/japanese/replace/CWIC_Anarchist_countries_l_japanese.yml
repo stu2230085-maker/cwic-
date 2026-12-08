@@ -1,0 +1,11 @@
+﻿l_japanese:
+
+ ANARCHISM_NATION_TT: "[GetAnarchistCountryName]"
+ ANARCHISM_NATION_LINE_TT: "§H-----------------------------------------------------§!"
+ ANARCHISM_NATION_DESC_TT: "[GetAnarchistCountryDesc]"
+ ANARCHISM_PIC_DESC: "[GetAnarchistDesc]"
+ ANARCHISM_PIC_TT: "§Hかつての[FROM.GetNameWithFlag]の国家§!"
+
+ INO_Anarchism: "インドネシアの無政府状態"
+ INO_Anarchism_desc: "山々の森林と水田、海の広がり\n富の蓄積\n今や母なる国は苦しみ\n嘆き、祈っている…"
+ INO_Anarchism_Pics_Desc: "終焉"

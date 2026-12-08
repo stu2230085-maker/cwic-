@@ -1,0 +1,14 @@
+﻿l_japanese:
+ ###Tooltips
+ kwp_strength_decrease_TT: "§C朝鮮労働党の勢力。§!を低下させる。"
+ kwp_strength_increase_TT: "§C朝鮮労働党の勢力。§!を高める。"
+ domestic_influence_gain: "§Y国内影響力。§!を高める。"
+ PRC_INFLUENCE_LOWER_TT: "§OPRCの影響力。§!を低下させる。"
+ PRC_INFLUENCE_GAIN_TT: "§OPRCの影響力。§!を高める。"
+ SOV_INFLUENCE_LOWER_TT: "§Rソ連の影響力。§!を低下させる。"
+ SOV_INFLUENCE_GAIN_TT: "§Rソ連の影響力。§!を高める。"
+ SOV_INFLUENCE_DECREASE_TT: "§Rソ連の影響力。§!を低下させる。"
+ KPA_WPK_consolidation: "§C朝鮮労働党の統制力がさらに強化される。§!"
+ personality_cult_strength_increase_TT: "§C 個人崇拝の強度§!を増加"
+ KPA_decrease_illiteracy: "§L非識字率§!を減少"
+ KPA_decrease_cultural_frag: "§L文化的分断§!を減少"

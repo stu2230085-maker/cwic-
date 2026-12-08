@@ -1,0 +1,6 @@
+﻿l_japanese:
+ sample_category:0 "グラフサンプル・デバッグ決定事項"
+ open_radar_gui:0 "レーダーグラフのサンプルGUIを開く"
+ open_line_gui:0 "折れ線グラフのサンプルGUIを開く"
+ open_dial_gui:0 "ダイアルサンプルGUIを開く"
+ line_graph_data_label:0 "[?SAMPLE_numbers^segment_idx]"

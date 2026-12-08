@@ -1,0 +1,175 @@
+﻿l_japanese:
+
+ #Angolan infantry equipment
+ 
+ ANG_infantry_equipment_0:0 "Karabiner 98k エスピガルダ 8mmモーゼル m/938"
+ ANG_infantry_equipment_0_short:0 "モーゼル m/938"
+ ANG_infantry_equipment_0_desc:0 "モーゼル・ヴェルゲイロは、ポルトガル陸軍の歩兵将校ホセ・アルベルト・ヴェルゲイロによって1904年に設計され、ドイツ兵器弾薬製造 (DWM) によって製造されたボルトアクションライフルである。ゲヴェア1888およびマンリッヒャー・シェーンアーに由来する新しいボルトシステムを導入し、モーゼル98ライフルを基に開発された。ポルトガル国外では「ポルトガル・モーゼル」とも呼ばれていた。"
+
+ ANG_infantry_equipment_1:0 "アヴトマット・カラシニコヴァ 1947年型"
+ ANG_infantry_equipment_1_short:0 "AK-47"
+ ANG_infantry_equipment_1_desc:0 "AK-47は、ミハイル・カラシニコフによって1947年にソビエト連邦で開発された全自動アサルトライフルである。ただし実戦配備は1948年からで、この時は固定ストック版が量産に回された。1949年初頭、AK-47は前線部隊への大量配備のためソ連軍に制式採用された。ロングストローク・ガスピストン、セレクター／セーフティ、自動トリガーおよびチャンバー機構を備え、全体的な設計がさらに改良されたAK-47は、SKSからの大幅なアップグレードであった。AK-47は、長年にわたり世界で最も信頼性が高く、保守・取扱・習熟が容易な兵器のひとつとみなされることになった。"
+
+ ANG_infantry_equipment_2:0 "モダナイズド・アヴトマット・カラシニコヴァ"
+ ANG_infantry_equipment_2_short:0 "AKM"
+ ANG_infantry_equipment_2_desc:0 "AKMは、1950年代後半にミハイル・カラシニコフによって開発され、1959年にソビエト陸軍に採用されたAK-47の近代化改修型である。近代化を進める軍の要求に合わせ、兵器の大部分が最適化および再設計された。大量生産に適するように多くの部品が簡素化され、削り出しのスチール製レシーバーは、生産効率を高めるためにU字型のスチールプレス製へと変更された。また、これらの簡素化の結果として重量が約30%軽減され、兵器自体が非常に軽量になった。さらに、強度を高めるための補強が施され、ボルトキャリアの動きをスムーズにするためのガイドレールが追加された。AKMは多数の共産圏諸国によって即座にあらゆる場所で使用され、そのライフサイクルを通じて紛争用に製造された。最も特筆すべきはチェコスロバキア侵攻であり、ここでは両陣営で使用された。"
+
+ ANG_infantry_equipment_3:0 "H&K G3A3"
+ ANG_infantry_equipment_3_short:0 "H&K G3A3"
+ ANG_infantry_equipment_3_desc:0 "1963年製として最もよく知られる型。改良されたフロントサイトを備えたドラムサイト、NATO標準グレネードの発射が可能なフラッシュサプレッサー／マズルブレーキ、固定式の頑丈なプラスチック製ストック、およびフリーフローティングバレルに接触しないプラスチック製ハンドガードを採用している。ハンドガードには、スリムで通気性のあるバージョンと幅広のバージョンが存在する。後者はバイポッドの装着が可能である。"
+
+ ########## NEW ANG ARMOR
+
+ ANG_mbt_equipment_2:0 "T-54"
+ ANG_mbt_equipment_2_short:0 "T-54"
+ ANG_mbt_equipment_2_desc:0 "T-54戦車は、歴史上最も多く生産された戦車である。この戦車は1946年にKMBDによって設計された。100mmライフル砲を搭載し、装甲厚は205mmから60mmまでさまざまである。エンジンは38.88リッターV型12気筒ディーゼルエンジンで、トーションバー式サスペンションを採用し、最高速度48km/hを発揮した。世界中の50以上の軍隊で使用され、ソビエト圏全体およびそれに伴うすべての紛争を通じて生産が続けられた。"
+ ANG_mbt_equipment_3:0 "T-55"
+ ANG_mbt_equipment_3_short:0 "T-55"
+ ANG_mbt_equipment_3_desc:0 "T-55はT-54戦車の改良型である。OKB-520は、NBC防護の向上、より最適化されたエンジンの採用、砲塔形状の改善を行い、さらに改良された火撃統制や光学機器などの補助装備を追加することでT-55の設計を修正した。さらに、T-54が7.62mmSGMT機関銃を使用していたのに対し、T-55は12.7mmDShK重機関銃をより頻繁に使用し、より高い火力を獲得した一方でより多くの弾薬を搭載することは制限された。T-55はT-54と同数の軍隊で使用され、通常、T-54が遭遇したすべての紛争に投入された。"
+ ANG_mbt_equipment_4:0 "T-62"
+ ANG_mbt_equipment_4_short:0 "T-62"
+ ANG_mbt_equipment_4_desc:0 "T-62はT-55戦車のさらなる発展型である。滑腔砲を採用し、装甲がわずかに厚くなっている。主砲も115mmに拡大された。火力強化を目的としてソビエト連邦により初期発注され、OKB-520設計局が1960年頃に計画を完了した。改良されたものの、T-55よりもコストが幾分高かったため、生産が完全に移行されることはなかった。22,700両以上のT-62が生産され、ソビエト圏全域で数多くの戦闘に参加したほか、主に中東紛争で実戦投入された。1969年の中ソ国境紛争においても、その改良点によりわずかに高い性能を示した。"
+
+ ANG_mechanized_equipment_3:0 "BTR-40"
+ ANG_mechanized_equipment_3_short:0 "BTR-40"
+ ANG_mechanized_equipment_4:0 "BTR-40B"
+ ANG_mechanized_equipment_4_short:0 "BTR-40B"
+ ANG_mechanized_equipment_5:0 "BTR-60P"
+ ANG_mechanized_equipment_5_short:0 "BTR-60P"
+ ANG_mechanized_equipment_6:0 "BTR-60PB"
+ ANG_mechanized_equipment_6_short:0 "BTR-60PB"
+ ANG_mechanized_equipment_7:0 "エンジサ EE-11 ウルツム"
+ ANG_mechanized_equipment_7_short:0 "EE-11 ウルツム"
+ ANG_mechanized_equipment_8:0 "BTR-80"
+ ANG_mechanized_equipment_8_short:0 "BTR-80"
+
+ ANG_mechanized_heavy_equipment_1:0 "BTR-152"
+ ANG_mechanized_heavy_equipment_1_short:0 "BTR-152"
+
+ ANG_mechanized_heavy_equipment_4:0 "BMP-1"
+ ANG_mechanized_heavy_equipment_4_short:0 "BMP-1"
+ ANG_mechanized_heavy_equipment_5:0 "BMP-1P"
+ ANG_mechanized_heavy_equipment_5_short:0 "BMP-1P"
+ ANG_mechanized_heavy_equipment_6:0 "BMP-2"
+ ANG_mechanized_heavy_equipment_6_short:0 "BMP-2"
+
+ ANG_motorized_equipment_2:0 "ZiL-151 6x6"
+ ANG_motorized_equipment_2_short:0 "ZiL-151 6x6"
+ ANG_motorized_equipment_3:0 "Star 266 6x6"
+ ANG_motorized_equipment_3_short:0 "Star 266 6x6"
+ ANG_motorized_equipment_4:0 "URAL-375 6x6"
+ ANG_motorized_equipment_4_short:0 "URAL-375 6x6"
+ ANG_motorized_equipment_5:0 "Kraz-5233 6x6"
+ ANG_motorized_equipment_5_short:0 "Kraz-5233 6x6"
+
+ ########## END OF ANG ARMOR
+ ########### NEW ART ANG
+
+ ANG_motorized_rocket_equipment_2:0 "BM-21「グラード」"
+ ANG_motorized_rocket_equipment_2_short:0 "BM-21「グラード」"
+ ANG_motorized_rocket_equipment_3:0 "BM-21M グラート"
+ ANG_motorized_rocket_equipment_3_short:0 "BM-21M グラート"
+
+ ANG_light_artillery_equipment_2:0 "M-46"
+ ANG_light_artillery_equipment_2_short:0 "M-46"
+ ANG_light_artillery_equipment_3:0 "2A18 D-30"
+ ANG_light_artillery_equipment_3_short:0 "D-30"
+ ANG_light_artillery_equipment_4:0 "2A18 D-30A"
+ ANG_light_artillery_equipment_4_short:0 "D-30A"
+
+ ANG_light_sp_artillery_equipment_3:0 "2S1「グヴォズジーカ」"
+ ANG_light_sp_artillery_equipment_3_short:0 "2S1「グヴォズジーカ」"
+
+ ANG_artillery_equipment_1:0 "ML-20 152 mm榴弾砲"
+ ANG_artillery_equipment_1_short:0 "ML-20 152 mm榴弾砲"
+ ANG_artillery_equipment_2:0 "M-47"
+ ANG_artillery_equipment_2_short:0 "M-47"
+ ANG_artillery_equipment_3:0 "D-20"
+ ANG_artillery_equipment_3_short:0 "D-20"
+
+ ANG_sp_artillery_equipment_3:0 "2S3M アカツィヤ-M"
+ ANG_sp_artillery_equipment_3_short:0 "2S3M アカツィヤ-M"
+
+ ANG_auto_cannon_equipment_1:0 "KS-19 100 mm対空砲"
+ ANG_auto_cannon_equipment_1_short:0 "KS-19"
+ ANG_auto_cannon_equipment_2:0 "S-60"
+ ANG_auto_cannon_equipment_2_short:0 "S-60"
+ ANG_auto_cannon_equipment_3:0 "ZU-23-2"
+ ANG_auto_cannon_equipment_3_short:0 "ZU-23-2"
+
+ ANG_spaag_equipment_2:0 "ZSU-57-2"
+ ANG_spaag_equipment_2_short:0 "ZSU-57-2"
+ ANG_spaag_equipment_3:0 "ZSU-23-4「シルカ」"
+ ANG_spaag_equipment_3_short:0 "ZSU-23-4「シルカ」"
+
+ ########## END OF ANG
+
+#Angolan Air Force
+
+ ANG_fighter_equipment_0:0 "アンゴラ国家空軍"
+ ANG_fighter_equipment_0_short:0 "FANA"
+ ANG_fighter_equipment_0_desc:0 "アンゴラ国家空軍（FANA: Força Aérea Nacional de Angola）は、アンゴラ軍の航空部門である。300機以上の航空機を擁するFANAは、（名目上は）アフリカ最大級の空軍の一つである。"
+
+ #ANG_jet_multirole_equipment_1:0 ""
+ #ANG_jet_multirole_equipment_1_desc:0 ""
+ ANG_jet_multirole_equipment_2:0 "ミコヤン・グレヴィッチ MiG-15"
+ ANG_jet_multirole_equipment_2_desc:0 "冷戦期を代表する最も象徴的な戦闘機のひとつであるミコヤン・グレヴィッチ MiG-15「ファゴット」は、1947年に就役した。MiG-15はその登場以降、朝鮮戦争をはじめとする多くの紛争に投入され、アメリカのF-86セイバーやF9Fパンサーの好敵手となった。韓中国境の一部地域では、その出没の多さから「MiGアレイ」の俗称で呼ばれた。1万8000機を超えるMiG-15が製造され、ソ連や東欧諸国をはじめとする多くの国で運用された。大半の機体は1950年代に退役したが、現在も一部が北朝鮮空軍で現役にとどまっている。"
+ ANG_jet_multirole_equipment_2_short:0 "MiG-15"
+ ANG_jet_multirole_equipment_3:0 "ミコヤン・グレヴィッチ MiG-17"
+ ANG_jet_multirole_equipment_3_desc:0 "MiG-15「ファゴット」の直接の継承機。1952年以降、MiG-17「フレスコ」は1万機以上が生産された。中国人民解放軍空軍（PLAAF）ではライセンス生産され、瀋陽 J-5と称された。アフリカ、ヨーロッパ、アジアにまたがる20カ国で運用され、初の実戦投入は1958年、台湾海峡上空で中国人民解放軍のMiG機が中華民国のF-86セイバーと交戦したときであった。しかし、MiG-17が主に活躍したのはベトナム戦争であり、北ベトナム空軍（NVAF）や中国人民解放軍空軍において28機の空戦勝利を挙げた。MiG-17は非常に優秀であり、ベトナム戦争におけるはるかに近代的な超音速アメリカ軍機であるファントムII戦闘機に対しても渡り合うことができた。1970年代おおむね退役したが、一部のアフリカ諸国や北朝鮮では現在も限定的に現役である。"
+ ANG_jet_multirole_equipment_3_short:0 "MiG-17"
+ ANG_jet_multirole_equipment_4:0 "ミコヤン・グレヴィッチ MiG-19"
+ ANG_jet_multirole_equipment_4_desc:0 "MiG-19は、ソ連の量産機として初めて水平飛行で超音速飛行が可能な機体であった。米国の「センチュリー・シリーズ」戦闘機における同等機としてはノースアメリカン F-100 スーパーセイバーが挙げられるが、北ベトナム上空では主に、より近代的なマクドネル・ダグラス F-4 ファントムIIやリパブリック F-105 サンダーチーフと交戦した。"
+ ANG_jet_multirole_equipment_4_short:0 "MiG-19"
+ #ANG_jet_multirole_equipment_5:0 ""
+ #ANG_jet_multirole_equipment_5_desc:0 "" 
+ ANG_jet_multirole_equipment_6:0 "MiG-21MF"
+ ANG_jet_multirole_equipment_6_desc:0 "全天候迎撃機の量産型。R11F2-300ターボジェットエンジンを搭載し、第7生産バッチからはRP-21レーダー（最初の6バッチは旧式のTsD-30Tレーダー、別名RP-9-21を使用）が装備された。さらに、兵器管制システムがF-13型から改修され、赤外線誘導型のK-13に加え、RS-2US（別名K-5MS）ビームライディング空対空ミサイルの運用が可能となった。"
+ ANG_jet_multirole_equipment_6_short:0 "MiG-21MF"
+ ANG_jet_multirole_equipment_7:0 "ミコヤン・グレヴィッチ MiG-21bis"
+ ANG_jet_multirole_equipment_7_short:0 "MiG-21bis"
+ ANG_jet_multirole_equipment_7_desc:0 "MiG-21の最終発展型であり、ツマンスキー R25-300ターボジェットエンジンと、従来の型から数多くの改良が施されている。ソ連防空軍（PVO）向けのMiG-21bisにはラズールGCIシステム（「フィッシュベッドL」）が装備され、ソ連空軍向けにはポニョトILSシステム（「フィッシュベッドN」）が装備された。"
+ ANG_jet_multirole_equipment_8:0 "ミコヤン・グレヴィッチ MiG-23ML"
+ ANG_jet_multirole_equipment_8_desc:0 "初期の「フロガー」型には、機体の強度と信頼性、エンジン性能、機動性、レーダー性能など、いくつかの設計上の欠点があった。機体の大幅な再設計が行われ、その結果としてMiG-23MLが誕生した。"
+ ANG_jet_multirole_equipment_8_short:0 "MiG-23ML"
+
+ ANG_jet_CAS_equipment_7:0 "スホーイ Su-22M4"
+ ANG_jet_CAS_equipment_7_short:0 "Su-22M4"
+ ANG_jet_CAS_equipment_7_desc:0 "スホーイ Su-17「フィッターC」は、ソ連のSu-7B対地攻撃機をさらに発展させた機体である。Su-17は東側諸国、アラブ諸国、南米の空軍へ広く輸出された。Su-17はセンサー、飛行性能、ペイロード、航続距離、可変後退翼など、前身機のほぼすべての側面を改善している。1969年から1990年にかけて2867機が生産され、30カ国で運用され、現在でも6カ国で使用されている。"
+ ANG_jet_CAS_equipment_8:0 "スホーイ Su-25"
+ ANG_jet_CAS_equipment_8_short:0 "Su-25"
+ ANG_jet_CAS_equipment_8_desc:0 "スホーイ Su-25「フロッグフット」はソ連で開発された双発の対地攻撃機である。1975年に初飛行を完了し、1981年に導入された。1978年以降、1000機以上が生産されている。特に海外で人気のある機体であり、29カ国に販売された。そのため、Su-25はソ連のアフガニスタン侵攻、イラン・イラク戦争、湾岸戦争など、いくつかの紛争に関与してきた。現在もすべての輸出先国で現役である。"
+
+ ANG_jet_light_equipment_2:0 "ミコヤン・グレヴィッチ MiG-15UTI"
+ ANG_jet_light_equipment_2_short:0 "MiG-15UTI"
+ ANG_jet_light_equipment_2_desc:0 "1949年4月6日、OKB-155チームはMiG-15戦闘機の練習機型の開発を正式に委託された。MiG-15UTIの試作機は、第1工場により1949年3月から5月の間に製造された。UTI MiG-15の教官席は、前方の胴体燃料タンクを縮小することで配置された。両方の加圧キャビンには射出座席と火工品による投棄式風防が装備されていた。機体の特殊装備には、ASP-1N自動照準器、RSI-6K送受信無線機、RPKO-10M方向探知機（マーカー付RPKO-10M）、SPU-2M機内通話装置、KP-14酸素発生装置、AFA-IMカメラが含まれていた。武装は、80発の弾薬を持つ23mm機関砲NR-23が1門と、150発の弾薬を持つUBK-E機関銃が1挺であった。"
+ ANG_jet_light_equipment_3:0 "L-29 デルフィン"
+ ANG_jet_light_equipment_3_short:0 "L-29 デルフィン"
+ ANG_jet_light_equipment_3_desc:0 "アエロ L-29 デルフィン（英語: Dolphin、NATOコードネーム：マヤ）は、チェコスロバキアの航空機メーカーであるアエロ・ヴォドホディが開発・製造した軍用ジェット練習機である。計画の過程で、3,000機を超えるL-29 デルフィン練習機が生産された。このうち約2,000機がソ連に引き渡されたと報じられており、ソ連空軍の標準練習機として使用された。"
+ ANG_jet_light_equipment_4:0 "アエロ L-39 アルバトロス"
+ ANG_jet_light_equipment_4_short:0 "L-39 アルバトロス"
+ ANG_jet_light_equipment_4_desc:0 "アエロ L-39 アルバトロスは、チェコスロバキアのアエロ・ヴォドホディが開発した高性能ジェット練習機である。1960年代に、主力練習機であるアエロ L-29 デルフィンの後継機として設計された。ターボファンエンジンを装備した最初の練習機である。本機は軍用練習機として幅広い国々に輸出された。"
+ ANG_jet_light_equipment_5:0 "アエロ L-39ZA アルバトロス"
+ ANG_jet_light_equipment_5_short:0 "L-39ZA アルバトロス"
+ ANG_jet_light_equipment_5_desc:0 "武装訓練および軽攻撃用に大幅にアップグレードされたL-39は、より頑丈な降着装置、より高いペイロードを備え、特筆すべき点として、パイロット席の下方のコンフォーマルポッド内に装着され機体内に150発の弾倉を持つGSh-23L 23ミリ連装機関砲の備えを有している。"
+ 
+ #ANG_transport_plane_equipment_1:0 ""
+ #ANG_transport_plane_equipment_1_short:0 ""
+ ANG_transport_plane_equipment_2:0 "An-2"
+ ANG_transport_plane_equipment_2_short:0 "An-2"
+ #ANG_transport_plane_equipment_3:0 ""
+ #ANG_transport_plane_equipment_3_short:0 ""
+ ANG_transport_plane_equipment_4:0 "アントノフ An-12"
+ ANG_transport_plane_equipment_4_short:0 "An-12"
+ ANG_transport_plane_equipment_5:0 "アントノフ An-22"
+ ANG_transport_plane_equipment_5_short:0 "An-22"
+ ANG_transport_plane_equipment_6:0 "アントノフ An-32"
+ ANG_transport_plane_equipment_6_short:0 "An-32"
+ ANG_transport_plane_equipment_6_desc:0 "An-32は、本質的にはAn-26のエンジンを換装した機体である。標準的なAn-26よりも悪天候に耐えられるよう設計されている。1977年5月のパリ航空ショーで発表されたAn-32は、未整備の荒れた滑走路での異物吸入（FOD）を防ぐため、主翼から1.5m上方高くに配置されたエンジンによって前身機と区別される。"
+ ANG_transport_plane_equipment_7:0 "CASA C-212-100 アビオカル"
+ ANG_transport_plane_equipment_7_short:0 "C-212-100 アビオカル"
+ ANG_transport_plane_equipment_8:0 "イリューシン Il-76TD"
+ ANG_transport_plane_equipment_8_short:0 "Il-76TD"
+
+ ANG_utility_helicopter_equipment_3:0 "ミル Mi-8T"
+ ANG_utility_helicopter_equipment_3_short:0 "Mi-8T"

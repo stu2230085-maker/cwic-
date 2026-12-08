@@ -1,0 +1,75 @@
+﻿l_japanese:
+ imperial_army:0 "帝国陸軍"
+ Wage_Controls:0 "賃金統制"
+ soviet_reparations2:0 "ソ連の賠償金"
+ PRC_red_guards:0 "紅衛兵"
+
+ Teku_Hospital:0 "テク病院"
+ Nepal_Department_of_Communication:0 "ネパール通信省"
+ Tri_Chandra_College:0 "トリ・チャンドラ・カレッジ"
+ Nepal_Government_Railways:0 "ネパール政府鉄道"
+ Nepalese_Chamber_of_Commerce:0 "ネパール商工会議所"
+ Compounder_Khoes_Hospital:0 "コンパウンダー・コー記念病院"
+ Punakha_Dzong:0 "プナカ・ゾン"
+ Ha_Bumphang_Schools:0 "フー・バムファン学校"
+ Godama_Market:0 "ゴダマ市場"
+ Nepali_Bhutan_Chamber_of_Commerce:0 "ネパール・ブータン商工会議所"
+ Mentsikhang_Medicine_Academy:0 "メントツカン医学校"
+ Pangdatsang:0 "パンダツァン商会"
+ Robert_W_Fords_Radio:0 "ロバート・W・フォードのラジオ"
+ Sadutshang:0 "サドツァン商会"
+ Tapchi_Zashi_City_Machinery_Factories:0 "タプチ・ザシ都市機械工場"
+ Tibetian_Nepal_Chamber_of_Commerce:0 "チベット・ネパール商工会議所"
+
+ Teku_Hospital_desc:0 ""
+ Nepal_Department_of_Communication_desc:0 ""
+ Tri_Chandra_College_desc:0 ""
+ Nepal_Government_Railways_desc:0 ""
+ Nepalese_Chamber_of_Commerce_desc:0 ""
+ Compounder_Khoes_Hospital_desc:0 ""
+ Punakha_Dzong_desc:0 ""
+ Ha_Bumphang_Schools_desc:0 ""
+ Godama_Market_desc:0 ""
+ Nepali_Bhutan_Chamber_of_Commerce_desc:0 ""
+ Mentsikhang_Medicine_Academy_desc:0 ""
+ Pangdatsang_desc:0 ""
+ Robert_W_Fords_Radio_desc:0 ""
+ Sadutshang_desc:0 ""
+ Tapchi_Zashi_City_Machinery_Factories_desc:0 ""
+ Tibetian_Nepal_Chamber_of_Commerce_desc:0 ""
+ 
+ #USA
+ Clark_Clifford:0 "クラーク・クリフォード"
+
+ #RAJ
+ feudal_politics:0 "封建制政治"
+ corruption5:0 "腐敗"
+
+ trade_treaty_ENG:0 "イギリス貿易条約"
+ trade_treaty_CAN:0 "カナダ貿易条約"
+ trade_treaty_USA:0 "アメリカ貿易条約"
+
+#bahrain
+ archaic_legal_system:0 "古めかしい法体系"
+ 
+ #Tanzan ia
+ tanganyika_groundnut_scheme:0 "タンガニーカ落花生計画"
+ tanganyika_groundnut_scheme_desc:0 "ユナイテッド・アフリカ・カンパニーのマネージングディレクターであるフランク・サミュエルによって提案された落花生計画は、イギリス国内でのマーガリン供給を増やし、大英帝国の放置された未開拓地を発展させるために、100万ヘクタール以上の土地で落花生を栽培する計画である。"
+ 
+ #Somalia
+ SOM_division_1:0 "深く分裂した国家"
+ SOM_division_1_desc:0 "独立時に単一国家として統合されたものの、ソマリアの南部と北部は何の共通点もない完全に異なる言語と慣習によって統治されてきた。そのため、国家は両者の間で非常に深く分裂している。それに伴い、各クラン（族）は自分たちを国家の一員としてではなく、クランのメンバーとして主に見なしている。"
+ SOM_division_2:0 "適度に分裂した国家"
+ SOM_division_2_desc:0 "独立時に単一国家として統合されたものの、ソマリアの南部と北部は何の共通点もない完全に異なる言語と慣習によって統治されてきた。そのため、国家は両者の間で非常に深く分裂している。それに伴い、各クラン（族）は自分たちを国家の一員としてではなく、クランのメンバーとして主に見なしている。"
+ SOM_division_3:0 "わずかに分裂した国家"
+ SOM_division_3_desc:0 "独立時に単一国家として統合されたものの、ソマリアの南部と北部は何の共通点もない完全に異なる言語と慣習によって統治されてきた。そのため、国家は両者の間で非常に深く分裂している。それに伴い、各クラン（族）は自分たちを国家の一員としてではなく、クランのメンバーとして主に見なしている。"
+
+
+
+ MIO_Imperial_Oil:0 "帝国石油（インペリアル・オイル）"
+ MIO_Canadian_Pacific:0 "カナディアン・パシフィック鉄道"
+ MIO_Canadian_National_Rail:0 "カナディアン・ナショナル鉄道"
+ MIO_Bombardier_Inc:0 "ボンバルディア"
+ MIO_Bell_Canada:0 "ベル・テレフォン・カンパニー・オブ・カナダ"
+ MIO_Northern_Electric_Company:0 "ノーザン・エレクトリック・カンパニー"
+ MIO_Montreal_Laboratories:0 "モントリオール研究所"

@@ -1,0 +1,18 @@
+﻿l_japanese:
+#Focus
+ SMK_Declaration_of_Independence: "独立宣言"
+ SMK_Integrate_KNIL: "KNIL（オランダ領東インド王立陸軍）の統合"
+ SMK_Struggle_For_Independence: "我々の独立闘争"
+ SMK_Raid_The_Armories: "兵器庫の襲撃"
+ SMK_Fortify_Ambon: "アンボンの要塞化"
+ SMK_Maluku_Merdeka: "モルッカ独立！（マルク・メルデカ！）"
+ SMK_Kickstart_Maluku_Industry: "モルッカ工業基盤の立ち上げ"
+ SMK_Ask_New_Guinea_For_Assistance: "オランダ領ニューギニアに支援を要請する"
+ SMK_The_Fight_Continues: "戦いは続く…"
+#Events
+ smk.2.d: "「ピュロス的勝利」という言葉は、激しく代償の大きかったアンボンの戦いを的確に表している。我が勇敢な部隊は島への戦略的上陸を敢行し、数日間にわたる過酷な戦いの中で無数の困難に直面した。過酷な状況と激しい抵抗にもかかわらず、彼らは最終的にアンボンの街を占領することに成功した。しかし、この苦難の末の勝利は大きな犠牲を伴うものであった。その余波の中で、APRMS（南モルッカ共和国人民軍）はセラムの周辺地域へと撤退し、ゲリラ戦術に訴えて形を変えて闘争を継続した。"
+#ideas
+ SMK_APRMS: "モルッカのために！"
+#tooltip
+ SMK_DNG_TT: "§8政府に要請する：§! §1[WPA.GetName]§! §8からの支援を！§!"
+ SMK_ARMY_TT: "§H第3特科連隊がアンボンに配備されます。§!"

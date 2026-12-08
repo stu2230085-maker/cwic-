@@ -1,0 +1,1441 @@
+﻿l_japanese:
+ # === Phu Dai Army - 1950s ===
+
+ PQC_The_Sino_French_Sima_Treaty: "中仏思茅条約"
+ PQC_The_Sino_French_Sima_Treaty_desc: "中仏思茅条約は、国民党軍の黄傑将軍の参謀長とベトナムのフランス植民地軍の間で交渉された。この協定は、ベトナム経由で中国から国民党軍を撤退させるプロセスを定めたものであり、500人の兵士からなるグループがハイフォンでフランス当局に武器を引き渡した後、フーコック島へ移送されることになっていた。しかし、中華人民共和国からの強い非難によりフランス側は再考を余儀なくされ、フーコック島に抑留された富台軍（フダイ軍）は不確かな運命をたどることになった。"
+
+ PQC_Form_the_Phu_Dai_Army: "富台軍の編成"
+ PQC_Form_the_Phu_Dai_Army_desc: "フーコック島に富台軍が設立された今、我々はこれらの中華民国国民党軍を正規の軍事力として組織しなければならない。中国内戦を戦い抜いたこれら歴戦の兵士たちは、我が国の軍事力の基盤となるだろう。我々は三民主義軍（サンジャオ・ジュン）師団を創設し、島の本拠地を守り、将来的には本土への作戦を開始できるように備える。"
+
+ PQC_Settle_VNQDD_Loyalists: "ベトナム国民党系残存勢力の入植"
+ PQC_Settle_VNQDD_Loyalists_desc: "ベトナム国民党（VNQDD）、別名「越国（ビエット・クオック）」には、我が国のナショナリスト思想を共有する多くの忠実な支持者がいる。我々はこれらのベトナム人ナショナリストをフーコック島に入植させ、富台軍と統合する。これにより、我が国の人的資源が強化され、ベトナムの独立と三民主義に献身する統一戦力が創り出される。"
+
+ PQC_Establish_the_Vietnamese_Restoration_Liberation_Army: "ベトナム光復解放軍の設立"
+ PQC_Establish_the_Vietnamese_Restoration_Liberation_Army_desc: "我々はベトナムのナショナリストと富台軍を統合し、ベトナム光復解放軍を設立する。この軍隊は、フランスの植民地支配と共産主義者の支配双方法からベトナムを解放することに専念する。この軍隊は我が国のナショナリスト運動の軍事部門として機能し、機会が訪れた際にいつでも一撃を加える準備を整える。"
+
+ PQC_Permit_the_Formation_of_a_VNQDD_Republic: "ベトナム国民党共和国の形成の容認"
+ PQC_Permit_the_Formation_of_a_VNQDD_Republic_desc: "我々は正式にフーコック島をVNQDD（ベトナム国民党）指導部の下でベトナム共和国として宣言する。これにより、亡命政府としての正当性を確立し、ベトナムの民族主義者たちの支持を集めるのだ。三民主義を採用することで、国民党のイデオロギーと歩調を合わせ、フランス植民地主義と共産主義の双方に代わる明確な選択肢を作り出す。"
+
+ PQC_Collaborate_with_the_Colonial_Regime: "フランス植民地政権との協力を図る"
+ PQC_Collaborate_with_the_Colonial_Regime_desc: "フランスに敵対するのではなく、植民地政権との協力を模索する。フランスと協力することで、武器、物資、訓練へのアクセスを得ることが可能となる。この実利的なアプローチにより、植民地当局との協力関係を維持しつつ勢力を拡大し、一時的にフランスの存在を受け入れることになったとしても、自らの力を蓄えることができる。"
+
+ PQC_Colonizing_Phu_Quoc: "フーコック島の植民地化"
+ PQC_Colonizing_Phu_Quoc_desc: "フーコック島は大部分が未開発だが、大きなポテンシャルを秘めている。我々は島の植民地化と開発に着手し、インフラや産業施設の建設を進める。これにより、フーコック島を難民キャンプから、軍民を支えることのできる本格的な活動拠点へと変貌させるのだ。"
+
+ PQC_Expand_the_Cay_Duong_Refugee_Camp: "カズオン難民キャンプの拡張"
+ PQC_Expand_the_Cay_Duong_Refugee_Camp_desc: "カズオン難民キャンプは、本土から逃れてきたベトナム人難民の中心地となっている。このキャンプを大規模に拡張し、増加する人口に対応するための住宅や施設をさらに整備する。この拡張は、ベトナム国民を支援するという我々の決意を示し、南ベトナムとの結びつきを強めるものとなる。"
+
+ PQC_Abandon_Phu_Qouc: "フーコック島を放棄する"
+ PQC_Abandon_Phu_Qouc_desc: "慎重な検討の結果、フーコック島でのプレゼンス維持はもはや持続可能ではないとの結論に達した。富台軍（Phu Dai Army）は台湾へと送還され、そこで中華民国海兵隊に再統合されることになる。島を放棄して南ベトナムに統治権を返還し、我々の島嶼部ナショナリズムの試みは幕を閉じる。"
+
+ PQC_Contact_Kuomintang_Leadership: "国民党指導部との接触"
+ PQC_Contact_Kuomintang_Leadership_desc: "我々は台湾の国民党指導部と直接接触を図る。中国国民党政府と歩調を合わせることで、支援、訓練、装備を受け取ることが可能となる。この繋がりにより、海外の国民党軍のための訓練基地を設立することも可能となり、我々の大義と台湾の利益の双方に資する戦略的パートナーシップを構築できる。"
+
+ PQC_Establish_the_Oversea_National_Revolution_Army_Training_Base: "海外国民革命軍訓練基地の設立"
+ PQC_Establish_the_Oversea_National_Revolution_Army_Training_Base_desc: "国民党の支援を受け、我々は海外国民革命軍のための主要な訓練基地を設立する。この施設では、台湾から提供された装備と顧問を用いて、ベトナムの民族主義者たちに近代的な軍事戦術を訓練する。この基地は、本土における共産主義勢力および植民地勢力との将来の作戦に向けて軍隊を準備するための拠点として機能する。"
+
+ PQC_Claim_Phu_Quoc_for_the_Republic: "共和国のためにフーコック島を領有せよ！"
+ PQC_Claim_Phu_Quoc_for_the_Republic_desc: "我々はフーコック島を中華民国の領土として正式に領有を宣言し、南ベトナムの領有権主張を排除する。この大胆な一手により、我が島は国民党中国の庇護下にある主権領土となり、東南アジアにおける恒久的な作戦拠点が生み出され、反共の大義に対する我々の揺るぎない決意が示されることとなる。"
+
+ PQC_Lobby_for_American_Support: "アメリカの支援に向けたロビー活動"
+ PQC_Lobby_for_American_Support_desc: "アメリカ合衆国は冷戦における主要なプレイヤーであり、その支援は我々のおおもとの大義にとって不可欠である。我々はアメリカの官僚や政治家に働きかけ、フランス植民地主義とベトナム共産主義の双方に代わる民主的な選択肢として自らをアピールする。米国からの承認と支援は我が政府の正当性を高め、アメリカからの援助と装備へのアクセスをもたらすだろう。"
+
+ PQC_Declare_a_Rival_Vietnamese_Government: "対抗ベトナム政府の樹立宣言"
+ PQC_Declare_a_Rival_Vietnamese_Government_desc: "我々は自らを対抗ベトナム政府として正式に宣言し、ベトナム全土に対する主権を主張する。この宣言は、フランスの支援を受けた南ベトナム政府と、共産主義の北ベトナム政権の双方に挑むものである。我々の正当性を主張することで、ベトナム国民に第三の選択肢を提示し、ベトナム・ナショナリズムの真の代表としての地位を確立する。"
+
+ PQC_The_Forward_Base_to_Mainland_Liberation: "本土解放の前線基地"
+ PQC_The_Forward_Base_to_Mainland_Liberation_desc: "フーコック島は、ベトナム本土を解放するための前線基地として機能する。我々は軍事作戦の準備を進め、兵器や装備を備蓄し、水陸両用作戦に向けて部隊の訓練を行う。島の戦略的な地理的条件は、共産主義の北部および植民地主義の南部に対する作戦の足がかりとして理想的である。"
+
+ PQC_Further_Militarize_the_Island: "島のさらなる要塞化"
+ PQC_Further_Militarize_the_Island_desc: "我々はフーコック島における軍事インフラを大幅に拡張し、海軍作戦用のドックや早期警戒用のレーダー基地を建設する。この要塞化により、島は自衛能力を持ち、攻勢作戦を発動できる要塞へと変貌を遂げる。この島は、ベトナムの独立闘争における重要な戦略的資産となる。"
+
+ # === South Vietnam - 1950s ===
+
+ VIE_Beg_for_Econ_Self_Determination: "経済的自決を懇願する"
+ VIE_Beg_for_Econ_Self_Determination_desc: "ベトナムは経済的に自治されねばならず、フランスは我々を従属国ではなく対等なパートナーとして認めるべきである。そうすれば、我々はより多くの成果を上げ、我々に適した偉大な経済システムを築き上げることができる。"
+
+ VIE_Auction_off_Imperial_Treasures: "帝国の財宝を競売に付す"
+ VIE_Auction_off_Imperial_Treasures_desc: "過ぎ去った時代の富は、今なお我々の役に立ちうる。かつての皇帝たちに仕えた王室の財宝は、国際市場において依然として高値で取引される可能性があり、その資金を急成長する国家産業の育成に注ぎ込むことができる。"
+
+ VIE_Electrify_Rural_Nam_Phan: "南藩（ナム・ファン）の電化"
+ VIE_Electrify_Rural_Nam_Phan_desc: "南藩の農村地域は、何世紀にもわたって後進的かつ旧態依然としており、現在もその大部分が変わっていない。したがって、電化はこの地域のさらなる工業化と投資の基礎となるのだ。"
+
+ VIE_Limited_Industrial_Expansion: "限定的な産業拡張"
+ VIE_Limited_Industrial_Expansion_desc: "慎重な拡張こそが着実な成長の鍵である。不安定なキャッシュフローに頼る国家においては、成長の速度を制限せねばならない。それは舵取りにおける堅実な手腕を意味し、自然発生的に訪れる新たな機会をもたらすだろう。"
+
+ VIE_Form_3_Ministries: "三省（スリー・ミニストries）の形成"
+ VIE_Form_3_Ministries_desc: "成長を維持するためには、あらゆる可能性のある情報源から資金を獲得することに目を向けねばならない。これは、事業を拡大し我が国の新たな収入源を稼働させるために、フランスの銀行から融資を受けることを意味するかもしれない。"
+
+ VIE_Expand_Local_College_Technique: "地元の工業専門学校の拡充"
+ VIE_Expand_Local_College_Technique_desc: "投資に対して確実に見返りをもたらすものが一つだけある。それは教育である。我が国の社会に、技術専門家からなる新たなグループを創出するための資金を割り当てねばならない。我が国の経済を現代化するための機会を持つ世代が必要なのだ。多くの国が発展する理由は、イノベーションに由来している。社会の中で高度な教育を受けた新たな階層を育み始めれば、ベトナムはイノベーションのハブとなるだろう。"
+
+ VIE_Invite_French_Investors: "フランス人投資家の招致"
+ VIE_Invite_French_Investors_desc: "街頭の騒乱を理由に我が国から撤退したフランス企業は我が国の経済に大打撃を与えたが、統制が回復した今、彼らを呼び戻すことができる。彼らの助力により、我が国の産業は確実に成長し続けることとなる。"
+
+ VIE_Import_IBM_Computers: "IBMからコンピュータを輸入する"
+ VIE_Import_IBM_Computers_desc: "IBMの口達者なセールスマンは何事にも解決策を持っている。どうやらコンピュータを使えば、大抵の難題が解決できるようだ。もっともチェスでは勝てないだろうが、もしかすると治安維持システムの監視には役立つかもしれない。安価な価格で、パンチカードを用いて治安維持の成功を監視し、物流システムを追跡するコンピュータシステムを利用できると言われている。ペンタゴンさえもこれらのコンピュータを使用しており、我々が遅れを取るわけにはいかない。ベトナムはサイバー時代に突入するのだ！"
+
+ VIE_Establish_HoaXa_Vietnam: "和夏越南（ホア・シャ・ヴィエトナム）の設立"
+ VIE_Establish_HoaXa_Vietnam_desc: "この国の鉄道網は戦争による深刻な被害を被っており、我が国の産業を支える輸送力を欠いている。我々は路線を修復し、国家の生命線である大動脈を再び繋ぎ合わせる手助けをしてくれる企業に委託せねばならない。"
+
+ VIE_TongTruong_TaiChinh_KinhTe: "総長、財政、経済（Tong-Truong, Tai-Chinh, & Kinh-Te）"
+ VIE_TongTruong_TaiChinh_KinhTe_desc: "フランスは我が国へのさらなる経済援助に前向きであり、利用可能な融資枠が提供されることとなった。これらを有効に活用するため、我々は適切な環境を整え、産業界がその影響に備えられるようにしなければならない。"
+
+ VIE_TongTruong_CanhNong: "尊崇と農政"
+ VIE_TongTruong_CanhNong_desc: "サイゴンはあらゆる種類の軽工業および重工業の一大中心地であると同時に、周囲を農地に囲まれた都市でもある。我々はこの地理的条件を自らに有利に利用することができる。商業的農業は、経済的繁栄に向けた緩やかな歩みにおいて重要な役割を担うべきであり、サイゴンの農地はその決意の要となる。"
+
+ VIE_TongTruong_CongChanh_GiaoThong: "尊崇、公共事業および交通網"
+ VIE_TongTruong_CongChanh_GiaoThong_desc: "鉄道が甚大な被害を受けたのと同様に、道路の状況も芳しくない。主要な幹線道路を除けば、多くの道路が依然として未舗装のままである。そのため、我々は道路の損壊箇所の復修や、交通量の多い区間の舗装といったイニシアチブを主導する必要がある。"
+
+ VIE_Introduce_Dong_Currency: "ドン通貨の導入"
+ VIE_Introduce_Dong_Currency_desc: "ついに我々は長年の伝統から脱却し、使用する通貨を通じて経済的独立を果たす時が来た。流通する新紙幣であるベトナム・ドンは、強固な銀行システムと政府の強い決意に裏付けられることとなる。"
+
+ VIE_SmallScale_Agri_Reforms: "小規模農業改革"
+ VIE_SmallScale_Agri_Reforms_desc: "中部高地や国内の大部分の地域において、農業共同体は生活の基盤となっている。その作物の収穫量を向上させるには慎重な手腕が求められる。あまりに急激な改革は農民やその家族を疲弊させかねないため、我々は慎重に成長を追求しなければならない。"
+
+ VIE_Widen_Thienly_Highway_Roads: "天理・国道網の拡幅"
+ VIE_Widen_Thienly_Highway_Roads_desc: "国内の中央幹線道路は、長年にわたりトラックや乗用車、自転車にとって最も信頼できる交通路であった。これは国家に大いに貢献してきたものであり、より多くの物資や産業を円滑に輸送できるよう、改良と拡幅を進めるべきである。"
+
+ VIE_Mimic_Northerns_Economic_Reforms: "北部経済改革の模倣"
+ VIE_Mimic_Northerns_Economic_Reforms_desc: "経済を改善するにあたっては、他者の動向に目を向ける必要がある。北部において、我々は産業の効率化に資する多くの手法を戦略に取り入れてきた実績がある。"
+
+ VIE_Open_IBM_Service_Office: "サイゴンIBMサービスオフィスの開設"
+ VIE_Open_IBM_Service_Office_decs: "数年前より、米国のコンピューター大手IBMはベトナムへの事業拡大を模索している。多数の軍事作戦を抱える中、彼らは自社の製品が支援になると考えている。現在の混迷を極める統合参謀本部の状況を鑑みれば、彼らの見立ては正しいかもしれない。本拠地を設立することで、IBMとの迅速な連絡や発注が可能となる。あるいは、大量購入による割引を受けられるかもしれない。"
+
+ VIE_Further_Inveset_in_Saigon: "サイゴンへの追加投資"
+ VIE_Further_Inveset_in_Saigon_desc: "サイゴンは雑然としながらも自由な活気に満ちている。我が国の真珠であり、勃興する産業の中心地であるこの都市に投資するための手段と資本は揃っている。地域内のいかなる都市にも匹敵し得る首都へと変貌させるため、民間産業を強化し、インフラを整備しなければならない。"
+
+ VIE_Permit_American_Investments: "アメリカ資本の受け入れ"
+ VIE_Permit_American_Investments_desc: "世界中の資本主義国家が羨望の眼差しを向けるアメリカ市場の栄光はまさに圧倒的であり、今や我々はその一端を手にすることになる。アメリカ企業は我が国を新たなパートナーとして認め、進出への関心を表明している。"
+
+ VIE_Import_American_Tech: "アメリカ技術の輸入"
+ VIE_Import_American_Tech_desc: "終戦以来、産業分野におけるアメリカの技術的進歩は目覚ましい飛躍を遂げた。我々はこれら諸産業との結びつきを強め、願わくばこれらの新技術のライセンスを取得しなければならない。"
+
+ VIE_Expand_Rubber_Line: "ゴム生産ラインの拡充"
+ VIE_Expand_Rubber_Line_desc: "ゴムはベトナムが管理する最も重要な輸出品目であり、領域の拡大と成長の模索を通じてこの優位性を最大限に活かさなければならない。新たなゴム加工工場の建設を確実に遂行することは、より多くの収入と貿易をもたらすという目標において極めて重要である。"
+
+ VIE_Invest_CEE_Operations: "CEEの事業に対する追加投資"
+ VIE_Invest_CEE_Operations_desc: "近年、CEE（サイゴン水道電力会社）の設備が陳腐化していることが明らかになっており、今や追加投資と近代化が急務となっている。我々はこれを発令する。"
+
+ VIE_Repair_DaLatThapCham_Railway: "ダラット～塔占鉄道の修復"
+ VIE_Repair_DaLatThapCham_Railway_desc: "ダラット・タップチャム鉄道は南部における数少ない鉄道大動脈の一つであり、現状では絶え間ない保守が必要である。新たな投資と技術的改良により、この鉄道は産業基盤という身体におけるもう一つの不可欠な血管となり得る。"
+
+ VIE_Protect_French_Plantation_Owners: "フランス人プランテーション経営者の保護"
+ VIE_Protect_French_Plantation_Owners_desc: "ベトナム人の農民、幼い子供たち、そして高齢の男たちによって長年維持・労働が行われてきたかつてのフランス人プランテーションは、今や我々に仕えなければならない。土地を分割して小規模農家やより多くの家族に利用させることを望む声は多いが、食料の重要な産業供給源であるため、我々はこの保有地を保護しなければならない。"
+
+ VIE_Expand_Saigon_Radio: "サイゴン・ラジオの拡充"
+ VIE_Expand_Saigon_Radio_desc: "余剰資金と追加投資により、老朽化したサイゴン・ラジオは、保大帝の方針を広めるための強力な放送ツールとなり、同時に国民の心に有益な情報を届けるものとなるだろう！"
+
+ VIE_Repair_SaigonMytho_Railway: "サイゴン～美托鉄道の修復"
+ VIE_Repair_SaigonMytho_Railway_desc: "サイゴン・ミトー鉄道は、産業界が労働の成果を輸送するための重要かつ旧式化しつつある手段となりつつある。政府は、我々に一層寄与するよう鉄道網の改良や拡充に一定の資本を投じるべきであると認識した。"
+
+ VIE_Export_Rubber_Natural_Resources: "ゴムおよび天然資源の輸出"
+ VIE_Export_Rubber_Natural_Resources_desc: "新たな能力の獲得により、ゴムの生産と輸出を増加させることが可能となった。また、その他の資源においても他国に追いつきつつあり、より大規模な貿易港や貿易法制を開設する余裕が生まれている。"
+
+ VIE_National_Tourism_Office: "国家観光局の設立"
+
+ VIE_Establish_DacPhu_DanTien_Cuoc_Commission_Econ: "「得富民田局」委員会の設立"
+ VIE_Establish_DacPhu_DanTien_Cuoc_Commission_Econ_desc: "経済発展を監督し産業計画を調整するため、「得富民田局」委員会が設立される。この委員会は、恭的親王の経済ビジョンと現実的な開発目標を統合し、経済政策が国民と国家の戦略的利益の双方に資するように尽力する。"
+
+ VIE_CD_Auction_off_Imperial_Treasures: "帝国の財宝を競売に付す"
+ VIE_CD_Electrify_Rural_Nam_Phan: "南藩（ナム・ファン）の電化"
+ VIE_CD_Electrify_Rural_Nam_Phan_desc: "南藩の農村地域は、何世紀にもわたって後進的かつ旧態依然としており、現在もその大部分が変わっていない。したがって、電化はこの地域のさらなる工業化と投資の基礎となるのだ。"
+
+ VIE_CD_Limited_Industrial_Expansion: "限定的な産業拡張"
+ VIE_CD_Limited_Industrial_Expansion_desc: "慎重な拡張こそが着実な成長の鍵である。不安定なキャッシュフローに頼る国家においては、成長の速度を制限せねばならない。それは舵取りにおける堅実な手腕を意味し、自然発生的に訪れる新たな機会をもたらすだろう。"
+
+ VIE_CD_Form_3_Ministries: "三省（スリー・ミニストries）の形成"
+ VIE_CD_Form_3_Ministries_desc: "成長を維持するためには、あらゆる可能性のある情報源から資金を獲得することに目を向けねばならない。これは、事業を拡大し我が国の新たな収入源を稼働させるために、フランスの銀行から融資を受けることを意味するかもしれない。"
+
+ VIE_CD_Expand_Local_College_Technique: "地元の工業専門学校の拡充"
+ VIE_CD_Expand_Local_College_Technique_desc: "投資に対して確実に見返りをもたらすものが一つだけある。それは教育である。我が国の社会に、技術専門家からなる新たなグループを創出するための資金を割り当てねばならない。我が国の経済を現代化するための機会を持つ世代が必要なのだ。多くの国が発展する理由は、イノベーションに由来している。社会の中で高度な教育を受けた新たな階層を育み始めれば、ベトナムはイノベーションのハブとなるだろう。"
+
+ VIE_CD_Invite_French_Investors: "フランス人投資家の招致"
+ VIE_CD_Invite_French_Investors_desc: "街頭の騒乱を理由に我が国から撤退したフランス企業は我が国の経済に大打撃を与えたが、統制が回復した今、彼らを呼び戻すことができる。彼らの助力により、我が国の産業は確実に成長し続けることとなる。"
+
+ VIE_CD_Import_IBM_Computers: "IBMからコンピュータを輸入する"
+ VIE_CD_Import_IBM_Computers_desc: "IBMの口達者なセールスマンは何事にも解決策を持っている。どうやらコンピュータを使えば、大抵の難題が解決できるようだ。もっともチェスでは勝てないだろうが、もしかすると治安維持システムの監視には役立つかもしれない。安価な価格で、パンチカードを用いて治安維持の成功を監視し、物流システムを追跡するコンピュータシステムを利用できると言われている。ペンタゴンさえもこれらのコンピュータを使用しており、我々が遅れを取るわけにはいかない。ベトナムはサイバー時代に突入するのだ！"
+
+ VIE_CD_Establish_HoaXa_Vietnam: "和夏越南（ホア・シャ・ヴィエトナム）の設立"
+ VIE_CD_Establish_HoaXa_Vietnam_desc: "この国の鉄道網は戦争による深刻な被害を被っており、我が国の産業を支える輸送力を欠いている。我々は路線を修復し、国家の生命線である大動脈を再び繋ぎ合わせる手助けをしてくれる企業に委託せねばならない。"
+
+ VIE_CD_TongTruong_TaiChinh_KinhTe: "総長、財政、経済（Tong-Truong, Tai-Chinh, & Kinh-Te）"
+ VIE_CD_TongTruong_TaiChinh_KinhTe_desc: "フランスは我が国へのさらなる経済援助に前向きであり、利用可能な融資枠が提供されることとなった。これらを有効に活用するため、我々は適切な環境を整え、産業界がその影響に備えられるようにしなければならない。"
+
+ VIE_CD_TongTruong_CanhNong: "尊崇と農政"
+ VIE_CD_TongTruong_CanhNong_desc: "サイゴンはあらゆる種類の軽工業および重工業の一大中心地であると同時に、周囲を農地に囲まれた都市でもある。我々はこの地理的条件を自らに有利に利用することができる。商業的農業は、経済的繁栄に向けた緩やかな歩みにおいて重要な役割を担うべきであり、サイゴンの農地はその決意の要となる。"
+
+ VIE_CD_TongTruong_CongChanh_GiaoThong: "尊崇、公共事業および交通網"
+ VIE_CD_TongTruong_CongChanh_GiaoThong_desc: "鉄道が甚大な被害を受けたのと同様に、道路の状況も芳しくない。主要な幹線道路を除けば、多くの道路が依然として未舗装のままである。そのため、我々は道路の損壊箇所の復修や、交通量の多い区間の舗装といったイニシアチブを主導する必要がある。"
+
+ VIE_CD_Introduce_Dong_Currency: "ドン通貨の導入"
+ VIE_CD_Introduce_Dong_Currency_desc: "ついに我々は長年の伝統から脱却し、使用する通貨を通じて経済的独立を果たす時が来た。流通する新紙幣であるベトナム・ドンは、強固な銀行システムと政府の強い決意に裏付けられることとなる。"
+
+ VIE_CD_SmallScale_Agri_Reforms: "小規模農業改革"
+ VIE_CD_SmallScale_Agri_Reforms_desc: "中部高地や国内の大部分の地域において、農業共同体は生活の基盤となっている。その作物の収穫量を向上させるには慎重な手腕が求められる。あまりに急激な改革は農民やその家族を疲弊させかねないため、我々は慎重に成長を追求しなければならない。"
+
+ VIE_CD_Widen_Thienly_Highway_Roads: "天理・国道網の拡幅"
+ VIE_CD_Widen_Thienly_Highway_Roads_desc: "国内の中央幹線道路は、長年にわたりトラックや乗用車、自転車にとって最も信頼できる交通路であった。これは国家に大いに貢献してきたものであり、より多くの物資や産業を円滑に輸送できるよう、改良と拡幅を進めるべきである。"
+
+ VIE_CD_Mimic_Northerns_Economic_Reforms: "北部経済改革の模倣"
+ VIE_CD_Mimic_Northerns_Economic_Reforms_desc: "経済を改善するにあたっては、他者の動向に目を向ける必要がある。北部において、我々は産業の効率化に資する多くの手法を戦略に取り入れてきた実績がある。"
+
+ VIE_CD_Open_IBM_Service_Office: "サイゴンIBMサービスオフィスの開設"
+ VIE_CD_Open_IBM_Service_Office_decs: "数年前より、米国のコンピューター大手IBMはベトナムへの事業拡大を模索している。多数の軍事作戦を抱える中、彼らは自社の製品が支援になると考えている。現在の混迷を極める統合参謀本部の状況を鑑みれば、彼らの見立ては正しいかもしれない。本拠地を設立することで、IBMとの迅速な連絡や発注が可能となる。あるいは、大量購入による割引を受けられるかもしれない。"
+
+ VIE_CD_Further_Inveset_in_Saigon: "サイゴンへの追加投資"
+ VIE_CD_Further_Inveset_in_Saigon_desc: "サイゴンは雑然としながらも自由な活気に満ちている。我が国の真珠であり、勃興する産業の中心地であるこの都市に投資するための手段と資本は揃っている。地域内のいかなる都市にも匹敵し得る首都へと変貌させるため、民間産業を強化し、インフラを整備しなければならない。"
+
+ VIE_CD_Permit_American_Investments: "アメリカ資本の受け入れ"
+ VIE_CD_Permit_American_Investments_desc: "世界中の資本主義国家が羨望の眼差しを向けるアメリカ市場の栄光はまさに圧倒的であり、今や我々はその一端を手にすることになる。アメリカ企業は我が国を新たなパートナーとして認め、進出への関心を表明している。"
+
+ VIE_CD_Import_American_Tech: "アメリカ技術の輸入"
+ VIE_CD_Import_American_Tech_desc: "終戦以来、産業分野におけるアメリカの技術的進歩は目覚ましい飛躍を遂げた。我々はこれら諸産業との結びつきを強め、願わくばこれらの新技術のライセンスを取得しなければならない。"
+
+ VIE_CD_Expand_Rubber_Line: "ゴム生産ラインの拡充"
+ VIE_CD_Expand_Rubber_Line_desc: "ゴムはベトナムが管理する最も重要な輸出品目であり、領域の拡大と成長の模索を通じてこの優位性を最大限に活かさなければならない。新たなゴム加工工場の建設を確実に遂行することは、より多くの収入と貿易をもたらすという目標において極めて重要である。"
+
+ VIE_CD_Invest_CEE_Operations: "CEEの事業に対する追加投資"
+ VIE_CD_Invest_CEE_Operations_desc: "近年、CEE（サイゴン水道電力会社）の設備が陳腐化していることが明らかになっており、今や追加投資と近代化が急務となっている。我々はこれを発令する。"
+
+ VIE_CD_Repair_DaLatThapCham_Railway: "ダラット～塔占鉄道の修復"
+ VIE_CD_Repair_DaLatThapCham_Railway_desc: "ダラット・タップチャム鉄道は南部における数少ない鉄道大動脈の一つであり、現状では絶え間ない保守が必要である。新たな投資と技術的改良により、この鉄道は産業基盤という身体におけるもう一つの不可欠な血管となり得る。"
+
+ VIE_CD_Protect_French_Plantation_Owners: "フランス人プランテーション経営者の保護"
+ VIE_CD_Protect_French_Plantation_Owners_desc: "ベトナム人の農民、幼い子供たち、そして高齢の男たちによって長年維持・労働が行われてきたかつてのフランス人プランテーションは、今や我々に仕えなければならない。土地を分割して小規模農家やより多くの家族に利用させることを望む声は多いが、食料の重要な産業供給源であるため、我々はこの保有地を保護しなければならない。"
+
+ VIE_CD_Expand_Saigon_Radio: "サイゴン・ラジオの拡充"
+ VIE_CD_Expand_Saigon_Radio_desc: "余剰資金と追加投資により、老朽化したサイゴン・ラジオは、恭的親王の方針を広めるための強力な放送ツールとなり、同時に国民の心に有益な情報を届けるものとなるだろう！"
+
+ VIE_CD_Repair_SaigonMytho_Railway: "サイゴン～美托鉄道の修復"
+ VIE_CD_Repair_SaigonMytho_Railway_desc: "サイゴン・ミトー鉄道は、産業界が労働の成果を輸送するための重要かつ旧式化しつつある手段となりつつある。政府は、我々に一層寄与するよう鉄道網の改良や拡充に一定の資本を投じるべきであると認識した。"
+
+ VIE_CD_Export_Rubber_Natural_Resources: "ゴムおよび天然資源の輸出"
+ VIE_CD_Export_Rubber_Natural_Resources_desc: "新たな能力の獲得により、ゴムの生産と輸出を増加させることが可能となった。また、その他の資源においても他国に追いつきつつあり、より大規模な貿易港や貿易法制を開設する余裕が生まれている。"
+
+ VIE_CD_National_Tourism_Office: "国家観光局の設立"
+
+ VIE_Second_Elysee_Accords: "エリゼ協定第2条"
+ VIE_Western_Desk: "西洋デスク"
+ VIE_Western_Desk_desc: "西側の後ろ盾なしにこの世界で立ち回ることが困難であるのは悲しき現実である。帝国主義の時代は終焉を迎えたと言われているが、死に絶えたわけではなく、単に新たな姿へと変貌を遂げているに過ぎないようだ。我々は、西側列強を我が国の味方につけることができるよう、外交官たちを準備させなければならない。彼らの支援があれば、その工業力と外交的影響力を背負い、世界中に影響力を拡大することが可能となる。"
+
+ VIE_Establish_UK_USA_Diplomacy: "英米との外交関係の樹立"
+ VIE_Sign_Autonomous_Forex_Agreement: "自主的外国為替協定の締結"
+ VIE_Sign_Autonomous_Forex_Agreement_desc: "フランスとの協定により、通貨の取引と交換を開始するための協定を締結する道が開かれた。財政的自由に向けたさらなる一歩が確実なものとなり、ベトナムはついに植民地時代の根源から脱却し始めることができる。"
+
+ VIE_Pau_Treaty: "ポー条約"
+ VIE_Pau_Treaty_desc: "フランスとの交渉にあたる我が国の外交官たちは、財政的独立交渉における突破口を開くことに全力を注ぎ、フランス側の交渉相手がこの大義に同情的であることを突き止めた。我々は、何よりもまずベトナムの財政的自由が我々の手中にあることを確実にするため尽力する。"
+
+ VIE_Accept_Foreign_Affairs_Administrative_Duties: "新たな行政および外交任務の受諾"
+ VIE_Accept_Foreign_Affairs_Administrative_Duties_desc: "我々は自国の内政および世界各地における国家間の諸問題を自ら管理する展望に向けて十分な準備を整えており、今こそ外国および内政政策の舵取りを引き継ぐ時が来た。資源と政治的制約がそれを許す限り、我々は自らの道を切り開き始める。"
+
+ VIE_Matignon_Treaty: "マティニョン条約"
+ VIE_Matignon_Treaty_desc: "フランスはベトナムから完全に手を引くことを決定し、この地域からの全面的な撤退を告げる条約に署名する用意と意志を固めている。ついに、我々の独立が政府によって確実なものとなり、マティニョンでの会議がベトナムの完全な独立を公式なものにするだろう。自由が達成されたのだ！"
+
+ VIE_Attract_US_Support: "アメリカの支援を惹きつける"
+ VIE_Attract_US_Support_desc: "敵との戦いにおいて、我々の最大の同盟国はアメリカ政府である。我々政府の断固とした維持には、今や全面的協力が不可欠であり、アメリカの強大な資源は我々に必要な優位性をもたらしてくれるだろう。"
+
+ VIE_Greenlight_American_Intervention: "アメリカの介入を承認する"
+ VIE_Greenlight_American_Intervention_desc: "アメリカは単なる支援にとどまらず、我々の側として紛争に参戦する意向を表明した。彼らの軍事力と経済力があれば、我々は北部における敵を確実に打ち負かし、この苦難に満ちた紛争を終わらせることができるだろう。"
+
+ VIE_Asian_Desk: "アジア担当部署"
+ VIE_Asian_Desk_desc: "我々はアジア情勢において重要な役割を担っている。アジアで最大の国家というわけではないが、我々には紛争のバランスを容易に左右できる気概と決意がある。しかし、自らの関与の方法については慎重に選ばなければならない。すべての諸国の問題を解決しようとして、自らの力が分散しすぎてはならないのだ。"
+
+ VIE_Chinese_Civil_War: "国共内戦"
+ VIE_Chinese_Civil_War_desc: "我々の北方の隣国である中国では現在、国民党と共産党の間で内戦が起きている。この戦争でどちらが勝者となるか、様子を見ようではないか。"
+
+ VIE_Congratulate_KMT_Victory: "国民党の勝利を祝う"
+ VIE_Congratulate_KMT_Victory_desc: "あらゆる困難にもかかわらず、国民党は共産党との内戦に勝利を収めた。国民党の勝利を祝うとともに、共産党に対抗するための同盟を彼らと結ぶことすらできるかもしれない。"
+
+ VIE_Ignore_China: "これを無視する"
+ VIE_Ignore_China_desc: "内戦の勝者がどちらであろうと、中国は今後何年にもわたって我々にとっての脅威であり続けるだろう。中国の情勢を案じるよりも、我々は内政に集中するのが最善だ。"
+
+ VIE_Criticize_Mao_Success: "毛沢東の成功を非難する"
+ VIE_Criticize_Mao_Success_desc: "毛沢東と共産主義者たちが国共内戦に勝利した。西側の同盟国と共に毛沢東とその新政府を糾弾し、亡命中の国民党を支援する方法を模索しよう。"
+
+ VIE_Establish_ROC_Embassy: "サイゴンに中華民国大使館を設立する"
+ VIE_ROC_Army_Cooperation: "中華民国軍と協力する"
+ VIE_ROC_Material_Support: "物的支援を求める"
+ VIE_Refuse_Mao_Recognition: "毛沢東政権の承認を拒否する"
+ VIE_Malaysian_Insurgency: "マレーシアの反乱"
+ VIE_Recognize_MAL_FED: "[MAL.GetNameDef]を承認する"
+ VIE_Denounce_ChinPeng_Victory: "チン・ペンの勝利を非難する"
+ VIE_Denounce_ChinPeng_Victory_desc: "マレーにおけるチン・ペンの勝利は、我々の反共同盟国にとって壊滅的な打撃であり、この勝利を敵の励みにしてはならない。我々は彼の勝利を非難し、わが国を脅かす彼の同盟勢力を徹底的に打ち砕くことを目指す。"
+
+ VIE_Resettle_Malaysian_Refugees: "マレーシア難民の定住化"
+ VIE_Resettle_Malaysian_Refugees_desc: "チン・ペンの軍勢がマレーを席巻し、何千もの反共のマレー人家族が北方の我々の海岸へと追いやられてきた。我々は彼らをベトナム南部の諸州に入植させ、長年の戦争によって空洞化したコミュニティや労働力に彼らを加えさせる。彼らにとって、我々が直面している試練は決して見知らぬものではない。"
+
+ VIE_Recognize_SWK: "[SWK.GetNameDef]を承認する"
+ VIE_Recognize_SWK_desc: "サラワクがボルネオにおける独立国家として台頭した。我々はサラワクの主権を正式に承認し、外交関係を樹立して協力への道を開く。この承認は東南アジアにおける我々の立場を強化し、貿易や地域協力の機会を生み出すことだろう。"
+
+ VIE_Recognize_MAL: "[MAL.GetNameDef]を承認する"
+ VIE_Recognize_MAL_desc: "マレーシアは独立を達成し、主権国家としての地位を確立した。我々はマレーシアの独立を承認し、友好関係の構築を目指す。同じ東南アジアの諸国として、我々は地域の安定と経済発展において共通の利益を分かち合っている。"
+
+ VIE_Recognize_NBO: "[NBO.GetNameDef]を承認する"
+ VIE_Recognize_NBO_desc: "北ボルネオは独立を宣言し、独自の政府を樹立した。我々は北ボルネオの主権を承認し、外交ルートを開設して貿易関係を確立する。この承認により、この地域における我々の外交プレゼンスが拡大し、新たな協力の機会が生まれるだろう。"
+
+ VIE_Korean_War: "朝鮮戦争"
+ VIE_Korean_War_desc: "韓国は我々と同様の紛争に巻き込まれており、権力の空白が生み出され、共産主義の邪悪な勢力が新興の国家に牙を剥こうとしている。我々は何らかの形でこれを防がなければならないが、介入に割けるリソースはどれほどあるだろうか？もし韓国の崩壊を座視すれば、アジア全域でドミノ効果が発生し、我が国のような新しい共和国もマルクス主義の脅威によって消し去られてしまうかもしれない。"
+
+ VIE_Korea_Send_Advisory_Mission: "顧問団を派遣する"
+ VIE_Recognize_SK_Sovereignty: "大韓民国の主権を承認する"
+ VIE_Korean_Send_DaiHan_Expedition_Force: "大韓遠征軍を派遣する"
+ VIE_Korean_Intervention: "韓国への介入か？"
+ VIE_Korean_Intervention_desc: "共産主義者との戦いに挑む韓国兵士たちへの物資補給だけでは不十分である。我が国の国防行政は、中国およびその北朝鮮の傀儡たちに対する自由の防衛を確固たるものにするため、遠征軍の準備に全力を注いでいる。"
+
+ VIE_Accept_Rhee_Proposal: "李承晩の提案を受け入れる"
+ VIE_Accept_Rhee_Proposal_desc: "この地域における最も大きな動向を作り出している二人の人物、李承晩と蔣介石が、共産主義に立ち向かう政治協力の統一のもとにアジア諸国を団結させる運動において、我々に協力の手を差し伸べる用意があると伝えてきた。それは背を向けることのできない提案であり、我々の目標は一致しており、世界に対する義務が今まさに示されている。"
+
+ VIE_Ignore_Rhee_Proposal: "李承晩の提案を無視する"
+ VIE_Ignore_Rhee_Proposal_desc: "この地域における最も大きな動向を作り出している二人の人物、李承晩と蔣介石が、共産主義に立ち向かう政治協力の統一のもとにアジア諸国を団結させる運動において、我々に協力の手を差し伸べる用意があると伝えてきた。興味深いものではあるが、現在外国の機関と協力することは我が国の目標の範囲内ではない。実際、彼らの干渉は我々が望むように戦争を遂行する能力を損なうだけである。"
+
+ VIE_Congratulate_SK_Reunification: "大韓民国の再統一を祝う"
+ VIE_Denounce_Kim_Reunification: "キムによる朝鮮半島の再統一を非難する"
+ VIE_Recognize_Jeju_Republic: "済州島の共和国を承認する"
+ VIE_Recognize_Samoa_Republic: "サモアの共和国を承認する"
+ VIE_Demand_Japanese_Deport_CuongDe: "日本に対してク・デの追放を要求する"
+ VIE_Demand_Japanese_Deport_CuongDe_desc: "我が国の政府を弱体化させようとするク・デの動きを知るだけでも不愉快だが、日本政府が彼の企てを否認することを拒否したことは侮辱的である。政治的圧力を利用し、彼は自身が行ったことの責任を取るためにベトナムへ送還されるよう要求しなければならない。"
+
+ VIE_A_Change_in_Course: "方針の転換"
+ VIE_A_Change_in_Course_desc: "内政を充実させるためには、外に目を向けて近隣のアジアの兄弟たちがどのように国家を運営してきたかを学ばなければならない。我が国の意思決定におけるフランスの影響から脱却し、独自の道を切り開く必要がある。"
+
+ VIE_Look_up_to_Japan: "日本に倣う"
+ VIE_Look_up_to_Japan_desc: "安定した戦後政府を築き上げた日本人の歩みやその統治のあり方は、我が国の思考方式に影響を与えている。持続的な成功を確実にするため、彼らの指導により密接に従うことを検討すべき時が来ている。"
+
+ VIE_Promote_JAP_Tech_Exchanges: "技術交流を促進する"
+ VIE_Promote_PanAsianism: "パン・アジア主義の推進"
+ VIE_Promote_PanAsianism_desc: "我々のルーツは常にアジアの兄弟たちと混ざり合っており、世界が共通の目標を達成するためにようやく団結し始めている今こそ、世界的なコミュニティにおける肯定的な影響力として、我々が世界へと踏み出す時である。"
+
+ VIE_Allow_Japanese_Investments: "日本からの投資を許可する"
+ VIE_Allow_Japanese_Investments_desc: "日本からの投資を許可する"
+
+ VIE_Indochina_Desk: "インドシナ担当部"
+ VIE_Demand_PhuQuoc_Ownership: "フコック島の所有権を要求する"
+ VIE_Demand_PhuQuoc_Ownership_desc: "中国国民党は行き過ぎている。まずフコック島が自分たちのものだというポーズを取り、今や島内およびその周辺に武装した軍人たちが移動しているのが確認されている。これは我が政府が傍観し容認できる限度を遥かに超えている。国民党が抱く妄想を払拭するため、我々は強硬な声明を出さなければならない。"
+
+ VIE_PhuQuoc_Launch_Invasion: "侵攻を発動する"
+ VIE_PhuQuoc_Launch_Invasion_desc: "政治の時は過ぎ去った。国民党はすべての警告を無視した。我が軍は、我々のものを取り戻すために島への全面侵攻を開始する準備ができている。我々は自分たちの所有地を奪われるわけにはいかない。"
+
+ VIE_Beg_Pulo_Condore_Return: "プーコンドル島の返還を切望する"
+ VIE_Beg_Pulo_Condore_Return_desc: "フランス人がプー・コンドルと呼ぶコンダオ諸島は、南シナ海における彼らの流刑地としてほぼ一世紀にわたり機能してきた。植民地支配の章が閉じようとする今、我々はパリに対し、同諸島をベトナムの行政下に返還するよう求めた。それらが我々の領有であることに疑問の余地はほとんどない。フランスが同意するかどうかは別の問題であるが。"
+
+ VIE_Focus_on_Other_Matters: "他の問題への注力"
+ VIE_Focus_on_Other_Matters_desc: "フーコック島周辺における国民党軍の侵入に対する軍事行動は主要な懸念事項ではなく、より多くの時間と労力を他の問題に割く必要がある。境界問題については、その時が来たら対処する。"
+
+ VIE_Denounce_VietQuoc_Republic: "越国共和国を非難する"
+ VIE_Denounce_VietQuoc_Republic_desc: "フーコック島を占領したVNQDD（ベトナム国民党）派閥は、同地を独立共和国であると宣言し、「越国共和国」と称している。彼らは真のベトナムのナショナリズムを代表していると主張しているが、その島の小国家は領土を不法占拠する離脱派閥に過ぎない。我々の外務省は、サイゴン以外のいかなる自称ベトナム政府も正当性を持たないことを明確にする声明を発表する。"
+
+ VIE_Proclaim_Sole_Viet_State: "我々こそ唯一のベトナム国家であると宣言する"
+ VIE_Proclaim_Sole_Viet_State_desc: "越国共和国は解散を拒否し、ハノイの共産主義政権は全ベトナムを代弁すると主張している。我々は黙っているわけにはいかない。サイゴン政府こそがベトナム国民の唯一正当な国家であり、我々の外務省はこの立場をあらゆる利用可能な外交ルートを通じて強く主張する。"
+
+ VIE_Launch_Second_Invasion: "第二次侵攻の開始"
+ VIE_Launch_Second_Invasion_desc: "外交は何も生み出さなかった。越国共和国を内側から切り崩そうとした我々の努力は彼らを弱体化させたが、打ち負かすには至っていない。残された選択肢は一つ、我々が始めたことを完遂するためのフーコック島への第二次遠征である。あの島は我々のものとなるのだ。"
+
+ VIE_Focus_on_Other_Matters_Final: "フーコック島での失敗"
+ VIE_Focus_on_Other_Matters_Final_desc: "第二次侵攻は失敗に終わった。我が軍は断固たる越国側の抵抗に対して島を維持することができず、作戦を継続すればフーコック島の価値を遥かに上回る犠牲を払うことになる。我々は撤退し、この章に幕を下ろす。"
+
+ VIE_Sabatoge_VietQuoc_Gov: "越国政府の妨害"
+ VIE_Sabatoge_VietQuoc_Gov_desc: "越国共和国のフーコック島における支配は、VNQDDの後ろ盾に依存しているに過ぎない。我々の情報機関は、反対勢力の育成、補給線の圧迫、あるいは将校をその司令官に反旗を翻させるなどして、その亀裂を見つけ出す。大衆の基盤を持たない政府を崩壊させることは難しくない。"
+
+ VIE_Negotiate_Brevet_Lines: "仮協定境界線の交渉"
+ VIE_Negotiate_Brevet_Lines_desc: "中国国民党とベトナムの主張を隔てる海上境界線である仮協定境界線は、係争の種となってきた。国民党は、南シナ海におけるベトナムの島々の正当な所有者は自分たちであると示唆する動きを見せている。これに対処するため、我々は国境情勢を明確にするべくカンボジアとの交渉を行う必要がある。"
+
+ VIE_Regarding_French_Drawn_Borders: "フランスが引いた国境線に関して"
+ VIE_Regarding_French_Drawn_Borders_desc: "中国国民党との継続的な国境紛争において、我々はかつての植民地支配者によって書かれた古典的な国境線に頼り、場合によってはそれを再調整しなければならない。それは長きにわたり公正で確実なものであったが、今や我々はそれを手直しし、この哀れな小競り合いに終止符を打たねばならない。"
+
+ VIE_Accept_DeFacto_TranNinh: "現状の国境線の受容"
+ VIE_Accept_DeFacto_TranNinh_desc: "平和をもたらすための取り組みとして、我々はフランスが引き定めた国境線に同意することを選択した。我が国に対するKMT（国民党）の行動に対して十分な罰を与えられるとは感じられないものの、それらの国境線が適切に執行されれば、機能するだろう。"
+
+ VIE_Beg_Crown_Domain_French_Renouncement: "王室領に対する支援を撤回するようフランスに懇願する"
+ VIE_Beg_Crown_Domain_French_Renouncement_desc: "我が国のフランス人同盟国は、これまで王室が人々に持っている影響力を真っ向から非難も撤回もしなかったことにより、意図せずして我々に政治的頭痛の種をもたらしている。フランスはこのことに害を見出していないが、実際には王党派の信仰が強い地域において、我が政府に対する抵抗勢力を生み出しているのだ。"
+
+ VIE_Claim_TranNinh: "トランニン（Tran-Ninh）の領有権主張"
+ VIE_Claim_TranNinh_desc: "国境問題が宙に浮いている今、我々はベトナム人と自認する村人や人々で溢れ、ラオス人よりも我々とより強く結びついているトラン・ニン地域の領有を主張する機会をつかまなければならない。"
+
+ VIE_Announce_Victory_over_Communism: "共産主義に対する勝利の宣言"
+ VIE_Announce_Victory_over_Communism_desc: "我々の長い国家的な悪夢は過ぎ去り、共産主義者に対する勝利は完全なものとなった。ベトナムもはや赤色に染まった国家ではないという、待望の宣言を行う準備が整ったのだ！"
+
+ VIE_Accept_Geneva_Treaty: "ジュネーブ協定の受容"
+ VIE_Accept_Geneva_Treaty_desc: "北部における我々の極悪非道な敵は、我々と互角の激戦を繰り広げ、政治的同盟国は我々を追い詰めて、国を二分するジュネーブ協定の提示条件を受け入れるべきだと言っている。この考え方は心底憎むべきものであるが、我が国の勝利を保証できない形で戦争が進展したことは否定できない。我々は歯をくいしばってその条件を受け入れなければならない。"
+
+ VIE_Amalgamatize_VeBinh_Paramilitaries: "ベビン（Ve-Binh）民兵組織の統合"
+ VIE_Amalgamatize_VeBinh_Paramilitaries_desc: "紛争に勝利するために、我々はこれまでどちらの側にも加わることに興味を示していなかったパラ軍事セクターを徴募する必要がある。彼らの尽力は、我が政権に安定と正当性をもたらす助けとなるだろう。"
+
+ VIE_Recommision_WW_Native_Veterns: "第一次・第二次世界大戦の現地退役軍人の再召集"
+ VIE_Recommision_WW_Native_Veterns_desc: "我が国の戦闘効率は参謀本部が及ぶ範囲に過ぎない。戦争に勝利するためには、この世代の最も偉大な戦争を戦い抜いたベテラン指導者たちの協力を仰がなければならない。彼らの役務は、いかなる闘争においても我々の勝利を確実なものにするだろう。"
+
+ VIE_Recall_French_ProFrench_Native_Officers: "フランス軍および親仏の現地人将校の呼び戻し"
+ VIE_Recall_French_ProFrench_Native_Officers_desc: "新しい敵を打ち負かすためには、古い友人たちと手を結ばなければならない。いかなる敵に対する形勢も逆転させるため、国から追放されていたフランス軍およびその同盟者たちは帰還しなければならない。"
+
+ VIE_Organize_VoBi_Mil_Academies: "ヴォービ（Vo-Bi）現地陸軍士官学校の組織化"
+ VIE_Organize_VoBi_Mil_Academies_desc: "我が国の軍事の伝統は、抑圧者たちとの激しい衝突の中で生まれたものである。そのため、我々には国内最高峰の戦争の指導者たちがおり、彼らを利用して次世代の英雄や指揮官を訓練することができる。"
+
+ VIE_National_Army_Vietnam: "ベトナム国軍"
+ VIE_National_Army_Vietnam_desc: "我々が直面する闘争において、国家の団結の時が来た。この宣言といくつかの再編成により、ベトナム国軍は我々を栄光へと導くだろう。"
+
+ VIE_Organize_Vietnamese_BoQuocPhong: "国防省（Bo Quoc-Phong）の組織化"
+ VIE_Organize_Vietnamese_BoQuocPhong_desc: "地方における我々の取り組みにより、部隊の組織化と、採用してきた戦略の評価の必要性が生じた。将官たちからの新たな視点は、我々が必要とする答えを提供してくれるかもしれない。"
+
+ VIE_Form_JointStaffs: "統合参謀本部の結成"
+ VIE_Form_JointStaffs_desc: "ベトナム最高の頭脳を結集し、戦争の進路を決定する時が来た。我が政府には、この戦争を勝利で終わらせるための重要な決定を下す統合参謀本部が必要である。"
+
+ VIE_Organize_National_Mobilization: "国家総動員の組織化"
+ VIE_Organize_National_Mobilization_desc: "来るべき戦いに向けて戦力を組織し、拡大する時が来た。我々は新たな能力の力で敵を粉砕するため、動員のホルンを鳴らさなければならない。"
+
+ VIE_Incorporate_Religious_Sects_BinhXuyen_Forces: "宗教セクターおよびビン・ズエン（Binh-Xuyen）勢力の編入"
+ VIE_Incorporate_Religious_Sects_BinhXuyen_Forces_desc: "南部における正当性を得るために、我々は完全に共感しているわけではない勢力とも協力しなければならない。メコンデルタの宗教セクターやビン・ズエンの犯罪シンジケートは長年にわたり我々の悩みの種であったが、彼らに我々と協力するよう「納得」させることができれば、強力な同盟国を得ることになる。"
+
+ VIE_Deal_Leroys_Ambitions: "ルロワ（Leroy）の野望への対処"
+ VIE_Deal_Leroys_Ambitions_desc: "選択肢を検討する時が来た。ルロワを巡る状況は行き詰まっており、何をすべきかについての決定を下すための別の機会は二度と得られないかもしれない。"
+
+ VIE_Rescue_PhatDiem_Catholic_Militias: "ファットディエム（Phat-Diem）カトリック民兵の救出"
+ VIE_Rescue_PhatDiem_Catholic_Militias_desc: "サイゴン市内およびその周辺のカトリック民兵は、現地の部隊への対応に苦慮している。彼らを支援することは同地域の仏教徒人口との間に問題を引き起こすが、この地域の支配権を維持するために甘受しなければならないトレードオフである。"
+
+ VIE_Expand_QuanCu_Foundries: "クアンクー（Quan-cu）鋳造所の拡張"
+ VIE_Expand_QuanCu_Foundries_desc: "サイゴンで平和が達成された今、我々は経済的基盤の構築に取り掛かることができる。クアンクーの鋳造所は、我が国の軍事産業基盤を再活性化し、敵に対する優位性をもたらす上で重要となるだろう。"
+
+ VIE_Contact_PhuDai_Army: "フー・ダイ軍との接触"
+ VIE_Contact_PhuDai_Army_desc: "我々は北東の重要な同盟候補との接触を手配した。フーコック島には我が政府に同情的な軍閥や元官僚が居住しており、同島の制圧に向けた計画が進められている。"
+
+ VIE_Contact_DaiViet_War_Bases: "大越の軍事基地への接触"
+ VIE_Contact_DaiViet_War_Bases_desc: "大越党およびフン・ヴィエットやヴィエット・シン・ドアンといったその paramilitary（武装組織）が、グエンフエおよびチャウドックの以下の基地において組織化および拡大を図っていることが判明した。国家防衛努力のため、彼らの資産や基地を早急に押収することが最優先事項である。"
+
+ VIE_Organize_Recon_Armored_Battalions: "偵察機甲大隊の組織化"
+ VIE_Organize_Recon_Armored_Battalions_desc: "より優良で殺傷力の高い兵器への投資はこの闘争において極めて重要である。偵察部隊を武装させるため、より重装備の機材を搬入する方法を見つけ出さなければならない。"
+
+ VIE_Section_Marine: "海軍部門"
+ VIE_Section_Marine_desc: "長い海岸線と数多くの海上貿易路を持つ我が若い国家には、領海と生命線であるシーレーンを守るための専任海軍が切実に必要である。この開発は、国の主権を守り、新興の地域的脅威に対抗する上で海上セキュリティの重要性が高まることに対する、自然な対応であった。\n\n国家陸軍海軍部門の創設は、我が国の軍事史における重大なマイルストーンとなり、ベトナムが陸上だけでなく海上においても手強い存在感を放つことを確実にするものである。フランスの支援による最新鋭の艦艇、哨戒艇、沿岸防衛装備を備え、東南アジアの激動の海において名高い勢力となることが我が国の目標である。"
+
+ VIE_Establish_DINA_Units: "DINA部隊の設立"
+ VIE_Establish_DINA_Units_desc: "フランス海軍突撃隊（DINA）が精鋭の機械化海軍部隊として設立される。これらの特殊部隊は海軍の能力と機械化歩兵を組み合わせ、手強い水陸両用強襲部隊を作り上げる。DINA部隊には最新のフランス製装備が配備され、複雑な沿岸作戦に向けた訓練を受ける。"
+
+ VIE_Form_Infanterie_Marine: "海兵隊の編成"
+ VIE_Form_Infanterie_Marine_desc: "海兵隊師団はアジアにおける軍事作戦の背骨であり、我々もそれに倣うべきである。要員の訓練と初期訓練用資材の調達は、独特な形態の戦争への備えに適している。"
+
+ VIE_Form_NhaTrang_Training_Center: "ニャチャン海軍士官学校の設立"
+ VIE_Form_NhaTrang_Training_Center_desc: "ニャチャンは海軍士官訓練の中心地となる。この訓練施設は、成長する艦隊を指揮できる熟練した海軍士官を輩出する。同センターは、海軍戦術、艦艇運用、および海軍戦略に関する包括的な訓練を提供し、我が国の海軍に必要な指導力を確実なものにする。"
+
+ VIE_Expand_LienDoan_TuanGiang: "リエン・ドアン・トゥアン・ジャン（Lien-Doan Tuan-Giang）の拡張"
+ VIE_Expand_LienDoan_TuanGiang_desc: "海軍力を拡張するため、より多くの艦船を獲得しなければならない。フランスは我々が必要とする装備と能力を有しており、さらに獲得するための外交行動を進めなければならない。"
+
+ VIE_Recieve_French_Naval_Equipment: "フランス海軍装備の受領"
+ VIE_Recieve_French_Naval_Equipment_desc: "ジュネーブ会議が近づくにつれ、フランスは海軍資産の我が国への移譲を準備している。我々は艦艇、上陸用舟艇、海軍装備を含むフランスの海軍装備を受領する。この移譲により海軍力が大幅に強化され、沿岸防衛や水陸両用作戦に必要な手段がもたらされる。"
+
+ VIE_Section_Air: "空軍部門"
+ VIE_Section_Air_desc: "ベトナムの紛争は主に制空権によって決せられており、我々は過去に問題を抱えてきた。自国の航空戦力を設計・生産することは困難であるが、殺傷力が高く手強い空軍を作り上げるプロセスの開始へと踏み出すことができる。"
+
+ VIE_Vietnamized_Air_Officer_Corp: "空軍士官組織のベトナム化"
+ VIE_Vietnamized_Air_Officer_Corp_desc: "我々が開設した士官学校は成果を上げており、工場は新しい飛行機の生産の準備が整い、ついに飛行を開始することができる。最初の一歩の道のりは険しいが、決して失敗できない使命である。"
+
+ VIE_Recruit_TieuDoan_NhayDu: "第空挺大隊（Tieu-Doan Nhay-Du）の徴募"
+ VIE_Recruit_TieuDoan_NhayDu_desc: "戦争における空挺師団の運用は定着しており、新たな航空能力の獲得に伴い、中央高地での戦争遂行方法の重要な一部とする可能性を探求しなければならない。"
+
+ VIE_Expand_PhiTruong_QuanSu_NhaTrang: "ニャチャン軍事飛行場（Phi-Truong Quan-Su Nha-Trang）の拡張"
+ VIE_Expand_PhiTruong_QuanSu_NhaTrang_desc: "多くの旧フランス軍およびイギリス軍の飛行場が我々の手中にあるが、自前の飛行場も建設せねばならず、ニャチャン渓谷は作戦の発進と調整を行うのに最適な場所である。"
+
+ VIE_Mission_Militarie_Franccaise_Indochine: "フランス領インドシナ軍事ミッション"
+ VIE_Mission_Militarie_Franccaise_Indochine_desc: "フランスの同盟国は我が国の闘争への一層の支援に同意した。彼らの支援により、部隊を訓練する顧問団と武器の供給を獲得することができる。"
+
+ VIE_Coordinate_with_CEFEO: "CEFEO（フランス遠征隊）との連携"
+ VIE_Coordinate_with_CEFEO_desc: "田園地帯の統制を維持し続けるためには、他の外国の選択肢に目を向けなければならない。部隊を強化するための外人部隊を提供してもらうため、CEFEOに目を向けることができる。"
+
+ VIE_Request_Control_over_French_KhinhQuan: "フランス軍軽歩兵（Khinh-Quan）の統制権の要求"
+ VIE_Request_Control_over_French_KhinhQuan_desc: "フランスの統制下にある部隊は我が国の利益のために使われなければならない。この闘争において、獲得できるすべての部隊が必要なのだ。"
+
+ VIE_Organize_ComManDo_Units: "コマンドー部隊（Con-Man-Do）の組織化"
+ VIE_Organize_ComManDo_Units_desc: "国内の治安を確保するためには、依然として部隊を強化する必要がある。コマンドー師団の創設は、地域の安全保障を維持する助けとなる。"
+
+ VIE_Implement_French_Equipment_Tactics: "フランス製装備および戦車の配備"
+ VIE_Implement_French_Equipment_Tactics_desc: "フランスの同盟国は膨大な兵器と重装甲の大量供与に同意しており、これらの物資によってジャングルを障害物にしにくくすることができる。これらの兵器を用いて、前衛師団を致命的な戦争の道具へと変貌させることができる。"
+
+ VIE_Accept_American_Mil_Aid: "アメリカの軍事援助の受領"
+ VIE_Accept_American_Mil_Aid_desc: "アメリカはフランスと同様に我々の努力を支援してきたが、今やさらなる援助を獲得しなければならない。新しいアメリカ製兵器の導入、および我々のためにさらなる装備を生産するアメリカの製造力の活用は、作戦遂行能力における極めて重要なステップとなる。"
+
+ VIE_Implement_Trad_Tactics: "伝統的戦術の導入"
+ VIE_Implement_Trad_Tactics_desc: "古くからの戦術はしばしば現在の戦術ではないが、フランス人は戦場を理解していない。我々は太古の昔からこの地で戦っており、誰よりも土地やそれがどのように我々に有利に働くかを知り尽くしており、それを利用して敵を滅ぼす。"
+
+ VIE_Encourage_Homemade_Arms: "自製兵器の奨励"
+ VIE_Encourage_Homemade_Arms_desc: "この戦争は便宜の種から作られたものであり、人々は故郷を守る能力において創意工夫を凝らすことを余儀なくされてきた。田園地帯における敵の進軍を遅らせるため、こうした行動を奨励しなければならない。"
+
+ VIE_Expand_Territoire_Autonome_Battalions: "自治領大隊（Territoire Autonome）の拡張"
+ VIE_Expand_Territoire_Autonome_Battalions_desc: "田園地帯の治安を確保する最善策は、我が軍の戦力を強化することである。先住民族の土地では、多くの民兵や軍閥の勢力を我が大義に引き入れることができる。彼らの支援が田園地帯での勝利へと導く。"
+
+ VIE_Modernize_Tribal_Arsenals: "部族の兵器庫の近代化"
+ VIE_Modernize_Tribal_Arsenals_desc: "中央高地の部族の協力者たちは敵の努力を妨害しており、これは奨励されなければならない。彼らに武器を供給し、その努力をより致命的なものにすることができる。"
+
+ VIE_Encourage_Terror_Tactics: "テロ戦術の奨励"
+ VIE_Encourage_Terror_Tactics_desc: "この血なまぐさい紛争においては、火をもって火を制することが適切である。敵は残酷な行動に躊躇せず、我々もそうであってはならない。彼らが最も痛むところを打つ時であり、我々にはその有効性を弱める手段がある。"
+
+ VIE_Form_Muong_National_Army: "ムオン国民軍の編成"
+ VIE_Form_Muong_National_Army_desc: "地域に対する支配権を行示し、敵からの安全を確保するため、ムオン国民軍の編成に向けて人員と物資を準備した。"
+
+ VIE_Establish_Autonomous_Command_Staffs: "自治指揮幕僚の設立"
+ VIE_Establish_Autonomous_Command_Staffs_desc: "このような複雑な戦争には、自律的かつ弾力的な指揮構造が必要である。状況により適応させるため、指揮系統を拡張・再編成する。"
+
+ VIE_Modernize_Autonomous_Armies_Orgs: "自治軍組織の近代化"
+ VIE_Modernize_Autonomous_Armies_Orgs_desc: "自国の軍事力の進展に伴い、同盟関係にある軍閥に対しても同様のことを検討することは理にかなっている。彼らに最新の状態を維持するための武器や装備を提供することは、敵との戦いの助けとなる。"
+
+ VIE_Incorporate_Irregular_Units: "不正規部隊の編入"
+ VIE_Incorporate_Irregular_Units_desc: "戦争が長引くにつれ、田舎における部隊や各部族の非正規軍は力をつけてきた。今や戦争が激化する中、田舎からの敵の影響力を撃退するため、我々は再び彼らの力に頼らねばならない。"
+
+ VIE_Perfect_Guerrilla_War: "完璧なるゲリラ戦法"
+ VIE_Perfect_Guerrilla_War_desc: "敵はこれまでこれを用いてきたが、我々こそがそれを完璧なものに昇華させるのだ。集落からジャングルの奥地に至るまで戦場全体を掌握する方法を理解することは、母国での紛争に勝利する上で極めて重要であり、あえて我々に挑みかかろうとする国には計り知れない代償を払わせることになるだろう。"
+
+ VIE_Section_Air_Irregular: "空軍部門"
+ VIE_Section_Air_Irregular_desc: "ここで運用されているフランス製航空機は非常に高い成果を上げており、将来のパイロットを訓練するためにこれらを取得しなければならない。また、新世代の航空機部隊指揮官の育成を支援する顧問団も迎える必要がある。"
+
+ VIE_ReEstablish_VietKienQuocQuan_Mil: "「越建国軍」の再編"
+ VIE_ReEstablish_VietKienQuocQuan_Mil_desc: "宗教系民兵組織やビン・スエン派の武装勢力が我が国のかなりの部分および国軍を掌握しているため、我が軍は現在混乱状態にある。ベトミンとの戦いに向け、プロフェッショナルな国軍へと統合を進めよう。"
+
+ VIE_CD_Organize_VoBi_Mil_Academies: "ヴォービ（Vo-Bi）現地陸軍士官学校の組織化"
+ VIE_CD_Organize_VoBi_Mil_Academies_desc: "我が国の軍事の伝統は、抑圧者たちとの激しい衝突の中で生まれたものである。そのため、我々には国内最高峰の戦争の指導者たちがおり、彼らを利用して次世代の英雄や指揮官を訓練することができる。"
+
+ VIE_CD_National_Army_Vietnam: "ベトナム国軍"
+ VIE_CD_National_Army_Vietnam_desc: "我々が直面する闘争において、国家の団結の時が来た。この宣言といくつかの再編成により、ベトナム国軍は我々を栄光へと導くだろう。"
+
+ VIE_CD_Recommision_WW_Native_Veterns: "第一次・第二次世界大戦の現地退役軍人の再召集"
+ VIE_CD_Recommision_WW_Native_Veterns_desc: "我が国の戦闘効率は参謀本部が及ぶ範囲に過ぎない。戦争に勝利するためには、この世代の最も偉大な戦争を戦い抜いたベテラン指導者たちの協力を仰がなければならない。彼らの役務は、いかなる闘争においても我々の勝利を確実なものにするだろう。"
+
+ VIE_CD_Organize_Vietnamese_BoQuocPhong: "国防省（Bo Quoc-Phong）の組織化"
+ VIE_CD_Organize_Vietnamese_BoQuocPhong_desc: "地方における我々の取り組みにより、部隊の組織化と、採用してきた戦略の評価の必要性が生じた。将官たちからの新たな視点は、我々が必要とする答えを提供してくれるかもしれない。"
+
+ VIE_CD_Form_JointStaffs: "統合参謀本部の結成"
+ VIE_CD_Form_JointStaffs_desc: "ベトナム最高の頭脳を結集し、戦争の進路を決定する時が来た。我が政府には、この戦争を勝利で終わらせるための重要な決定を下す統合参謀本部が必要である。"
+
+ VIE_CD_Organize_National_Mobilization: "国家総動員の組織化"
+ VIE_CD_Organize_National_Mobilization_desc: "来るべき戦いに向けて戦力を組織し、拡大する時が来た。我々は新たな能力の力で敵を粉砕するため、動員のホルンを鳴らさなければならない。"
+
+ VIE_CD_Incorporate_Religious_Sects_BinhXuyen_Forces: "宗教セクターおよびビン・ズエン（Binh-Xuyen）勢力の編入"
+ VIE_CD_Incorporate_Religious_Sects_BinhXuyen_Forces_desc: "南部における正当性を得るために、我々は完全に共感しているわけではない勢力とも協力しなければならない。メコンデルタの宗教セクターやビン・ズエンの犯罪シンジケートは長年にわたり我々の悩みの種であったが、彼らに我々と協力するよう「納得」させることができれば、強力な同盟国を得ることになる。"
+
+ VIE_CD_Deal_Leroys_Ambitions: "ルロワ（Leroy）の野望への対処"
+ VIE_CD_Deal_Leroys_Ambitions_desc: "選択肢を検討する時が来た。ルロワを巡る状況は行き詰まっており、何をすべきかについての決定を下すための別の機会は二度と得られないかもしれない。"
+
+ VIE_CD_Rescue_PhatDiem_Catholic_Militias: "ファットディエム（Phat-Diem）カトリック民兵の救出"
+ VIE_CD_Rescue_PhatDiem_Catholic_Militias_desc: "サイゴン市内およびその周辺のカトリック民兵は、現地の部隊への対応に苦慮している。彼らを支援することは同地域の仏教徒人口との間に問題を引き起こすが、この地域の支配権を維持するために甘受しなければならないトレードオフである。"
+
+ VIE_CD_Expand_QuanCu_Foundries: "クアンクー（Quan-cu）鋳造所の拡張"
+ VIE_CD_Expand_QuanCu_Foundries_desc: "サイゴンで平和が達成された今、我々は経済的基盤の構築に取り掛かることができる。クアンクーの鋳造所は、我が国の軍事産業基盤を再活性化し、敵に対する優位性をもたらす上で重要となるだろう。"
+
+ VIE_CD_Contact_PhuDai_Army: "フー・ダイ軍との接触"
+ VIE_CD_Contact_PhuDai_Army_desc: "我々は北東の重要な同盟候補との接触を手配した。フーコック島には我が政府に同情的な軍閥や元官僚が居住しており、同島の制圧に向けた計画が進められている。"
+
+ VIE_CD_Contact_DaiViet_War_Bases: "大越の軍事基地への接触"
+ VIE_CD_Contact_DaiViet_War_Bases_desc: "大越党およびフン・ヴィエットやヴィエット・シン・ドアンといったその paramilitary（武装組織）が、グエンフエおよびチャウドックの以下の基地において組織化および拡大を図っていることが判明した。国家防衛努力のため、彼らの資産や基地を早急に押収することが最優先事項である。"
+
+ VIE_CD_Organize_Recon_Armored_Battalions: "偵察機甲大隊の組織化"
+ VIE_CD_Organize_Recon_Armored_Battalions_desc: "より優良で殺傷力の高い兵器への投資はこの闘争において極めて重要である。偵察部隊を武装させるため、より重装備の機材を搬入する方法を見つけ出さなければならない。"
+
+ VIE_CD_Section_Marine: "海軍部門"
+ VIE_CD_Section_Marine_desc: "長い海岸線と数多くの海上貿易路を持つ我が若い国家には、領海と生命線であるシーレーンを守るための専任海軍が切実に必要である。この開発は、国の主権を守り、新興の地域的脅威に対抗する上で海上セキュリティの重要性が高まることに対する、自然な対応であった。\n\n国家陸軍海軍部門の創設は、我が国の軍事史における重大なマイルストーンとなり、ベトナムが陸上だけでなく海上においても手強い存在感を放つことを確実にするものである。フランスの支援による最新鋭の艦艇、哨戒艇、沿岸防衛装備を備え、東南アジアの激動の海において名高い勢力となることが我が国の目標である。"
+
+ VIE_CD_Establish_DINA_Units: "DINA部隊の設立"
+ VIE_CD_Establish_DINA_Units_desc: "強襲海兵隊（DINA）が精鋭機械化海兵部隊として設立される。これらの専門部隊は海軍力と機械化歩兵を統合し、最新のフランス製装備を備え、複雑な沿岸作戦に特化した強力な水陸両用強攻部隊を作り上げる。"
+
+ VIE_CD_Form_Infanterie_Marine: "海兵隊の編成"
+ VIE_CD_Form_Infanterie_Marine_desc: "海兵隊師団はアジアにおける軍事作戦の背骨であり、我々もそれに倣うべきである。要員の訓練と初期訓練用資材の調達は、独特な形態の戦争への備えに適している。"
+
+ VIE_CD_Form_NhaTrang_Training_Center: "ニャチャン海軍士官学校の設立"
+ VIE_CD_Form_NhaTrang_Training_Center_desc: "ニャチャンは海軍士官教育の中心地となる。この施設では増大する艦隊を指揮しうる熟練した海軍士官を輩出し、海軍戦術、艦艇運用、海事戦略に関する包括的な訓練を提供することで、我が海軍に必要な指導力を確保する。"
+
+ VIE_CD_Expand_LienDoan_TuanGiang: "リエン・ドアン・トゥアン・ジャン（Lien-Doan Tuan-Giang）の拡張"
+ VIE_CD_Expand_LienDoan_TuanGiang_desc: "海軍力を拡張するため、より多くの艦船を獲得しなければならない。フランスは我々が必要とする装備と能力を有しており、さらに獲得するための外交行動を進めなければならない。"
+
+ VIE_CD_Recieve_French_Naval_Equipment: "フランス海軍装備の受領"
+ VIE_CD_Recieve_French_Naval_Equipment_desc: "ジュネーブ会議の接近に伴い、フランスは我々への海軍資産の移譲を準備している。艦艇、上陸用舟艇、海兵隊装備を含むフランス製海軍装備を受け取ることになる。この移譲により、我が国の沿岸防衛力と水陸両用作戦能力は飛躍的に向上するだろう。"
+
+ VIE_CD_Section_Air: "空軍部門"
+ VIE_CD_Section_Air_desc: "ベトナムの紛争は主に制空権によって決せられており、我々は過去に問題を抱えてきた。自国の航空戦力を設計・生産することは困難であるが、殺傷力が高く手強い空軍を作り上げるプロセスの開始へと踏み出すことができる。"
+
+ VIE_CD_Vietnamized_Air_Officer_Corp: "空軍士官組織のベトナム化"
+ VIE_CD_Vietnamized_Air_Officer_Corp_desc: "我々が開設した士官学校は成果を上げており、工場は新しい飛行機の生産の準備が整い、ついに飛行を開始することができる。最初の一歩の道のりは険しいが、決して失敗できない使命である。"
+
+ VIE_CD_Recruit_TieuDoan_NhayDu: "第空挺大隊（Tieu-Doan Nhay-Du）の徴募"
+ VIE_CD_Recruit_TieuDoan_NhayDu_desc: "戦争における空挺師団の運用は定着しており、新たな航空能力の獲得に伴い、中央高地での戦争遂行方法の重要な一部とする可能性を探求しなければならない。"
+
+ VIE_CD_Expand_PhiTruong_QuanSu_NhaTrang: "ニャチャン軍事飛行場（Phi-Truong Quan-Su Nha-Trang）の拡張"
+ VIE_CD_Expand_PhiTruong_QuanSu_NhaTrang_desc: "多くの旧フランス軍およびイギリス軍の飛行場が我々の手中にあるが、自前の飛行場も建設せねばならず、ニャチャン渓谷は作戦の発進と調整を行うのに最適な場所である。"
+
+ VIE_CD_Mission_Militarie_Franccaise_Indochine: "フランス領インドシナ軍事ミッション"
+ VIE_CD_Mission_Militarie_Franccaise_Indochine_desc: "フランスの同盟国は我が国の闘争への一層の支援に同意した。彼らの支援により、部隊を訓練する顧問団と武器の供給を獲得することができる。"
+
+ VIE_CD_Coordinate_with_CEFEO: "CEFEO（フランス遠征隊）との連携"
+ VIE_CD_Coordinate_with_CEFEO_desc: "田園地帯の統制を維持し続けるためには、他の外国の選択肢に目を向けなければならない。部隊を強化するための外人部隊を提供してもらうため、CEFEOに目を向けることができる。"
+
+ VIE_CD_Request_Control_over_French_KhinhQuan: "フランス軍管轄権の移譲を要求"
+ VIE_CD_Request_Control_over_French_KhinhQuan_desc: "フランスの統制下にある部隊は我が国の利益のために使われなければならない。この闘争において、獲得できるすべての部隊が必要なのだ。"
+
+ VIE_CD_Organize_ComManDo_Units: "コマンドー部隊（Con-Man-Do）の組織化"
+ VIE_CD_Organize_ComManDo_Units_desc: "国内の治安を確保するためには、依然として部隊を強化する必要がある。コマンドー師団の創設は、地域の安全保障を維持する助けとなる。"
+
+ VIE_CD_Implement_French_Equipment_Tactics: "フランス製装備および戦車の配備"
+ VIE_CD_Implement_French_Equipment_Tactics_desc: "フランスの同盟国は膨大な兵器と重装甲の大量供与に同意しており、これらの物資によってジャングルを障害物にしにくくすることができる。これらの兵器を用いて、前衛師団を致命的な戦争の道具へと変貌させることができる。"
+
+ VIE_CD_Accept_American_Mil_Aid: "アメリカの軍事援助の受領"
+ VIE_CD_Accept_American_Mil_Aid_desc: "アメリカはフランスと同様に我々の努力を支援してきたが、今やさらなる援助を獲得しなければならない。新しいアメリカ製兵器の導入、および我々のためにさらなる装備を生産するアメリカの製造力の活用は、作戦遂行能力における極めて重要なステップとなる。"
+
+ VIE_CD_Implement_Trad_Tactics: "伝統的戦術の導入"
+ VIE_CD_Implement_Trad_Tactics_desc: "古くからの戦術はしばしば現在の戦術ではないが、フランス人は戦場を理解していない。我々は太古の昔からこの地で戦っており、誰よりも土地やそれがどのように我々に有利に働くかを知り尽くしており、それを利用して敵を滅ぼす。"
+
+ VIE_CD_Encourage_Homemade_Arms: "自製兵器の奨励"
+ VIE_CD_Encourage_Homemade_Arms_desc: "この戦争は便宜の種から作られたものであり、人々は故郷を守る能力において創意工夫を凝らすことを余儀なくされてきた。田園地帯における敵の進軍を遅らせるため、こうした行動を奨励しなければならない。"
+
+ VIE_Northern_Question: "北方の解放か？"
+ VIE_Northern_Question_desc: "我が国は異なるイデオロギーと地理的境界によって長く分断されてきた。ベトナム南部プロヴィンスとの統合以来、バオ・ダイの統一ベトナムの夢を受け入れるよう北部に圧力をかける追加の努力が一切なされてこなかったこともあり、国民の間では統一再征服「北進（Bac-tien）」の再開を求める声が日増しに高まっている。今こそ、この不幸な分離状態に疑問符を投じる時だ！"
+
+ VIE_Wait_It_Out: "待機しよう…"
+ VIE_Wait_It_Out_desc: "我々はまだ準備ができていない。今すぐでも、近い将来でもない。彼らは陣地に深く立てこもっており、マルクス主義の虚偽に狂信的に傾倒している。統一という最終目標が国家の悲劇に終わらないよう、あらゆるアプローチの選択肢を慎重に検討する必要がある。"
+
+ VIE_Prepare_Army: "軍を準備せよ！"
+ VIE_Prepare_Army_desc: "時機は熟し、我が国の北方解放「北進（Bac-tien）」が目前に迫っている。政府はすべての徴集兵を動員し、すべての民兵や宗教宗派に向けて北方に目を向けるよう呼びかける布告を出した。間もなく統一が成し遂げられ、共産主義の悪魔どもは殲滅されるだろう！"
+
+ VIE_Northern_Question_CD: "北方の解放か？"
+ VIE_Northern_Question_CD_desc: "我が国は異なるイデオロギーと地理的境界によって長く分断されてきた。ベトナム南部プロヴィンスとの統合以来、クオン・デの統一ベトナムの夢を受け入れるよう北部に圧力をかける追加の努力が一切なされてこなかったこともあり、国民の間では統一再征服「北進（Bac-tien）」の再開を求める声が日増しに高まっている。今こそ、この不幸な分離状態に疑問符を投じる時だ！"
+
+ VIE_Wait_It_Out_CD: "待機しよう…"
+ VIE_Wait_It_Out_CD_desc: "我々はまだ準備ができていない。今すぐでも、近い将来でもない。彼らは陣地に深く立てこもっており、マルクス主義の虚偽に狂信的に傾倒している。統一という最終目標が国家の悲劇に終わらないよう、あらゆるアプローチの選択肢を慎重に検討する必要がある。"
+
+ VIE_Prepare_Army_CD: "軍を準備せよ！"
+ VIE_Prepare_Army_CD_desc: "時機は熟し、我が国の北方解放「北進（Bac-tien）」が目前に迫っている。政府はすべての徴集兵を動員し、すべての民兵や宗教宗派に向けて北方に目を向けるよう呼びかける布告を出した。間もなく統一が成し遂げられ、共産主義の悪魔どもは殲滅されるだろう！"
+
+ VIE_Elysee_Accords: "エリゼ条約"
+ VIE_Elysee_Accords_desc: "ついに、フランスが我々に相応しい自治権を与える時が来た。これらの会談から生まれる条約により、我々は自らの運命を切り開き、独自の道を歩むことができるようになる。"
+
+ VIE_Solidify_BaoDai_Authority: "バオ・ダイの権威の確立"
+ VIE_Solidify_BaoDai_Authority_desc: "皇帝の国家統治は、強固な伝統と正統性に基づいている。彼の統治は強力なものとなり、他の民族主義グループも完全な支配を確実にするために従うことになるだろう。"
+
+ VIE_Pressure_Cochinchina_Reunifcation: "コーチシナの再統合への圧力"
+ VIE_Pressure_Cochinchina_Reunifcation_desc: "コーチシナ地域は新政府との再統合の要求に抵抗している。彼らを従わせるためには政治的圧力が不可欠であり、さもなければ我が国は重大な結果を招く事態に直面することになる。"
+
+ VIE_Beg_France_Intervention: "フランスへの介入要請"
+ VIE_Beg_France_Intervention_desc: "コーチシナの頑なな態度により、我々に他の選択肢は残されていない。バオ・ダイの将来の政府への参加を促すため、あらゆる必要な手段を用いて同地域に圧力をかけるようフランスに介入を求めなければならない。"
+
+ VIE_Reincorporate_Cochinchina: "コーチシナの再編入"
+ VIE_Reincorporate_Cochinchina_desc: "コーチシナが従ったことで、我々は南圻（Nam-Ky）の部隊を掌握し、ベトナムが正式に独立国家であることを公式に宣言できるようになった。最も困難な時期は過ぎ去ったのだ。"
+
+ VIE_Proclam_Etat_du_Vietnam: "ベトナム国の布告"
+ VIE_Proclam_Etat_du_Vietnam_desc: "長きにわたる国民の闘争は勝利に終わった。不当なフランスの抑圧からの解放と、我々自身の政府。バオ・ダイ皇帝は一時間以内にベトナム国の成立を宣言する。なんと栄光に満ちた時であろうか。ベトナム万歳（Viet Nam muon nam）！"
+
+ VIE_Sideline_CuongDe_Ambitions: "クオン・デの野望の排除"
+ VIE_Sideline_CuongDe_Ambitions_desc: "君主制民主主義へと国家を導こうとするクオン・デの野望は強いが、バオ・ダイはそれほど熱心ではない。彼の野望を抑え込むことが、この困難な時期を乗り切るための極めて重要な鍵となる。"
+
+ VIE_CuongDe_Press_Conferences: "クオン・デの記者会見"
+ VIE_CuongDe_Press_Conferences_desc: "クオン・デは外国勢力に自身の帰国支持を取り付けるため、記者会見を開いているようだ。彼の計画を把握しベトナム帰国を阻止するため、通信を傍受しよう。"
+
+ VIE_Intercept_CuongDe_Return_Bangkok: "バンコクでのクオン・デの迎撃"
+ VIE_Intercept_CuongDe_Return_Bangkok_desc: "クオン・デが変装してバンコク経由でベトナムに潜入しようとしているとの情報が入った。帰国して混乱を引き起こす前に、彼を生け捕りまたは迎撃しよう。"
+
+ VIE_Rebuild_BaoDai_Image: "バオ・ダイのイメージの再構築"
+ VIE_Rebuild_BaoDai_Image_desc: "国家の苦境を無視して快楽主義的な生活を送ってきたため、バオ・ダイの対外イメージは長年最悪のままであった。彼のスキャンダルに関する報道を可能な限り制限し、そのイメージ回復を図ろう。"
+
+ VIE_Tighten_Noose_On_Western_Journalism: "西側ジャーナリズムへの締め付け強化"
+ VIE_Tighten_Noose_On_Western_Journalism_desc: "ペンは剣よりも強し。ゆえに、他のいかなる武器と同様にそれを規制しなければならない。我が政府に対する危険な虚偽のフィクションを「ジャーナリスト」が振りかざすことは容認できない。本日より、政府はニュースがより「事実に基づく」ものとなるよう指導的役割を担う。そして何より、政府の業務を損なうために買収された腐敗したジャーナリストたちが一面やいかなるページの紙面をも飾ることがないよう徹底的に排除する！"
+
+ VIE_Legalize_Casinos_Prostitutions: "カジノと売春の合法化"
+ VIE_Legalize_Casinos_Prostitutions_desc: "我が国の文化は比較的保守的であるため、カジノを開設し売春を容認することは悪手に見えるかもしれないが、同時に面白そうでもある。これら新たな産業を通じて、政府にとって貴重な新たな収入源を開拓することになる。違法かどうかにかかわらず、こうした事態の多くが実際に発生している以上、我々もそこから利益を得るべきだ。こうして、我々はサイゴンでブラックジャックと売春婦のいる独自のギャンブル産業を築き上げることができるのだ。"
+
+ VIE_Erase_Sex_Scandels_PayOff_Debts: "性的スキャンダルのもみ消しと債務の返済"
+ VIE_Erase_Sex_Scandels_PayOff_Debts_desc: "指導者であることは容易ではありません。毎日正しい決断を下す重圧があり、過ちを犯せば誰もがそれを指摘してきます。だからこそ、私たちが少し賭け事を楽しんだり、美しい伴侶との時間を好んだりしても不思議ではないのです。不運にも世間の人々は権力のストレスを理解しておらず、私たちの「度を越した振る舞い」が噂になれば、重大な危機に発展しかねません。私たちはその権力を行使し、大統領の私生活を詮索する調査ジャーナリストたちに圧力をかけることができます。指導者に関する報道は、売春婦を利用していることではなく、おばあさんが通りを渡るのを手伝っている美談だけになるでしょう。また、私たちの経済政策から恩恵を受ける裕福な受益者から「寄付」を募り、膨らみ続ける債務の返済にあてることもできます。私たちの善良なイメージは守られねばなりません！"
+
+ VIE_Expand_Grande_Monde_Casino: "グランド・モンド・カジノの拡張"
+ VIE_Expand_Grande_Monde_Casino_desc: "人々はギャンブルを愛しています。自国民だけでなく、外国からの観光客も私たちのカジノで苦労して稼いだ金を失うために続々とやって来ています。グランド・モンド・カジノは過去最高の利益を上げているだけでなく、現在東南アジア最大級のカジノとなっています。いまやカジノのメインホールを拡張する時機が来ました。私たちは「良き友人」であるレ・ヴァン・ヴィエンと協力し、新しいゲームやさらに多くのバーを建物内に追加します。それに加え、世界的に著名なデザイナーによる数々の美しい装飾も持ち込まれます。アジアのいかなるカジノにも引けを取らないカジノを実現するのです！"
+
+ VIE_DaLat_Summer_Vacation: "ダラット：避暑地での休暇"
+ VIE_DaLat_Summer_Vacation_desc: "涼しい気候と美しい景観を持つダラットは、長年にわたりエリートたちのお気に入りの避暑地となってきました。私たちはダラットを夏のバカンス地として宣伝し、高級リゾートを建設して富裕層の訪問客を引きつけます。これにより収益が生み出され、観光業が活性化し、現代的で洗練された国家としてのベトナムの威信あるイメージが築かれます。"
+
+ VIE_Saigon_Pearl_of_Orient: "サイゴン：東洋の真珠"
+ VIE_Saigon_Pearl_of_Orient_desc: "どの地域にも、誰もが身を置きたくなるような中心地、あらゆる贅沢とアメニティが見つかる場所が必要です。サイゴンこそがその都市、富が際限なく流れ込む歓楽都市となるのです。私たちはアジアの他の国々が驚嘆するような都市を建設することができます。わずかな投資とカジノ事業の継続的な成功により、サイゴンはインドシナのパリとなるでしょう。私たちは第一歩を踏み出しました。いまや、この路線を維持し続けるだけです。"
+
+ VIE_Form_CongXa_BietDien: "特殊特攻大隊の結成"
+ VIE_Form_CongXa_BietDien_desc: "コン・サ・ビエット・ディエン（特殊特攻大隊）が精鋭特殊部隊として結成されます。これらの高度に訓練されたコマンド部隊には最新のフランス製装備が支給され、隠密作戦、偵察、特殊任務のための訓練を受けます。この大隊は、敵陣の背後での作戦遂行が可能な我が軍のエリート突撃部隊として機能します。"
+
+ VIE_Using_Sect_Resources: "宗教教団の資源活用"
+ VIE_Using_Sect_Resources_desc: "宗教教団は土地、資金、人的資源を含む莫大なリソースを統制しています。私たちはこれら教団の資源を国家経済と軍事力に統合すべく取り組みます。カオダイ教、ホアハウ教、およびその他の教団と協力することにより、国家への忠誠を維持しつつ、彼らの富や組織力を活用することができます。"
+
+ VIE_Pacifying_NamPhan_Countryside: "南ベトナムの農村の平定"
+ VIE_Pacifying_NamPhan_Countryside_desc: "ベトナムの南部農村地帯には、ビンズエンの犯罪者から、カオダイ教徒、ホアハウ教徒、カトリック教徒が率いる宗教武装勢力に至るまで、影響力を競い合う多数の勢力が蔓延っています。南ベトナムにおける我々の支配を確固たるものにするため、これらの勢力を手綱で締め上げようではありませんか。"
+
+ VIE_Request_Control_Over_Crown_Domains: "南部王領地の統轄権要求"
+ VIE_Request_Control_Over_Crown_Domains_desc: "皇帝の中央高地領地および残りの南部自治領は、サイゴンの指揮下にあるものの、通常のベトナム行政の枠外にあります。私たちはフランスに対し、それらを定住させる権利の承認を求めます。北部のタイ族、ヌン族、ムオン族、トー族の領域は、北部の戦争が続く間はCEFEOの管轄下に留まらなければなりません。"
+
+ VIE_1CP_Directive: "第1-CP号指令"
+ VIE_1CP_Directive_desc: "第1CP指令は新しい政治的枠組みを確立し、私たちが首相を任命して政府を組織することを可能にします。この指令はベトナムの自治に向けた重要な一歩であり、フランスの植民地構造の枠内で活動しつつも、自らの政治的決定を下す能力を私たちに与えるものです。"
+
+ VIE_Assign_Long_PM: "グエン・ファン・ロンを首相に任命"
+ VIE_Assign_Long_PM_desc: "著名なジャーナリスト兼政治家であるグエン・ファン・ロンが首相に任命されます。ロンは穏健な見解と、ベトナムの権益を擁護しつつフランスと協調する能力で知られています。彼の就任により、政府に安定と経験がもたらされるでしょう。"
+
+ VIE_Assign_Vinh_PM: "チャン・クアン・ビンを首相に任命"
+ VIE_Assign_Vinh_PM_desc: "カオダイ教の指導者であるチャン・クアン・ビンが首相に任命されます。ビンの就任は、カオダイ教団との絆を強化し、彼らの資源と支持を政府に取り込むことになります。これにより、宗教教団の国家政治構造への統合が促進されます。"
+
+ VIE_Contain_Diem_Socialist_Ambitions: "ディエムの社会主義的野心の牽制"
+ VIE_Contain_Diem_Socialist_Ambitions_desc: "ゴ・ディン・ディエムは、我が政府の安定を脅かす社会主義的傾向と野心を示しています。彼の影響力を封じ込め、過大な権力を握るのを阻止しなければなりません。そのためには、政府の統一性を維持しつつ、彼の社会主義的アジェンダを無力化するための慎重な政治的駆け引きが求められます。"
+
+ VIE_Assign_Huu_PM: "チャン・ヴァン・フウを首相に任命"
+ VIE_Assign_Huu_PM_desc: "経験豊富な行政官であるチャン・ヴァン・フウが首相に任命されます。フウは有能なことで評判であり、ベトナム軍の近代化と外国との関係改善に注力します。彼の指導力は政府に専門性と効率性をもたらすでしょう。"
+
+ VIE_Assign_Toan_PM: "グエン・ヴァン・トアンを首相に任命"
+ VIE_Assign_Toan_PM_desc: "ホアハウ教の指導者であるグエン・ヴァン・トアンが首相に任命されます。トアンの就任により、ホアハウ教団が政府に取り込まれ、その信徒たちの国家政治システムへの統合が促進されます。彼の指導力は社会改革と反共措置に焦点を当てます。"
+
+ VIE_Exile_Diem_Political_Opponents: "ディエムおよび政治的反対派の追放"
+ VIE_Exile_Diem_Political_Opponents_desc: "ゴ・ディン・ディエムとその政治的同盟者たちは、国内に留めておくにはあまりにも危険な存在となりました。私たちは彼らを追放し、ベトナムの政治から排除して反対運動の組織化を阻止します。これにより、政府の安定とフランスの権益に対する大きな脅威が排除されます。"
+
+ VIE_Assign_Tam_PM: "グエン・ヴァン・タムを首相に任命"
+ VIE_Assign_Tam_PM_desc: "元植民地行政官のグエン・ヴァン・タムが首相に任命されます。政府行政におけるタムの経験とフランスとのつながりは、安定の維持と植民地当局との円滑な協力の確保に寄与します。"
+
+ VIE_Assign_Quang_PM: "ディン・スアン・クアンを首相に任命"
+ VIE_Assign_Quang_PM_desc: "改革派の政治家であるディン・スアン・クアンが首相に任命されます。クアンは社会改革、労働者の権利、都市開発に注力します。彼の指導力は、安定と秩序を維持しつつ、進歩的な政策をベトナムにもたらすでしょう。"
+
+ VIE_Reward_Loyal_Political_Parties: "忠実な政党への報奨"
+ VIE_Reward_Loyal_Political_Parties_desc: "政府に忠実であり続け、私たちの政策を支持してきた政党には報奨が与えられます。彼らに地位、資源、認知を提供することで、継続的な支持を確実にし、政権のための安定した政治的基盤を築きます。"
+
+ VIE_Assign_Loc_PM: "ブウ・ロックを首相に任命"
+ VIE_Assign_Loc_PM_desc: "皇室の一員であるグエン・フック・ブウ・ロックが首相に任命されます。ロックの皇室とのつながりと穏健な政治姿勢は、この過渡期において政府を率いる理想的な選択肢となります。彼の就任は、安定と正統性の維持に寄与するでしょう。"
+
+ VIE_Accept_Geneva_Conference: "ジュネーブ会議"
+ VIE_Accept_Geneva_Conference_desc: "インドシナ紛争を解決するためジュネーブ会議が召集されました。私たちはこれが和平への最良の道であると認識し、会議の決定を受け入れます。望むもの全てが手に入るとは限らないかもしれませんが、会議の条件を受け入れることで戦争を終結させ、再建と発展に集中することが可能になります。"
+
+ VIE_Recall_Diem: "ディエムの呼び戻し"
+ VIE_Recall_Diem_desc: "かつて亡命していたゴ・ディン・ジエム（Ngô Đình Diệm）が、首相として呼び戻されることになった。ジエムの帰還はベトナム政治における大きな転換点であり、彼の個人主義的なイデオロギーと強い指導力が政府にもたらされる。彼の就任は南ベトナムの方向性を根本から変えることになるだろう。"
+
+ VIE_Redivert_Criticism_to_French: "フランスへの批判の転嫁"
+ VIE_Redivert_Criticism_to_French_desc: "我々は自分たちの問題の責任を認めず、世論の批判をフランスに向けることにする。困難の原因を植民地当局のせいにする事で、フランスの影響力を弱めつつ国内の支持を維持できる。この戦略は、我々がより多くの自律性を獲得し、世論を我々に有利な方向へ導くのに役立つだろう。"
+
+ VIE_1955_Grand_Election: "1955年総選挙"
+ VIE_1955_Grand_Election_desc: "政府の正当性を証明し、国民に将来への発言権を与えるため、総選挙が実施される。この選挙はベトナム政治の方向性を決定づけ、政府を再編成する可能性を秘めた一大政治イベントとなる。その結果は国家に重大な影響を及ぼすだろう。"
+
+ VIE_Hinh_Coup: "ヒンによるクーデター"
+ VIE_Hinh_Coup_desc: "フランスの支援を受けたグエン・ヴァン・ヒン（Nguyễn Văn Hinh）将軍が、政府に対するクーデターを決行した。ヒンの軍歴とフランスとの繋がりは、彼を非常に手強い敵に仕立て上げている。このクーデターは現政府を転覆させ、フランスの傀儡政権を樹立してベトナムの自治を終わらせる脅威となっている。"
+
+ VIE_BaoDai_Liberator_of_Vietnam: "バオ・ダイ：ベトナムの解放者"
+ VIE_BaoDai_Liberator_of_Vietnam_desc: "元皇帝バオ・ダイ（Bảo Đại）は、自らをベトナムの解放者として位置づける。国家を統合し外国の支配から解放できる真の指導者として振る舞うことで、バオ・ダイは権力の奪還と君主制の復活、あるいは少なくとも正当な統治者としての地位の確立を目指す。"
+
+ VIE_Why_Revolting: "なぜ彼らは反乱を起こすのか？"
+ VIE_Why_Revolting_desc: "ベトナム全土で反乱が勃発しており、我はその理由を理解しなければならない。国民が政府に対して蜂起しており、我々はその不満に対処する必要がある。この国家方針は、動揺の根本原因を理解し、秩序を回復して民衆の懸念に対処するための戦略を策定するのに役立つ。"
+
+ VIE_Stabilize_Urban_Areas: "都市部の安定化"
+ VIE_Stabilize_Urban_Areas_desc: "都市部は動乱と抵抗の拠点となっている。我々はこれらの地域を安定させ、秩序と政府の統制を回復しなければならない。そのためには、治安対策、経済改善、政治改革を組み合わせて、都市住民の支持を取り戻す必要がある。"
+
+ VIE_Fly_to_France: "フランスへ逃亡…"
+ VIE_Fly_to_France_desc: "ベトナムにおけるバオ・ダイの治世は終わったようだ。彼に残された唯一の選択肢は、残りの人生を亡命先であるフランスで過ごすことである。"
+
+ VIE_PM_Long: "首相 グエン・ファン・ロン"
+ VIE_PM_Long_desc: "グエン・ファン・ロン（Nguyễn Phan Long）が首相に任命された。ジャーナリストであり政治家でもあるロンは、ベトナムの権益とフランス植民地支配の現実とのバランスを模索し、穏健な統治アプローチをもたらす。"
+
+ VIE_Long_Promote_CalDaism: "カ・ダイ教の推進"
+ VIE_Long_Promote_CalDaism_desc: "カオダイ教とホアホア教の信仰の要素を組み合わせた総合的宗教運動であるカ・ダイ教を推進する。この政策は、宗派間の亀裂を埋めて国家の団結を強化できる統一された宗教的アイデンティティの創出を目的としているが、伝統的なカオダイ教徒の一部を疎外するかもしれない。"
+
+ VIE_Long_Friendlier_USA_Ties: "アメリカとのより友好的な関係"
+ VIE_Long_Friendlier_USA_Ties_desc: "ロンの首相退任後、我々はアメリカとの緊密な関係を追求する。フランスへの一極依存からの脱却により、アメリカからの支援や武器供与への新たな道が開かれるが、初期段階ではフランスおよびアメリカとの関係を緊張させる可能性がある。"
+
+ VIE_Long_Accept_HautCommissar_Discharge: "高等弁務官による解任の受諾"
+ VIE_Long_Accept_HautCommissar_Discharge_desc: "我々はフランス高等弁務官による政府解任を受諾し、ベトナムの諸問題に対するフランスの権限を認める。この現実的な受諾によりフランスの歓心は高まり、より安定した関係につながるかもしれないが、ベトナムの自治が犠牲になる。"
+
+ VIE_Long_Accept_French_Rulership: "フランスの統治の受諾"
+ VIE_Long_Accept_French_Rulership_desc: "ロンが権力の座に留まる場合、我々はベトナムに対するフランスの統治を完全に受諾する。この決定は独立よりも安定とフランスの支援を優先し、フランスとの関係を改善するが、国内の民族主義的要素を疎外する可能性がある。"
+
+ VIE_Long_Winning_French_Favoritism: "フランスからの歓心の獲得"
+ VIE_Long_Winning_French_Favoritism_desc: "フランス植民地当局に対する忠誠と協調を示すことで、彼らの歓心を買い、我々の政府に対するより大きな支援を確保することができる。しかし、この従属的なアプローチは国内での安定や民衆の支持を失う原因になりかねない。"
+
+ VIE_PM_Vinh: "首相 チャン・クアン・ヴィン"
+ VIE_PM_Vinh_desc: "カオダイ教の指導者であり民族主義者であるチャン・クアン・ヴィン（Trần Quang Vinh）が首相に任命された。彼の就任によりカオダイ教の影響力が政府にもたらされ、宗教宗派を国家の枠組みに統合する助けとなるかもしれない。"
+
+ VIE_Vinh_Incorporate_CaoDai_Nat_Armies: "カオダイ軍および国軍の編入"
+ VIE_Vinh_Incorporate_CaoDai_Nat_Armies_desc: "カオダイ軍と国軍を正規軍に編入する。この統合により軍事力が強化され、トリン・ミン・テ（Trình Minh Thế）の部隊が政府の統制下に置かれるが、カオダイ教の自治権と忠誠心は大幅に低下する。"
+
+ VIE_Vinh_Pushing_Religious_Coexistance: "宗教的共存の推進"
+ VIE_Vinh_Pushing_Religious_Coexistance_desc: "ベトナムは宗教的多様性に富んでいるため、現在直面している南部ベトミンの細胞組織との戦闘という問題がある中で、宗派間闘争が発生すれば国家にとって危険なものとなる。国家の安定を確保するため、我々が依然として統治を維持しているベトナムの一部地域において、宗教の共存を追求しよう。"
+
+ VIE_Vinh_Incorporate_Sect_Assets: "他宗派の資産の編入"
+ VIE_Vinh_Incorporate_Sect_Assets_desc: "諸宗派はその信徒からの寄付による資産で知られている。彼らを説得し、その資産を我が政府に拠出させる方法を見出そう。"
+
+ VIE_Vinh_Purge_Phuong_Forces: "フオンと彼の部隊の粛清"
+ VIE_Vinh_Purge_Phuong_Forces_desc: "政府の安定を脅かす反体制派の軍事勢力であるフオンの部隊を粛清しなければならない。この断固たる行動により反乱の潜在的火種が排除され、軍に対する我々の統制が固まる。"
+
+ VIE_Vinh_Expand_Japanese_Ties: "日本との関係拡大"
+ VIE_Vinh_Expand_Japanese_Ties_desc: "日本との外交的・経済的関係を拡大する。この関係は貴重な支援と資源をもたらす可能性があるが、地域の他国との関係を複雑にするかもしれない。"
+
+ VIE_Vinh_Expand_CaoDai_Influence: "カオダイ教の影響力の拡大"
+ VIE_Vinh_Expand_CaoDai_Influence_desc: "ベトナム全土、特にタイニンにおいてカオダイ教の影響力を拡大する。この政策はカオダイ教の立場を強化し、その信徒を国家の枠組みに統合するのに役立つかもしれないが、インフラへの多大な投資を必要とする。"
+
+ VIE_Vinh_Push_CuongDe_Repatriation: "クオン・デ王子の帰国の推進"
+ VIE_Vinh_Push_CuongDe_Repatriation_desc: "日本からのクオン・デ（Cường Để）王子の帰国を推進する。亡命中の王子をベトナムへ呼び戻すこの取り組みは、日本の対応や要請のタイミングに応じて、重大な政治的影響をもたらす可能性がある。"
+
+ VIE_Vinh_Rehabilitate_PhucQuoc_Members: "フック・クオック（復国）メンバーの名誉回復"
+ VIE_Vinh_Rehabilitate_PhucQuoc_Members_desc: "政府と対立してきた民族主義グループであるフック・クオック組織のメンバーの名誉を回復する。この和解の取り組みは、これらの民族主義者を味方に引き入れ、反共連合を強化することを目的としている。"
+
+ VIE_Vinh_Resign: "辞任"
+ VIE_Vinh_Resign_desc: "課題を達成した後、チャン・クアン・ヴィンは首相を辞任し、新指導部への移行を可能にする。"
+
+ VIE_PM_Huu: "首相 チャン・ヴァン・フウ"
+ VIE_PM_Huu_desc: "チャン・ヴァン・フウ（Trần Văn Hữu）が首相に任命された。元総督であり経験豊富な行政官であるフウは、ベトナム軍の近代化と国際的な存在感の拡大に焦点を当てた現実的なアプローチをもたらす。"
+
+ VIE_Huu_Officer_Corp_Vietnamization: "士官団のベトナム化"
+ VIE_Huu_Officer_Corp_Vietnamization_desc: "フランス人士官をベトナム人士官に置き換え、士官団のベトナム化を進める。この政策は軍の独立性を強化しフランスの統制を弱めるが、まだ現地出身の退役軍人を知事や将校に任命していない場合、フランスとの関係を緊張させるかもしれない。"
+
+ VIE_Huu_Modernize_National_Army: "国軍の近代化"
+ VIE_Huu_Modernize_National_Army_desc: "軽戦車、砲兵、自動車化車両などのフランス製装備で国軍を近代化する。この近代化により我が軍の能力が強化され、我が軍に対するフランスの支援が示される。"
+
+ VIE_Huu_Attend_1951_SF_Conference: "1951年サンフランシスコ平和会議への出席"
+ VIE_Huu_Attend_1951_SF_Conference_desc: "1951年のサンフランシスコ会議に参加し、日本との平和条約に署名する。我々の参加は独立国家としてのベトナムの地位を示し、アメリカの同盟国との関係を改善するものとなる。"
+
+ VIE_Huu_Attract_Worldwide_Attention_SV: "南ベトナムへ世界的な関心を集める"
+ VIE_Huu_Attract_Worldwide_Attention_SV_desc: "南ベトナムの大義に対する世界的な関心を集めるキャンペーンを開始する。この外交的努力は国内の政治的影響力を高め、他国からの偏愛を減らすとともに、友好国からの武器輸送の機会を切り開く。"
+
+ VIE_Huu_Demand_Japan_War_Reparations: "日本に対する戦争賠償の要求"
+ VIE_Huu_Demand_Japan_War_Reparations_desc: "日本による占領統治期間中に被った苦難に対する戦争賠償を日本に要求する。この大胆な行動は国内の影響力を高め、我々の独立を示すものとなるが、日本との関係を緊張させる可能性がある。"
+
+ VIE_Huu_Demand_HoangSa_TruongSa_Recognition: "黄沙諸島および長沙諸島の領有権承認の要求"
+ VIE_Huu_Demand_HoangSa_TruongSa_Recognition_desc: "黄沙（西沙）諸島および長沙（南沙）諸島に対する我々の主権の国際的承認を要求する。この領有権の主張は近隣諸国を刺激するかもしれないが、我々のナショナリストとしての正統性を強固なものにする。"
+
+ VIE_Huu_Open_UK_USA_Embassies: "米英大使館の開設"
+ VIE_Huu_Open_UK_USA_Embassies_desc: "イギリスおよびアメリカに大使館を開設し、これら主要大国との正式な外交関係を樹立する。この一歩は我々の国際的地位と国内への影響力を高める。"
+
+ VIE_Huu_Friendlier_USA_Ties: "アメリカとのより友好的な関係"
+ VIE_Huu_Friendlier_USA_Ties_desc: "アメリカとの関係緊密化を追求し、米国の支援と投資を求める。この政策は米国との関係を改善し、安定性を高め、産業発展の機会を提供する。"
+
+ VIE_Huu_Maintain_PhapViet_DeHue: "仏越協力（法越合作）の維持"
+ VIE_Huu_Maintain_PhapViet_DeHue_desc: "仏越協力（Phap-Viet De-Hue）の枠組みを維持し、フランスとの関係を保つ。このアプローチによりフランスからの好意は高く維持されるが、我々の独立性が制限される可能性がある。"
+
+ VIE_Huu_Request_More_French_Financial_Aid: "フランスからのさらなる財政支援の要請"
+ VIE_Huu_Request_More_French_Financial_Aid_desc: "政府および開発プロジェクトを支援するため、フランスに追加の財政支援を要請する。フランスがこれを受け入れた場合、この支援はインフラと経済発展のための重要な資源をもたらす。"
+
+ VIE_Huu_Accept_French_Dismissal: "フランスの無関心を受容する"
+ VIE_Huu_Accept_French_Dismissal_desc: "もしフランスが我々の支援要請を退けた場合、その決定を穏やかに受け入れる。この受容は我々の政府を支援することに対するフランスの無関心を示しており、代替の支援源を探すことを余儀なくさせる。"
+
+ VIE_Huu_Open_Viet_VoA_Radio: "ベトナム版VOAラジオの開局"
+ VIE_Huu_Open_Viet_VoA_Radio_desc: "フランスの管理下にあるメディアに代わる選択肢として、ベトナム声の放送（VoA）ラジオ局を開局する。この動きはアメリカとの結びつきを強め、我々のメッセージを発信するプラットフォームを提供するが、フランスを激怒させるかもしれない。"
+
+ VIE_Huu_Accept_USA_Financial_Aid: "アメリカからの財政支援を受容する"
+ VIE_Huu_Accept_USA_Financial_Aid_desc: "アメリカ合衆国からの財政支援を受け入れ、依存先をフランスからアメリカへと移行する。この決定はアメリカの影響力を劇的に高め、政府に必要な豊富なリソースをもたらす。"
+
+ VIE_Huu_Winning_French_Favoritism: "フランスの歓心を買う"
+ VIE_Huu_Winning_French_Favoritism_desc: "フランスの国益に対する一貫した協力と忠誠を通じて、フランスの好意を獲得し、その継続的な支援を確保する。このアプローチは完全な独立よりも、安定性とフランスの後ろ盾を優先するものである。"
+
+ VIE_PM_Toan: "グエン・バオ・トアン首相"
+ VIE_PM_Toan_desc: "グエン・バオ・トアンが首相に任命された。革命的思想家であり社会変革の擁護者であるトアンは、「三大革命」の哲学を通じてベトナム社会を変革するラディカルなビジョンをもたらす。"
+
+ VIE_Toan_Promote_DanXaism: "「民社主義（Dan-Xaism）」の推進"
+ VIE_Toan_Promote_DanXaism_desc: "人民の力と草の根の民主主義を強調するトアンの政治哲学「民社主義（Dan-Xaism）」を推進する。このイデオロギーは一般民衆に力を与え、より平等な社会を築くことを目指す。"
+
+ VIE_Toan_Promote_TriRevolutions: "三大革命の推進"
+ VIE_Toan_Promote_TriRevolutions_desc: "「人間革命」「国家革命」「社会革命」の三大革命を推進する。この包括的なプログラムは、個人の意識から国家アイデンティティ、社会構造に至るまで、あらゆるレベルでベトナム社会を変革することを目的としている。"
+
+ VIE_Toan_CachMang_ConNguoi: "人間革命（Cach-Mang Con-Nguoi）"
+ VIE_Toan_CachMang_ConNguoi_desc: "人間革命は個人の意識と道徳性の変革に焦点を当てる。我々は教育、倫理的行動、個人の発展を促進し、新しい世代の啓発されたベトナム市民を育成する。"
+
+ VIE_Toan_Spread_HoaHao_Buddhism: "和好仏教（ホアハオ教）の布教"
+ VIE_Toan_Spread_HoaHao_Buddhism_desc: "簡素さと直接的な実践を強調する改革派仏教運動である和好仏教（Hoa-Hao）を広める。この宗教政策は我々の革命的目標と合致しており、農村人口の動員に役立つ可能性がある。"
+
+ VIE_Toan_Destroy_Drugs_Prostitution: "麻薬と売春の根絶"
+ VIE_Toan_Destroy_Drugs_Prostitution_desc: "ベトナム社会からこれらの悪徳を浄化するため、麻薬と売春を根絶するキャンペーンを開始する。この道徳的十字軍は、我々の革命的理念に沿った、より純粋で徳の高い国家を創造することを目指す。"
+
+ VIE_Toan_ToanDan_ChanhTri: "全民政治（Toan-Dan Chanh-Tri）"
+ VIE_Toan_ToanDan_ChanhTri_desc: "全民政治を導入し、すべての市民が統治において発言権を持つようにする。この民主的なアプローチは、従来の階層構造を打ち破り、より包括的な政治システムを作り出すことを目指す。"
+
+ VIE_Toan_Spread_Scientific_Knowledge: "科学的知識の普及"
+ VIE_Toan_Spread_Scientific_Knowledge_desc: "ベトナム全土に科学的知識を広め、教育と合理的な思考を促進する。この政策はベトナム社会を近代化し、迷信や遅れた悪習を減らすことを目的としている。"
+
+ VIE_Toan_Contact_NgoDinh_Bros: "ゴ・ディン兄弟への接触"
+ VIE_Toan_Contact_NgoDinh_Bros_desc: "ゴ・ディン兄弟に接触し、革命プログラムへの協力を求める。これらの影響力ある人物は我々の大義に価値ある支援を提供できる可能性があるが、彼らが我々の目標と一致するかどうかは不透明である。"
+
+ VIE_Toan_CachMang_DanToc: "国家革命（Cach-Mang Dan-Toc）"
+ VIE_Toan_CachMang_DanToc_desc: "国家革命はベトナムの独立と国家アイデンティティに焦点を当てる。ベトナムを外国の支配から解放し、真に独立したベトナム国家を建設するために尽力する。"
+
+ VIE_Toan_Gathering_AntiFrench_Forces: "反仏勢力の結集"
+ VIE_Toan_Gathering_AntiFrench_Forces_desc: "すべての反仏勢力を我々の旗の下に結集させ、さまざまなナショナリストおよび革命グループを団結させる。この連合構築の努力は、フランスの植民地支配に対する我々の立場を強化する。"
+
+ VIE_Toan_Prepare_Anti_BaoDai_French_Coup: "反植民地クーデターの準備"
+ VIE_Toan_Prepare_Anti_BaoDai_French_Coup_desc: "バオ・ダイおよび反仏クーデターに向けて準備を進め、戦力を組織して現体制を打倒する計画を立てる。この革命的行動は、真に独立したベトナム政府を樹立することを目的としている。"
+
+ VIE_Toan_CachMang_XaHoi: "社会革命（Cach-Mang Xa-Hoi）"
+ VIE_Toan_CachMang_XaHoi_desc: "社会革命は、ベトナム社会の経済構造および社会構造の変革に焦点を当てる。搾取や不平等のない、より公平で正義ある社会の実現に向けて努力する。"
+
+ VIE_Toan_Organize_Countryside_Communes: "農村コミューンの組織化"
+ VIE_Toan_Organize_Countryside_Communes_desc: "農村コミューンを組織し、農村の生産性と社会的組織を改善できる集団農業単位を作り上げる。この政策は農村ベトナムを近代化し、農民の生活を向上させることを目的としている。"
+
+ VIE_Toan_Spread_NonCommunist_Socialism: "非共産主義的社会主義の普及"
+ VIE_Toan_Spread_NonCommunist_Socialism_desc: "共産主義のイデオロギーと同調することなく、社会正義と経済的平等を促進する非共産主義的形態の社会主義を広める。このアプローチは、共産主義・資本主義の両陣営から独立を維持しつつ、社会問題に対処することを目指す。"
+
+ VIE_Toan_Promote_KyNghe_Hoa: "工業化（Ky-Nghe-Hoa）の推進"
+ VIE_Toan_Promote_KyNghe_Hoa_desc: "工業化（Ky-Nghe Hoa）を推進し、ベトナムの工業生産能力を発展させ、経済を近代化する。この経済的変革は国家の強さと独立にとって不可欠である。"
+
+ VIE_Toan_Allow_Private_MOP: "私有生産手段の容認"
+ VIE_Toan_Allow_Private_MOP_desc: "社会主義的理想と実用的な経済的必要性のバランスを取りながら、私有の生産手段を認める。この政策は、社会正義と平等へのコミットメントを維持しつつ、民間企業の活動を許可するものである。"
+
+ VIE_Toan_Beg_Sect_Cooperation: "宗教諸派への協力要請"
+ VIE_Toan_Beg_Sect_Cooperation_desc: "革命プログラムへの協力のため、カオダイ教や和好仏教などの宗教グループの支持を乞う。彼らの利害が常に我々と一致するとは限らないが、その協力は我々の成功にとって極めて重要となり得る。"
+
+ VIE_Toan_Launch_AntiFrench_AntiCommie: "反植民地・反共産主義クーデターの発動"
+ VIE_Toan_Launch_AntiFrench_AntiCommie_desc: "フランスの植民地主義と共産主義の両方に対する包括的なキャンペーンを開始し、ベトナム独立への真の道として位置づける。この二正面の闘争には、すべての戦力と同盟国の慎重な調整が必要とされる。"
+
+ VIE_Toan_Success: "成功した！"
+ VIE_Toan_Assassination: "完全な失敗……"
+ VIE_Toan_Assassination_desc: "決死の覚悟として、我々は革命の大義を前進させるために主要な反対派の暗殺に訴えるかもしれない。この極端な措置は、ベトナムの独立と社会変革のための闘争における重大な利害を反映している。"
+
+ VIE_PM_Tam: "グエン・ヴァン・タム首相"
+ VIE_PM_Tam_desc: "グエン・ヴァン・タムが首相に任命された。元総督であり治安の専門家であるタムは、治安、安定、および対 insurgent（対反乱）作戦に焦点を当てた強硬な反共アプローチをもたらす。"
+
+ VIE_Tam_Expand_AntiCommunist_Security: "反共治安体制の拡張"
+ VIE_Tam_Expand_AntiCommunist_Security_desc: "我々は反共治安機構を拡張し、共産主義者の脅威を特定して無力化する能力を強化する。この包括的な治安プログラムは、政府の統制と安定を維持するために不可欠である。"
+
+ VIE_Tam_SmallScale_CaiCach_DienDia: "小規模な農地改革（Cai-Cach Dien-Dia）"
+ VIE_Tam_SmallScale_CaiCach_DienDia_desc: "我々は小規模な農地改革（Cai-Cach Dien-Dia）を実施し、一部の土地を農民に再分配する。この限定的な改革は、既存の地主構造に全面的に挑戦することなく、農村部の不満に対処することを目指している。"
+
+ VIE_Tam_SmallScale_Industrial_BuildUp: "小規模な工業の育成"
+ VIE_Tam_SmallScale_Industrial_BuildUp_desc: "我々は小規模な工業化を推進し、製造業の能力を発展させ、雇用を創出する。この経済開発は我々の経済を強化し、治安維持活動のための資源を提供する。"
+
+ VIE_Tam_Intensify_Counter_Northern_VietMinh: "北部スィエット・ミン（ベトミン）への対抗の激化"
+ VIE_Tam_Intensify_Counter_Northern_VietMinh_desc: "我々は北部ベトミンへの対抗作戦を激化させ、共産主義勢力との直接対決に踏み切る。この積極的なアプローチは北ベトナムを不安定化させるかもしれないが、紛争を激化させるリスクも伴う。"
+
+ VIE_Tam_Elect_VietQuoc_Leadership: "ヴェトクオック（越南国民党）指導部の選出"
+ VIE_Tam_Elect_VietQuoc_Leadership_desc: "我々はヴェトクオック（越南国民党）の指導部を選出し、この民族主義政党を政府に迎え入れる。この動きは民族主義的要素を強化し国内の影​​響力を高めるが、安定性を低下させる可能性がある。"
+
+ VIE_Tam_Resign: "辞任"
+ VIE_Tam_Resign_desc: "治安重視の課題を完了した後、グエン・ヴァン・タムは首相を辞任し、新たな指導部への移行を可能にする。"
+
+ VIE_PM_Quang: "ディン・スアン・クアン首相"
+ VIE_PM_Quang_desc: "ディン・スアン・クアンが首相に任命された。改革派の行政官であるクアンは、都市開発、社会サービス、および一般のベトナム市民の生活向上に焦点を当てている。"
+
+ VIE_Quang_Reform_Civil_Services: "官僚機構の改革"
+ VIE_Quang_Reform_Civil_Services_desc: "我々は行政サービスを改革し、効率性を高めて汚職を削減する。この行政改革は農地改革のペナルティを軽減し、より効果的な政府官僚機構を作り出すが、多額の投資を必要とする。"
+
+ VIE_Quang_Pass_Labor_Union_Regulation: "労働組合規制の可決"
+ VIE_Quang_Pass_Labor_Union_Regulation_desc: "我々は労働組合規制を可決し、労働者組織の法的枠組みを確立する。この政策は労働者の権利向上の舞台を整え、組合の合法化につながる可能性がある。"
+
+ VIE_Quang_Legalize_Worker_Unions: "労働組合の合法化"
+ VIE_Quang_Legalize_Worker_Unions_desc: "我々は労働組合を合法化し、労働者に団結権と団体交渉権を付与する。この進歩的な政策は労働者の権利を向上させ、社会主義思想への支持を高めるかもしれないが、労働者に更なる政治的権力をも与えることになる。"
+
+ VIE_Quang_Raise_Worker_Salaries: "労働者の給与引き上げ"
+ VIE_Quang_Raise_Worker_Salaries_desc: "我々は労働者の給与を引き上げ、都市労働者の生活水準を向上させる。この政策には多額の政府支出が必要となるが、政権に対する労働者の支持を強化する。"
+
+ VIE_Quang_Form_Urban_Councils: "都市評議会の結成"
+ VIE_Quang_Form_Urban_Councils_desc: "我々は主要都市に都市評議会を設置し、都市住民が市政に発言権を持つ地方自治構造を作り出す。この分権化により地方行政が改善され、都市部における建設能力が向上する。"
+
+ VIE_Quang_Modernize_Urban_Infrastructure: "都市インフラの近代化"
+ VIE_Quang_Modernize_Urban_Infrastructure_desc: "我々は都市インフラを近代化し、都市内の道路、ユーティリティ、公共施設を改善する。この開発は都市の生活の質を高め、さらなるインフラ改良に向けた新技術を解放する可能性がある。"
+
+ VIE_Quang_Expand_Public_Housing: "公営住宅の拡張"
+ VIE_Quang_Expand_Public_Housing_desc: "我々は公営住宅を拡張し、都市住民に手頃な価格の住宅を提供する。この社会プログラムは都市の生活環境を改善し、社会福祉に対する政府のコミットメントを示すものである。"
+
+ VIE_Quang_Pass_Civil_Service_Regulation: "公務員規則の可決"
+ VIE_Quang_Pass_Civil_Service_Regulation_desc: "我々は公務員規則を可決し、政府雇用の基準と手続きを確立する。この改革により、公務員の質と専門性が向上する。"
+
+ VIE_Quang_Reform_Health_System: "医療制度の改革"
+ VIE_Quang_Reform_Health_System_desc: "我々は医療制度を改革し、医療へのアクセスを拡充して医療サービスを改善する。この包括的な改革は医療受給率を高め、公衆衛生を改善し、人口の健康状態の向上を通じて利用可能な人的資源を増やす可能性がある。"
+
+ VIE_Quang_Establish_Saigon_Childrens_Hospital: "サイゴン小児病院の設立"
+ VIE_Quang_Establish_Saigon_Childrens_Hospital_desc: "我々はサイゴンに小児病院を設立し、市内の最年少の住民に専門的な医療を提供する。この人道的プロジェクトは、すべてのベトナム市民の福祉に対する我々のコミットメントを示すものである。"
+
+ VIE_Quang_Stablize_BaoDai_Regime: "バオ・ダイ政権の安定化"
+ VIE_Quang_Stablize_BaoDai_Regime_desc: "我々はバオ・ダイ政権の安定化に向けて取り組み、その正当性と有効性の継続を確実にする。この保守的なアプローチは現状を維持し、既存の政治構造を保全する。"
+
+ VIE_Quang_Propose_QuocGia_Solution: "新しい「国家（Quoc-Gia）」解決策の提案……"
+ VIE_Quang_Propose_QuocGia_Solution_desc: "我々はより独立した民族主義的な統治アプローチを唱える「国家（Quoc-Gia）」解決策を提案する。この提案は国内の影響力を高め、フランスびいきから脱却させるが、安定性を低下させる可能性がある。"
+
+ VIE_PM_Buu_Loc: "グエン・福・保禄（Nguyen-Phuc Buu-Loc）首相"
+ VIE_PM_Buu_Loc_desc: "グエン・福・保禄が首相に任命された。皇室の一員である保禄は、ベトナムの歴史における危機の時代において安定の維持に焦点を当てた保守的なアプローチをもたらす。"
+
+ VIE_Buu_Loc_Accept_Incompetent_Governnment: "無能な混乱……"
+ VIE_Buu_Loc_Accept_Incompetent_Governnment_desc: "我々は直面している課題を認め、政府が無能と見なされているかもしれないことを受け入れる。この率直な評価は安定性と政治力を低下させるが、自己認識を示すことで国内の影響力を高めるかもしれない。"
+
+ VIE_Buu_Loc_Accept_Northern_Communist_Victory: "共産主義者の勝利の受容"
+ VIE_Buu_Loc_Accept_Northern_Communist_Victory_desc: "ジュネーヴ協定が北部の共産主義者の勝利にもたらされた場合、我々はこの結果を受け入れる。敗北に対するこの現実的な受容は、安定性と王党派の人気を大幅に低下させるが、現実主義を示すことで国内の影響力を高めるかもしれない。"
+
+ VIE_Buu_Loc_Host_Victory_Parade: "戦勝パレードの主催"
+ VIE_Buu_Loc_Host_Victory_Parade_desc: "インドシナ戦争で勝利を収めた場合、我々は成功を祝う盛大な戦勝パレードを主催する。この祝賀会は安定性、政治力、そして国内の影響力を高め、政府の強さと正当性を示すものである。"
+
+ VIE_Buu_Loc_Resign: "辞任"
+ VIE_Buu_Loc_Resign_desc: "首相としての困難を切り抜けた後、グエン・福・保禄は辞任し、ベトナムが未来に向き合う中で新たな指導部への移行を可能にする。"
+
+ VIE_CD_Sideline_CuongDe_Ambitions: "クオン・デの野望の排除"
+ VIE_CD_Sideline_CuongDe_Ambitions_desc: "君主制民主主義へと国家を導こうとするクオン・デの野望は強いが、バオ・ダイはそれほど熱心ではない。彼の野望を抑え込むことが、この困難な時期を乗り切るための極めて重要な鍵となる。"
+
+ VIE_CD_CuongDe_Press_Conferences: "クオン・デの記者会見"
+ VIE_CD_CuongDe_Press_Conferences_desc: "クオン・デは外国勢力に自身の帰国支持を取り付けるため、記者会見を開いているようだ。彼の計画を把握しベトナム帰国を阻止するため、通信を傍受しよう。"
+
+ VIE_CD_Intercept_CuongDe_Return_Bangkok: "バンコクでのクオン・デの迎撃"
+ VIE_CD_Intercept_CuongDe_Return_Bangkok_desc: "クオン・デが変装してバンコク経由でベトナムに潜入しようとしているとの情報が入った。帰国して混乱を引き起こす前に、彼を生け捕りまたは迎撃しよう。"
+
+ VIE_CuongDe_Returns: "クオン・デのベトナム帰還"
+ VIE_CuongDe_Returns_desc: "バオ・ダイとサク・テ（Xac-Te）があらゆる手段を講じて帰還を阻止しようとしたにもかかわらず、クオン・デ公は彼らをかわし、王位を取り戻す途上にいるようである。我々は彼がバオ・ダイに対するクーデターの準備をするのを支援しなければならない。"
+
+ VIE_CD_Request_Japanese_Western_Aid: "日本および西側の援助の要請"
+ VIE_CD_Request_Japanese_Western_Aid_desc: "日本は皇太子の努力の最初の支持者であった。皇太子を王位に復帰させるための我々の努力への支持を求め、彼らに働きかけよう。"
+
+ VIE_CD_Wait_French_Approval: "フランスの承認待ち"
+ VIE_CD_Wait_French_Approval_desc: "現在ベトナムの政治に影響力を行使しているフランスを蔑んではいるものの、我々の計画を成功させるためには依然として彼らの承認が必要である。クオン・デ公がバオ・ダイよりも優れた統治者となることをフランスに納得させよう。"
+
+ VIE_CD_Recruit_NgoDinh_Brothers: "新たな同盟者とゴ一族の獲得"
+ VIE_CD_Recruit_NgoDinh_Brothers_desc: "ゴ兄弟は長年バオ・ダイにとって目の上のたんこぶであった。バオ・ダイが刺客を送り込んで彼らを逮捕する前に、我々の大義へと引き入れよう。"
+
+ VIE_CD_Contact_GuangXi_Revolutionaries_CaoDai: "広西革命派およびカオダイ教徒との接触"
+ VIE_CD_Contact_GuangXi_Revolutionaries_CaoDai_desc: "広西の革命派とカオダイ教徒は我々のおおもとの大義を全面的に支持しており、バオ・ダイの腐敗した政権を嫌悪している。追加の武装支援を求めて彼らに接触しよう。"
+
+ VIE_CD_Avenge_148_Year_Fueds: "148年越しの確執の復讐"
+ VIE_CD_Avenge_148_Year_Fueds_desc: "皇太子を本来あるべき姿の場所へと連れ戻す時が来た。バオ・ダイの邸宅に突入し、クーデターを起こして彼を一度そして永遠に追い出そう。"
+
+ VIE_CD_Japan_Escape: "日本へ逃亡！"
+ VIE_CD_Japan_Escape_desc: "私たちの努力にもかかわらず、クチュール・デ公はバオ・ダイとの権力闘争に敗北したようだ。彼に残された運命は、日本での亡命生活のみである。"
+
+ VIE_CD_NamHung_Vietnam_Emperor: "南雄、ベトナム皇帝"
+ VIE_CD_NamHung_Vietnam_Emperor_desc: "万歳！クチュール・デ公を正当な地位に復帰させるための私たちの努力が実を結んだようだ。正当な皇帝「南雄」としての彼の復位を祝おう。"
+
+ VIE_NH_NamHung_Vietnam_Emperor: "南雄、ベトナム皇帝"
+ VIE_NH_NamHung_Vietnam_Emperor_desc: "万歳！クチュール・デ公を正当な地位に復帰させるための私たちの努力が実を結んだようだ。正当な皇帝「南雄」としての彼の復位を祝おう。"
+
+ VIE_NH_Purge_BaoDai_Loyalists_Incompetent_Bureaucrats: "バオ・ダイの忠臣および無能な官僚の粛清"
+ VIE_NH_Purge_BaoDai_Loyalists_Incompetent_Bureaucrats_desc: "バオ・ダイの忠臣や無能な官僚は、長年にわたり我が国をむしばんできた。権力の座に残る者たちを粛清しよう。"
+
+ VIE_NH_Exile_BaoDai: "バオ・ダイの追放"
+ VIE_NH_Exile_BaoDai_desc: "打倒されたとはいえ、バオ・ダイの存在は依然として我が国にとって問題である。彼をフランスに追放し、二度とベトナムの土を踏ませないようにしよう。"
+
+ VIE_NH_FRA_Friendship: "フランスとの友好関係の維持"
+ VIE_NH_FRA_Friendship_desc: "フランスの支配下にあることを快く思っていないとはいえ、ベトミンと交戦中である今、彼らを敵に回すのは愚かである。フランスとの間に温和な関係を保ち、ベトナム統治への支援を確実に得られるようにしよう。"
+
+ VIE_NH_Reward_CaoDai_Loyalists: "カオダイ教徒の忠臣への報奨"
+ VIE_NH_Reward_CaoDai_Loyalists_desc: "カオダイ教徒は長きにわたり私たちとその大義に忠実であった。政府の要職に登用することで、その忠誠に報いよう。"
+
+ VIE_NH_Welcome_Americans: "アメリカの歓迎"
+ VIE_NH_Welcome_Americans_desc: "フランスとは異なり、アメリカは共産主義に反対するいかなる国にも喜んで援助を送る。フランス人君主に対するもう一つの同盟国として、彼らを我が国の大義に引き入れよう。"
+
+ VIE_NH_Reorganize_Incompetent_Government: "無能な政府の再編"
+ VIE_NH_Reorganize_Incompetent_Government_desc: "バオ・ダイが残した無能な政府では、ベトナムが外国の干渉から真に独立していることを国民に確信させることはできない。新たなベトナムのために、行政機構を一度根本から再編しよう。"
+
+ VIE_NH_Maintain_Colonial_Bureaucracy: "植民地官僚制の維持"
+ VIE_NH_Maintain_Colonial_Bureaucracy_desc: "北部との戦争を継続している中、植民地官僚制を解体してゼロから新しいものを築くのはあまりにも手間がかかる。他の問題に集中するためにも、それらを維持したほうが賢明である。何しろ、壊れていないものは直すなというやつだ。"
+
+ VIE_NH_Death_Preparations: "後継者の問題"
+ VIE_NH_Death_Preparations_desc: "南雄皇帝の高齢と健康問題のため、我々は彼の死に備え、後継者を選ばなければならない。"
+
+ VIE_NH_Nhiep_Successor: "ニップの後継"
+ VIE_NH_Nhiep_Successor_desc: "皇帝の側近であるグエン・フイン・ニップは、南雄の遺志を継ぐ自然な後継者となるだろう。彼を我々の後継者に選ぼう。"
+
+ VIE_NH_Diem_Successor: "ディエムの後継"
+ VIE_NH_Diem_Successor_desc: "皇帝の長年の支持者であるゴ・ディン・ディエムは、南雄の遺志を継ぐ自然な後継者となるだろう。彼を我々の後継者に選ぼう。"
+
+ VIE_NH_CaoDai_Successor: "カオダイ教徒の後継者？"
+ VIE_NH_CaoDai_Successor_desc: "カオダイ教の熱烈な信奉者であり愛国者であるトラン・クアン・ビンは、南雄の遺志を継ぐ完璧な後継者となるだろう。彼を我々の後継者に選ぼう。"
+
+ VIE_NH_Promote_PhuQuoc_Hoi_Comrades: "復国の同志の登用"
+ VIE_NH_Promote_PhuQuoc_Hoi_Comrades_desc: "復国会（ベトナム国家独立同盟）の同志たちは、帝国主義との闘争においてよく仕えてくれた。バオ・ダイが任命したかつての官僚に代えて、彼らを要職に任命しよう。"
+
+ VIE_NH_ReEstablish_VietKienQuocQuan: "「越建国軍」の再編"
+ VIE_NH_ReEstablish_VietKienQuocQuan_desc: "宗教系民兵組織やビン・スエン派の武装勢力が我が国のかなりの部分および国軍を掌握しているため、我が軍は現在混乱状態にある。ベトミンとの戦いに向け、プロフェッショナルな国軍へと統合を進めよう。"
+
+ VIE_NH_Request_Montagnard_Dominion: "山岳民族の自治領の要求"
+ VIE_NH_Request_Montagnard_Dominion_desc: "クーデター前、バオ・ダイは彼の直轄地の一つとして山岳民族自治領を支配していた。我々がベトナムの支配権を握った今、フランス政府に対し、山岳民族自治領に対する我々の支配権も承認するよう要請を送ろう。"
+
+ VIE_NH_Established_DanVuong_Model: "「民王」モデルの確立"
+ VIE_NH_Established_DanVuong_Model_desc: "南雄皇帝は、ベトナムの君範を変えることについて「民王モデル」あるいは「人民君主制」と呼ばれる興味深い哲学を持っている。このモデルをベトナムに導入し、古めかしい君主制を改革してベトナムを近代に近づけよう。"
+
+ VIE_NH_Established_DacPhu_DanTien_Cuoc_Commission: "「得富民田局」委員会の設立"
+ VIE_NH_Established_DacPhu_DanTien_Cuoc_Commission_desc: "ベトナムを近代化に導くためには、西洋の技術もベトナムに持ち込む必要がある。西欧の技術をベトナムにもたらすため、「得府民前委員会」を設立しよう。"
+
+ VIE_NH_BuuNhu_Labor_Reforms: "ブウ＝ニュ労働改革の許可"
+ VIE_NH_BuuNhu_Labor_Reforms_desc: "数十年の長きにわたり、フランスはパリへ原料を送るために我々の労働力を搾取し、ベトナムにおけるフランスの影響力が衰えた現在でも、労働環境は改善されていない。人民の苦しみを和らげるため、皇帝はブウとニュの労働改革を承認することを決定した。"
+
+ VIE_NH_Political_Harmony: "政治的調和の確保"
+ VIE_NH_Political_Harmony_desc: "現在、ベトナムには影響力を競い合う多くの政治グループが存在することを考えると、北部と交戦中である今、それらを野放しにしておくのは危険である。ベトナム国内の団結を維持するために、戦線統一を形成しよう。"
+
+ VIE_NH_Outlaw_Francophiles: "親仏組織の非合法化"
+ VIE_NH_Outlaw_Francophiles_desc: "国内の多くの親仏組織は、我が国民の利益ではなくフランスの利益にのみ奉仕している。ベトナムにおけるフランスの影響力を削減するため、それらを非合法化しよう。"
+
+ VIE_NH_Pacifying_NamPhan: "南邦の平定"
+ VIE_NH_Pacifying_NamPhan_desc: "ベトナムの南部農村地帯には、ビンズエンの犯罪者から、カオダイ教徒、ホアハウ教徒、カトリック教徒が率いる宗教武装勢力に至るまで、影響力を競い合う多数の勢力が蔓延っています。南ベトナムにおける我々の支配を確固たるものにするため、これらの勢力を手綱で締め上げようではありませんか。"
+
+ VIE_NH_Destroy_UMDC: "UMDCの破壊"
+ VIE_NH_Destroy_UMDC_desc: "地方におけるUMDCの現地住民に対する残虐な扱いは、ベトナムの秩序回復を目指す我々の一助にはならない。この組織に終止符を打ち、再びベトナムの支配権を取り戻そう。"
+
+ VIE_NH_Promote_TamDan_Policies: "「三民」政策の推進"
+ VIE_NH_Promote_TamDan_Policies_desc: "孫文の三民主義、ベトナム語でいう「主義・三民」は、中国が「アジアの病人と」揶揄された状態から近代化へ移行するのを助けた。孫の思想を実践し、ベトナムを近代へ導こう。"
+
+ VIE_NH_DanToc: "民族"
+ VIE_NH_DanToc_desc: "キン族の多数派のほかにも、ベトナムには他の民族が存在する。ベトナム国内の全民族を団結させるため、孫のナショナリズムの概念を促進しなければならない。"
+
+ VIE_NH_HamBac_HopNhut_Luan: "南北合一論"
+ VIE_NH_HamBac_HopNhut_Luan_desc: "南北間の戦争が続けば、我が国民は苦しみ続けるだろう。双方のための再統合計画をまとめることができるよう、休戦交渉を行おう。"
+
+ VIE_NH_Using_Diem_Ho_Connections: "ホーとのディエムの人脈の活用"
+ VIE_NH_Using_Diem_Ho_Connections_desc: "意見の相違はあるものの、ディエムとホーにはやはりベトナムに対する共通の目標があるようだ。このつながりを利用してディエムを中立地に送り、ベトナムをいかに統一するかについてホーと交渉させよう。"
+
+ VIE_NH_DanQuyen: "民権"
+ VIE_NH_DanQuyen_desc: "三民主義における民主主義の解釈は、選挙権、罷免権、発議権、レファレンダム（国民投票）の権利から成る。我々が民主国家たり得ることを西洋に示すため、これらの権利を実践に移そう。"
+
+ VIE_NH_Spread_Western_Progressive_Values: "進歩的な西洋的価値観の普及"
+ VIE_NH_Spread_Western_Progressive_Values_desc: "三民主義のほかにも、我が国民のかなりの数がフランスなどに留学し、西洋の価値観に精通している。これらの価値観を推進するため、最良かつ優秀な人材を政府に登用しよう。"
+
+ VIE_NH_Fight_Against_BinhXuyen_Criminal_Empire: "ビンズオン犯罪帝国の打倒"
+ VIE_NH_Fight_Against_BinhXuyen_Criminal_Empire_desc: "ビンズオンの犯罪者たちは長年にわたり我々の市民を恐怖に陥れてきた。この組織に終止符を打ち、再びベトナムの支配権を取り戻そう。"
+
+ VIE_NH_DanSinh: "民生"
+ VIE_NH_DanSinh_desc: "国民の支持を得たいのであれば、我々は彼らの幸福にも配慮しなければならない。我が国民に繁栄をもたらすため、福祉プログラムと土地改革を支持しよう。"
+
+ VIE_NH_Nationwide_Investment_Hamlets_Electrification: "全国的な村落電化への投資"
+ VIE_NH_Nationwide_Investment_Hamlets_Electrification_desc: "現在、平均的なベトナムの村落のインフラは西洋に比べてお粗末である。我が国民の生活を改善するため、全国の農村地域にある村落に投資を行おう。"
+
+ VIE_NH_Welcome_Japanese_Industrialists: "日本の実業家の歓迎"
+ VIE_NH_Welcome_Japanese_Industrialists_desc: "日本は19世紀以降、アジアの工業の最先端を走ってきた。我が国の工業化を支援するための専門知識を分かち合ってもらうため、彼らを招待しよう。"
+
+ VIE_NH_Promote_KyNghe_Hoa: "「気義化」（工業化）の推進"
+ VIE_NH_Promote_KyNghe_Hoa_desc: "技術のほかにも、ベトナムには原料に関する未開拓の潜在力が数多く眠っている。我々が自給自足できるようにするため、産業により多くの投資を行おう。"
+
+ VIE_NH_Establish_National_Labor_Union: "全国労働組合の設立"
+ VIE_NH_Establish_National_Labor_Union_desc: "ベトナムにおけるブウ・ニュ労働改革の成功に伴い、労働者の労働環境を改善するための全国労働組合を設立しよう。"
+
+ VIE_NH_End_HuynhDe_TuongTan: "「フイン＝デ・トゥオン＝タン」に終止符を打つ"
+ VIE_NH_End_HuynhDe_TuongTan_desc: "統一への取り組みで得られた進展を踏まえ、ベトナム再統一に関する提案を北部の共産主義政府へ送ろう。"
+
+ VIE_NH_A_House_Divided: "分裂した家系"
+ VIE_NH_A_House_Divided_desc: "兄弟のような再会の夢は粉々に砕け散った。ハノイが我々の差し伸べた手を拒絶したのか、あるいは我々自身が反共の大義を選んだのか、ベトナムはいまだに分裂した家系であり、我々はそこでどのように生き残るかを決めなければならない。"
+
+ VIE_NH_Cold_Coexistence: "冷たい共存"
+ VIE_NH_Cold_Coexistence_desc: "北部が我々に加わらないとしても、敵のままでいる必要はない。静かな国境、開かれた文通、そして誠実な貿易によって、歴史が残りの道を決めるまで、二つのベトナムの平和を維持することができる。"
+
+ VIE_NH_Trade_Across_The_Parallel: "並行線上の貿易"
+ VIE_NH_Trade_Across_The_Parallel_desc: "かつてディエムが提案したように、南部の米と北部の石炭を交換する。並行線を越えた商業は両国の経済を結びつけ、境界線の双方で銃声を沈黙させる。"
+
+ VIE_NH_The_Betrayed_Ideal: "裏切られた理想"
+ VIE_NH_The_Betrayed_Ideal_desc: "我々は開かれた手でハノイに赴いたが、彼らは握り締めた拳で応じた。我々が努力しなかったなどとは誰にも言わせない。北部が平和なベトナムを分かち合わないのであれば、南部は自らを守る準備をしなければならない——そしていつの日か、それを奪還するのだ。"
+
+ VIE_NH_Prepare_Northern_Integration: "北部統合への準備"
+ VIE_NH_Prepare_Northern_Integration_desc: "再統一は我々の宿命であり、変わったのは道程のみである。北部が国家の懐に連れ戻されるその日に備え、軍は準備を整え、幹部は訓練を受け、行政機構は整えられなければならない——いかなる手段が必要とされようとも。"
+
+ # -- VIE NH Diem's successor tree --
+ VIE_NH_Diem_PM: "ゴ・ディン・ディエム首相"
+ VIE_NH_Diem_PM_desc: "ゴ・ディン・ディエムがナムフンの後継者に選ばれ、首相に就任することになった。ディエムは自身のパーソナリズム（人格主義）のイデオロギーと強力な指導力を政府にもたらし、クオン・デの教えとベトナムに対する自らのビジョンを融合させる。彼の就任はベトナム政治の新時代を画し、革命的ナショナリズムと人格主義哲学を融合させるものである。"
+
+ VIE_NH_Diem_NhanVinized_CD_Teachings: "ナムフンの教えの人格主義化（ンハン・ヴィ化）"
+ VIE_NH_Diem_NhanVinized_CD_Teachings_desc: "ディエムはクオン・デの教えを自身のンハン・ヴィ（人格主義）哲学に適応させ、革命的ナショナリズムと人格主義イデオロギーの独自の統合を作り上げる。このンハン・ヴィ化されたバージョンは、個人の尊厳、社会正義、そしてベトナムのアイデンティティを強調し、政府の政策を導く独自の政治哲学を形作る。"
+
+ VIE_NH_Diem_Form_NRM: "国民革命運動（NRM）の結成"
+ VIE_NH_Diem_Form_NRM_desc: "ディエムの政党として国民革命運動（NRM）が結成される。この運動は様々な政治勢力を一つの旗の下に団結させ、ディエムの人格主義革命を支持する広範な基盤を持つ政党を作り上げる。NRMは断片化した政党システムに取って代わり、圧倒的な政治勢力となるだろう。"
+
+ VIE_NH_Diem_Incorporate_PQH: "復国会（フック・クオク・ホイ）の編入"
+ VIE_NH_Diem_Incorporate_PQH_desc: " phong-trao Quoc-Hoi（PQH）運動が政府組織に組み込まれる。この編入により、ディエムの体制に民主的要素がもたらされ、彼の指導力における人格主義を維持しつつ、より包括的な政治システムが構築される。PQHは政府内における民主的な発言権を提供する。"
+
+ VIE_NH_Diem_Integrate_Buu_CTVN: "ブウのベトナム労働総同盟（CTVN）の統合"
+ VIE_NH_Diem_Integrate_Buu_CTVN_desc: "チャン・クオック・ブウとベトナム労働総同盟（CTVN）が政府に統合される。ブウの労働組合組織は国家機構の一部となり、労働運動に対する政府の統制を維持しつつ、労働者の利益が確実に代表されるようにする。この統合は、労働者階級と政府の結びつきを強化するものである。"
+
+ VIE_NH_Diem_Begin_Early_Land_Reform: "農地改革の開始"
+ VIE_NH_Diem_Begin_Early_Land_Reform_desc: "土地分配という喫緊の課題に対処するため、ディエム政権の初期において農地改革が開始される。この改革により、大土地所有者から農民へと土地が再分配され、農村部の不平等の是正と地方からの支持獲得が図られる。しかしながら、有力な土地所有者の反発を招かないよう、改革は慎重に管理されなければならない。"
+
+ VIE_NH_Diem_Nationalize_Foreign_Factories: "外国資本の工場の国営化"
+ VIE_NH_Diem_Nationalize_Foreign_Factories_desc: "外国資本の工場が国営化され、工業資産がベトナムの管理下に置かれる。この大胆な措置により、外国の経済的影響力が低下し、ベトナム人労働者や起業家に機会がもたらされる。しかし同時に、外国投資家との関係が緊張し、海外からの投資が減少する可能性もある。"
+
+ VIE_NH_Diem_AgroCredit_Experiment: "農業信用金融の実験"
+ VIE_NH_Diem_AgroCredit_Experiment_desc: "農民へ融資を行うための農業信用プログラムの実験が開始される。このプログラムは、農民が農場の改良、機材の購入、生産性の向上に必要な資金にアクセスするのを助ける。この実験により、信用供与が農業開発を促進し、農村の生活水準を向上させることができるかどうかが検証される。"
+
+ VIE_NH_Diem_Begin_Early_Industrialization: "工業化の開始"
+ VIE_NH_Diem_Begin_Early_Industrialization_desc: "ベトナムの製造業能力の開発に焦点を当てた初期の工業化が開始される。これにより雇用が創出され、輸入への依存が軽減され、経済的自立の基盤が築かれる。工業化計画の成功には、多額の投資と慎重な計画が必要となる。"
+
+ VIE_NH_Diem_Appoint_Cung_LandReform_Minister: "クンを農地改革大臣に任命"
+ VIE_NH_Diem_Appoint_Cung_LandReform_Minister_desc: "キエウ・コン・クンが農地改革大臣に任命される。クンの専門知識と農地改革への献身は、再分配プログラムの効果的な実施を確実なものにする。彼の指導力は、農民の支持を獲得し農村の不平等を解決する上で極めて重要となる。"
+
+ VIE_NH_Diem_Mobilize_Syndicates: "労働組合の動員"
+ VIE_NH_Diem_Mobilize_Syndicates_desc: "政府の経済プログラムを支援するために労働組合が動員される。これらの組織化された労働グループは、産業政策の実施を助け、経済発展への労働者の参加を確実なものにし、経済的目標を中心とした国家の団結感を醸成する。この動員により、政府と労働者階級の絆が強化される。"
+
+ VIE_NH_Diem_Modernize_Countryside: "農村部の近代化"
+ VIE_NH_Diem_Modernize_Countryside_desc: "インフラ整備、教育、テクノロジーを通じて農村部の近代化が図られる。この近代化により、農村の生活水準が向上し、農業生産性が高まり、都市と農村の格差が縮小する。このプログラムには多額の投資が必要となるが、農村地域を国家経済に統合するのに役立つ。"
+
+ VIE_NH_Diem_Import_Foreign_Machinery: "外国製機械の輸入"
+ VIE_NH_Diem_Import_Foreign_Machinery_desc: "工業化と農業近代化を支援するため、外国製の機械と技術が輸入される。この設備はベトナムがより発展した国家に追いつく助けとなり、生産性と効率性を向上させる。しかし、輸入には外貨が必要であり、外国のサプライヤーへの依存度を高める可能性がある。"
+
+ VIE_NH_Diem_Begin_5YP: "五カ年計画の開始"
+ VIE_NH_Diem_Begin_5YP_desc: "経済発展を導くための一五カ年計画が開始される。この包括的な計画は、工業成長、農業改善、インフラ開発、そして社会進歩の目標を設定する。この計画は政府の取り組みを調整し、ベトナムの経済変革のためのロードマップを提供する。"
+
+ VIE_NH_Diem_Establish_CNP: "CNPの設立"
+ VIE_NH_Diem_Establish_CNP_desc: "ディエムのパーソナリスト革命政党として、勤労個人革命党（CNP）が設立される。この政党は人格主義革命の先兵として機能し、支持者を組織して社会全体にディエムのイデオロギーを浸透させる。CNPはディエムの政治的マシーンの中核となる。"
+
+ VIE_NH_Diem_NhanVinize_Bureaucracy: "官僚機構の人格主義化（ンハン・ヴィ化）"
+ VIE_NH_Diem_NhanVinize_Bureaucracy_desc: "官僚機構がンハン・ヴィ化され、人格主義のイデオロギーが吹き込まれることで、政府高官がディエムのビジョンに忠実であることが保証される。これにより、よりイデオロギー的に統一された行政機構が生まれるが、一方で官僚の効率性が低下し、政府内の思想の多様性が制限される可能性もある。"
+
+ VIE_NH_Diem_Feminist_Reforms: "女性解放改革の導入"
+ VIE_NH_Diem_Feminist_Reforms_desc: "ベトナム社会における女性の権利と地位を向上させるための女性解放改革が実施される。この改革は法的不平等の解消、女性の教育機会の拡大、そして公共生活への女性の参加促進に取り組む。この改革はベトナム社会を近代化し、進歩派層からの支持を獲得する。"
+
+ VIE_NH_Diem_1st_GiaDinh_Law: "第一家族法"
+ VIE_NH_Diem_1st_GiaDinh_Law_desc: "「第1回嘉定法案」が可決され、家族関係および社会関係における新たな法的枠組みが確立される。この法律は人格主義（ペルソナリズム）の原則を法形式として成文化し、人格主義革命の基礎を築くものである。同法では家族構造、相続、および社会組織について規定される。"
+
+ VIE_NH_Diem_PhuNu_LienDoi_Movement: "婦女聯隊運動の創設"
+ VIE_NH_Diem_PhuNu_LienDoi_Movement_desc: "政府を支持する女性を動員するため、婦女聯隊（女性同盟）運動が結成される。この運動は政治活動、社会奉仕、および国防のために女性を組織化するものである。婦女聯隊は女性の準軍事組織を創設し、公的領域における女性の役割を拡大する。"
+
+ VIE_NH_Diem_Pardon_Ex_VietMinh: "元ベトミン成員の恩赦"
+ VIE_NH_Diem_Pardon_Ex_VietMinh_desc: "元ベトミン（ベトナム独立同盟会）の成員が恩赦を受け、社会に復帰する。この恩赦により、亀裂の修復、反対勢力の縮小が図られ、経験豊富な戦闘員が政府の懐へと取り込まれる。この恩赦は、国家の和解と団結に対するディエムの決意を示すものとなる。"
+
+ VIE_NH_Diem_Study_Marxist_Org: "マルクス主義組織の研究"
+ VIE_NH_Diem_Study_Marxist_Org_desc: "マルクス主義の組織手法が研究され、人格主義革命での活用に向けて適応される。この実用主義的アプローチにより、人格主義イデオロギーを維持しつつ、共産主義者の成功から学びを得る。この研究は、政府組織および大衆動員手法の改善に資するものである。"
+
+ VIE_NH_Diem_Expand_CNP: "CNPの拡大"
+ VIE_NH_Diem_Expand_CNP_desc: "CNP（国家革命運動）が大幅に拡大され、社会全体における党員数と影響力が増強される。この拡大によりディエムの政治的基盤が強化され、ベトナム社会のあらゆる階層に人格主義イデオロギーが浸透することが確実となる。拡大された政党は、社会統制と動員のための強力なツールとなる。"
+
+ VIE_NH_Diem_Promote_Viet_Patriotism: "ベトナム愛国主義の推進"
+ VIE_NH_Diem_Promote_Viet_Patriotism_desc: "国家を統合し、国家アイデンティティを強化するため、ベトナムの愛国主義が推進される。この推進ではベトナムの文化、歴史、および価値観が強調され、誇りと団結の意識が醸成される。このキャンペーンは、地域的およびイデオロギー的分断に対抗する助けとなる。"
+
+ VIE_NH_Diem_Mend_Class_Tensions: "階級対立の修復"
+ VIE_NH_Diem_Mend_Class_Tensions_desc: "社会政策と経済政策を通じて、階級対立への対処が行われる。この取り組みにより、不平等の是正、労働条件の改善、および社会的流動性の機会の創出が図られる。階級的分断を修復することにより、政府は国家の団結を強化し、潜在的な反体制の源泉を削ぐ。"
+
+ VIE_NH_Diem_Outlaw_Viet_Quoc: "VNQDDの非合法化"
+ VIE_NH_Diem_Outlaw_Viet_Quoc_desc: "政府に対する脅威として、ベトナム国民党（VNQDD）が非合法化される。この禁止措置により、国家主義的なライバルが排除され、彼らによる反体制運動の組織化が阻止される。また、この非合法化は、VNQDDが対抗政府を樹立したフーコックに対する開戦事由（カウス・ベリ）を生み出すことにもなる。"
+
+ VIE_NH_Diem_Destroy_Org_Crime: "組織犯罪の壊滅"
+ VIE_NH_Diem_Destroy_Org_Crime_desc: "軍事行動を通じて、組織犯罪、特にビンスエン派が壊滅させられる。この取り締まりにより、政府の権威と統制を脅かす犯罪的要素が排除される。組織犯罪の壊滅は、秩序に対する政府の強さと決意を示すものとなる。"
+
+ VIE_NH_Diem_Disarm_Religious_Private_Armies: "宗教系私兵の武装解除"
+ VIE_NH_Diem_Disarm_Religious_Private_Armies_desc: "カオダイ教やホアハオ教などの宗教系私兵の武装解除が断行される。これにより独立した軍事力が排除され、すべての武装勢力が政府の統制下に置かれる。武装解除により国家の暴力独占は強化されるものの、宗教コミュニティの離反を招く恐れがある。"
+
+ VIE_NH_Diem_Form_Rev_Youth_Movements: "革命青年運動の結成"
+ VIE_NH_Diem_Form_Rev_Youth_Movements_desc: "人格主義革命を支持する若者を動員するため、革命青年運動が結成される。これらの運動は、政治活動、社会奉仕、および国防のために若者を組織化する。この運動により、ディエムのビジョンに捧げられた新世代が創出される。"
+
+ VIE_NH_Diem_Promoting_Pan_Asianism: "パン・アジア主義の推進"
+ VIE_NH_Diem_Promoting_Pan_Asianism_desc: "他のアジア諸国との連帯を築くため、パン・アジア主義（アジア主義）が推進される。このイデオロギーはアジアの団結、共通の価値観、および共通の利益を強調し、地域的アイデンティティの意識を生み出す。この推進はアジア諸国との関係を改善する一方で、西側諸国を疎遠にする可能性がある。"
+
+ VIE_NH_Diem_Begin_Second_Stage_of_Personalist_Revolution: "人格主義革命第2段階の開始"
+ VIE_NH_Diem_Begin_Second_Stage_of_Personalist_Revolution_desc: "人格主義革命の第2段階が開始され、ベトナム社会の変革がさらに深められる。この段階では文化革命、イデオロギー的洗脳（思想教育）、および完全な社会再編成に焦点が当てられる。第2段階は人格主義革命を激化させ、よりラディカルな変革を生み出す。"
+
+ VIE_NH_Diem_Rev_Paramilitaries: "革命的準軍事組織の結成"
+ VIE_NH_Diem_Rev_Paramilitaries_desc: "政府を支援し、人格主義イデオロギーを強制するため、革命的準軍事組織が結成される。これらの武装勢力は正規軍を補完し、治安維持と政治的統制を提供する。これらの準軍事組織は、秩序の維持と革命の遂行における重要な道具となる。"
+
+ VIE_NH_Diem_Rev_VKQQ: "革命的VKQQの結成"
+ VIE_NH_Diem_Rev_VKQQ_desc: "ベトナム国民警衛隊（VKQQ）が革命化され、人格主義イデオロギーが注入されることで、ディエムに対する忠誠が確実にされる。この変革により、人格主義革命と政府の目標に身を捧げる、より政治的に信頼できる軍事力が創出される。"
+
+ VIE_NH_Diem_Promote_NhanVi_Loyalists: "「ニャン・ヴィ」忠実派の登用"
+ VIE_NH_Diem_Promote_NhanVi_Loyalists_desc: "政府および軍部全体で「ニャン・ヴィ（人格主義）」忠実派が登用される。これらの熱烈な人格主義者に主要な役職が与えられ、真の信奉者によって革命が率いられることが担保される。この登用により、ディエムのビジョンに捧げられた忠実なエリート層が形成される。"
+
+ VIE_NH_Diem_NhanVi_Pol_Commissar: "ニャン・ヴィ政治将校"
+ VIE_NH_Diem_NhanVi_Pol_Commissar_desc: "軍に政治将校（コミッサール）が導入され、イデオロギー的統制と忠誠心が確保される。これらの政治将校は政治的信頼性の監視、イデオロギー教育の提供、および不忠の防止にあたる。政治将校制度により、より政治的に統制された軍隊が創出される。"
+
+ VIE_NH_Diem_Adopt_Jungle_Training: "ジャングル訓練の採用"
+ VIE_NH_Diem_Adopt_Jungle_Training_desc: "対反乱作戦に向けて軍を準備させるため、ジャングル訓練が採用される。この専門的な訓練により、兵士はベトナムの困難な地形において効果的に行動し、ゲリラと戦い、農村部における統制を維持する方法を学ぶ。この訓練により、反乱勢力に対する軍の有効性が向上する。"
+
+ VIE_NH_Diem_ThuDuc_Army_Academy: "トゥドゥック陸軍士官学校の創設"
+ VIE_NH_Diem_ThuDuc_Army_Academy_desc: "軍人官を育成するため、トゥドゥック陸軍士官学校が設立される。この士官学校は、軍事専門知識とイデオロギー的洗脳を結合させ、人格主義革命に身を捧げる有能な将校を輩出する。同校は軍事指導者の主要な供給源となる。"
+
+ VIE_NH_Diem_Armed_Womens_Wing: "武装女性部隊の結成"
+ VIE_NH_Diem_Armed_Womens_Wing_desc: "女性の軍事部隊として、武装女性部隊が結成される。これにより国防における女性の役割が拡大し、男女平等の実現に対する政府のコミットメントが示される。女性部隊は戦闘および支援の役割を果たし、伝統的なジェンダーの壁を打ち破る。"
+
+ VIE_NH_Diem_Rev_Fanaticism: "革命的狂信主義"
+ VIE_NH_Diem_Rev_Fanaticism_desc: "強烈に傾倒した大衆層を作り出すため、革命的狂信主義が推進される。これには、イデオロギー的洗脳、プロパガンダ活動、および忠誠心を示すための社会的圧力が伴う。この狂信主義はより統合され献身的な社会を生み出す一方で、極端主義や不寛容につながる可能性もある。"
+
+ VIE_NH_Diem_Modern_Warfare_Tactics: "近代戦術の導入"
+ VIE_NH_Diem_Modern_Warfare_Tactics_desc: "軍事効率を向上させるため、近代戦術が採用される。これには新しい戦闘方法の訓練、最新装備の使用、および現代の軍事ドクトリンへの適応が含まれる。この採用により、より高度な軍隊と競い合う能力が軍に備わる。"
+
+ VIE_NH_Diem_Raise_Soldier_Pay: "兵士の給与引き上げ"
+ VIE_NH_Diem_Raise_Soldier_Pay_desc: "士気を高め、より優れた新兵を引き付けるため、兵士の給与が引き上げられる。これにより軍務の魅力が増し、脱走が減少し、軍の質が向上する。給与引き上げには追加の政府支出が必要となるが、軍を強化することになる。"
+
+ VIE_NH_Diem_2nd_Mil_Reforms: "第2次軍事改革の開始"
+ VIE_NH_Diem_2nd_Mil_Reforms_desc: "第二段階の軍事改革が実施され、国軍のさらなる近代化と強化が図られる。この改革により、残された弱点の克服、新技術の導入、組織の改善が進められる。第二段階はこれまでの改革を基礎とし、軍の変革を継続するものとなる。"
+
+ VIE_NH_Nhiep_PM: "グエン・リン・ニエップ首相"
+ VIE_NH_Nhiep_Request_Crownlands: "王室領の要求"
+ VIE_NH_Nhiep_Repatriate_JAP_Families: "日本人家族の引き揚げ"
+ VIE_NH_Nhiep_Establish_VIE_JAP_Friendship: "日越親善の確立"
+ VIE_NH_Nhiep_Modernize_PhuXuan: "フエ（富春）の近代化"
+ VIE_NH_Nhiep_Build_PhuXuan_Metro: "フエ地下鉄の建設"
+ VIE_NH_Nhiep_Prepare_Mausoleum: "皇霊廟の整備"
+ VIE_NH_Nhiep_Rebuild_Imperial_Citadel: "王宮の再建"
+ VIE_NH_Nhiep_Expand_PQH: "国民国会（福国会）の拡大"
+ VIE_NH_Nhiep_Contain_Diem: "ゴ・ジン・ジエムの牽制"
+ VIE_NH_Nhiep_Adopt_KMT_Org: "中国国民党方式の組織の採用"
+ VIE_NH_Nhiep_Disband_XacTe: "シャク・テ（粛特）の解散"
+ VIE_NH_Nhiep_Permit_VNQDD: "ベトナム国民党（VNQDD）の容認"
+ VIE_NH_Diem_Forming_Tay_Ninh_Revolutionary_Training_Base: "タイニン革命訓練基地の設立"
+ VIE_NH_Hung_Form_AntiCommunist_Front_tt: "§Rベトナムの共産主義運動は我々に対して強い反感を抱くだろう§!"
+ VIE_NH_Hung_Modernizing_War_Tactics_tt: "§Gジャディン（嘉定）の海軍施設が拡張される§!"
+ Enable_Ideological_Decision_TT: "§Gマルクス主義組織のディシジョンがアンロックされ、転向した元帰順者（チエウホイ）の幹部プールが§Y5§Gつ付与される§!"
+
+ VIE_NH_Vinh_PM: "チャン・クアン・ビン首相"
+ VIE_NH_Vinh_Bring_other_faiths_together: "諸宗教の融和"
+ VIE_NH_Vinh_Purge_Phuong: "フォン将軍派閥の粛清"
+ VIE_NH_Vinh_Promote_Phuc_quoc_and_Cao_daiism: "福国（フク・クオック）およびカオダイ教の教えの奨励"
+ VIE_NH_Vinh_Expand_the_Holy_See: "聖座の拡大"
+ VIE_NH_Vinh_Expand_Countryside_Roads: "地方道の拡張"
+ VIE_NH_Vinh_Modernize_Education_System: "教育制度の近代化"
+ VIE_NH_Vinh_Disbanding_Ve_quoc_Paramilitaries: "護国軍（ヴェ・クオク） paramilitary組織の解散"
+ VIE_NH_Vinh_Establish_Tuyen_uy_Corp: "従軍牧師（宣慰）団の設立"
+ VIE_NH_Vinh_Integrate_the_Cao_dai_Army: "カオダイ軍の統合"
+
+ VIE_NH_Hung_PM: "ホアン・ナム・フン首相"
+ VIE_NH_Hung_Stabilize_NamPhan: "南部の安定化"
+ VIE_NH_Hung_Pardon_French_Collaborators: "フランス協力者の恩赦"
+ VIE_NH_Hung_Seek_Closer_ties_to_West: "西方諸国との緊密な関係の模索"
+ VIE_NH_Hung_Seek_ROC_Support: "中華民国の支援の要請"
+ VIE_NH_Hung_Invite_Foreign_Investors: "外国投資家の誘致"
+ VIE_NH_Hung_Emulate_Japanese_Economic_Policy: "日本の経済政策の模倣"
+ VIE_NH_Hung_Enforce_Military_Professionalism: "軍のプロフェッショナリズムの徹底"
+ VIE_NH_Hung_Outlaw_Private_Militaries: "私兵の非合法化"
+ VIE_NH_Hung_Form_AntiCommunist_Front: "反共統一戦線の結成"
+ VIE_NH_Hung_Unify_KienThiet_Army: "建業軍の統一"
+ VIE_NH_Hung_Modernizing_War_Tactics: "戦術の近代化"
+ VIE_NH_Hung_Intensify_AntiCommunist_Activities: "反共活動の激化"
+ VIE_NH_Hung_Jail_NgoDinh_Brothers: "ゴ兄弟の投獄"
+ VIE_NH_Hung_Pardon_VuHongKhanh: "ヴー・ホン・カインの恩赦"
+ VIE_NH_Hung_Monitor_Buu: "ブウのサンディカリスム活動の監視"
+ VIE_NH_Hung_Introduce_Political_Commisars: "政治将校（政治委員）の導入"
+ VIE_NH_Hung_Implement_Armored_Units: "機甲部隊の採用"
+
+ # === Hinh's French Coup Focus Tree ===
+
+ VIE_French_Hinh: "グエン・ヴァン・ヒン将軍"
+ VIE_French_Hinh_desc: "フランスで訓練を受けた士官であるグエン・ヴァン・ヒン将軍が、フランスによるクーデターの後、ベトナムの指導者に据えられた。彼のフランスへの忠誠心は疑いようがなく、フランスの植民地支配を維持するための傀儡統治者として機能することになる。"
+
+ VIE_French_Yes_Man: "親仏のイエスマンの登用"
+ VIE_French_Yes_Man_desc: "フランスによる完全な支配を確実にするため、我々はフランスの指示に盲従する官僚で要職を固めなければならない。これらのイエスマンはベトナムの懸念よりもフランスの利益を優先し、円滑な植民地行政を保証する。"
+
+ VIE_French_Bureaucrats: "フランス人官僚の据え置き"
+ VIE_French_Bureaucrats_desc: "政府内の重要な官職にフランス人行政官が配置される。これにより、フランスの政策が適切に実施され、いかなるベトナム人官僚もフランスの監督なしに独断で行動できなくなることが保証される。"
+
+ VIE_French_Ideals: "フランスの理想の推進"
+ VIE_French_Ideals_desc: "我々はベトナム全土でフランスの文化、言語、価値観を推進しなければならない。フランス文明の優越性を強調することで、植民地支配の継続を正当化し、フランスの権威に対する抵抗を減らすことができる。"
+
+ VIE_French_MilPurge: "軍の粛清"
+ VIE_French_MilPurge_desc: "軍は、ベトナムの独立や他の政治派閥に忠実な将校を粛清しなければならない。フランスおよびヒン政権に対して絶対的な忠誠を示す者のみが仕官を許可される。これにより、足並みは揃わないものの従順な軍事力が形成される。"
+
+ VIE_French_Phap: "フランス語の強化"
+ VIE_French_Phap_desc: "フランス語を行政、教育、そしてエリート社会の主要言語にしなければならない。出世にフランス語を必須とすることで、ベトナムのエリート層がフランスの文化と制度に依存し続けるようにする。"
+
+ VIE_French_Propaganda: "反共プロパガンダの開始"
+ VIE_French_Propaganda_desc: "我々はベトミンおよび北ベトナムに対する大規模なプロパガンダ戦を展開し、彼らをモスクワの傀儡でありベトナム独立の敵として描写する。これにより敵を動揺させると同時に、フランス軍の駐留を正当化する。"
+
+ VIE_French_Cultures: "南圻（ナムキ）アイデンティティの強調"
+ VIE_French_Cultures_desc: "北部とは異なる南部ベトナム（ナムキ）のアイデンティティを促進することで、全ベトナム的ナショナリズムを弱める地域的亀裂を作り出すことができる。この政策により、南部での抵抗が減少し、南北の分裂が深まることになる。"
+
+ VIE_French_Investment: "フランス人投資家の誘致"
+ VIE_French_Investment_desc: "我々はフランス人投資家に有利な条件を提示し、ベトナムでの事業やプランテーションの設立を奨励する。これによりフランスとの経済的絆が強化され、植民地支配から利益を得るベトナム人階層が形成される。"
+
+ VIE_French_Repress: "弾圧措置の実施"
+ VIE_French_Repress_desc: "すべての反体制グループに対して強硬かつ弾圧的な措置が講じられます。反乱分子は逮捕され、抵抗運動は粉砕され、反仏感情のいかなる兆候に対しても迅速かつ容赦のない処罰が下されるでしょう。"
+
+ VIE_French_Quan: "秩序と安定の確立"
+ VIE_French_Quan_desc: "弾圧、プロパガンダ、そして経済的インセンティブを組み合わせることで、私たちはベトナムに秩序と安定を確立します。国民はフランス統治を受け入れることが当然の状態であると学ぶことになるでしょう。"
+
+ VIE_French_Censor: "検閲の実施"
+ VIE_French_Censor_desc: "すべてのメディア、出版物、および公の議論は、厳格なフランスの検閲の対象となります。フランスの統治とヒンの政府を支持するコンテンツのみが許可され、異議を唱える声が一般に届かないようにします。"
+
+ VIE_French_Laws: "治安維持法の制定"
+ VIE_French_Laws_desc: "反仏活動の嫌疑がかかった者を誰でも逮捕・拘留する広範な権限を政府に与える新たな治安維持法が制定されます。これらの法律を執行するため、アン・ニン・クオック・ジア（国家安全保障）機構が強化されます。"
+
+ VIE_French_Purge: "粛清の完遂"
+ VIE_French_Purge_desc: "最後の粛清により、政府および軍内部に残るすべての反対派が排除されます。すべての反乱分子が排除されたことで、ヒン政権は完全に統合され、フランスの傀儡政府としての役割を果たす準備が整います。"
+
+ VIE_French_Government: "傀儡政府の樹立"
+ VIE_French_Government_desc: "すべての反対派が粛清され、フランスの支配が確固たるものとなった今、ヒンの政府はフランスの傀儡政権として完全に機能しています。ベトナムの主権という外見を維持しつつも、すべての実権はフランス側の手に握られたままです。"
+
+ VIE_French_Self-Governance: "限定的な自治権の要求"
+ VIE_French_Self-Governance_desc: "私たちはフランスに対し、限定的な自治権を要求します。外交および軍事問題に対するフランスの支配を維持しつつ、内政におけるより多くの自立を求めます。これにより、フランスの権益を保護しつつ、ベトナムの一部要求を満たせるかもしれません。"
+
+ VIE_French_Continue: "フランスの保護国としての継続"
+ VIE_French_Continue_desc: "私たちは植民地としての従属的な役割を受け入れ、フランスの保護国として存続します。独立の建前はなく、ベトナムは当面の間、確固としてフランスの支配下に留まり続けます。"
+
+
+ # === Border Settlement (merged from VIE_Border_Settlement_l_english.yml) ===
+
+ # --- Focuses ---
+ VIE_Indochina_Border_Settlement: "定まらない国境"
+ VIE_Indochina_Border_Settlement_desc: "戦争は終わり、ベトナムは存続した。だがベトナムが持っていないのは、自ら合意した国境である。アンナン山脈の西側に走るすべての境界線は、この国を見たこともない男たちによってパリの省庁で引かれ、共和国はもはや存在しない植民地政府からそれをごっそり引き継いだのだ。\n\n外務省はひそかに資料をかき集めた。メコンデルタにナイフのように突き刺すスヴァイリエンのクメール突出部、保護国がヴィエンチャンに引き渡すまでフエが統治していた旧トランニン州、いかなる政府の統治権も個人の見解にすぎないフォンサライ周辺の北部辺境地帯などである。これらの問題はどれ一つとして講話のテーブルに乗せられなかった。そのすべてが、今なお開かれる可能性がある。"
+ VIE_Consolidate_The_Frontier: "国境の統合"
+ VIE_Consolidate_The_Frontier_desc: "我々が手に入れたものが何であれ、我々は今それを保持している。地方行政は新地区にまで拡大されねばならず、人口調査が行われ、学校が新設され、駐屯地は恒久的なものとされねばならない。一世代もすれば、そこの子供たちはベトナム人となり、1893年にどこに境界線が引かれたかなどという問題に興味を持つのは歴史家だけになるだろう。\n\n国境問題は決着した。残されたのは、それを決着したままに保つという作業である。"
+ VIE_PM_Diem: "ゴ・ディン・ジエム首相"
+ VIE_PM_Diem_desc: "ゴ・ディン・ジエムは、完全な民政権および軍政権が与えられない限り何年にもわたって拒否し続けた末、自身の条件で首相に就任した。彼は政党も、軍も、資金も持たずにやって来るが、サイゴンでアメリカ人が相手にする唯一の人物である限り、そんなものは一切必要ないという確信を抱いている。"
+ VIE_Diem_Cabinet_of_Eighteen: "18人の内閣"
+ VIE_Diem_Cabinet_of_Eighteen_desc: "カトリック系の北部出身者、亡命サークル、そして首相自身の家族から集められた18人の大臣による政府。経験に乏しく、大衆の支持はさらに薄いが、そのメンバーの一人ひとりが宮廷ではなく、ジエムにその地位を負っている。"
+ VIE_Diem_Break_General_Hinh: "グエン・ヴァン・ヒン将軍の失脚"
+ VIE_Diem_Break_General_Hinh_desc: "国家軍参謀総長でありフランス国籍を持つグエン・ヴァン・ヒン将軍は、新聞各社に対し、ベトナムには強力で人気のある指導者が必要であり、それは首相のことではないと語っている。軍が政府に従うか、あるいは政府が架空のものであるかのどちらかだ。"
+ VIE_Diem_Purge_Francophile_Officers: "親仏派将校の粛清"
+ VIE_Diem_Purge_Francophile_Officers_desc: "ヒンがパリへ去った今、彼が築き上げた将校団を解体することができる。フランスの下で購入された階級は再審査され、フランスのパスポートはキャリアの終わりを意味し、昇進は首相官邸を通じて行われるようになる。軍は経験を失う代わりに忠誠心を得る。"
+ VIE_Diem_Passage_to_Freedom: "自由への通路"
+ VIE_Diem_Passage_to_Freedom_desc: "協定により、ベトナム人が国の半分を選択するために300日間が与えられた。我々は1万人を想定していたが、何十万人もの人々が押し寄せている。そのほとんどがカトリックであり、大部分が北部出身であり、何も与えてくれるものを持たない政府に完全に依存している。"
+ VIE_Diem_Settle_the_Refugees: "難民の定住"
+ VIE_Diem_Settle_the_Refugees_desc: "食糧、住居、道具、そしてメコンデルタの土地。我々にはない資金で購入される。それによって買われるのは、この政府に田畑を負っており、逃れてきた男たちに決して投票することのない100万人の人々である。"
+ VIE_Diem_National_Bank: "ベトナム国立銀行"
+ VIE_Diem_National_Bank_desc: "独自通貨を発行できない国家は国家ではない。国立銀行はベトナム通貨を発行し、インドシナ・ピアストルは流通から外れることになり、それとともにパリが我々の予算を決定していた最後の手段も消え去る。"
+ VIE_Diem_Court_the_Cao_Dai: "カオダイ教懐柔"
+ VIE_Diem_Court_the_Cao_Dai_desc: "タイニンのカオダイ教指導部は、打倒できないのであれば買収することができる。称号、補助金、そして信仰の密かな保証と引き換えに、彼らは師団を国家軍に編入させ、私的な帝国を後に残す将軍たちを提供する。"
+ VIE_Diem_Subdue_the_Hoa_Hao: "ホアハウ教の鎮圧"
+ VIE_Diem_Subdue_the_Hoa_Hao_desc: "ホアハウ教はそれほど安くは買収できない。彼らのwarlord（軍閥）たちは西部デルタを自分たちの国として支配し、そこで独自の税金を徴収しており、その国にある2つの政府のうち生き残れるのはどちらか一方だけである。"
+ VIE_Diem_Confront_Binh_Xuyen: "ビンズオン派との対決"
+ VIE_Diem_Confront_Binh_Xuyen_desc: "ビンズオン派は国家警察、グランド・モンド・カジノ、アヘン密売、チョロンへのアプローチを掌握しており、そのすべてを帝国の認可によって保持している。彼らから警察権を剥奪することは、サイゴンを統治する意志を持つ政府の最初の行為である。"
+ VIE_Diem_Battle_of_Saigon: "サイゴンの戦い"
+ VIE_Diem_Battle_of_Saigon_desc: "レ・ヴァン・ヴィエンの部下たちは迫撃砲とフランス軍司令部の同情を背にチョロン全体に陣取っている。これに勝利することは、首相がサイゴンの誰によっても更迭されうるかという議論に終止符を打ち、敗北すれば首相としての命運が尽きる。"
+ VIE_Diem_National_Revolutionary_Committee: "国家革命委員会"
+ VIE_Diem_National_Revolutionary_Committee_desc: "急遽集められ、革命の名のもとに発言する約18のグループが、バオ・ダイの退位と首相への全権委譲を要求している。それは議会ではなく誰も選んだものではないが、投票を求める民衆の声であり、まさに今必要とされているものである。"
+
+# === Diem premiership additions ===
+ VIE_Diem_Found_the_Can_Lao: "カンラオ党の創設"
+ VIE_Diem_Found_the_Can_Lao_desc: "サック・レン116/BNV/CTにより、首相はこれまで持っていなかったもの、すなわち独自組織を手に入れることになる。カンラオ・ニャンヴィ・カックマン・ダン（革命勤労働者党）は首相の兄弟によって運営され、互いを知らない細胞組織としてリクルートされ、宮廷や軍の誰にも説明責任を負わない。"
+ VIE_Diem_Decree_21: "法令第21号 (Du-So 21)"
+ VIE_Diem_Decree_21_desc: "王室領は我々の国境内における第二の法秩序であり、異なる君主の下で異なる官僚によって管理されている。ズー・ソ第21号はこれを廃止し、高原地帯をチュン・ファンに編入させ、山岳民族地区の自治権をその傍らに約束するのではなく条文に明記する。フランスには相談されなかった。"
+ VIE_Diem_Cut_the_Subsidies: "宗教教団補助金の削減"
+ VIE_Diem_Cut_the_Subsidies_desc: "カ오ダイ教、ホアハウ教、ビンズオン派に対して毎月500万ドンが支払われている。フランスが彼らに約束し、我々に請求書を回したからである。これを停止することで国庫が救われ、王室はその生活の糧であるカジノ収入を失うことになる。また、それは3つの教団に対し、これまで一度も持ったことのなかった「互いに合意する理由」というものを与えることにもなるだろう。"
+ VIE_Diem_Ba_Long_Expedition: "バロン戦争地帯"
+ VIE_Diem_Ba_Long_Expedition_desc: "大越民国は、フランス軍が武装させて以来、独自の警備隊、独自の課税、独自の裁判所を持ち、クアンチの丘陵地に頑強な拠点を維持してきた。ハ・トゥック・キはここを共産主義者に対する戦闘地域と呼んでいるが、共産主義者に向けて一度も発砲したことはない。"
+ VIE_Diem_Hoang_Dieu_Campaign: "皇弟（ホアン・ディエウ）作戦"
+ VIE_Diem_Hoang_Dieu_Campaign_desc: "ビン・スエン派の残党はルン・サクのマングローブ林に潜伏した。ここは潮の満ち引きによって一日に二度水路が変わり、地元民でなければ追跡不可能な場所である。ドゥオン・ヴァン・ミン大佐は追跡が可能であると信じており、レ・ヴァン・ヴィエンにはカンボジア以外に行く場所はない。"
+ VIE_Diem_Abolish_the_Royal_Guard: "近衛兵の解散"
+ VIE_Diem_Abolish_the_Royal_Guard_desc: "ダラットに駐留する2個大隊は、どの官庁にも属さず、国家元首にのみ直接従属している。グエン・ヴァン・ヴィ代将は逮捕状を懐にサイゴンへと引き連れ、郵便局を制圧させた。彼らは解体されて国軍に編入され、王室独自の連隊は一切存続させない。"
+ VIE_Diem_Reject_the_Geneva_Elections: "全ベトナム選挙の拒否"
+ VIE_Diem_Reject_the_Geneva_Elections_desc: "諸協定は全ベトナム投票の実施を約束しているが、北部は投票が形骸化した地域であり、南部はそうではない。我々は誰もがすでに知っている事実を率直に宣言する。ベトナム人民の意思に反し、すでに去った政府によって署名された合意に、我々は拘束されることはない。"
+ VIE_Diem_Second_in_Command: "副官の任命"
+ VIE_Diem_Second_in_Command_desc: "首相の弟はいかなる公職にも就かず、閣僚にも名を連ねず、何一つ公式な署名も行わないが、ジャロン宮殿の彼の机の上を通過しない重要文書は一件たりとも存在しない。ゴ・ディン・ヌは実質的な顧問に就任することになり、名目上の地位との違いは瞬く間に意味を失うだろう。"
+ VIE_Diem_Refugee_Commissariat: "難民総管理局（プ・トン・ウイ・ディ・ク・ティ・ナン）の設立"
+ VIE_Diem_Refugee_Commissariat_desc: "首相以外の何者にも従属せず、独自の予算、独自のトラック、そして各州に独自の要員を配する難民総管理局。その存在理由は北部の人々を南部に移住させることであるが、結果としてこの政府が地方にまで届く唯一の機関となる。"
+ VIE_Diem_Reinvite_CuongDe_Comrades: "王子の同志の再招宴"
+ VIE_Diem_Reinvite_CuongDe_Comrades_desc: "クオン・デに従って亡命したフック・クオックの男たちは、自分たちを受け入れるベトナムの到来を20年間にわたり待ち望んできた。彼らは君主主義者である前に国家主義者であり、ベトミン以外で最高の組織力を誇る者たちであり、彼らを政府に迎え入れることは、王子の影を伴うことを意味する。"
+ VIE_Diem_First_Cabinet: "第1次ゴ・ディン・ジエム内閣の組閣"
+ VIE_Diem_First_Cabinet_desc: "9月の退去劇以来、15の省庁が空席のままである。これらは難民協会、カトリック聖職者、亡命サークルから補充され、就任する者たちは、これから参加する政府が「一人の男と一本の電話」にすぎないことを理解することになる。"
+ VIE_Diem_Form_the_NRM: "国家革命運動（フォン・トラオ・カック・マン・クオック・ジア）の結成"
+ VIE_Diem_Form_the_NRM_desc: "カトリック教徒、難民、労働組合員、大越派の離反者を包摂できるほど広範でありながら、3日間の予告でいかなる地方都市でも集会を開催できる規律を備え、その名称と首相の名が同義であるほどの個人的求心力を持つ、国家革命運動。"
+ VIE_Diem_Security_Directive: "国家安全保障指令（チ・ティ）の発令"
+ VIE_Diem_Security_Directive_desc: "国家安全保障作戦に関する指令：あらゆる政党に関するファイル、常時の拘留権限、そして参謀本部ではなく内務省を通じて報告を行う警察機構。これは、合意の代わりにこの政府が保有する手段である。"
+ VIE_Diem_Confront_the_Far_Right: "大越および越国との対決"
+ VIE_Diem_Confront_the_Far_Right_desc: "大越国民党と越南国民党は、この政府が成立する前からフランスに対する陰謀をめぐらせており、現在の体制を一時の中断とみなしている。彼らはバーロンやチャウドックに戦闘地域を保持し、将校団にも友人を持ち、そして待ちくたびれていた。"
+ VIE_Diem_Fate_of_the_Crownlands: "王領地の運命の決定"
+ VIE_Diem_Fate_of_the_Crownlands_desc: "南部高原の王室領は国家元首の私有地であり、カンヌの宮廷のためにフランス人居住者によって管理されており、そこにはいかなるベトナムの法律も適用されない。これを共和国に編入することも、新たな条件のもとで存続させることも可能であり、高地住民にはそれについてそれぞれの意見がある。"
+ VIE_Diem_Decree_No_2_Land_Reform: "土地改革に関する第2号命令（ドゥ・No.2）の可決"
+ VIE_Diem_Decree_No_2_Land_Reform_desc: "デルタ地帯の小作料は収穫高の半分に達し、それを決めた地主たちは戦争の間サイゴンで過ごしていた。第2号命令は小作料の上限を設定し、借地権を保証し、契約を文書化するものである。それは控えめで、実効性があり、そしてベトミンが最初に提供しなかったものでこの政府が農民に提供した最初の施策である。"
+ VIE_Diem_Accept_Multipartyism: "一時的な多党制の容認"
+ VIE_Diem_Accept_Multipartyism_desc: " nationalist（民族主義）政党に議席を与え、好きな新聞を発行させ、独自の政党を築くための時間を稼ぐ。それは首相の内閣独占権を代償とし、大越派の不満を解消するが、回復可能なのはそのうちのどちらか一方だけである。"
+ VIE_Diem_Land_Redistribution: "第7号および第57号法令（サック・レン）の可決"
+ VIE_Diem_Land_Redistribution_desc: "政府が大土地所有地を買収し、実際に耕作している者たちに、農作業に適した小規模な区画で、無理なく支払える長期の条件で売り戻す。これには何年もかかり、国庫を超える費用を要するが、軍隊を必要としないハノイに対する唯一の論拠である。"
+ VIE_Diem_Ally_Tran_Quoc_Buu: "チャン・クック・ブウとの同盟"
+ VIE_Diem_Ally_Tran_Quoc_Buu_desc: "南部労働総同盟（トン・リエン・ドアン・ラオ・コン）は、セクターでも戦線でもない南部唯一の大衆組織であり、チャン・クック・ブウはキリスト教系サンディカリスムとフランスの刑務所での服役経験を元にこれを築き上げた。彼は、組合が自らの名称を維持するという了解のもとで、交渉に応じるだろう。"
+ VIE_Diem_Tinh_Than_Group: "精神（ティン・タン）グループの登用"
+ VIE_Diem_Tinh_Than_Group_desc: "雑誌『ティン・タン』の周囲に集まった人格主義的知識人のサークルであり、革命は政治的である前に精神的であり、国家は人間の全体性を回復させるために存在すると主張する。彼らに教育省と情報省を与えれば、この政府に欠けている唯一の要素である「ドクトリン」をもたらしてくれるだろう。"
+ VIE_Diem_Retain_Montagnard_Autonomy: "モンタニャール自治地域の維持"
+ VIE_Diem_Retain_Montagnard_Autonomy_desc: "第21号法令により、高地における帝国の特権を廃止しつつも、高地をサイゴンに明け渡さないことが可能となる。ラデ族、ジャライ族、バナル族は自らの評議会、自らの裁判所、自らの土地所有権を維持し、共和国はそれを守りたいと願う人々に守られた国境を手に入れる。"
+ VIE_Diem_Legalize_the_Nationalists: "越国および大越の合法化"
+ VIE_Diem_Legalize_the_Nationalists_desc: "登記、合法的な事務所、それぞれ一紙の新聞、そして勝利の見込みのない選挙に挑戦する権利。それは陰謀の理由を取り除くことで陰謀を終結させ、これまで首相一人で構成されていた政治の世界に、二つの組織政党を参入させる。"
+ VIE_Diem_Purge_the_Nationalists: "民族主義指導部の粛清"
+ VIE_Diem_Purge_the_Nationalists_desc: "戦闘地域は消滅し、それを運営していた男たちはサイゴンでインタビューを受けている。ハ・トゥック・キと大越中央委員会は逮捕され、越南国民党の細胞も彼らと共に一網打尽にされ、民族主義右派が今後10年間にわたり他の政府を悩ませることはなくなる。"
+ VIE_Diem_Modernize_Ong_Lem: "オンレム要塞の近代化"
+ VIE_Diem_Modernize_Ong_Lem_desc: "サイゴンの古いオンレム兵舎を改築した共和国要塞：宮殿に直属する親衛隊のための兵器庫、通信センター、および宿舎。参謀本部は鍵を保持しない。それこそがこの計画の全目的である。"
+ VIE_Diem_Second_Cabinet: "第2次ゴ・ディン・ジエム内閣の組閣"
+ VIE_Diem_Second_Cabinet_desc: "1年が経過し、諸セクターが打倒され、土地条例が署名された今、政府は「勝利したからこそ参加した」男たちによって再構築される。それはより広範で有能な内閣であり、閣僚の中で王室の恩寵によってその地位を占めている者は一人もいない。"
+ VIE_Diem_Promote_the_Defectors: "キエウ・コン・クンと離反者たちの抜擢"
+ VIE_Diem_Promote_the_Defectors_desc: "キエウ・コン・クンはベトミンとしてフランスと戦い、土地改革を巡って離反した。彼のような男たちは、カドリーがどのように訓練され、村落がどのように組織されるかを熟知しており、それをこの国で唯一それを教えてきた学校で学んできた。彼らにコミッションを与えることは全員を不快にさせるが、それにもかかわらず機能するだろう。"
+ VIE_Diem_Court_the_Francophiles: "親仏派エリートの懐柔"
+ VIE_Diem_Court_the_Francophiles_desc: "パリのためにコーチシナを統治した弁護士、プランター、官僚たちは今なお健在であり、依然として富裕であり、この政府を一時の困惑にすぎないと確信している。彼らの資金と行政手腕は獲得する価値があり、その代償はフランスとのより緩慢な争いである。"
+ VIE_Diem_Mend_Minority_Relations: "少数民族との関係修復"
+ VIE_Diem_Mend_Minority_Relations_desc: "ラデ族やジャライ族の学校、省行政における高地人の幹部、そして王室の避暑地ではなく高地全体の首都として再建されたダラット。山岳地帯が国境の維持者を決定するが、彼らがその決定権を問われたことは一度もない。"
+ VIE_Diem_Nhan_Vi_the_Press: "プレス「ニャン・ヴィ」"
+ VIE_Diem_Nhan_Vi_the_Press_desc: "フランス語の日刊紙やエリート向けの評論誌は情報省の管轄下に置かれ、この運動はすべての省都に独自の新聞を持つことになる。反対派が沈黙させられるわけではない。これからは、印刷物において彼らの数が圧倒されるようになるということだ。"
+ VIE_Diem_Seize_the_Royal_Estate: "王室財産の国有化"
+ VIE_Diem_Seize_the_Royal_Estate_desc: "フエの城塞、皇帝の森林、ダラットの別荘、そしてパリの口座はベトナム国家の財産でありながら、一人の男の所有物として管理されてきた。国家元首はその移管を電報で知ることになるが、彼にできることは何もない。"
+ VIE_Diem_Civil_Action_Commissariat: "「ダク・フー・コン・ダン・ヴ」の設立"
+ VIE_Diem_Civil_Action_Commissariat_desc: "市民活動特別委員会：配属された村に住み込み、井戸を掘り、学校で教え、政治情勢を報告する黒いパジャマを着た幹部たち。それはヴェトミン（ベトナム独立同盟会）の手法を逆手に取ったものであり、ここで効果を発揮することが証明された唯一の手法である。"
+ VIE_Diem_Appoint_Ngo_Dinh_Can: "ゴ・ディン・カインを中部（チュン・ファン）に任命"
+ VIE_Diem_Appoint_Ngo_Dinh_Can_desc: "最年少の弟はいかなる官職も持たずフエを離れないが、中部ベトナムは彼の言う通りに動く。彼を中部の顧問に任命することは現場の状況は何一つ変えないが、中央の責任者が誰であるかという問題を解決する。それは中央を統治するのが誰であるかという問題とは異なる。"
+ VIE_Diem_Promote_Loyalist_Officers: "革命派将校の昇進"
+ VIE_Diem_Promote_Loyalist_Officers_desc: "年功序列ではなく忠誠心による昇進、すべての連隊に政治将校を配置、そして宮殿に星（階級）を借りた男たちによる参謀本部。軍は若返って経験が浅くなり、政府を揺るがす存在ではなくなる。"
+ VIE_Diem_Accept_Pham_Van_Dong: "ファム・ヴァン・ドンの書簡を受諾"
+ VIE_Diem_Accept_Pham_Van_Dong_desc: "ハノイは全ベトナム投票のメカニズムに関する協議を、礼儀正しく書面で提案している。この書簡への回答は投票の実施を認めることを意味し、両地域にまたがる投票の算術的結果にはこれまで一つの答えしかなかった。ワシントンは極めて不快感を抱くだろう。"
+ VIE_Diem_Dismantle_the_United_Front: "「マット・トラン・トン・ニュート・トアン・ルック」の解体"
+ VIE_Diem_Dismantle_the_United_Front_desc: "国家戦線は、フランスの資金と背後にあるカジノが存在する限り結束していた。今やそのどちらもなく、その大会議は解散され、残った民兵は恩給を与えて退役させ、指導者たちには失うものを持たせることができる。各宗教勢力は生き残るだろう。しかし同盟は生き残れない。"
+ VIE_Diem_Found_the_ARVN: "共和国軍の創設"
+ VIE_Diem_Found_the_ARVN_desc: "ベトナム国軍はベトナム共和国軍となり、新しい軍旗、新しい宣誓、そして参謀総長に留任したレ・ヴァン・ティ中将を迎える。同じ男たちが同じ兵舎にいて、王座ではなく国家に対して忠誠を誓うのだ。"
+ VIE_Diem_Deploy_the_Cadres: "市民活動幹部の展開"
+ VIE_Diem_Deploy_the_Cadres_desc: "デルタ地帯の村々に3人1組のチームを非武装で常駐させる。彼らは銃撃され、何人かは命を落とすだろうが、彼らが1年間耐え抜いた地区では北への兵員送出が止まる。それは緩やかで、安価であり、我々が利用できる最速の手法なのだ。"
+ VIE_Diem_Integrate_Minority_Forces: "高地部隊の統合"
+ VIE_Diem_Integrate_Minority_Forces_desc: "ラデ族中隊、ヌン族大隊、ムオン族民兵は、国境の維持を必要とする者たちから報酬を得てきた。彼らを独自の士官と独自の地盤を持つ一つの戦闘序列に統合し、共和国は彼らにその恩義を負うことになる。"
+ VIE_Diem_Host_the_Referendum: "1955年国民投票の開催"
+ VIE_Diem_Host_the_Referendum_desc: "君主制か共和国制か、有権者1000人に1つの投票所、18歳以上の全員。国家元首はカンヌに滞在し選挙運動を行わない。首相が投票用紙、開票、そしてそれを報道する新聞を管理する。結果に深刻な疑いはないが、それでもベトナムの誰もが意見を求められるのはこれが初めてとなる。"
+ VIE_Diem_Proclaim_the_Republic: "ベトナム共和国の布告"
+ VIE_Diem_Proclaim_the_Republic_desc: "ベトナム国は解体され、グエン朝は終焉を迎え、制憲議会が共和国の憲法を起草する。その初代大統領はすでに宮殿にいる。どのような姿になろうとも、それは我々のものであり、いかなる外相もそれに署名はしていない。"

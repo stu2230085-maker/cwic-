@@ -1,0 +1,395 @@
+﻿l_japanese:
+ Agricultural_Decentralisation_Advocate1:0 "農業分権化の提唱者"
+ Agricultural_Decentralisation_Advocate2:0 "農業分権化の提唱者"
+ ####USSR LEADERS TRAITS####
+ ###Stalin###
+ Lenin_Successor:0 "レーチンの後継者"
+ Uncontested_leader:0 "ソビエト連邦の揺るぎなき指導者"
+ Terrifying_Paranoiac:0 "恐怖の妄想狂"
+ ###Krushchev###
+ Popular_Premier:0 "人気のある首相"
+ Ingenuous_Reformer:0 "素朴な改革者"
+ Eccentric_Research_Enthusiast:0 "風変わりな研究愛好家"
+ Affable_Diplomat:0 "温和な外交官"
+ ####PRC LEADERS TRAITS####
+ ###Mao###
+ China_Unifier:0 "中国の統一者"
+ People_leaders:0 "人民の指導者"
+ Chairman_Mao:0 "\"毛主席\""
+ Third_World_Champion:0 "第三世界の擁護者"
+ Great_Helmsman:0 "偉大な舵取り"
+ ###Chairman Hua英明領袖華主席
+ Wise_leader_Chairman_Hua:0 "英明なる指導者・華国鋒"
+ ####USA LEADERS TRAITS####
+ ###Truman###
+ Containment_Proponent:0 "封じ込め政策の推進者"
+ Shade_of_FDR_Legacy:0 "FDRの遺産の影にて"
+ Corruption_Buster:0 "汚職撲滅者"
+ ###Eisenhower###
+ World_War_II_Hero:0 "第二次世界大戦の英雄"
+ Unifying_Figure:0 "統合の象徴"
+ Constitutional_Rights_Guarantor:0 "憲法上の権利の保障者"
+ ####FRANCE LEADERS TRAITS####
+ ###De Gaulle###
+ Independence_et_grandeur:0 "独立と偉大さ"
+ World_Wars_Hero:0 "世界大戦の英雄"
+ referendum_believer:0 "国民投票の信奉者"
+ rassembleur_des_francais:0 "フランスの結集者"
+ ###Queuille###
+ Petit_Pere_Queuille:0 "\"小さな父キウイ\""
+ Regime_de_Partis_Symbol:0 "\"政党体制\"の象徴"
+ Countryside_Defender:0 "農村の守護者"
+ SNCF_Creator:0 "SNCFの創設者"
+ ####PORTUGAL LEADERS TRAITS####
+ ###SALAZAR###
+ Deus_Patria_e_Familia:0 "神、祖国、家族"
+ Anti_Communist_Neutralism:0 "反共中立主義"
+ Corrupted_Estado_Novo:0 "腐敗した新国家体制"
+ #########MARCELO CAETANO#########
+ disliked_by_the_military:0 "軍部から嫌われている者"
+ unpopular_heir:0 "不人気な後継者"
+ modern_liberalizer:0 "現代的自由主義者"
+ ####SPAIN LEADERS TRAITS####
+ ###FRANCO###
+ Generalisimo:0 "総司令官"
+ Communist_Vanquisher:0 "共産主義者の征服者"
+ Una_Grande_y_Libre:0 "一にして大いなる自由な国家"
+ ####ALBANIA LEADERS TRAITS####
+ ###HOXHA###
+ Anti_Revisionist_Hardliner:0 "反修正主義の強硬派"
+ Ruthless_Eagle:0 "冷酷な鷲"
+ Zealous_Atheist:0 "熱烈な無神論者"
+ Whimsy_Character:0 "気まぐれな性格"
+ ###Belishova###
+ understands_youth:0 "若者の熱意を理解する者"
+ herald_of_the_farming_community:0 "農耕社会の先駆者"
+ consensus_seeker:0 "合意形成者"
+ khrushchev_one_eyed_friend:0 "フルシチョフの隻眼の友人"
+ ####CZECHOSLOVAKIA LEADERS TRAITS####
+ #NOVOTNY##
+ societal_conservative:0 "社会保守派"
+ orthodox_stalinist:0 "正統派スターリン主義者"
+ ####WEST GERMANY LEADERS TRAITS####
+ ###ADEANAUER###
+ staunch_atlanticist:0 "筋金入りの大西洋主義者"
+ european_union_believer:0 "欧州統合の信奉者"
+ rearmament_proponent:0 "再軍備推進派"
+ german_sovereignty_guarantor:0 "ドイツの主権の保障者"
+ ####BRITAIN LEADERS TRAITS####
+ ###ATLEE###
+ Modest:0 "謙虚"
+ Lack_of_Charisma:0 "カリスマ性の欠如"
+ Social_Welfare_Proponent:0 "社会福祉推進派"
+ Convinced_Keynesian:0 "確信に満ちたケインズ主義者"
+ Anti_Communist_Atlanticist:0 "反共的大西洋主義者"
+ ###Churchill###
+ Victor_of_the_World_Wars:0 "世界大戦の勝者"
+ Protector_of_the_British_Empire:0 "大英帝国の守護者"
+ Europe_of_Nations:0 "国家のヨーロッパの支持者"
+ Fulton_Iron_Curtain_Policy:0 "フルトンの鉄のカーテン政策"
+ Lack_of_Interestin_for_Econ:0 "経済問題への関心の欠如"
+ ####KOREA LEADERS TRAITS####
+ ###RHEE###
+ Corrupted_Ways:0 "腐敗した手法"
+ Ruthless_Tyrant:0 "冷酷な独裁者"
+ Fierce_Anti_Communist:0 "強硬な反共主義者"
+ Capitalist_Modernizer:0 "資本主義の近代化推進者"
+ ###KIMILSUNG###
+ Supreme_Commander:0 "朝鮮人民軍最高司令官"
+ Great_Leader:0 "偉大な指導者"
+ Juche_Theorist:0 "主体思想理論家"
+ General_Secretary_Worker_Party_Korea:0 "朝鮮労働党委員長"
+ Megalomaniac_Ideologue:0 "誇大妄想的なイデオローグ"
+ ####YUGOSLAVIA LEADERS TRAITS####
+ ###RIBAR###
+ HOS_only_in_name:0 "「国家元首」は法的な名目に過ぎない"
+ ###TITO###
+ Non_Aligned_Figurehead:0 "非同盟の傀儡首相"
+ Market_Socialism_Enthusiast:0 "市場社会主義の熱烈な支持者"
+ Marshal_of_Yugoslavia:0 "元帥チトーと共に (Uz Marsala Tita)"
+ Unifying_President:0 "統合の大統領"
+ Liberator_of_Yugoslavia:0 "ユーゴスラビアの解放者"
+ ####HUNGARY LEADER TRAITS####
+ ###RAKOSI###
+ Stalins_best_pupil:0 "スターリンの最良の弟子"
+ Loyal_to_the_soviet_union:0 "ソビエト連邦への忠実"
+ cold_blooded_purger:0 "冷血な粛清者"
+ ###KADAR###
+ conciliatory_pragmatic:0 "妥協的な現実主義者"
+ goulash_communism:0 "グヤーシュ・コミュニズム"
+ ####ROMANIA LEADER TRAITS####
+ ###DEJ###
+ romanias_man_of_steel:0 "ルーマニアの鋼鉄の男"
+ Western_sympaties:0 "親西側の傾向"
+ ###Miron Constantinescu###
+ reputed_academician:0 "高名な学者"
+ revisionism_sympathizer:0 "修正主義の共感者"
+ politics_chameleon:0 "政治的カメレオン"
+ ###Ana Pauker###
+ stalin_worshipper:0 "スターリン崇拝者"
+ communism_broadening_partisan:0 "共産主義拡大の支持者"
+ alleged_cosmopolitan:0 "コスモポリタンの嫌疑"
+ ####DDR TRAITS LEADER TRAITS####
+ ###ULBRITCH###
+ moscow_pupptet:0 "モスクワの傀儡"
+ brutal_stalinist:0 "残酷なスターリン主義者"
+ utopian_economics:0 "空想的経済学"
+ fears_the_west:0 "西側を恐れる者"
+ ####ISRAEL TRAITS LEADER TRAITS####
+ ###DAVID BEN GURION###
+ plays_tough:0 "強硬姿勢を取る者"
+ militaristic_posture:0 "軍国主義的姿勢"
+ Charismatic_leader:0 "カリスマ的指導者"
+ Founder_of_Tshal:0 "イスラエル国防軍の創設者"
+ ####SOUTH AFRICA TRAITS LEADER TRAITS####
+ ###D.F MALAN###
+ apartheid_instigator:0 "アパルトヘイトの扇動者"
+ sworn_enemy_of_communism:0 "共産主義の不倶戴天の敵"
+ keep_on_cronysm:0 "縁故主義の継続"
+ white_electoracte_sycomphant:0 "白人有権者への迎合者"
+ ####RHODESIA TRAITS LEADER TRAITS####
+ ###IAN SMITH###
+ paternal_figure:0 "父親のような存在"
+ hatred_of_communism:0 "共産主義への憎悪"
+ totally_composed:0 "完全に冷静沈着"
+ inflexible_white_supremacist:0 "妥協なき白人至上主義者"
+ ####CUBA LEADER TRAITS####
+ ###Castro###
+ salud_y_educacion:0 "健康と教育 (Salud y Educación)"
+ east_leaning_revolutionnary:0 "親東側の革命家"
+ martis_heir:0 "マルティの継承者"
+ ####CANADA LEADER TRAITS####
+ ###Louis St Laurent###
+ Canadien_Francaphonie:0 "カナダ・フランス語圏"
+ Uncle_Louis:0 "ルイおじさん"
+ Canadian_Patriot:0 "カナダの愛国者"
+ #gaddafi (other traits in libya localization)
+ supporter_of_freedom_fighters:0 "自由の戦士の支援者"
+ #fransisco macias nguema
+ twisted_and_derranged:0 "歪んだ精神の持ち主"
+ extravagantly_kleptocratic:0 "常軌を逸した強欲な独裁者"
+ son_of_a_murdered_which_doctor:0 "暗殺された呪術医の息子"
+ profoundly_nepotistic:0 "徹底した縁故主義者"
+ #Mugabe
+ articulate_and_eloquent:0 "雄弁かつ明晰"
+ believer_in_white_reconcilliation:0 "白人の和解の信奉者"
+ liberation_hero:0 "解放の英雄"
+ dislikes_democratic_opposition:0 "民主主義の野党を嫌う者"
+ #Nkrumah
+ father_of_pan_africanism:0 "パン・アフリカ主義の父"
+ danger_to_imperialism:0 "西欧帝国主義の脅威"
+ vehemently_against_tribalism:0 "族長制に猛烈に反対する者"
+ quintessential_third_worldist:0 "典型的な第三世界主義者"
+ ####EGYPT TRAITS LEADER TRAITS####
+ ###Farouk###
+ party_king:0 "党の重鎮"
+ ###Nasser###
+ former_army_colonel:0 "元陸軍大佐"
+ inspiring_leader:0 "感化力ある指導者"
+ non_alignment_upholder:0 "非同盟の擁護者"
+ modern_socialist:0 "現代の社会主義者"
+ first_egyptian:0 "5000年ぶりのエジプト先住民指導者"
+ fearless_in_the_face_of_imperialism:0 "帝国主義に屈せぬ不屈の闘志"
+ publically_adored_populist:0 "大衆に愛されるポピュリスト"
+ commanding_presence:0 "パン・アラブ主義の顔"
+ believer_in_public_mega_work_projects:0 "公共の巨大土木事業の信奉者"
+ ###Kenyatta###
+ pan_africanist_moderate:0 "パン・アフリカ主義の穏健派"
+ victim_of_colonial_persecution:0 "植民地支配の迫害受難者"
+ boisterously_charasmatic:0 "快活でカリスマ性に満ちた人物"
+ economically_indecisive:0 "経済政策における優柔不断さ"
+ ###Mboya###
+ advocate_for_higher_education:0 "高等教育の推進者"
+ #Odinga###
+ former_lua_chief:0 "ルア族の元首長"
+ kenyattas_greatest_rival:0 "ケニヤッタの主要なライバル"
+ ###Siad Barre###
+ Guulwade:0 "グウルワデ（勝利の指導者）"
+ believer_in_greater_somalia:0 "大ソマリア主義の信奉者"
+ left_wing_dictator:0 "左派独裁者"
+ environmentalist:0 "環境保護論者"
+ #nyrerer
+ ujamaa_theorist:0 "ウジャマア理論家"
+ international_affairs_expert:0 "国際問題の専門家"
+ believer_in_african_democracy:0 "アフリカ的民主主義の信奉者"
+ former_teacher:0 "元教師"
+ ####JAPAN LEADER TRAITS####
+ ###shigeru yoshida###
+ yoshida_doctrine:0 "吉田ドクトリン"
+ broad_range_politician:0 "幅広い視野を持つ政治家"
+ american_economic_alignment:0 "アメリカとの経済的同調"
+ ###ichiro hatoyama###
+ party_unifier:0 "党内の統一推進者"
+ ###Macarthur###
+ distinguished_soldier:0 "勲功ある軍人"
+ natural_born_leader:0 "天性の指導者"
+ brillant_tactician:0 "卓越した戦術家"
+ #socarras
+ the_cordial_president:0 "気さくな大統領"
+ promoter_of_liberty:0 "自由の推進者"
+ #generic governor traits
+ colonial_governor:0 "植民地総督"
+ reformist_colonial_governor:0 "改革派の植民地総督"
+ #Fulburt Yulou
+ roman_catholic_preist:0 "ローマカトリック司祭"
+ quintessential_afro_francophile:0 "典型的な親仏アフリカ主義者"
+ nonesensically_kleptocratic:0 "常軌を逸した横領者"
+ #patrice lamumba
+ boldy_resistant_to_belgian_imperialism:0 "ベルギー帝国主義に対する断固たる抵抗者"
+ humanist_egalitarian:0 "ヒューマニズムの平民主義者"
+ isolated_political_maverick:0 "孤立した政治的異端児"
+ #mobutu
+ ruthless_political_cut_throat:0 "冷酷無比な権謀術数家"
+ africanization_advocate:0 "アフリカ化の推進者"
+ nepotistic_embezzler:0 "縁故主義的な横領常習者"
+ narcissistic_personality_cultist:0 "自己愛性パーソナリティの崇拝者"
+ #Belgian Governors
+ deplorable_belgian_colonialist:0 "言語道断のベルギー人植民地主義者"
+ #Spanish Governors
+ deplorable_spanish_colonialist:0 "言語道断のスペイン人植民地主義者"
+ #Moise Tshombe
+ successful_african_businessman:0 "成功したアフリカ人実業家"
+ belgian_sympathies:0 "ベルギーへの同調"
+ katangan_populist:0 "カタンガのポピュリスト"
+ mercenary_enthusiast:0 "傭兵愛好家"
+ #Idi Amin
+ CBE:0 "大英帝国の征服者"
+ carrier_general:0 "空母将官"
+ erratic_and_delusional:0 "常軌を逸した妄想的指導者"
+ kijambiya:0 "キジャンビヤ（マチェーテ）"
+ ####POLAND####
+ #Boleslaw Bierut
+ unrivalled_iron_leader:0 "比類なき鉄の指導者"
+ follow_moscow_lead:0 "モスクワの指導に従う者"
+ ####IRAN####
+ #Reza Pahlavi#
+ great_civilisation_dream:0 "大文明の夢"
+ bozorg_arteshtaran:0 "ボゾルグ・アルテシュタラン"
+ ayamehr:0 "アリアメフル"
+ shanhanshah:0 "シャハンシャーフ"
+ #Mohammad Mossadegh"
+ guardian_of_irans_resources:0 "イランの資源の守護者"
+ convinced_democrat:0 "熱烈な民主主義者"
+ efficient_administrator:0 "有能な行政官"
+ ####INDIA####
+ #Jawarharlal Nehru#
+ big_tent_party_leader:0 "大衆政党の指導者"
+ non_aligned_promotor:0 "非同盟の推進者"
+ father_of_indian_independence:0 "インド独立の父"
+ first_indian_prime_minister:0 "初代インド首相"
+ ####BULGARIA###
+ #Georgi Dimitrov#
+ third_international_veteran:0 "コミンテルン古参活動家"
+ stalin_disciple:0 "スターリンの信奉者"
+###YEMEN###
+#Bin Yahya#
+ drug_addict_moody:0 "気まぐれな薬物中毒者"
+ al_djinn:0 "アル・ジニ"
+ big_turban:0 "巨大なターバン"
+ costly_lifestyle:0 "贅沢なライフスタイル"
+#Al-Badr#
+ deprived_lifestyle:0 "困窮したライフスタイル"
+ al_mansur:0 "アル・マンスール"
+ commander_of_the_faithful:0 "信徒の指揮官"
+###SAUDI ARABIA###
+#KING FAISAL#
+ anti_communist_wahabbi:0 "反共主義のワッハーブ派"
+ cautiously_progressive:0 "慎重な進歩主義者"
+ modernizer_of_the_desert_kingdom:0 "砂漠の王国の近代化推進者"
+#King Saud#
+ champion_of_the_muslim_cause:0 "イスラムの大義の擁護者"
+ non_aligned_leader:0 "非同盟指導者"
+ education_promotor:0 "教育推進者"
+#Ibn Saud#
+ railway_enthusiast:0 "鉄道愛好家"
+ sharp_negotiator:0 "手腕のある交渉人"
+ saudi_arabia_unifier:0 "サウジアラビア統一者"
+####TURKEY####
+#Ismet Inonu#
+ popular_fervor_follower:0 "民衆の熱狂の信奉者"
+ highly_educated_diplomat:0 "高度な教養を持つ外交官"
+###North Vietnam###
+#Ho Chi Minh#
+ uncle_ho:0 "ホーおじさん"
+ father_of_vietnamese_independence:0 "ベトナム独立の父"
+ cosmopolitan_lettered:0 "国際派の文人"
+ anticolonialist_roots:0 "反植民地主義のルーツ"
+###South Vietnam###
+#Bao-Dai#
+ greatness_keeper: "偉大さの保持者"
+ incompetent_playboy: "無能なプレイボーイ"
+ francophile: "親仏派"
+ french_collaborator: "親仏協力者"
+ viet_dynasty_legacy: "最後のベトナム王朝の遺産"
+#Ngo-Dinh-Diem#
+ viet_miracle_man: "ベトナムの奇跡の男"
+ labor_personalist_rev: "労働人格主義革命家"
+ unified_vietnam_desire: "ベトナム統一への願い"
+#Macpherson
+ Paternalistic_Highlander:0 "温情主義的高地住民"
+#Robertson
+ Uninterested_Scottish_Snob:0 "無関心なスコットランドの俗物"
+#Balewa
+ Islamic_Scholar:0 "\n英語圏のイスラム学者"
+ Hausa_Fulani_favortist:0 "ハウサ・フラニびいき"
+ humble_and_modest:0 "謙虚かつ質実剛健"
+ foreign_diplomacy_enthusiast:0 "対外外交愛好家"
+#Nzeogwu
+ northern_familiar_igbo:0 "北部を熟知したイボ人"
+ overly_optimistic:0 "楽観主義すぎる"
+ igbo_favortist:0 "親イボ派"
+#Johnson Aguiyi-Ironsi
+ subject_of_anti_igbo_conspiracies:0 "反イボ陰謀論の標的"
+ nigerias_first_native_major:0 "初のナイジェリア先住民少佐"
+ the_crocodile:0 "「ワニ」"
+#Tunji Otegbeye
+ trade_union_leader:0 "労働組合指導者"
+ hardline_old_left:0 "古参左派の強硬派"
+ student_protest_organizer:0 "学生デモ組織者"
+ medical_doctor:0 "医師"
+#Yakubu Gowon
+ well_educated_military_prodigy:0 "優秀な軍事の神童"
+ politically_ignorant:0 "政治音痴"
+ ethnic_and_religious_minority:0 "民族的・宗教的少数派"
+ northern_favortist:0 "北部中心主義"
+#Zik
+ father_of_nigerian_nationalism:0 "ナイジェリア民族主義の父"
+ former_rigorous_journalist:0 "元敏腕ジャーナリスト"
+ exceptionally_extensive_education_credentials:0 "極めて豊富な学歴・経歴"
+ non_ethnic_favortist:0 "民族的偏見のない者"
+#chike obe
+ mathematical_genius:0 "数学の天才"
+ the_nigerian_kemalist:0 "ナイジェリアのケマル主義者"
+ radically_militaristic:0 "過激な軍国主義者"
+#ojukwu
+ the_face_of_biafra:0 "ビアフラの顔"
+ professional_historian:0 "専門歴史家"
+ sympathetic_and_compassionate:0 "同情心と慈悲に厚い人物"
+#boro
+ fighter_for_the_ijaw_people:0 "イジョー族の闘士"
+ master_of_guerrilla_tactics:0 "ゲリラ戦の達人"
+ left_wing_populist:0 "左翼ポピュリスト"
+#Swaziland
+ ngwenyama:0 "ングウェヤマ（崇敬される獅子）"
+#Generic
+ sickly:0 "病弱"
+ little_stalin:0 "マルキヤト・スターリン"
+ ARG_university_rector:0 "大学総長"
+####Republic of China####
+#Chiang Kai-Shek
+ Saviour_of_the_Chinese_Nation:0 "大物政治家"
+ Staunch_anti_communist:0 "強硬な反共主義者"
+ fading_legacy_of_guofu:0 "国父の色褪せる遺産"
+####Tibet####
+ Third_Taktra_Rinpoche:0 "第3代タクトラ・リンポチェ"
+ Regent_of_the_14th_Dalai_Lama:0 "第14代ダライ・ラマ摂政"
+####Mongolia####
+ Marshal_of_the_Mongolian_People's_Republic:0 "モンゴル人民共和国元帥"
+ Stalin_of_Mongolia:0 "モンゴルのスターリン"
+ Founding_Member_of_the_Mongolian_Peoples_Party:0 "モンゴル人民党創設メンバー"
+#Brunei#
+ Admirer_of_TE_Lawrence:0 "T・E・ロレンスの信奉者"
+ Reformist_Lama:0 "改革派ラマ"
+ Reformist_Lama_desc:0 ""
+ Conservative_Lama:0 "保守派ラマ"
+ Conservative_Lama_desc:0 ""

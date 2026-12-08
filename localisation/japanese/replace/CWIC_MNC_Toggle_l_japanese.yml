@@ -1,0 +1,6 @@
+﻿l_japanese:
+ cwic_mnc_invitations_restore:0 "外国からの投資の誘い"
+ cwic_mnc_hide_invitations:0 "外国からの投資の誘いを非表示にする"
+ cwic_mnc_hide_invitations_desc:0 "個別の企業による「外国投資の誘い」決定が決定画面を雑然とさせています。すっきりさせるために非表示にしましょう。いつでも再表示できます。"
+ cwic_mnc_show_invitations:0 "外国からの投資の誘い叔を表示する"
+ cwic_mnc_show_invitations_desc:0 "企業の「外国投資の誘い」決定を再度表示します。"

@@ -1,0 +1,76 @@
+﻿l_japanese:
+
+ #Battleship/Battlecruiser Hulls in research tree#
+
+
+
+ SWE_battle_hull_medium_0:0 "スヴェリゲ級近代化改修"
+ SWE_battle_hull_medium_0_desc:0 "スヴェリゲ級海防戦艦は、導入当時スウェーデン海軍で最大の艦艇であった海防戦艦の階級である。その設計は完全に新しく、当時の艦艇の影響を受けていた。"
+
+ #Carrier Hulls in research tree#
+
+ # Submarine Hulls #
+ SWE_sub_hull_small_single_0:0 "ドラケンII級"
+ SWE_sub_hull_small_single_0_desc:0 "ドラケン級（竜）は、1960年から1962年にかけてスウェーデン海軍向けに建造された潜水艦級である。合計6隻の潜水艦が引き渡された。4隻の艇は1981～82年に近代化改修を受けた。設計はハイェン級の改良版であり、水中性能の向上と騒音低減のために、より大型の5翅プロペラを備えた単軸推進となっていた。"
+ SWE_sub_hull_small_single_1:0 "ドラケンII級改装"
+ SWE_sub_hull_small_single_1_desc:0 "ドラケン級（竜）は、1960年から1962年にかけてスウェーデン海軍向けに建造された潜水艦級である。合計6隻の潜水艦が引き渡された。4隻の艇は1981～82年に近代化改修を受けた。設計はハイェン級の改良版であり、水中性能の向上と騒音低減のために、より大型の5翅プロペラを備えた単軸推進となっていた。"
+ SWE_sub_hull_small_single_2:0 "スヨールメンス級"
+ SWE_sub_hull_small_single_2_desc:0 "スヨールメンス級（海蛇）は、1960年代後半にスウェーデン海軍向けに建造された潜水艦級である。涙滴型の船体形状を持ち、150メートル（490フィート）の潜航能力を備えていた。配備当時、世界で最も先進的な非核潜水艦級の一つとみなされていた。"
+ SWE_sub_hull_small_single_3:0 "ヴェステルイェートランド級"
+ SWE_sub_hull_small_single_3_desc:0 "スウェーデン海軍のディーゼル・電気推進潜水艦であるヴェステルイェートランド級は1987年に就役し、これにより最後のドラケンII級潜水艦の退役が可能となった。"
+ SWE_sub_hull_small_single_4:0 "ゴトランド級"
+ SWE_sub_hull_small_single_4_desc:0 "スウェーデン海軍のゴトランド級潜水艦は、スウェーデンのコクムス造船所によって設計・建造された近代的なディーゼル・電気推進潜水艦である。スターリングエンジンを用いたAIP（非大気依存推進）システムを世界で初めて搭載した潜水艦であり、水中での連続潜航能力を数日から数週間に延長している。"
+
+ SWE_sub_hull_large_single_0:0 "ネプトゥン級"
+ SWE_sub_hull_large_single_0_desc:0 "ネプトゥン級潜水艦は、コクムスによって建造されたスウェーデンの潜水艦級である。1番艦は1942年に進水し、ネプトゥン（HMSwS Neptun）、ナヤード（HMSwS Najad）、ナッケン（HMSwS Nacken）の計3隻が建造された。"
+ SWE_sub_hull_large_single_1:0 "ハイェンIII級"
+ SWE_sub_hull_large_single_1_desc:0 "ハイェン級（サメ級）は、コクムスが建造しスウェーデン海軍が運用した潜水艦級である。ドイツの XXI型Uボート級の影響を受けた設計となっている。1954～1958年に計6隻が建造され、1980年まで現役にとどまった。"
+ #SWE_sub_hull_large_single_2:0 ""
+ #SWE_sub_hull_large_single_2_desc:0 ""
+ #SWE_sub_hull_large_single_3:0 ""
+ #SWE_sub_hull_large_single_3_desc:0 ""
+
+ # Screen Hulls #
+
+## Frigates or Corvettes
+
+ #SWE_screen_hull_medium_0:0 ""
+ #SWE_screen_hull_medium_0_desc:0 ""
+ #SWE_screen_hull_medium_1:0 ""
+ #SWE_screen_hull_medium_1_short:0 ""
+ #SWE_screen_hull_medium_1_desc:0 ""
+ SWE_screen_hull_medium_2:0 "ストックホルム級"
+ SWE_screen_hull_medium_2_desc:0 "ストックホルム級は、スウェーデン海軍の2隻の軍艦である。1984～1985年にカールスクーナでコルベットとして建造され、4基のRBS15対艦ミサイル、1門の57mm砲、および複数の機関銃で武装している。2017年に同級の2隻は改装され、現在は哨戒艇として運用されている。ただし、対艦ミサイルを搭載するオプションは維持されている。"
+ SWE_screen_hull_medium_3:0 "ヨーテボリ級"
+ SWE_screen_hull_medium_3_desc:0 "ヨーテボリ級は、1986年から1993年にかけて建造されたスウェーデン海軍のコルベット級である。同級はもともとソ連の潜水艦や水上艦艇を撃破するために設計され、8基のRBS-15対艦ミサイル、魚雷、57mm砲1門、40mm砲1門で武装している。"
+ SWE_screen_hull_medium_4:0 "ヴィスビー級"
+ SWE_screen_hull_medium_4_desc:0 "ヴィスビー級は、スウェーデン海軍が運用する軍艦である。ヨーテボリ級およびストックホルム級コルベットに続いて海軍に採用された最新のコルベット級である。低視認性のレーダー反射断面積と赤外線シグネチャーを重視した設計となっており、ステルス艦としての性能から広く国際的な注目を集めている。"
+
+## Destroyers or large frigates
+
+ SWE_screen_hull_heavy_0:0 "ヴィスビー級"
+ SWE_screen_hull_heavy_0_desc:0 "ヴィスビー級はスウェーデンの第二次世界大戦時の駆逐艦級である。1942年から1944年にかけて、ヴィスビー、スンドスヴァル、ヘーシングボリ、カルマールの4隻が建造されスウェーデン海軍に引き渡された。これらの艦艇は、戦争中のスウェーデンの軍備拡張の一環であった。この期間中、艦艇は中立警備および護衛艦として使用された。"
+ SWE_screen_hull_heavy_1:0 "オーランド級"
+ SWE_screen_hull_heavy_1_desc:0 "オーランド級はスウェーデンの駆逐艦級である。1943年から1947年にかけて、オーランド（HSwMS Öland）とウップランド（HSwMS Uppland）の2隻の駆逐艦が建造された。"
+ SWE_screen_hull_heavy_2:0 "ハッランド級"
+ SWE_screen_hull_heavy_2_desc:0 "ハッランド級駆逐艦は、1950年代にスウェーデン海軍向けに建造された2隻の艦艇である。4隻が計画されたが、2隻目のペアはキャンセルされた。改良された2隻がコロンビア海軍に輸出された。これらの艦艇は汎用水上戦闘艦であった。"
+ SWE_screen_hull_heavy_3:0 "エステルイェートランド級"
+ SWE_screen_hull_heavy_3_short:0 "エステルイェートランド級"
+ SWE_screen_hull_heavy_3_desc:0 "エステルイェートランド級は、1950年代後半にスウェーデン海軍向けに建造された駆逐艦級である。先行するハッランド級よりも小型で能力が劣り、1982年に退役した。同級はスウェーデンが20世紀に建造した最後の駆逐艦である。軽駆逐艦と呼ばれることもあった。"
+ #SWE_screen_hull_heavy_4:0 ""
+ #SWE_screen_hull_heavy_4_short:0 ""
+ #SWE_screen_hull_heavy_4_desc:0 ""
+
+## Large destroyers or cruisers
+
+ SWE_battle_hull_light_0:0 "ゴトランド級"
+ SWE_battle_hull_light_0_desc:0 "ゴトランド（HSwMS Gotland）は、イェータヴェルケンが建造したスウェーデン海軍の水上機巡洋艦である。同艦の設計は1926年12月に12機を収容できる水上機母艦として始まった。設計が提示された際、スウェーデン海軍建造局は、水上機母艦としての運用のほか、巡洋艦および敷設艦としての機能も持たせることを希望した。"
+ SWE_battle_hull_light_1:0 "トレ・クロノール級"
+ SWE_battle_hull_light_1_desc:0 "トレ・クロノール級（三冠王級）は、第二次世界大戦中にスウェーデン海軍向けに建造された2隻の巡洋艦級であり、トレ・クロノールとイェータ・レヨンで構成されていた。"
+ SWE_battle_hull_light_2:0 "トレ・クロノール級改装"
+ SWE_battle_hull_light_2_desc:0 "トレ・クロノール級（三冠王級）は、第二次世界大戦中にスウェーデン海軍向けに建造された2隻の巡洋艦級であり、トレ・クロノールとイェータ・レヨンで構成されていた。"
+ #SWE_battle_hull_light_3:0 ""
+ #SWE_battle_hull_light_3_short:0 ""
+ #SWE_battle_hull_light_3_desc:0 ""
+ #SWE_battle_hull_light_4:0 ""
+ #SWE_battle_hull_light_4_desc:0 ""

@@ -1,0 +1,123 @@
+﻿l_japanese:
+ 
+ # Leader Descriptions #
+ 
+ POLITICS_ROGER_DOUGLAS_DESC:0 "§g§!"
+ 
+ POLITICS_PETER_FRASER_DESC:0 "§g§!"
+ 
+ POLITICS_ROBERT_MULDOON_DESC:0 "§g§!"
+
+ # Leader Traits #
+ 
+ 
+ 
+ # Parties #
+ 
+ NZL_maoism_party:0 "N/A"
+ NZL_maoism_party_long:0 "N/A"
+ NZL_communism_party:0 "CPNZ - 急進派"
+ NZL_communism_party_long:0 "ニュージーランド共産党 - 急進派"
+ 
+ NZL_trotskyism_party:0 "CPNZ - 穏健派"
+ NZL_trotskyism_party_long:0 "ニュージーランド共産党 - 穏健派"
+ NZL_socialist_party:0 "労働党 - 社会主義左派"
+ NZL_socialist_party_long:0 "ニュージーランド労働党 - 社会主義左派"
+ NZL_Social_Democratic_party:0 "労働党 - 穏健左派/右派"
+ NZL_Social_Democratic_party_long:0 "ニュージーランド労働党 - 穏健左派/右派"
+ 
+ NZL_democratic_party:0 "社会信用党"
+ NZL_democratic_party_long:0 "ニュージーランド社会信用党"
+ NZL_Social_Liberalism_party:0 "バリューズ党"
+ NZL_Social_Liberalism_party_long:0 "バリューズ党"
+ NZL_liberal_party:0 "労働党 - 急進自由主義"
+ NZL_liberal_party_long:0 "ニュージーランド労働党 - 急進自由主義"
+ NZL_centrist_party:0 "NZ党"
+ NZL_centrist_party_long:0 "ニュージーランド党"
+ 
+ NZL_Liberal_Conservatism_party:0 "国民党 - ウェット派"
+ NZL_Liberal_Conservatism_party_long:0 "ニュージーランド国民党 - ウェット派"
+ NZL_Christian_Democratic_party:0 "労働党 - 右派"
+ NZL_Christian_Democratic_party_long:0 "ニュージーランド労働党 - 保守右派"
+ NZL_conservative_party:0 "国民党 - ドライ派"
+ NZL_conservative_party_long:0 "ニュージーランド国民党 - ドライ派"
+ NZL_neutrality_party:0 "国民党 - 超ドライ派"
+ NZL_neutrality_party_long:0 "ニュージーランド国民党 - 超ドライ派"
+ NZL_nationalist_party:0 "NZファースト"
+ NZL_nationalist_party_long:0 "ニュージーランド・ファースト党"
+ 
+ NZL_monarchism_party:0 "部族長"
+ NZL_monarchism_party_long:0 "アオテアロア君主国"
+ NZL_fascism_party:0 "NSPNZ - 国家社会主義"
+ NZL_fascism_party_long:0 "ニュージーランド国家社会主義党"
+ NZL_islamism_party:0 "エシャイ"
+ NZL_islamism_party_long:0 "スーパーウォグ1・エシャイ"
+ NZL_radical_shiaism_party:0 "エシャイ"
+ NZL_radical_shiaism_party_long:0 "スーパーウォグ1・エシャイ"
+ NZL_Salafism_party:0 "エシャイ"
+ NZL_Salafism_party_long:0 "スーパーウォグ1・エシャイ"
+ 
+ # Country Names #
+ 
+ NZL_maoism:0 "ニュージーランド"
+ NZL_maoism_ADJ:0 "ニュージーランド人"
+ NZL_maoism_DEF:0 "ニュージーランド"
+ NZL_communism:0 "ニュージーランド"
+ NZL_communism_ADJ:0 "ニュージーランド人"
+ NZL_communism_DEF:0 "ニュージーランド"
+ NZL_trotskyism:0 "ニュージーランド"
+ NZL_trotskyism_ADJ:0 "ニュージーランド人"
+ NZL_trotskyism_DEF:0 "ニュージーランド"
+ 
+ NZL_socialist:0 "ニュージーランド"
+ NZL_socialist_ADJ:0 "ニュージーランド人"
+ NZL_socialist_DEF:0 "ニュージーランド"
+ NZL_Social_Democratic:0 "ニュージーランド"
+ NZL_Social_Democratic_ADJ:0 "ニュージーランド人"
+ NZL_Social_Democratic_DEF:0 "ニュージーランド"
+ 
+ NZL_democratic:0 "ニュージーランド"
+ NZL_democratic_ADJ:0 "ニュージーランド人"
+ NZL_democratic_DEF:0 "ニュージーランド"
+ NZL_Social_Liberalism:0 "ニュージーランド"
+ NZL_Social_Liberalism_ADJ:0 "ニュージーランド人"
+ NZL_Social_Liberalism_DEF:0 "ニュージーランド"
+ NZL_liberal:0 "ニュージーランド"
+ NZL_liberal_ADJ:0 "ニュージーランド人"
+ NZL_liberal_DEF:0 "ニュージーランド"
+ NZL_centrist:0 "ニュージーランド"
+ NZL_centrist_ADJ:0 "ニュージーランド人"
+ NZL_centrist_DEF:0 "ニュージーランド"
+ 
+ NZL_Liberal_Conservatism:0 "ニュージーランド"
+ NZL_Liberal_Conservatism_ADJ:0 "ニュージーランド人"
+ NZL_Liberal_Conservatism_DEF:0 "ニュージーランド"
+ NZL_Christian_Democratic:0 "ニュージーランド"
+ NZL_Christian_Democratic_ADJ:0 "ニュージーランド人"
+ NZL_Christian_Democratic_DEF:0 "ニュージーランド"
+ NZL_conservative:0 "ニュージーランド"
+ NZL_conservative_ADJ:0 "ニュージーランド人"
+ NZL_conservative_DEF:0 "ニュージーランド"
+ 
+ NZL_neutrality:0 "ニュージーランド"
+ NZL_neutrality_ADJ:0 "ニュージーランド人"
+ NZL_neutrality_DEF:0 "ニュージーランド"
+ NZL_nationalist:0 "ニュージーランド"
+ NZL_nationalist_ADJ:0 "ニュージーランド人"
+ NZL_nationalist_DEF:0 "ニュージーランド"
+ 
+ NZL_monarchism:0 "ニュージーランド"
+ NZL_monarchism_ADJ:0 "ニュージーランド人"
+ NZL_monarchism_DEF:0 "ニュージーランド"
+ NZL_fascism:0 "ニュージーランド"
+ NZL_fascism_ADJ:0 "ニュージーランド人"
+ NZL_fascism_DEF:0 "ニュージーランド"
+ NZL_islamism:0 "ニュージーランド"
+ NZL_islamism_ADJ:0 "ニュージーランド人"
+ NZL_islamism_DEF:0 "ニュージーランド"
+ NZL_radical_shiaism:0 "ニュージーランド"
+ NZL_radical_shiaism_ADJ:0 "ニュージーランド人"
+ NZL_radical_shiaism_DEF:0 "ニュージーランド"
+ NZL_Salafism:0 "ニュージーランド"
+ NZL_Salafism_ADJ:0 "ニュージーランド人"
+ NZL_Salafism_DEF:0 "ニュージーランド"

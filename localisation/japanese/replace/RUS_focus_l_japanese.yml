@@ -1,0 +1,77 @@
+﻿l_japanese:
+### Russia 1990's ###
+
+ CSTO.1.d: "独立国家共同体（CIS）の首脳陣は、歴史的な節目として「統合軍」の結成を発表し、軍事協力と地域安全保障の新時代を切り開いた。この歴史的協定は本日、CIS加盟国の主要代表らによってミンスクで署名され、安定と防衛に対する集団的なコミットメントを示した。\n\nロシアのボリス・エリツィン大統領、ウクライナのレオニード・クラフチュク大統領、ベラルーシのスタニスラフ・シュシケビッチ大統領を含む、CIS全域からの高官らがミンスクに集結し、協定を最終合意させた。新しい軍事同盟は、旧ソ連邦諸国の防衛戦略を統合し、地域安全保障に対する協調的なアプローチを確保することを目的としている。"
+ CSTO.2.d: "独立国家共同体（CIS）内の大きな転換として、統合軍の解散に関する決定が本日正式に発表された。これと同時に、CIS首脳陣は「集団安全保障条約」に署名し、地域安全保障と協力のための新たな枠組みを確立した。\n\n統合軍の解散は、旧ソ連邦の軍事力を統一するという野心的かつ困難な試みの終焉を意味する。結成以来、統合軍はその有効性を妨げる数々の物流的および政治的な障害に直面してきた。国家の利益や優先順位の違いが鮮明になるにつれ、加盟国は新たなアプローチが必要であるということで合意したのである。\n\n統合軍の解散を受けて、CIS首脳陣は速やかに集団安全保障条約（CST）の創設へと動き出した。本日ミンスクで署名されたこの条約は、各加盟国の主権と独自のニーズを尊重しつつ、協調的な安全保障体制を育むことを目指している。"
+ CSTO.3.d: "地域安全保障の発展に向け、独立国家共同体（CIS）はその軍事同盟を「集団安全保障条約機構（CSTO）」へと改称した。この改称は、協調防衛に対する新たなコミットメントと、現代の安全保障上の課題に対処するためのより組織的なアプローチを反映している。\n\nCSTOへの改称は、集団安全保障に対するCISのアプローチにおける最新の進化を示している。元々は統合軍として設立され、後に集団安全保障条約の下で再編成されたこの組織は、変化する地政学的情勢や加盟国の多様なニーズに適応し続けてきた。"
+
+## Gorbachev 96 ##
+
+#Focus Titles
+ RUS_Gorbachev_Presidency: "ゴルバチョフ政権"
+ RUS_Appoint_Yuri_Luzkov_PM: "ユーリ・ルジコフを首相に任命する"
+ RUS_Introduce_Stop_Corp_Privatization_Bill: "企業民営化停止法案の導入"
+ RUS_Introduce_Russian_Reconstruction_Bill: "ロシア再建法案の導入"
+ RUS_Introduce_Limiting_Pres_Power_Bill: "大統領権限の下院制限法案の導入"
+ RUS_Western_Corp_Induct_Trades_Law: "ロシア連邦における外国企業貿易導入法"
+ RUS_Low_Income_Housing_Law: "ロシア人民のための低所得層向け住宅法"
+ RUS_Ecology_Preservation_Law: "生態系および自然保護に関する法律"
+ RUS_Charge_Yeltsin_Corruption: "エリツィンを汚職と指導力不足で告発する"
+ RUS_Fund_Gorbachevka_Housing: "ゴルバチョフカ住宅プログラムに資金を拠出する"
+ RUS_Reverse_Yeltsin_Ecology_Policy: "エリツィンの破滅的な生態系・自然政策を覆す"
+ RUS_Tridemist_Great_Russia: "大ロシアの三民主義者"
+ RUS_Keep_Strained_Perestroika_Course: "緊張を孕むペレストロイカを継続する"
+ RUS_Novaya_Perestroika_Bolshe_Liberalizma: "新たなペレストロイカ！さらなる自由化を！"
+ RUS_Found_UR_Yabloko_OVR_Coalition: "ヤブロコおよびOVRと共に統一ロシア連盟を結成する"
+ RUS_Renew_Start_II_Agreement: "ワシントンとの間でSTART II（第二次戦略兵器削減条約）を更新する"
+ RUS_Abandon_New_Limitation_Talks: "ワシントンとの新たな制限交渉を一切放棄する"
+ RUS_Peremen_Trebuyet_Nashi_Serdtsa: "変化を！我らの心は求めている！"
+
+ RUS_Open_Door_Diplomacy: "オープン・ドア外交"
+ RUS_Washington_Gesture: "ワシントンへのジェスチャー"
+ RUS_Push_US_Russia_Econ_Partnership: "米ロ経済パートナーシップを推進する"
+ RUS_London_Warm_Greetings: "ロンドンへの温かい挨拶"
+ RUS_Reestablish_Normal_Western_Euro_Relations: "西欧諸国との正常な関係を再構築する"
+ RUS_China_Great_Welcome: "北京への盛大な歓迎"
+ RUS_Reestablish_Japan_Korea_Relations: "韓国および日本との関係を再構築する"
+ RUS_Apply_EU_Membership: "欧州連合（EU）加盟を申請する"
+ RUS_Form_Eurasian_Econ_Council: "ユーラシア経済評議会を設立する"
+ RUS_From_Russia_With_Love: "ロシアより愛をこめて"
+#End
+
+#Focus Descs
+ RUS_Gorbachev_Presidency_desc: ""
+ RUS_Appoint_Yuri_Luzkov_PM_desc: ""
+ RUS_Introduce_Stop_Corp_Privatization_Bill_desc: ""
+ RUS_Introduce_Russian_Reconstruction_Bill_desc: ""
+ RUS_Introduce_Limiting_Pres_Power_Bill_desc: ""
+ RUS_Western_Corp_Induct_Trades_Law_desc: ""
+ RUS_Low_Income_Housing_Law_desc: ""
+ RUS_Ecology_Preservation_Law_desc: ""
+ RUS_Charge_Yeltsin_Corruption_desc: ""
+ RUS_Fund_Gorbachevka_Housing_desc: ""
+ RUS_Reverse_Yeltsin_Ecology_Policy_desc: ""
+ RUS_Tridemist_Great_Russia_desc: ""
+ RUS_Keep_Strained_Perestroika_Course_desc: ""
+ RUS_Novaya_Perestroika_Bolshe_Liberalizma_desc: ""
+ RUS_Found_UR_Yabloko_OVR_Coalition_desc: ""
+ RUS_Renew_Start_II_Agreement_desc: ""
+ RUS_Abandon_New_Limitation_Talks_desc: ""
+ RUS_Peremen_Trebuyet_Nashi_Serdtsa_desc: ""
+
+ RUS_Open_Door_Diplomacy_desc: ""
+ RUS_Washington_Gesture_desc: ""
+ RUS_Push_US_Russia_Econ_Partnership_desc: ""
+ RUS_London_Warm_Greetings_desc: ""
+ RUS_Reestablish_Normal_Western_Euro_Relations_desc: ""
+ RUS_China_Great_Welcome_desc: ""
+ RUS_Reestablish_Japan_Korea_Relations_desc: ""
+ RUS_Apply_EU_Membership_desc: ""
+ RUS_Form_Eurasian_Econ_Council_desc: ""
+ RUS_From_Russia_With_Love_desc: ""
+
+#events
+
+ SMO.1.d: "ロシア軍がウクライナへの侵攻に成功し、キエフ市を制圧したことで、ウクライナ情勢は悪化の一途をたルドた。ウクライナ軍の奮戦にもかかわらず、ロシア軍の進撃を食い止めることはできなかった。ウクライナの残存当局者は慌ただしく都市からの脱退を余儀なくされ、大統領もロシア軍の制圧の数日前に出国していた。\nこの侵攻の結果、ウクライナ大統領は辞任に追い込まれ、早急に埋めるべき権力の真空地帯が生み出された。正式に選出された指導者が不在の中、最高議会（ヴェルホーヴナ・ラーダ）は、「ガス姫」の異名でも知られるユーリア・ティモシェンコをウクライナの暫定大統領に選出した。彼女の就任は、新たな指導者が選出され国の安定を取り戻すまでの暫定的な措置とみなされている。"
+ SMO.2.d: "旧ソ連の構成国であったカザフスタンは、その戦略的要衝の位置と、ソ連時代の膨大な兵器庫へのアクセスを有しており、ロシアにとって極めて重要な同盟国であった。\nしかし、事態は計画通りには進まなかった。アルマ・アタ市内での長引く激しい戦闘の末、カザフスタンのヌルスルタン・ナザルバエフ大統領はロシア連邦への無条件降伏を宣言した。これは、カザフスタンがロシア軍に対してより長く持ちこたえると予想していた多くの人々に驚きをもって受け止められた。\n降伏後、アレクサンドル・ルツコイ大統領は同国を統治するためにカザフスタン軍政地区を設置し、ヴィクトル・サムソノフをその長官に任命した。一方、ロシア系住民が多く居住するカザフスタン北部地域は、ロシア連邦に編入された。"
+#End

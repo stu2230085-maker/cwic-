@@ -1,0 +1,49 @@
+﻿l_japanese:
+ GLADIO_TITLE_GUI:0 "[GLADIO_TITLE]"
+
+ GLADIO_CATEGORY_TITLE_1_TT:0 "国家におけるアメリカの影響力の割合を表します"
+ GLADIO_CATEGORY_TITLE_2_TT:0 "国家におけるソ連の影響力の割合を表します"
+ GLADIO_CATEGORY_TITLE_3_TT:0 "マルクス・レーニン主義、マオイズム、革命的社会主義の政治的支持の合計割合を表します"
+ GLADIO_CATEGORY_TITLE_4_TT:0 "第三次世界大戦に向けて準備されたレジスタンスネットワークの強度を表します"
+ GLADIO_CATEGORY_TITLE_5_TT:0 "我が国の情報機関によって国家政府がどれほど浸透されているかを示します"
+ GLADIO_CATEGORY_TITLE_6_TT:0 "N/A (NATO)"
+ GLADIO_CATEGORY_TITLE_7_TT:0 "ゆすりトークンを使用することで、特定作戦の成功率を向上させることができます"
+
+ GLADIO_MISSION_CATEGORY_1_TT:0 "フォールバック作戦の内容:§Y\n-工作員の募集\n-武器隠匿所の拡張\n-セル組織の活動化 (第3次世界大戦が必要)§!"
+ GLADIO_MISSION_CATEGORY_2_TT:0 "執行措置の内容:§Y\n-左派系将校の暗殺\n-著名な左派活動家の暗殺§!"
+ GLADIO_MISSION_CATEGORY_3_TT:0 "偽旗作戦の内容:§Y\n-極左テロ事件の演出\n-極右テロ事件の演出\n-政治的暴動の扇動§!"
+ GLADIO_MISSION_CATEGORY_4_TT:0 "政治的威圧の内容:§Y\n-政治資金の提供\n-買収\n-情報員のリクルート\n-ゆすり資料の収集§!"
+ GLADIO_MISSION_CATEGORY_5_TT:0 "政権転覆の内容:§Y\n-クーデターの準備\n-指導者の選定\n-国家緊張度の高揚\n-ゆすりによる強請\n-クーデターの実行§!"
+
+ gladio_mission_TYPE_ENTRY_TT:0 "[GetGladioMissionTypeDesc]"
+
+ GLADIO_TITLE_DEFAULT:0 "グラディオ作戦: §Y[ROOT.GetGladioCurrent]§!"
+ GLADIO_TITLE_DEN:0 "アブサロン作戦: §Yデンマーク"
+ GLADIO_TITLE_FRA:0 "ブループラン: §Yフランス"
+ GLADIO_TITLE_GRE:0 "シープスキン作戦: §Yギリシャ"
+ GLADIO_TITLE_TUR:0 "対ゲリラ作戦: §Yトルコ"
+
+ AMERICAN_INFLUENCE_TITLE:0 "アメリカの影響力: §C[?.American_Influence|0]§!%"
+ SOVIET_INFLUENCE_TITLE:0 "ソ連の影響力: §R[?.Soviet_Influence|0]§!%"
+ COMMUNIST_POPULARITY_TITLE:0 "共産主義支持率: §R[?.Communist_Support|0]§!%"
+ STAYBEHIND_PREP_TITLE:0 "レジスタンス準備状況: §Y[GetGladioStrength]§!"
+ GLADIO_INFILITRATION_TITLE:0 "政府への浸透度: §Y[GetGladioInfilitration]§!"
+ GLADIO_NATO_MEMBERSHIP_TITLE:0 "NATO加盟状況: §Y[GetGLADIONATOSTATUS]§!"
+
+ GLADIO_STRENGTH_HIGHEST:0 "§G模範的§!"
+ GLADIO_STRENGTH_VERY_HIGH:0 "§G非常に高い§!"
+ GLADIO_STRENGTH_HIGH:0 "§G高い§!"
+ GLADIO_STRENGTH_MODERATE:0 "§Y中程度§!"
+ GLADIO_STRENGTH_LOW:0 "§Y低い§!"
+ GLADIO_STRENGTH_VERY_LOW:0 "§R非常に低い§!"
+ GLADIO_STRENGTH_NON_EXISTENT:0 "§R存在しない§!"
+
+ GLADIO_INFILITRATION_HIGHEST:0 "§G絶対的§!"
+ GLADIO_INFILITRATION_VERY_HIGH:0 "§G非常に高い§!"
+ GLADIO_INFILITRATION_HIGH:0 "§G高い§!"
+ GLADIO_INFILITRATION_MODERATE:0 "§Y中程度§!"
+ GLADIO_INFILITRATION_LOW:0 "§Y低い§!"
+ GLADIO_INFILITRATION_VERY_LOW:0 "§R非常に低い§!"
+ GLADIO_INFILITRATION_NON_EXISTENT:0 "§R存在しない§!"
+
+ GLADIO_BLACKMAIL_TITLE:0 "ゆすりトークン: §Y[?.Gladio_Blackmail_Tokens]§!"

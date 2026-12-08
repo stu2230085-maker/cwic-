@@ -1,0 +1,66 @@
+﻿l_japanese:
+###GENERIC TRAITS###
+ Globalist_minister:0 "グローバリスト"
+ Foreign_Aid_Advocate_minister:0 "対外援助推進派"
+ Tax_Shelterer_minister:0 "租税回避者"
+ Nationalist_minister:0 "国家主義者"
+ International_Scammer_minister:0 "国際詐欺師"
+ Police_Statist_minister:0 "警察国家主義者"
+ Cultural_Militarist_minister:0 "文化軍国主義者"
+ Intelligence_Specialist_minister:0 "情報工作専門家"
+ Auditor_minister:0 "監査官"
+ Welfare_Statist_minister:0 "福祉国家主義者"
+ Welfare_Advocate_minister:0 "福祉推進派"
+ Cost_Cutter_minister:0 "コスト削減者"
+ Financial_Hawk_minister:0 "財政強硬派"
+ Progressive_Educator_minister:0 "進歩派教育者"
+ Conservative_Educator_minister:0 "保守派教育家"
+ Traditional_Educator_minister:0 "伝統的教育者"
+ Militarist_Educator_minister:0 "軍国主義教育者"
+ Radical_Educator_minister:0 "急進的教育者"
+ Industrialist_Educator_minister:0 "産業教育者"
+ Architect_Educator_minister:0 "建築教育者"
+ military_industrialist:0 "軍産複合人"
+
+
+###SOV###
+#SOV TRAITS#
+ micro_economist:0 "ミクロ経済学者"
+ hardliner_eminence:0 "影の実力者（強硬派）"
+ intermediary_specialist:0 "仲介人"
+ anti_revisionist:0 "反修正主義者"
+ bloc_builder:0 "陣営ビルダー"
+ conciliatory_minister:0 "懐柔的大臣"
+ ruthless_gaoler:0 "冷酷な看守"
+ tempered_state_servant:0 "熟練の国家官僚"
+ administrative_exile_subscriber:0 "行政的流刑支持者"
+ orthodox_planner:0 "正統派計画立案者"
+ child_psychologist:0 "児童心理学者"
+#SOV MINISTERS#
+ #Political Advisors
+ Vladmir_Faltsman:0 "ウラジーミル・ファルツマン"
+ Sergey_Afanasyev:0 "セルゲイ・アファナシエフ"
+ Mikhail_Suslov:0 "ミハイル・ススロフ"
+ #Theorists
+ Mikhail_Yangel:0 "ミハイル・ヤンゲル"
+ Sergei_Korolev:0 "セルゲイ・コロリオフ"
+ #Foreign Ministry
+ Dmitri_Shepilov:0 "ドミトリー・シェピロフ"
+ Andrey_Vyshinsky:0 "アンドレイ・ヴィシンスキー"
+ #Intel Ministry
+ Lavrenti_Beria:0 "ラヴレンチー・ベリヤ"
+ Sergue_Krouglov:0 "セルゲイ・クルグロフ"
+ Vladimir_Semichastny:0 "ウラジーミル・セミチャストヌイ"
+ Yuri_Andropov:0 "ユーリ・アンドロポフ"
+ #Economic Ministry
+ Nikolai_Baibakov:0 "ニコライ・バイバコフ"
+ Nikolay_Inozemtsev:0 "ニコライ・イノツェムツェフ"
+ Arseny_Zverev:0 "アルセニー・ズヴェレフ"
+ Pyotr_Lomako:0 "ピョートル・ロマコ"
+ #Education Ministry
+ Anna_Astakhova:0 "アンナ・アスタホワ"
+ Aleksander_Burba:0 "アレクサンデル・ブルバ"
+ Igor_Ivanov:0 "イーゴリ・イワノフ"
+ Nikolai_Kolli:0 "ニコライ・コッリ"
+ Yuri_Krasny:0 "ユーリ・クラスニー"
+ Leonid_Zankov:0 "レオニード・ザンコフ"

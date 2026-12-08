@@ -1,0 +1,265 @@
+﻿l_japanese:
+### GOVERNANCE
+ cwic_crisis_governance_institutional_low:0 "制度的脆弱性"
+ cwic_crisis_governance_institutional_low_desc:0 "政府機関が非効率性と不安定性の兆候を示している。"
+
+ cwic_crisis_governance_institutional_medium:0 "統治危機"
+ cwic_crisis_governance_institutional_medium_desc:0 "制度の機能不全が経済運営と国家機能を弱体化させている。"
+
+ cwic_crisis_governance_institutional_high:0 "深刻な統治崩壊"
+ cwic_crisis_governance_institutional_high_desc:0 "国家機関が経済の適切な運営と安定の維持に失敗している。"
+
+ cwic_crisis_governance_institutional_extreme:0 "国家崩壊"
+ cwic_crisis_governance_institutional_extreme_desc:0 "制度の破綻が統治を麻痺させ、経済的および政治的安定を深刻に損なっている。"
+
+
+ cwic_crisis_trade_external_shock_low:0 "対外貿易ショック"
+ cwic_crisis_trade_external_shock_low_desc:0 "貿易の混乱が経済パフォーマンスに影響し始めている。"
+
+ cwic_crisis_trade_external_shock_medium:0 "貿易の混乱"
+ cwic_crisis_trade_external_shock_medium_desc:0 "貿易量の減少が生産性と産業出力を弱めている。"
+
+ cwic_crisis_trade_external_shock_high:0 "深刻な貿易ショック"
+ cwic_crisis_trade_external_shock_high_desc:0 "主要な貿易の混乱が経済活動に重大な打撃を与えている。"
+
+ cwic_crisis_trade_external_shock_extreme:0 "貿易の崩壊"
+ cwic_crisis_trade_external_shock_extreme_desc:0 "対外貿易システムが崩壊し、経済を深刻に損なっている。"
+
+ cwic_governance_stress_t1:0 "統治の重圧 I"
+ cwic_governance_stress_t1_desc:0 "外国企業による圧力が国内機関に負担をかけ始めている。"
+
+ cwic_governance_stress_t2:0 "統治の重圧 II"
+ cwic_governance_stress_t2_desc:0 "エリートによる掌握と地元の反発が国家を弱体化させている。"
+
+ cwic_governance_stress_t3:0 "統治の重圧 III"
+ cwic_governance_stress_t3_desc:0 "企業の影響力と収奪的な反発が、目に見える統治の低下を引き起こしている。"
+
+ cwic_governance_stress_t4:0 "統治の重圧 IV"
+ cwic_governance_stress_t4_desc:0 "企業の浸透と社会的反発により、政治的権威が深刻な重圧にさらされている。"
+
+ cwic_governance_stress_t5:0 "統治の重圧 V"
+ cwic_governance_stress_t5_desc:0 "外国の影響力と国内の動揺により、国家は正統性の危機に突入している。"
+
+ cwic_crisis_fiscal_low:0 "財政的重圧"
+ cwic_crisis_fiscal_low_desc:0 "歳入が支出に追いつかず、政府財政が引き締まっている。予算の圧迫が公共投資と政策の柔軟性に影響を及ぼし始めている。"
+
+ cwic_crisis_fiscal_medium:0 "財政的ひっ迫"
+ cwic_crisis_fiscal_medium_desc:0 "国家はその財政状況によってますます制約を受けている。義務の増大と財政的柔軟性の低下が、経済的信頼を蝕み始めている。"
+
+ cwic_crisis_fiscal_high:0 "深刻な財政危機"
+ cwic_crisis_fiscal_high_desc:0 "公的財政が深刻な圧力にさらされている。政府が財政安定の維持に苦慮する中、投資と開発が鈍化している。"
+
+ cwic_crisis_fiscal_extreme:0 "財政破綻"
+ cwic_crisis_fiscal_extreme_desc:0 "国家は深刻な財政破綻に直面している。財政支出の圧力、債務負担、弱い歳入能力が、経済を管理する政府の能力を麻痺させている。"
+
+
+ cwic_crisis_economic_contraction_low:0 "景気減速"
+ cwic_crisis_economic_contraction_low_desc:0 "経済活動が減速し始めている。企業は慎重になり投資が弱まっているが、広範な経済自体は機能し続けている。"
+
+ cwic_crisis_economic_contraction_medium:0 "景気収縮"
+ cwic_crisis_economic_contraction_medium_desc:0 "投資の減少と生産性の低下に伴い、経済が縮小している。雇用状況が悪化している。"
+
+ cwic_crisis_economic_contraction_high:0 "深刻な不況"
+ cwic_crisis_economic_contraction_high_desc:0 "生産と雇用が急速に低下している。経済的信頼が失われ、収縮が深化している。"
+
+ cwic_crisis_economic_contraction_extreme:0 "経済崩壊"
+ cwic_crisis_economic_contraction_extreme_desc:0 "経済が自由落下状態にある。深刻な構造的圧力の下で、投資、雇用、生産性が崩壊しつつある。"
+
+
+ cwic_crisis_inflation_low:0 "インフレの加速"
+ cwic_crisis_inflation_low_desc:0 "経済全体で物価が上昇しており、家計や企業への圧迫を高めている。"
+
+ cwic_crisis_inflation_medium:0 "インフレ圧力"
+ cwic_crisis_inflation_medium_desc:0 "賃金と消費者物価を通じてインフレが拡大している。経済の安定がますます脅かされている。"
+
+ cwic_crisis_inflation_high:0 "深刻なインフレ"
+ cwic_crisis_inflation_high_desc:0 "急激なインフレが経済活動を歪め、購買力を低下させている。"
+
+ cwic_crisis_inflation_extreme:0 "ハイパーインフレ"
+ cwic_crisis_inflation_extreme_desc:0 "ハイパーインフレによって経済が不安定化している。賃金や生産的投資の伸びを上回るペースで物価が加速している。"
+
+
+ cwic_crisis_deflation_low:0 "デフレ傾向"
+ cwic_crisis_deflation_low_desc:0 "物価の下落が始まっている。短期的には消費者の利益になるが、企業は慎重姿勢を強めている。"
+
+ cwic_crisis_deflation_medium:0 "デフレ圧力"
+ cwic_crisis_deflation_medium_desc:0 "物価の下落が投資を弱め、経済活動を減速させている。"
+
+ cwic_crisis_deflation_high:0 "深刻なデフレ"
+ cwic_crisis_deflation_high_desc:0 "経済全体にデフレが広がる中、企業は賃下げと投資削減を行っている。"
+
+ cwic_crisis_deflation_extreme:0 "デフレ・スパイラル"
+ cwic_crisis_deflation_extreme_desc:0 "経済が、物価の下落、投資の崩壊、生産の停滞という破滅的な悪循環に陥っている。"
+
+
+ cwic_crisis_energy_low:0 "エネルギー供給の逼迫"
+ cwic_crisis_energy_low_desc:0 "エネルギー供給が逼迫し、コストが上昇し、産業効率が低下している。"
+
+ cwic_crisis_energy_medium:0 "エネルギー不足"
+ cwic_crisis_energy_medium_desc:0 "エネルギー制約が産業生産や経済活動に支障をきたし始めている。"
+
+ cwic_crisis_energy_high:0 "深刻なエネルギー危機"
+ cwic_crisis_energy_high_desc:0 "エネルギー不足が経済全体の生産を阻害し、発展を鈍化させている。"
+
+ cwic_crisis_energy_extreme:0 "エネルギーシステムの崩壊"
+ cwic_crisis_energy_extreme_desc:0 "深刻なエネルギーの混乱が産業生産と経済安定を麻痺させている。"
+
+
+ cwic_compound_stagflation_low:0 "スタグフレーション"
+ cwic_compound_stagflation_low_desc:0 "インフレと停滞が互いを助長している。成長が鈍化し投資が弱まる中でも、物価は上昇し続けている。"
+
+ cwic_compound_stagflation_medium:0 "定着したスタグフレーション"
+ cwic_compound_stagflation_medium_desc:0 "経済はインフレ圧力と低成長の板挟みになっている。生産的な投資が尻すぼみになる一方、コスト上昇が安定性を蝕み続けている。"
+
+ cwic_compound_stagflation_high:0 "深刻なスタグフレーション"
+ cwic_compound_stagflation_high_desc:0 "慢性的なインフレが深刻な経済低迷と衝突している。成長も物価安定も回復できず、信頼が崩壊しつつある。"
+
+ cwic_compound_stagflation_extreme:0 "スタグフレーション的崩壊"
+ cwic_compound_stagflation_extreme_desc:0 "経済はインフレ、停滞、生産性低下という破滅的な組み合わせに陥っている。大規模な構造改革なしに回復はますます困難である。"
+
+
+ cwic_compound_capital_flight_low:0 "資本逃避"
+ cwic_compound_capital_flight_low_desc:0 "国内経済への信頼が低下するにつれ、投資家が海外への資本移動を始めている。"
+
+ cwic_compound_capital_flight_medium:0 "資本逃避の拡大"
+ cwic_compound_capital_flight_medium_desc:0 "資本流出が投資を弱め、建設を鈍化させ、経済の不安定性を増大させている。"
+
+ cwic_compound_capital_flight_high:0 "深刻な資本逃避"
+ cwic_compound_capital_flight_high_desc:0 "大規模な資本流出が経済への信頼を損ない、復興に必要な資金を国から奪っている。"
+
+ cwic_compound_capital_flight_extreme:0 "金融的避難"
+ cwic_compound_capital_flight_extreme_desc:0 "資本が猛烈な勢いで国外へ逃避しており、投資、生産性、経済への国民の信頼を麻痺させている。"
+
+
+ cwic_compound_resource_curse_low:0 "資源の呪い"
+ cwic_compound_resource_curse_low_desc:0 "採掘収入への依存が経済全体を歪め、多角化を阻害し始めている。"
+
+ cwic_compound_resource_curse_medium:0 "定着した資源の呪い"
+ cwic_compound_resource_curse_medium_desc:0 "資源収入への依存が生産の多角化を弱め、イノベーションを遅らせ、経済の歪みを固定化している。"
+
+ cwic_compound_resource_curse_high:0 "深刻な資源の呪い"
+ cwic_compound_resource_curse_high_desc:0 "経済が採掘依存によって歪められている。多角化、研究、安定した発展のすべてが損なわれている。"
+
+ cwic_compound_resource_curse_extreme:0 "採掘依存の危機"
+ cwic_compound_resource_curse_extreme_desc:0 "資源依存が構造的危機となっている。成長が歪められ、制度が弱まり、長期的発展が採掘収入のために犠牲にされている。"
+
+
+ cwic_compound_militarized_economy_lock_in_low:0 "軍事化された経済"
+ cwic_compound_militarized_economy_lock_in_low_desc:0 "経済は民需の効率性を犠牲にして、軍事的要求へと次第に傾斜しつつある。"
+
+ cwic_compound_militarized_economy_lock_in_medium:0 "軍事経済の固定化"
+ cwic_compound_militarized_economy_lock_in_medium_desc:0 "軍事的優先事項が民需投資、研究、および広範な経済発展を圧迫している。"
+
+ cwic_compound_militarized_economy_lock_in_high:0 "深刻な軍事化の固定化"
+ cwic_compound_militarized_economy_lock_in_high_desc:0 "国家は軍事生産と動員に深く依存するようになり、民間生産性と長期的な経済的レジリエンスが低下している。"
+
+ cwic_compound_militarized_economy_lock_in_extreme:0 "永久戦時経済"
+ cwic_compound_militarized_economy_lock_in_extreme_desc:0 "経済は極端な軍事指向に固定されている。軍事化を維持するために、民間の発展、イノベーション、生活水準のすべてが犠牲にされている。"
+
+ CON_GOOD_TITLE:0 "C:\n"
+
+### CROP FAILURE
+ cwic_crisis_crop_failure_low:0 "不作"
+ cwic_crisis_crop_failure_low_desc:0 "農業生産が低下し、食糧供給が減少している。"
+
+ cwic_crisis_crop_failure_medium:0 "農業危機"
+ cwic_crisis_crop_failure_medium_desc:0 "大規模な農作物被害が食料生産と経済の安定に影響を及ぼしている。"
+
+ cwic_crisis_crop_failure_high:0 "深刻な不作"
+ cwic_crisis_crop_failure_high_desc:0 "主要な農業被害が食料システムと生産性に打撃を与えている。"
+
+ cwic_crisis_crop_failure_extreme:0 "農業の崩壊"
+ cwic_crisis_crop_failure_extreme_desc:0 "農業生産が崩壊し、経済と社会に深刻な打撃を与えている。"
+
+
+### FOOD / FAMINE
+ cwic_crisis_food_security_famine_low:0 "食糧不足"
+ cwic_crisis_food_security_famine_low_desc:0 "食料供給の圧迫が安定性と消費に影響し始めている。"
+
+ cwic_crisis_food_security_famine_medium:0 "食料危機"
+ cwic_crisis_food_security_famine_medium_desc:0 "食料不足が生産性を低下させ、不安定性を増大させている。"
+
+ cwic_crisis_food_security_famine_high:0 "飢餓状態"
+ cwic_crisis_food_security_famine_high_desc:0 "深刻な食料不足が労働力と国家の安定に影響を及ぼしている。"
+
+ cwic_crisis_food_security_famine_extreme:0 "飢餓の惨禍"
+ cwic_crisis_food_security_famine_extreme_desc:0 "蔓延する飢餓が生産性、安定性、そして人口の健康を破壊している。"
+
+### CREDIT
+ cwic_crisis_financial_credit_low:0 "信用収縮"
+ cwic_crisis_financial_credit_low_desc:0 "資本へのアクセスが制限され、投資が鈍化している。"
+
+ cwic_crisis_financial_credit_medium:0 "クレジット・クランチ"
+ cwic_crisis_financial_credit_medium_desc:0 "融資の制限が経済活動と産業拡大を縮小させている。"
+
+ cwic_crisis_financial_credit_high:0 "金融危機"
+ cwic_crisis_financial_credit_high_desc:0 "金融システムが圧迫され、資本へのアクセスが著しく制限されている。"
+
+ cwic_crisis_financial_credit_extreme:0 "金融崩壊"
+ cwic_crisis_financial_credit_extreme_desc:0 "クレジット市場が崩壊し、投資と経済の安定が麻痺している。"
+
+ ### DEBT TRAP
+ cwic_compound_debt_trap_low:0 "債務負担の増大"
+ cwic_compound_debt_trap_low_desc:0 "増大する債務義務が投資と経済の柔軟性を圧迫し始めている。"
+
+ cwic_compound_debt_trap_medium:0 "債務の罠"
+ cwic_compound_debt_trap_medium_desc:0 "債務返済コストが経済政策を制限し、長期的な成長ポテンシャルを低下させている。"
+
+ cwic_compound_debt_trap_high:0 "深刻な債務の罠"
+ cwic_compound_debt_trap_high_desc:0 "高水準の債務負担が投資を押し出し、経済の安定を弱めている。"
+
+ cwic_compound_debt_trap_extreme:0 "債務危機"
+ cwic_compound_debt_trap_extreme_desc:0 "持続不可能な債務水準が経済運営を麻痺させ、あらゆる政策選択肢を制限している。"
+
+### COLLAPSE SPIRAL
+ cwic_compound_collapse_spiral_low:0 "システミックな重圧"
+ cwic_compound_collapse_spiral_low_desc:0 "複数の圧力が相互作用し始め、統治能力と経済パフォーマンスを弱めている。"
+
+ cwic_compound_collapse_spiral_medium:0 "危機的フィードバックループ"
+ cwic_compound_collapse_spiral_medium_desc:0 "連鎖する危機が互いを強化し、経済の衰退を加速させている。"
+
+ cwic_compound_collapse_spiral_high:0 "崩壊の螺旋"
+ cwic_compound_collapse_spiral_high_desc:0 "経済、政治、社会システムが同時に悪化し、不安定性が深刻化している。"
+
+ cwic_compound_collapse_spiral_extreme:0 "システミック・コラプス"
+ cwic_compound_collapse_spiral_extreme_desc:0 "国家と経済が連鎖的な破綻状態にあり、制度と生産性が急速に崩壊しつつある。"
+
+ ### ENERGY-INDUSTRIAL SHOCK
+ cwic_compound_energy_industrial_shock_low:0 "工業的エネルギーひっ迫"
+ cwic_compound_energy_industrial_shock_low_desc:0 "エネルギー制約が工業生産高と効率性を制限し始めている。"
+
+ cwic_compound_energy_industrial_shock_medium:0 "エネルギー・工業の混乱"
+ cwic_compound_energy_industrial_shock_medium_desc:0 "エネルギー不足が工業生産を混乱させ、経済活動を減速させている。"
+
+ cwic_compound_energy_industrial_shock_high:0 "深刻なエネルギー・工業ショック"
+ cwic_compound_energy_industrial_shock_high_desc:0 "重大なエネルギー制約が工業能力と生産性を著しく低下させている。"
+
+ cwic_compound_energy_industrial_shock_extreme:0 "工業崩壊"
+ cwic_compound_energy_industrial_shock_extreme_desc:0 "エネルギーの破綻が工業生産を麻痺させ、あらゆる部門の経済活動を停止させている。"
+
+
+### FAMINE SPIRAL
+ cwic_compound_famine_spiral_low:0 "食料システムのひっ迫"
+ cwic_compound_famine_spiral_low_desc:0 "食料不足が生産性と安定性を低下させ始めている。"
+
+ cwic_compound_famine_spiral_medium:0 "食料危機の螺旋"
+ cwic_compound_famine_spiral_medium_desc:0 "食料不足が経済の衰退を助長し、労働生産性を弱めている。"
+
+ cwic_compound_famine_spiral_high:0 "飢饉の螺旋"
+ cwic_compound_famine_spiral_high_desc:0 "深刻な食料不足が不安定性を招き、労働力と経済生産性を低下させている。"
+
+ cwic_compound_famine_spiral_extreme:0 "飢餓の惨禍"
+ cwic_compound_famine_spiral_extreme_desc:0 "広範囲にわたる飢饉が人口に壊滅的な打撃を与え、生産性と経済の安定を崩壊させている。"
+
+ ### AUSTERITY TRAP
+ cwic_compound_austerity_trap_low:0 "財政引き締め"
+ cwic_compound_austerity_trap_low_desc:0 "支出の削減が成長を鈍化させ、生産性を低下させ始めている。"
+
+ cwic_compound_austerity_trap_medium:0 "緊縮財政措置"
+ cwic_compound_austerity_trap_medium_desc:0 "赤字削減の取り組みが経済活動と投資を抑制している。"
+
+ cwic_compound_austerity_trap_high:0 "緊縮の罠"
+ cwic_compound_austerity_trap_high_desc:0 "財政引き締めが経済の停滞をさらに悪化させ、回復の可能性を制限している。"
+
+ cwic_compound_austerity_trap_extreme:0 "定着した緊縮財政"
+ cwic_compound_austerity_trap_extreme_desc:0 "深刻な緊縮財政が成長を麻痺させ、生産性と経済的回復力を低下させている。"

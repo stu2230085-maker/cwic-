@@ -1,0 +1,24 @@
+﻿l_japanese:
+ MONEY_TOOLTIP:0 ""
+ rights_for_people:0 "人民の権利"
+ POWER_TOOLTIP:0 "純電力供給量: [?ROOT.power_rate] メガワット"
+ COMECON_TECH_TT_1:0 "COMECON加盟国間の特許権や著作権を骨抜きにすることにより、既研究技術に対する研究ボーナスを大幅に向上させますが、将来の技術革新には大きな足かせとなります"
+ COMECON_TECH_TT_2:0 "他の2つの政策の間をとったよりバランスの取れたアプローチ。技術共有ボーナスが15%に増加するが、5%の研究ペナルティを受ける"
+ COMECON_TECH_TT_3:0 "通常の技術共有レート"
+ 
+ COMECON_INTEGRATION_1_TT:0 "このレベルでは、我々の工業力の25%がソビエト連邦に渡り、ソビエトとの資源貿易量の50%ボーナスと、地元資源生産量の25%のブーストを得る"
+ COMECON_INTEGRATION_2_TT:0 "このレベルでは、我々の工業力の12.5%がソビエト連邦に渡り、ソビエトとの資源貿易量の25%ボーナスと、地元資源生産量の12.5%のブーストを得る"
+ COMECON_INTEGRATION_3_TT:0 "このレベルでは、我々の工業力の5%がソビエト連邦に渡り、ソビエトとの資源貿易量の10%ボーナスと、地元資源生産量の5%のブーストを得る"
+ COMECON_INTEGRATION_4_TT:0 "このレベルでは、我々の工業力はソ連には渡らない。COMECONの計画経済を拒絶することで国家の自治度は徐々に上昇するが、貿易上の利益や資源生産ボーナスは一切得られない"
+
+ COMECON_MANPOWER_1_TT:0 "ソビエト人的資源の要求"
+ COMECON_INDUSTRIAL_1_TT:0 "ソビエト工業支援の要求"
+ COMECON_HEAVY_INDUSTRIAL_1_TT:0 "ソビエト重工業支援の要求"
+ COMECON_HOUSING_1_TT:0 "ソビエト住宅支援の要求（建築スロットが増加します）"
+
+ COMECON_AGRI_1_TT:0 "対象国の経済を農業重視に誘導する"
+ COMECON_IND_FOCUS_1_TT:0 "対象国の経済を民需工業重視に誘導する"
+ COMECON_HEAVY_IND_FOCUS_1_TT:0 "対象国の経済を重工業重視に誘導する"
+ COMECON_TECH_FOCUS_1_TT:0 "対象国の経済を技術開発重視に誘導する"
+ COMECON_MIL_FOCUS_1_TT:0 "対象国の経済を軍備増強重視に誘導する"
+ COMECON_RESOURCE_FOCUS_1_TT:0 "対象国の経済を資源生産および採掘重視に誘導する"

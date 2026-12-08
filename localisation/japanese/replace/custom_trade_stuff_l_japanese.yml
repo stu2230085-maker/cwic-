@@ -1,0 +1,26 @@
+﻿l_japanese:
+ TRADE_PRICE_TT:0 "1単位あたりの価格（十億ドル単位）"
+ PROMPT_DESC:0 "§Y[?currentPurchaser.GetName]§!は§Y[GetCurrentResource]§!を最大[?.currentAvailableChromiumExportPrompt|Y0]まで輸出できます。\n最大[?.trade_infrastructure_total_available|Y0]単位まで交易可能です。"
+ PROMPT2_DESC:0 "利用可能な交易インフラは[?.trade_infrastructure_total_available|Y0]であり、この交易には[?.purchase_amount|G0]が必要です"
+ PROMPT3_DESC:0 "§R警告: 価格は時間の経過とともに変動する可能性があります§!"
+ PROMPT4_DESC:0 "購入量: [?.purchase_amount|Y0]\n月額コスト: §Y[?.purchase_desc|Y2]$§!\n必要交易インフラ: [?.purchase_amount|Y0]"
+ PROMPT5_ICON:0 "§G$§!"
+ PROMPT5_DESC:0 "1単位あたり §G[?.pricePerUnit]$§! のコスト"
+
+ chromium_export_rate:0 "核物質輸出率"
+ food_export_rate:0 "食料輸出率"
+ oil_export_rate:0 "石油輸出率"
+ steel_export_rate:0 "建設用金属輸出率"
+ rare_earth_export_rate:0 "レアアース輸出率"
+ aluminum_export_rate:0 "軽金属輸出率"
+ consumer_goods_export_rate:0 "消費財輸出率"
+ OPT_EMBARGO_ACTION_TITLE:0 "禁輸措置を発令"
+ OPT_LIFT_EMBARGO_ACTION_TITLE:0 "禁輸措置を解除"
+ Embargo_Action_1_TT:0 "まだ対象を禁輸していない"
+ Embargo_Action_2_TT:0 "現在、対象国に禁輸措置を実施中"
+ ELECTRICITY_TRADE_DISABLED_TT:0 "電力は現在取引可能な資源ではありません"
+
+ PROMPT_LOAN_DESC:0 "§Y[GetCreditorTitle]§!は最大 $[?CurrentMaxBorrowable|G2]B までの融資に応じる用意があります。"
+ PAY_OFF_THIS_LOAN_TT:0 "§Y借入金の返済§!"
+
+ PROMPT10_DESC:0 "元本: $$[?.purchase_amount|Y0]B\n月々の返済額: $§Y[?.potential_loan_monthly_cost|Y2]§!B\n返済期間: [?.purchase_length^current_index|Y0] §Y年§!"

@@ -1,0 +1,487 @@
+﻿l_japanese:
+
+ ### Infantry Equipment 
+
+ ROM_infantry_equipment_0: "モシン wz.91"
+ ROM_infantry_equipment_0_short: "モシン wz.91"
+ ROM_infantry_equipment_0_desc: "三一式歩兵銃M1891（西洋では通称モシン・ナガン、ロシアおよび旧ソ連ではモシン銃として知られる）は、5発装填のボルトアクション式、内部弾倉式の軍用ライフルである。主に独自の7.62×54mmR弾を使用するよう薬室が調整されている。"
+
+ ROM_infantry_equipment_1: "アヴトマット・カラシニコヴァ 1947年型"
+ ROM_infantry_equipment_1_short: "AK-47"
+ ROM_infantry_equipment_1_desc: "AK-47は、ミハイル・カラシニコフによって1947年にソビエト連邦で開発された全自動アサルトライフルである。ただし実戦配備は1948年からで、この時は固定ストック版が量産に回された。1949年初頭、AK-47は前線部隊への大量配備のためソ連軍に制式採用された。ロングストローク・ガスピストン、セレクター／セーフティ、自動トリガーおよびチャンバー機構を備え、全体的な設計がさらに改良されたAK-47は、SKSからの大幅なアップグレードであった。AK-47は、長年にわたり世界で最も信頼性が高く、保守・取扱・習熟が容易な兵器のひとつとみなされることになった。"
+
+ ROM_infantry_equipment_2: "ROMARM ピストル・ミトラリエラ 1963/1965年型"
+ ROM_infantry_equipment_2_short: "PM md.63/65"
+ ROM_infantry_equipment_2_desc: "ピストル・ミトラリエラ・モデル1963/1965（略称：PM md.63 または単に md.63）は、ルーマニアの7.62x39mm突撃銃です。1950年代後半に開発されたPM md. 63は、ライセンス生産されたソ連のAKMの派生型です。"
+
+ ROM_infantry_equipment_3: "ROMARM 自動小銃 1986年型"
+ ROM_infantry_equipment_3_short: "PA md.86"
+ ROM_infantry_equipment_3_desc: "プシュカ・アウトマタ1986年型（自動小銃1986年型、略称：PA md.86または単にmd.86）は、ルーマニア軍が採用する制式アサルトライフルであり、ブカレストに所在するROMARM社のルーマニア・クジルで製造されている。本型の輸出名称はAIMS-74である。"
+
+ ROM_infantry_equipment_4: "クジル NAT1"
+ ROM_infantry_equipment_4_short: "NAT1"
+ ROM_infantry_equipment_4_desc: "NAT 1は2012年頃に設計され、2017年にアルバ・ユリアで開催されたシンポジウムにおいて、クジルの所長であるニコラエ・ミハイレスクによって初めて一般に公開された。本銃は、ルーマニア軍で長年使用されてきた優れたものの一部として、老朽化したPM md.63/65アサルトライフルを置き換えるために採用が予定されている。"
+ 
+ ####Manpats
+ 
+ 
+ ROM_manpats_2: "AG-2"
+ ROM_manpats_2_short: "AG-2"
+ ROM_manpats_3: "AG-7"
+ ROM_manpats_3_short: "AG-7"
+ ROM_manpats_4: "AGI 3X40"
+ ROM_manpats_4_short: "AGI 3X40"
+ 
+ ####Squad Weapons
+ 
+ ROM_squad_weapons_1: "ZB-30"
+ ROM_squad_weapons_1_short: "ZB-30"
+ ROM_squad_weapons_2: "PM Md.64"
+ ROM_squad_weapons_2_short: "PM Md.64"
+ 
+ #### Specialist Weapons
+ 
+ 
+ ROM_specialist_3: "PSL-54C"
+ ROM_specialist_3_short: "PSL-54C"
+ 
+
+########## NEW ROM ARMOR,
+
+##LT
+
+ ROM_lt_equipment_2: "T-60"
+ ROM_lt_equipment_2_short: "T-60"
+
+## HT
+
+ ROM_ht_equipment_1: "IS-2"
+ ROM_ht_equipment_1_short: "IS-2"
+ 
+ #ROM_ht_equipment_5: "TAA Md.85"
+ #ROM_ht_equipment_5_short: "TAA Md.85"
+ 
+## MBT
+ ROM_mbt_equipment_0: "T-34-85"
+ ROM_mbt_equipment_0_short: "T-34-85"
+ ROM_mbt_equipment_1: "PzKpfw V パンター"
+ ROM_mbt_equipment_1_short: "T-5 パンター"
+ ROM_mbt_equipment_2: "T-54A"
+ ROM_mbt_equipment_2_short: "T-54A"
+ ROM_mbt_equipment_3: "T-54B"
+ ROM_mbt_equipment_3_short: "T-54B"
+ ROM_mbt_equipment_4: "TR-580"
+ ROM_mbt_equipment_4_short: "TR-580"
+ ROM_mbt_equipment_5: "TR-85"
+ ROM_mbt_equipment_5_short: "TR-85"
+ ROM_mbt_equipment_6: "TR-125"
+ ROM_mbt_equipment_6_short: "TR-125"
+ ROM_mbt_equipment_7: "TR-85M1A"
+ ROM_mbt_equipment_7_short: "TR-85M1A"
+ ROM_mbt_equipment_8: "TR-85M1 ビゾヌル"
+ ROM_mbt_equipment_8_short: "TR-85M1 ビゾヌル"
+ 
+##APC
+
+ ROM_mechanized_equipment_2: "Sd.Kfz. 251/1"
+ ROM_mechanized_equipment_2_short: "Sd.Kfz. 251/1"
+ ROM_mechanized_equipment_3: "BTR-40"
+ ROM_mechanized_equipment_3_short: "BTR-40"
+ ROM_mechanized_equipment_4: "BTR-40B"
+ ROM_mechanized_equipment_4_short: "BTR-40B"
+ ROM_mechanized_equipment_5: "BTR-60"
+ ROM_mechanized_equipment_5_short: "BTR-60"
+ ROM_mechanized_equipment_6: "TAB-71"
+ ROM_mechanized_equipment_6_short: "TAB-71"
+ ROM_mechanized_equipment_7: "TAB-77"
+ ROM_mechanized_equipment_7_short: "TAB-77"
+ ROM_mechanized_equipment_8: "TAB B-33 ジムブル"
+ ROM_mechanized_equipment_8_short: "TAB B-33 ジムブル"
+ ROM_mechanized_equipment_9: "ABC-79M"
+ ROM_mechanized_equipment_9_short: "ABC-79M"
+ ROM_mechanized_equipment_10: "サウル 1"
+ ROM_mechanized_equipment_10_short: "サウル 1"
+
+##IFV
+
+ ROM_mechanized_heavy_equipment_1: "BTR-152"
+ ROM_mechanized_heavy_equipment_1_short: "BTR-152"
+ ROM_mechanized_heavy_equipment_2: "BTR-50PK"
+ ROM_mechanized_heavy_equipment_2_short: "BTR-50PK"
+ ROM_mechanized_heavy_equipment_3: "MT-LB"
+ ROM_mechanized_heavy_equipment_3_short: "MT-LB"
+ ROM_mechanized_heavy_equipment_4: "BMP-1"
+ ROM_mechanized_heavy_equipment_4_short: "BMP-1"
+ ROM_mechanized_heavy_equipment_5: "MLI-84"
+ ROM_mechanized_heavy_equipment_5_short: "MLI-84"
+ ROM_mechanized_heavy_equipment_6: "MLVM"
+ ROM_mechanized_heavy_equipment_6_short: "MLVM"
+ ROM_mechanized_heavy_equipment_7: "MLI-84M"
+ ROM_mechanized_heavy_equipment_7_short: "MLI-84M"
+ ROM_mechanized_heavy_equipment_8: "MLVM-AR"
+ ROM_mechanized_heavy_equipment_8_short: "MLVM-AR"
+ 
+##Ampibious
+ ROM_mechanized_marine_equipment_1: "BAV-A水陸両用車"
+ ROM_mechanized_marine_equipment_1_short: "BAV-A水陸両用車"
+ ROM_mechanized_marine_equipment_2: "BTR-50PU"
+ ROM_mechanized_marine_equipment_2_short: "BTR-50PU"
+ ROM_mechanized_marine_equipment_3: "TAB-71N"
+ ROM_mechanized_marine_equipment_3_short: "TAB-71N"
+ ROM_mechanized_marine_equipment_4: "TAB B-33N ジムブル"
+ ROM_mechanized_marine_equipment_4_short: "TAB B-33N"
+
+##Motorized
+
+ ROM_motorized_equipment_1: "ZiS-5 2x4"
+ ROM_motorized_equipment_1_short: "ZiS-5 2x4"
+ ROM_motorized_equipment_2: "ZiL-151 6x6"
+ ROM_motorized_equipment_2_short: "ZiL-151 6x6"
+ ROM_motorized_equipment_3: "ステアグル・ロシュ SR 131 4x4"
+ ROM_motorized_equipment_3_short: "ロシュ SR 131 4x4"
+ ROM_motorized_equipment_4: "DAC 665 6x6"
+ ROM_motorized_equipment_4_short: "DAC 665 6x6"
+ ROM_motorized_equipment_5: "イヴェコ DV 高機動 6x6"
+ ROM_motorized_equipment_5_short: "イヴェコ DV 6x6"
+
+ ########### END OF NEW ROM ARMOR, MECHANIZED
+ ########### NEW ART ROM
+
+ ROM_auto_cannon_equipment_1: "KS-19 100 mm対空砲"
+ ROM_auto_cannon_equipment_1_short: "KS-19"
+ 
+ ROM_auto_cannon_equipment_2: "ZPU-2"
+ ROM_auto_cannon_equipment_2_short: "ZPU-2"
+ 
+ ROM_auto_cannon_equipment_3: "M1980"
+ ROM_auto_cannon_equipment_3_short: "M1980"
+ 
+ ROM_auto_cannon_equipment_4: "A-436M"
+ ROM_auto_cannon_equipment_4_short: "A-436M"
+ 
+ #ROM_auto_cannon_equipment_5: "Oerlikon GDF"
+ #ROM_auto_cannon_equipment_5_short: "Oerlikon GDF" 
+
+ ROM_spaag_equipment_1: "ZSU-37"
+ ROM_spaag_equipment_1_short: "ZSU-37"
+ ROM_spaag_equipment_2: "ZSU-57-2"
+ ROM_spaag_equipment_2_short: "ZSU-57-2"
+ #ROM_spaag_equipment_5: "Flakpanzer Gepard"
+ #ROM_spaag_equipment_5_short: "Gepard"
+
+ ROM_light_artillery_equipment_1: "M-30 122 mm榴弾砲"
+ ROM_light_artillery_equipment_1_short: "M-30 122 mm榴弾砲"
+ 
+ ROM_light_artillery_equipment_2: "76mm Md.82 \"ジェリー\""
+ ROM_light_artillery_equipment_2_short: "76mm Md.82 \"ジェリー\""
+ 
+ ROM_light_artillery_equipment_3: "98mm Md.95 \"ブチェジ\""
+ ROM_light_artillery_equipment_3_short: "98mm Md.95 \"ブチェジ\""
+ 
+ ROM_heavy_artillery_equipment_1: "K1 (M34) 榴弾砲"
+ ROM_heavy_artillery_equipment_1_short: "K1 (M34) 榴弾砲"
+
+ ROM_light_sp_artillery_equipment_1: "TACAM T-60"
+ ROM_light_sp_artillery_equipment_1_short: "TACAM T-60"
+ 
+ #ROM_light_sp_artillery_equipment_2: "SU-76"
+ #ROM_light_sp_artillery_equipment_2_short: "SU-76"
+ 
+ ROM_light_sp_artillery_equipment_3: "89式"
+ ROM_light_sp_artillery_equipment_3_short: "89式"
+
+ ROM_artillery_equipment_1: "ML-20 152 mm榴弾砲"
+ ROM_artillery_equipment_1_short: "ML-20 152 mm榴弾砲"
+ 
+ ROM_artillery_equipment_2: "130mm M1954 カノン砲"
+ ROM_artillery_equipment_2_short: "130mm M1954 カノン砲"
+ 
+ ROM_artillery_equipment_3: "152mm M1955 榴弾砲"
+ ROM_artillery_equipment_3_short: "152mm M1955 榴弾砲"
+ 
+ ROM_artillery_equipment_4: "M-85 152mm"
+ ROM_artillery_equipment_4_short: "M-85 152mm"
+
+ ROM_sp_artillery_equipment_1: "ISU-152"
+ ROM_sp_artillery_equipment_1_short: "ISU-152"
+ 
+ ROM_sp_artillery_equipment_5: "ATROM"
+ ROM_sp_artillery_equipment_5_short: "ATROM"
+
+ ROM_direct_fire_gun_equipment_1: "75mm Md.1943 \"レシツァ\""
+ ROM_direct_fire_gun_equipment_1_short: "75mm Md.1943 \"レシツァ\""
+ ROM_direct_fire_gun_equipment_3: "100mm Md.1975/77"
+ ROM_direct_fire_gun_equipment_3_short: "100mm Md.1975/77"
+
+ ROM_medium_tank_destroyer_equipment_1: "SU-100"
+ ROM_medium_tank_destroyer_equipment_1_short: "SU-100"
+
+
+ ROM_motorized_rocket_equipment_1: "RM-51"
+ ROM_motorized_rocket_equipment_1_short: "RM-51"
+ ROM_motorized_rocket_equipment_2: "BM-21「グラード」"
+ ROM_motorized_rocket_equipment_2_short: "BM-21「グラード」"
+ ROM_motorized_rocket_equipment_3: "APR-40"
+ ROM_motorized_rocket_equipment_3_short: "APR-40"
+ ROM_motorized_rocket_equipment_4: "LAROM"
+ ROM_motorized_rocket_equipment_4_short: "LAROM"
+ ROM_motorized_rocket_equipment_5: "LAROM-40"
+ ROM_motorized_rocket_equipment_5_short: "LAROM-40"
+
+ ROM_atgm_equipment_1: "3M6 シュメル"
+ ROM_atgm_equipment_1_short: "3M6 シュメル"
+ #ROM_atgm_equipment_1_desc: ""
+ ROM_atgm_equipment_2: "3M14 マリュートカ"
+ ROM_atgm_equipment_2_short: "3M14 マリュートカ"
+ #ROM_atgm_equipment_2_desc: ""
+ ROM_atgm_equipment_3: "9M113 コンクールス"
+ ROM_atgm_equipment_3_short: "9M113 コンクールス"
+ #ROM_atgm_equipment_3_desc: ""
+
+ ROM_atgm_carrier_equipment_1: "2P27 シュメル"
+ ROM_atgm_carrier_equipment_1_short: "2P27 シュメル"
+ #ROM_atgm_carrier_equipment_1_desc: ""
+ ROM_atgm_carrier_equipment_2: "9P133 マリュートカ"
+ ROM_atgm_carrier_equipment_2_short: "9P133 マリュートカ"
+ #ROM_atgm_carrier_equipment_2_desc: ""
+ ROM_atgm_carrier_equipment_3: "9P148 コンクールス"
+ ROM_atgm_carrier_equipment_3_short: "9P148 コンクールス"
+ #ROM_atgm_carrier_equipment_3_desc: ""
+
+ 
+ ROM_sam_carrier_equipment_2: "9K33 オーサ"
+ ROM_sam_carrier_equipment_2_short: "9K33 オーサ"
+ #ROM_sam_carrier_equipment_2_desc: ""
+ 
+ ROM_sam_carrier_equipment_3: "ML-A95M"
+ ROM_sam_carrier_equipment_3_short: "ML-A95M"
+ #ROM_sam_carrier_equipment_3_desc: ""
+ 
+ ROM_sam_carrier_equipment_4: "9K37 ブーク"
+ ROM_sam_carrier_equipment_4_short: "9K37 ブーク"
+ #ROM_sam_carrier_equipment_4_desc: ""
+
+ ROM_sam_long_range_0: "S-75 ドヴィナ"
+ ROM_sam_long_range_1: "S-125 ネヴァ"
+ ROM_sam_long_range_2: "S-200 ヴェガ"
+ 
+ ### ROCKETRY
+ ROM_srbm_equipment_3: "R-11 ツェムリャ"
+ ROM_srbm_equipment_3_short: "8A61 R-11 ツェムリャ"
+
+ #### Aircraft ####
+ 
+ ## Fighter 
+
+ ROM_fighter_equipment_0: "ルーマニア航空軍団"
+ ROM_fighter_equipment_0_short: "CAR"
+ ROM_fighter_equipment_0_desc: "1949年2月15日、イギリス式の飛行隊モデルに代えてソ連式の航空連隊モデルを採用する形で、ルーマニア航空軍団が設立された。これは後にルーマニア空軍へと改称されることとなる。"
+
+ ROM_fighter_equipment_1: "IAR 14"
+ ROM_fighter_equipment_1_short: "IAR 14"
+ ROM_fighter_equipment_2: "IAR 80"
+ ROM_fighter_equipment_2_short: "IAR 80"
+ ROM_fighter_equipment_3: "IAR 109G"
+ ROM_fighter_equipment_3_short: "IAR 109G"
+ 
+ ROM_jet_multirole_equipment_1: "Yak-23"
+ ROM_jet_multirole_equipment_1_short: "Yak-23"
+ ROM_jet_multirole_equipment_2: "ミコヤン・グレヴィッチ MiG-15"
+ ROM_jet_multirole_equipment_2_desc: "冷戦期を代表する最も象徴的な戦闘機のひとつであるミコヤン・グレヴィッチ MiG-15「ファゴット」は、1947年に就役した。MiG-15はその登場以降、朝鮮戦争をはじめとする多くの紛争に投入され、アメリカのF-86セイバーやF9Fパンサーの好敵手となった。韓中国境の一部地域では、その出没の多さから「MiGアレイ」の俗称で呼ばれた。1万8000機を超えるMiG-15が製造され、ソ連や東欧諸国をはじめとする多くの国で運用された。大半の機体は1950年代に退役したが、現在も一部が北朝鮮空軍で現役にとどまっている。"
+ ROM_jet_multirole_equipment_2_short: "MiG-15"
+ ROM_jet_multirole_equipment_3: "ミコヤン・グレヴィッチ MiG-17"
+ ROM_jet_multirole_equipment_3_desc: "MiG-15「ファゴット」の直接の継承機。1952年以降、MiG-17「フレスコ」は1万機以上が生産された。中国人民解放軍空軍（PLAAF）ではライセンス生産され、瀋陽 J-5と称された。アフリカ、ヨーロッパ、アジアにまたがる20カ国で運用され、初の実戦投入は1958年、台湾海峡上空で中国人民解放軍のMiG機が中華民国のF-86セイバーと交戦したときであった。しかし、MiG-17が主に活躍したのはベトナム戦争であり、北ベトナム空軍（NVAF）や中国人民解放軍空軍において28機の空戦勝利を挙げた。MiG-17は非常に優秀であり、ベトナム戦争におけるはるかに近代的な超音速アメリカ軍機であるファントムII戦闘機に対しても渡り合うことができた。1970年代おおむね退役したが、一部のアフリカ諸国や北朝鮮では現在も限定的に現役である。"
+ ROM_jet_multirole_equipment_3_short: "MiG-17"
+ ROM_jet_multirole_equipment_4: "ミコヤン・グレヴィッチ MiG-19"
+ ROM_jet_multirole_equipment_4_desc: "MiG-19は、ソ連の量産機として初めて水平飛行で超音速飛行が可能な機体であった。米国の「センチュリー・シリーズ」戦闘機における同等機としてはノースアメリカン F-100 スーパーセイバーが挙げられるが、北ベトナム上空では主に、より近代的なマクドネル・ダグラス F-4 ファントムIIやリパブリック F-105 サンダーチーフと交戦した。"
+ ROM_jet_multirole_equipment_4_short: "MiG-19"
+ ROM_jet_multirole_equipment_5: "ミコヤン・グレヴィッチ MiG-21F-13"
+ ROM_jet_multirole_equipment_5_desc: "MiG-21「フィッシュベッド」は、視程外ミサイルやパルスレーダーを統合した、ソ連における最も初期の第3世代戦闘機のひとつとされている。MiG-21は史上最も多く生産された超音速ジェット機であり、特に中国やインドではライセンスのもとで大量生産された。5大洲の60カ国以上で運用され、これまでに1万1000機以上が建造された。その生涯を通じてMiG-21は240機の撃墜を記録した。ベトナム（莫大な戦果を挙げた）、1971年の第一次インド・パキスタン戦争、イラン・イラク戦争、その他多数の小規模な紛争など、数多くの紛争に参加し、6十年以上にわたって現役を維持している。"
+ ROM_jet_multirole_equipment_5_short: "MiG-21F-13"
+ ROM_jet_multirole_equipment_6: "ミコヤン・グレヴィッチ MiG-21PF"
+ ROM_jet_multirole_equipment_6_desc: "全天候迎撃機の量産型。R11F2-300ターボジェットエンジンを搭載し、第7生産バッチからはRP-21レーダー（最初の6バッチは旧式のTsD-30Tレーダー、別名RP-9-21を使用）が装備された。さらに、兵器管制システムがF-13型から改修され、赤外線誘導型のK-13に加え、RS-2US（別名K-5MS）ビームライディング空対空ミサイルの運用が可能となった。"
+ ROM_jet_multirole_equipment_6_short: "MiG-21PF"
+ ROM_jet_multirole_equipment_7: "ミコヤン・グレヴィッチ MiG-23M"
+ ROM_jet_multirole_equipment_7_desc: "MiG-23は、ソ連の戦闘機として初めてルックダウン／シュートダウン能力を持つレーダーを搭載し、視程外ミサイルで武装した初期の機体のひとつである。1969年に生産が開始され、5000機以上が建造されて大規模な生産数に達し、史上最も多く生産された可変翼機となった。今日でもMiG-23は一部の輸出顧客のもとで限定的に現役である。"
+ ROM_jet_multirole_equipment_7_short: "MiG-23M"
+ ROM_jet_multirole_equipment_8: "ミコヤン・グレヴィッチ MiG-23ML"
+ ROM_jet_multirole_equipment_8_desc: "初期の「フロガー」型には、機体の強度と信頼性、エンジン性能、機動性、レーダー性能など、いくつかの設計上の欠点があった。機体の大幅な再設計が行われ、その結果としてMiG-23MLが誕生した。"
+ ROM_jet_multirole_equipment_8_short: "MiG-23ML"
+ ROM_jet_multirole_equipment_9: "ミコヤン・グレヴィッチ MiG-23MLD"
+ ROM_jet_multirole_equipment_9_desc: "MiG-23MLDは、MiG-23の究極的な戦闘機型である。アップグレードの主眼は、MiG-23M/MLの最大の弱点とされていた機動性、特に高迎角（AoA）時の機動性の改善であった。ピトー管に渦流発生器が装備され、主翼のノッチ付き前縁付け根にも渦流発生器として機能する「ソウトゥース（のこぎり状）」加工が施された。飛行制御システムには、SOS-3-4型合成スティック・ストップ装置および信号リミッターが組み込まれた。"
+ ROM_jet_multirole_equipment_9_short: "MiG-23MLD"
+ ROM_jet_multirole_equipment_10: "ミコヤン・グレヴィッチ MiG-29A"
+ ROM_jet_multirole_equipment_10_desc: "MiG-29「フルクラムA」は、もともとミコヤン設計局によって開発された。ソ連および東欧諸国で就役した最初の第4世代戦闘機であり、改良されたアビオニクスと大幅に強化されたレーダー能力を統合していた。最初のMiG-29はワルシャワ条約機構軍の訓練機として使用され、インドへの限定的な輸出にとどまったが、実戦使用は限定的であった。MiG-29は後に、MiG-29S、MiG-29M、MiG-35といった広く生産される派生型の基礎となった。"
+ ROM_jet_multirole_equipment_10_short: "MiG-29A"
+
+ ROM_mr_stealth_fighter_equipment_1: "ミコヤン・グレビッチ MiG-29A スナイパー"
+ ROM_mr_stealth_fighter_equipment_1_short: "MiG-29A スナイパー"
+ ROM_mr_stealth_fighter_equipment_1_desc: "ルーマニアのMiG-29保有部隊は、DASA社、アエロスター社、エルビット社による「スナイパー」計画に基づき、近代化改修を受ける予定であった。初飛行は2000年5月5日に行われ、プロトタイプはILA 2000で披露された。"
+
+ ##CAS
+
+ ROM_CAS_equipment_1: "IAR 37"
+ ROM_CAS_equipment_1_short: "IAR 37"
+ ROM_CAS_equipment_2: "イリューシン Il-2"
+ ROM_CAS_equipment_2_short: "Il-2"
+ ROM_CAS_equipment_2_desc: "1945年、ブルガリア空軍はIl-2攻撃機120機とIl-2U練習機10機を受領した。これらの航空機は1954年まで使用された。"
+ ROM_CAS_equipment_3: "イリューシン Il-10"
+ ROM_CAS_equipment_3_short: "Il-10"
+ ROM_CAS_equipment_3_desc: "1947年、最初のイリューシン攻撃機であるIl-10およびIl-10Mが到着した。1953年から1954年の期間に、ブルガリアはソ連のライセンスに基づきチェコスロバキアで生産されたIl-10のコピー版であるアヴィア B-33を調達した。これは4門のNS-23RM航空機関砲（1門あたり150発）で武装していた。"
+
+ ROM_jet_CAS_equipment_1: "イリューシン Il-10M"
+ ROM_jet_CAS_equipment_1_short: "イリューシン Il-10M"
+ ROM_jet_CAS_equipment_1_desc: "1947年、最初のイリューシン攻撃機であるIl-10およびIl-10Mが到着した。1953年から1954年の期間に、ブルガリアはソ連のライセンスに基づきチェコスロバキアで生産されたIl-10のコピー版であるアヴィア B-33を調達した。これは4門のNS-23RM航空機関砲（1門あたり150発）で武装していた。"
+
+ ROM_jet_CAS_equipment_6: "IAR IAR-93A ヴルトゥル"
+ ROM_jet_CAS_equipment_6_short: "IAR-93A ヴルトゥル"
+ ROM_jet_CAS_equipment_7: "IAR IAR-93MB ヴルトゥル"
+ ROM_jet_CAS_equipment_7_short: "IAR-93MB ヴルトゥル"
+ ROM_jet_CAS_equipment_8: "IAR IAR-93B ヴルトゥル"
+ ROM_jet_CAS_equipment_8_short: "IAR-93B ヴルトゥル"
+
+ ROM_cas_stealth_equipment_1: "IAR IAR-99C ショイム"
+ ROM_cas_stealth_equipment_1_short: "IAR-99C ショイム"
+ 
+ ## Interceptor
+
+ ROM_heavy_fighter_equipment_1: "ヤコヴレフ Yak-9"
+ ROM_heavy_fighter_equipment_1_short: "Yak-9"
+ ROM_heavy_fighter_equipment_1_desc: "Yak-9は、全周視界型キャノピーを備えるよう後部胴体が切り詰められていた。木製の従来モデルよりも軽量化された金属構造により、燃料搭載量と武装の強化が可能となった。Yak-9は低・中高度における高速機動性に優れ、操縦が容易であったため、第二次世界大戦におけるソ連の主力戦闘機の一つとなった。"
+ ROM_heavy_fighter_equipment_2: "ペトリアコフ Pe-3"
+ ROM_heavy_fighter_equipment_2_short: "Pe-3"
+ ROM_heavy_fighter_equipment_2_desc: "Pe-2の発展型であるPe-3は、姉妹機であるPe-2と同年の1941年に導入された専用の夜間戦闘機である。その設計と運用は、ドイツ空軍のユンカース Ju 88やイギリス空軍のデ・ハビランド モスキートとほぼ同様の道をたどった。モスクワの戦いで顕著な戦果を挙げたが、本型を製造していた唯一の工場が戦火の結果として疎開したにもかかわらず、Pe-3は紛争を通じて使用され、後期生産型では偵察型の製造に特化した。"
+ ROM_heavy_fighter_equipment_3: "ラヴォチキン La-11"
+ ROM_heavy_fighter_equipment_3_short: "La-11"
+ ROM_heavy_fighter_equipment_3_desc: "第二次世界大戦終結後の1947年に開発されたLa-11は、長距離護衛戦闘機としてLa-9「フリッツ」をさらに発展させた機体である。増加した重量に対応するため大型のタイヤが装着され、座席のクッション増量、アームレスト、簡易トイレなど、長距離飛行のための設備が備えられた。さらに、完全な無線航法システムが設置された。当然のことながら、満タン状態での戦闘性能は低下した。しかし、燃料がLa-9のレベルに近づくにつれて、性能も同等になった。ソ連軍およびその後の中国軍で運用されたLa-11のパイロットは防空任務に従事し、朝鮮戦争ではアメリカ製のマスタングや攻撃機を撃墜した。NATOコードネームは「ファング」。"
+
+ ROM_jet_interceptor_equipment_3: "ミコヤーン＝グレヴィッチ MiG-17PF"
+ ROM_jet_interceptor_equipment_3_desc: "イズムルート・レーダー、3門の23mm NR-23機関砲、VK-1Fエンジンを装備した全天候型戦闘迎撃機型"
+ ROM_jet_interceptor_equipment_3_short: "MiG-17PF"
+  
+ ## Light Jet
+
+ ROM_jet_light_equipment_1: "ヤコヴレフ Yak-18"
+ ROM_jet_light_equipment_1_short: "Yak-18"
+ ROM_jet_light_equipment_2: "ミコヤン・グレヴィッチ MiG-15UTI"
+ ROM_jet_light_equipment_2_short: "MiG-15UTI"
+ ROM_jet_light_equipment_3: "L-29 デルフィン"
+ ROM_jet_light_equipment_3_short: "L-29 デルフィン"
+ ROM_jet_light_equipment_4: "アエロ L-39 アルバトロス"
+ ROM_jet_light_equipment_4_short: "L-39 アルバトロス"
+ ROM_jet_light_equipment_5: "IAR IAR-99"
+ ROM_jet_light_equipment_5_short: "IAR-99"
+
+ ## Reconaissance
+ ROM_recon_equipment_0: "フィーゼラー Fi 156 シュトルヒ"
+ ROM_recon_equipment_0_short: "Fi 156 シュトルヒ"
+ #ROM_recon_equipment_0_desc: ""
+ ROM_jet_recon_equipment_0: "アエロ L-60 ブリガディール"
+ ROM_jet_recon_equipment_0_short: "L-60 ブリガディール"
+ ROM_jet_recon_equipment_0_desc: "アエロ L-60 ブリガディールは、民間および軍用の両方で開発された、小型の高翼プロペラ駆動チェコスロバキア製 STOL 多目的航空機である。アルグス As 10C エンジンを搭載した試作機 XL-60 は、1953年12月24日に初飛行したが、成功しなかった。機体は徹底的に再設計され、M-208B 水平対向6気筒エンジンを搭載した改良型の2号試作機は、1954年6月8日に初飛行した。"
+ ROM_jet_recon_equipment_1: "ミコヤン・グレヴィッチ MiG-21R-13"
+ ROM_jet_recon_equipment_1_short: "MiG-21R-13"
+ #ROM_jet_recon_equipment_2: "Mikoyan-Gurevich MiG-21Bis LanceR"
+ #ROM_jet_recon_equipment_2_short: "MiG-21Bis LanceR"
+
+ ## Tactical Bomber
+
+ ROM_tac_bomber_equipment_0: "IAR JRS-79B"
+ ROM_tac_bomber_equipment_0_short: "JRS-79B"
+ ROM_tac_bomber_equipment_1: "ハインケル He 111E"
+ ROM_tac_bomber_equipment_1_short: "He 111E"
+ ROM_tac_bomber_equipment_2: "ユンカース Ju 88"
+ ROM_tac_bomber_equipment_2_short: "Ju 88"
+ ROM_tac_bomber_equipment_3: "ツポレフ Tu-2"
+ ROM_tac_bomber_equipment_3_short: "Tu-2"
+ 
+ ROM_jet_tac_bomber_equipment_2: "イリューシン Il-28"
+ ROM_jet_tac_bomber_equipment_2_short: "Il-28"
+ ROM_jet_tac_bomber_equipment_3: "イリューシン Il-28P"
+ ROM_jet_tac_bomber_equipment_3_short: "Il-28P"
+ ROM_jet_tac_bomber_equipment_4: "ハルビン H-5B"
+ ROM_jet_tac_bomber_equipment_4_short: "H-5B"
+
+ ## Naval Bomber
+
+ ROM_nav_bomber_equipment_1: "サヴォイア・マルケッティ S.55"
+ ROM_nav_bomber_equipment_1_short: "S.55"
+ ROM_nav_bomber_equipment_2: "ハインケル He 114B"
+ ROM_nav_bomber_equipment_2_short: "He 114B"
+ 
+ ROM_nav_bomber_equipment_6: "アントノフ An-30"
+ ROM_nav_bomber_equipment_6_short: "An-30"
+ 
+ ## Transport
+
+ ROM_transport_plane_equipment_1: "ユンカース Ju 52"
+ ROM_transport_plane_equipment_1_short: "Ju 52"
+ ROM_transport_plane_equipment_2: "An-2"
+ ROM_transport_plane_equipment_2_short: "An-2"
+ ROM_transport_plane_equipment_3: "イリューシン Il-12D"
+ ROM_transport_plane_equipment_3_short: "Il-12D"
+ ROM_transport_plane_equipment_4: "アントノフ An-12"
+ ROM_transport_plane_equipment_4_short: "An-12"
+ ROM_transport_plane_equipment_5: "アントノフ An-26"
+ ROM_transport_plane_equipment_5_short: "An-26"
+ #ROM_transport_plane_equipment_6: "Antonov An-26"
+ #ROM_transport_plane_equipment_6_short: "An-26"
+ #ROM_transport_plane_equipment_7: "Let L-410A Turbolet"
+ #ROM_transport_plane_equipment_7_short: "L-410A Turbolet"
+ #ROM_transport_plane_equipment_8: "Let L-410M Turbolet"
+ #ROM_transport_plane_equipment_8_short: "L-410M Turbolet"
+ #ROM_transport_plane_equipment_10: "Let L-410T Turbolet"
+ #ROM_transport_plane_equipment_10_short: "L-410T Turbolet"
+
+ ## HELICOPTERS ##
+
+#Utility
+
+ ROM_utility_helicopter_equipment_1: "ミル Mi-4"
+ ROM_utility_helicopter_equipment_1_short: "Mi-4"
+ ROM_utility_helicopter_equipment_2: "ミル Mi-4A"
+ ROM_utility_helicopter_equipment_2_short: "Mi-4A"
+ ROM_utility_helicopter_equipment_3: "IAR IAR-316"
+ ROM_utility_helicopter_equipment_3_short: "IAR-316"
+ ROM_utility_helicopter_equipment_4: "ミル Mi-8MT"
+ ROM_utility_helicopter_equipment_4_short: "Mi-8MT"
+ ROM_utility_helicopter_equipment_5: "IAR ブラショフ IAR-330H"
+ ROM_utility_helicopter_equipment_5_short: "IAR-330H"
+ ROM_utility_helicopter_equipment_6: "IAR ブラショフ IAR-330L"
+ ROM_utility_helicopter_equipment_6_short: "IAR-330L"
+ ROM_utility_helicopter_equipment_7: "IAR ブラショフ IAR-330M"
+ ROM_utility_helicopter_equipment_7_short: "IAR-330M"
+
+#Cargo
+
+
+#Attack
+
+ ROM_attack_helicopter_equipment_1: "IAR IAR-316 ガンシップ"
+ ROM_attack_helicopter_equipment_1_short: "IAR-316 ガンシップ"
+ #ROM_attack_helicopter_equipment_2: ""
+ #ROM_attack_helicopter_equipment_2_short: ""
+ ROM_attack_helicopter_equipment_3: "IAR IAR-317"
+ ROM_attack_helicopter_equipment_3_short: "IAR-317"
+ ROM_attack_helicopter_equipment_4: "IAR IAR-330L SOCAT"
+ ROM_attack_helicopter_equipment_4_short: "IAR-330L SOCAT"
+ ROM_attack_helicopter_equipment_5: "IAR IAR-330M SOCAT"
+ ROM_attack_helicopter_equipment_5_short: "IAR-330M SOCAT"
+ 
+#Recon
+
+ ROM_scout_helicopter_equipment_1: "IAR IAR-316 チェルケタシュ"
+ ROM_scout_helicopter_equipment_1_short: "IAR-316 チェルケタシュ"
+
+#Naval
+ ROM_naval_helicopter_equipment_4: "IAR IAR-316B 海軍型"
+ ROM_naval_helicopter_equipment_4_short: "IAR-316B 海軍型"
+ ROM_naval_helicopter_equipment_5: "IAR ブラショフ IAR-330H 海軍型"
+ ROM_naval_helicopter_equipment_5_short: "IAR-330H 海軍型"
+ ROM_naval_helicopter_equipment_6: "IAR ブラショフ IAR-330L 海軍型"
+ ROM_naval_helicopter_equipment_6_short: "IAR-330L 海軍型"
+ ROM_naval_helicopter_equipment_7: "IAR ブラショフ IAR-330M 海軍型"
+ ROM_naval_helicopter_equipment_7_short: "IAR-330M 海軍型"
+
+ 
+

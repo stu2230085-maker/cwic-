@@ -1,0 +1,125 @@
+﻿l_japanese:
+ 
+ #Essential do not change without telling me -Yuri
+ CWIC_HEAD_OF_GOV_TT1: "§H[head_of_gov_dynamic_loc]§!"
+ CWIC_HEAD_OF_GOV_TT: "[head_of_gov_dynamic_loc_desc]"
+
+ 
+ #Iraq
+ IRQ_King: "§C[IRQ.GetNameWithFlag]§!国王"
+ IRQ_King_desc: "§7[IRQ.GetNameWithFlag]§!国王陛下：\n\n§Hファイサル2世§!\n\n\n\n\n\n\n\n\n£IRQ_Faisal\n\n\n\n\n\n\n\n\n-------------------------------------"
+ #Iberia
+ #Israel
+ ISR_President: "[ISR.GetName]大統領"
+ ISR_President_Weizmann: "[ISR.GetName]大統領府：\n\n§Hハイム・ヴェイツマン§!\n\n\n\n\n\n\n\n\n£ISR_Weizmann\n\n\n\n\n\n\n\n\n-------------------------------------"
+ ISR_President_Einstein: "[ISR.GetName]大統領府：\n\n§Hアルベルト・アインシュタイン§!\n\n\n\n\n\n\n\n\n£ISR_Einstein\n\n\n\n\n\n\n\n\n-------------------------------------"
+ #Iceland
+ ICE_President: "[ICE.GetName]大統領"
+ ICE_President_desc: "アイスランド大統領府：\n\n§Hスヴェイン・ビョルンスソン§!\n\n\n\n\n\n\n\n\n£ICE_Sveinn_Bjornsson\n\n\n\n\n\n\n\n\n-------------------------------------"
+ #Denmark
+ DEN_King_of_Denmark: "§C[DEN.GetNameWithFlag]§!国王"
+ DEN_King_of_Denmark_desc: "§C[DEN.GetNameWithFlag]§!国王陛下：\n\n§Hフレデリク9世§!\n\n\n\n\n\n\n\n\n£DEN_Frederik_IX\n\n\n\n\n\n\n\n\n-------------------------------------"
+ DEN_Queen_of_Denmark: "§C[DEN.GetNameWithFlag]§!女王"
+ DEN_Queen_of_Denmark_desc: "§C[DEN.GetNameWithFlag]§!女王陛下：\n\n§Hマルグレーテ2世§!\n\n\n\n\n\n\n\n\n£DEN_Margrethe_II\n\n\n\n\n\n\n\n\n-------------------------------------"
+ #Hungary
+ HUN_President: "[HUN.GetName]大統領"
+ HUN_President_desc: "ハンガリー共和国大統領府：\n\n§Hアールパード・サカシッチ§!\n\n\n\n\n\n\n\n£HUN_Arpad_Szakasits\n\n\n\n\n\n\n\n\n-------------------------------------"
+ #Liechtenstein
+ LIC_King_of_Liechtenstein: "§C[LIC.GetNameWithFlag]"
+ LIC_King_of_Liechtenstein_desc: "§C[LIC.GetNameWithFlag]§! 侯爵殿下：\n\n§Hフランツ・ヨーゼフ2世§!\n\n\n\n\n\n\n\n£LIC_Franz_Joseph_II\n\n\n\n\n\n\n\n\n-------------------------------------"
+ #Mongolia
+ MON_Secretary_of_MRPR: "中央委員会書記長"
+ MON_Secretary_of_MRPR_Tsendenbal: "モンゴル人民革命党中央委員会書記長府：\n\n§Hユムジャギーン・ツェデンバル§!\n\n\n\n\n\n\n\n£MON_Yumjaagiin_Tsedenbal\n\n\n\n\n\n\n\n\n-------------------------------------"
+ MON_Secretary_of_MRPR_Dambaa: "モンゴル人民革命党中央委員会第一書記府：\n\n§Hダシイン・ダンバ§!\n\n\n\n\n\n\n\n£MON_Dashiin_Damba\n\n\n\n\n\n\n\n\n-------------------------------------"
+ #Afghanistan
+ AFG_King_of_Afghanistan: "§C[AFG.GetNameWithFlag]"
+ AFG_King_of_Afghanistan_desc: "§C[AFG.GetNameWithFlag]§! 国王陛下：\n\n§Hモハンマド・ザーヒル・シャー§!\n\n\n\n\n\n\n\n£AFG_Mohammad_Zahir_Shah\n\n\n\n\n\n\n\n\n-------------------------------------"
+ #United Kingdom and her colonies
+ #State of Vietnam
+ VIE_Chief_Of_State: "§C[VIE.GetNameWithFlag]§! 国家元首"
+ VIE_Chief_Of_State_desc: "§C[VIE.GetNameWithFlag]§! 皇帝兼国家元首陛下：\n\n§H保大帝§!\n\n\n\n\n\n\n\n£VIE_Bao_Dai_HoG\n\n\n\n\n\n\n\n\n-------------------------------------"
+ VIE_Emperor: "§C[VIE.GetNameWithFlag]"
+ VIE_Emperor_desc: "§C[VIE.GetNameWithFlag]§! 皇帝陛下：\n\n§H阮福洤§!\n\n\n\n\n\n\n\n£VIE_Cuong_De_HoG\n\n\n\n\n\n\n\n\n-------------------------------------"
+ #Republic of India
+ RAJ_President_of_India: "[RAJ.GetName]大統領"
+ RAJ_President_of_India_Prasad: "[RAJ.GetName]大統領府：\n\n§Hラジェンドラ・プラサド§!\n\n\n\n\n\n\n\n£RAJ_Rajendra_Prasad\n\n\n\n\n\n\n\n\n-------------------------------------"
+ #Luxembourg
+ LUX_Grand_Duch_of_Luxembourg: "§C[LUX.GetNameWithFlag]§! 大公夫人"
+ LUX_Grand_Duch_of_Luxembourg_desc: "§C[LUX.GetNameWithFlag]§! 大公殿下：\n\n§Hシャルロット§!\n\n\n\n\n\n\n\n£LUX_Charlotte\n\n\n\n\n\n\n\n\n-------------------------------------"
+ #Netherlands and her colonies
+ HOL_Queen_Juliana: "§C[FROM.GetNameWithFlag]"
+ HOL_Queen_Juliana_desc: "§C[FROM.GetNameWithFlag]§! 主権女王陛下：\n\n§Hユリアナ・オランダ女王§!\n\n\n\n\n\n\n\n£HOL_Juliana\n\n\n\n\n\n\n\n\n-------------------------------------"
+ #Indonesia
+ INO_President_of_the_Republic: "[INO.GetName]大統領"
+ INO_President_of_the_Republic_desc: "[INO.GetName]大統領府：\n\n§Hイル・スカルノ§!\n\n\n\n\n\n\n\n£INO_Sukarno\n\n\n\n\n\n\n\n\n-------------------------------------\n§W独立準備調査会（BPUPKI）によって1945年憲法の下に設置されたインドネシア共和国大統領は、独立宣言の翌日である1945年8月18日に正式にその職務に就いた。\n\nスカルノは独立準備委員会（PPKI）によって初代大統領に選出され、モハマッド・ハッタが副大統領に就任した。1945年11月11日、インドネシア中央委員会（KNIP）は国家元首の役割を政府の首班から分離することを決定した。新しい憲法はまだ制定されていなかったが、インドネシアは実質的な議院内閣制となり、大統領は国家元首として儀礼的な職務を担い、政府の首班である首相に新内閣の組織を要請する役割を持つことになった。§!"
+ INO_Vice_Chairman_of_the_PDRI: "非常政府副首相"
+ INO_Vice_Chairman_of_the_PDRI_desc: "非常政府副首相府：\n\n§Hスエサント・ティルトプロジョ§!\n\n\n\n\n\n\n\n£INO_Soesanto_Tirtoprodjo_49\n\n\n\n\n\n\n\n\n-------------------------------------\n§W第二次オランダ軍事行動の直後、ジョグジャカルタを制圧したオランダ軍は、スカルノ、ハッタ、シャリルが逮捕され流刑に処されたためインドネシア共和国は滅亡したと触れ回った。\n\nそこで登場したのがPDRI（インドネシア共和国非常政府）である。西スマトラにいた共和国の指導者数名がハラバンに集まり、1948年12月22日に会議を開催した。公式には1948年12月22日付のスカルノ大統領の命令書は届いていなかったものの、準備されていた構想に基づき、その会議においてインドネシア共和国非常政府の樹立が決定された。§!"
+ INO_President_of_the_Republic_United_States_desc: "[INO.GetName]大統領府：\n\n§Hイル・スカルノ§!\n\n\n\n\n\n\n\n£INO_Sukarno_RUSI\n\n\n\n\n\n\n\n\n-------------------------------------\n§W独立準備調査会（BPUPKI）によって1945年憲法の下に設置されたインドネシア共和国大統領は、独立宣言の翌日である1945年8月18日に正式にその職務に就いた。\n\nスカルノは独立準備委員会（PPKI）によって初代大統領に選出され、モハマッド・ハッタが副大統領に就任した。1945年11月11日、インドネシア中央委員会（KNIP）は国家元首の役割を政府の首班から分離することを決定した。新しい憲法はまだ制定されていなかったが、インドネシアは実質的な議院内閣制となり、大統領は国家元首として儀礼的な職務を担い、政府の首班である首相に新内閣の組織を要請する役割を持つことになった。§!"
+ INO_President_of_the_Republic_1949_desc: "[INO.GetName]大統領府：\n\n§Hイル・スカルノ§!\n\n\n\n\n\n\n\n£INO_Sukarno_40s\n\n\n\n\n\n\n\n\n-------------------------------------\n§W独立準備調査会（BPUPKI）によって1945年憲法の下に設置されたインドネシア共和国大統領は、独立宣言の翌日である1945年8月18日に正式にその職務に就いた。\n\nスカルノは独立準備委員会（PPKI）によって初代大統領に選出され、モハマッド・ハッタが副大統領に就任した。1945年11月11日、インドネシア中央委員会（KNIP）は国家元首の役割を政府の首班から分離することを決定した。新しい憲法はまだ制定されていなかったが、インドネシアは実質的な議院内閣制となり、大統領は国家元首として儀礼的な職務を担い、政府の首班である首相に新内閣の組織を要請する役割を持つことになった。§!"
+ INO_President_of_the_Republic_Vacant_desc: "[INO.GetName]大統領府：\n\n§H空位§!\n\n\n\n\n\n\n\n£INO_President_Vacant\n\n\n\n\n\n\n\n\n-------------------------------------\n§W独立準備調査会（BPUPKI）によって1945年憲法の下に設置されたインドネシア共和国大統領は、独立宣言の翌日である1945年8月18日に正式にその職務に就いた。\n\nインドネシアの領土保全にとって不可欠な地域であるマルク諸島の奪還に向けた政府の試みが失敗に終わった後、スカルノ大統領は辞任するという重大な決断を下した。この辞任は国内の緊張の高まりと政治的不安定のなかで行われ、大統領府は空位となった。§!"
+ INO_President_of_the_Republic_2: "[INO.GetName]大統領府：\n\n§Hダトゥク・アサート・ムド§!\n\n\n\n\n\n\n\n£INO_Datuk_Assaat_Mudo\n\n\n\n\n\n\n\n\n-------------------------------------\n§W独立準備調査会（BPUPKI）によって1945年憲法の下に設置されたインドネシア共和国大統領は、独立宣言の翌日である1945年8月18日に正式にその職務に就いた。\n\nスカルノは独立準備委員会（PPKI）によって初代大統領に選出され、モハマッド・ハッタが副大統領に就任した。1945年11月11日、インドネシア中央委員会（KNIP）は国家元首の役割を政府の首班から分離することを決定した。新しい憲法はまだ制定されていなかったが、インドネシアは実質的な議院内閣制となり、大統領は国家元首として儀礼的な職務を担い、政府の首班である首相に新内閣の組織を要請する役割を持つことになった。§!"
+ INS_President_of_East_Indonesia: "東インドネシア国大統領"
+ INS_President_of_East_Indonesia_desc: "東インドネシア国大統領府：\n\n§Hチョコルダ・グデ・ラカ・スカワティ§!\n\n\n\n\n\n\n\n£INS_Raka_Soekawati\n\n\n\n\n\n\n\n\n-------------------------------------"
+ #Japan
+ JAP_Emperor_of_Japan: "日本皇帝"
+ JAP_Emperor_of_Japan_desc: "人民の団結の象徴たる陛下、§C[JAP.GetNameWithFlag]§!:\n\n§H裕仁§!\n\n\n\n\n\n\n\n£JAP_Hirohito\n\n\n\n\n\n\n\n\n-------------------------------------\n§Y満州事変§!から§Y日中戦争§!、そして最終的な§R対米英開戦§!に至るまで、日本は戦争への道を歩み進んだ。\n§Y大日本帝国憲法§!の下で、§G昭和天皇§!は意思決定における§Y最高の憲法上の権限§!を有していたが、実際には大体において§Y政府の決定した政策を裁可する§!立場にあった。\n\n§R長きにわたる破滅的な紛争§!の末、1945年§Y8月14日§!、§G昭和天皇§!は§Gポツダム宣言を受諾する§!という§G聖断§!を下し、ラジオを通じて国民に向けて§G終戦§!を発表した。\n天皇陛下は後に§Yダグラス・マッカーサー将軍§!と会見し、この会見は§Y日本の将来を決定づけるもの§!となった。\n\n戦後において、§G昭和天皇§!は§Y自身の神格化を否定する宣言§!を発出した。\n§Y日本国憲法§!の施行に伴い、天皇は§G日本国の象徴であり日本国民統合の象徴§!と定義された。\n§G昭和天皇§!は全国各地を巡幸し、§G戦没者の遺族や戦災者に慈悲を示し§!、§G戦後復興に励む国民を激励し§!、日本国民に§G新しい時代の希望§!をもたらした。\n\n幼少期より、§G昭和天皇§!は§Y昆虫や海洋生物§!に深い関心を寄せていた。\n余暇には§Y海洋生物や植物の分類に関する専門的な研究§!を続け、§G数々の学術的業績§!を残した。\n\n§R天皇なくして日本は存在し得ない§!。\n§G天皇陛下万歳§!"
+ JAP_Civilian_Administrator: "中央人民国民大会議長"
+ JAP_Civilian_Administrator_desc: "[JAP.GetName]中央人民国民大会議長官房：\n\n§H明仁§!\n\n\n\n\n\n\n\n£JAP_Akihito\n\n\n\n\n\n\n\n\n-------------------------------------"
+ JAP_President: "[JAP.GetName]主席"
+ JAP_President_desc: "[JAP.GetName]主席官房：\n\n§H明仁§!\n\n\n\n\n\n\n\n£JAP_Akihito\n\n\n\n\n\n\n\n\n-------------------------------------"
+ #Tuareg 
+ TAR_Chief_of_Tuareg: "部族裁判長"
+ TAR_Chief_of_Tuareg_desc: "高貴なる部族裁判長、閣下：\n\n§Hハジ・ムッサ・アグ・アフマウク§!\n\n\n\n\n\n\n\n£TAR_Hadj_Moussa_ag_Akhamouk\n\n\n\n\n\n\n\n\n-------------------------------------"
+ #France (africa)
+ ALE_Chairman: "臨時政府主席"
+ ALE_Chairman_desc: "臨時政府主席官房：\n\n§Hシャルル・ド・ゴール§!\n\n\n\n\n\n\n\n£ALE_Charles_de_Gaulle\n\n\n\n\n\n\n\n\n-------------------------------------"
+ #Yugoslavia
+ YUG_President_of_SKJ: "ユーゴスラビア共産主義者同盟指導者"
+ YUG_President_of_SKJ_desc: "ユーゴスラビア共産主義者同盟書記長官房：\n\n§Hヨシップ・ブロズ・チトー§!\n\n\n\n\n\n\n\n£YUG_Tito\n\n\n\n\n\n\n\n\n-------------------------------------"
+ #Thailand
+ SIA_King: "§C[SIA.GetNameWithFlag]§!国王"
+ SIA_King_desc: "§C[SIA.GetName]§!国王陛下：\n\n§Hプーミポン・アドゥンヤデート（ラーマ9世）§!\n\n\n\n\n\n\n\n£SIA_Rama_IX\n\n\n\n\n\n\n\n\n-------------------------------------"
+ #Brazil
+ BRA_Vice_President: "ブラジル副大統領"
+ BRA_Vice_President_desc: "[BRA.GetNameWithFlag]副大統領、閣下：\n\n§Hネレウ・ラモス§!\n\n\n\n\n\n\n\n£BRA_Nereu_Ramos\n\n\n\n\n\n\n\n\n-------------------------------------"
+ #Ireland
+ IRE_President: "アイルランド共和国大統領"
+ IRE_President_desc: "アイルランド共和国大統領官房：\n\n§Hショーン・T・オケリー§!\n\n\n\n\n\n\n\n£IRE_Sean_Kelly\n\n\n\n\n\n\n\n\n-------------------------------------"
+ #Tibet
+ TIB_Dalai_Lama_14th: "チベット第14代ダライ・ラマ"
+ TIB_Dalai_Lama_14th_desc: "一切を知り給う金剛持ダライ・ラマ聖下：\n\n§Hジェツン・ジャムペル・ガワン・ロブサン・イェシェ・テンジン・ギャツォ§!\n\n\n\n\n\n\n\n£TIB_Tenzin_Gyatso\n\n\n\n\n\n\n\n\n-------------------------------------"
+ #United States
+ #Sweden
+ SWE_Gustaf_V: "§C[SWE.GetNameWithFlag]§!国王"
+ SWE_Gustaf_V_desc: "§C[SWE.GetName]§!国王陛下：\n\n§Hグスタフ5世§!\n\n\n\n\n\n\n\n£SWE_Gustaf_V\n\n\n\n\n\n\n\n\n-------------------------------------"
+ SWE_Gustaf_VI: "§C[SWE.GetNameWithFlag]§!国王"
+ SWE_Gustaf_VI_desc: "§C[SWE.GetName]§!国王陛下：\n\n§Hグスタフ6世アドルフ§!\n\n\n\n\n\n\n\n£SWE_Gustaf_VI\n\n\n\n\n\n\n\n\n-------------------------------------"
+ SWE_Carl_XVI_Gustaf: "§C[SWE.GetNameWithFlag]§!国王"
+ SWE_Carl_XVI_Gustaf_desc: "§C[SWE.GetName]§!国王陛下：\n\n§Hカール16世グスタフ§!\n\n\n\n\n\n\n\n£SWE_Carl_XVI_Gustaf\n\n\n\n\n\n\n\n\n-------------------------------------"
+ #Belgium
+ BEL_Charles: "§C[BEL.GetNameWithFlag]§!摂政"
+ BEL_Charles_desc: "§C[BEL.GetName]§!摂政：\n\nフランドル伯§Hチャールズ王子§!\n\n\n\n\n\n\n\n£BEL_Charles\n\n\n\n\n\n\n\n\n-------------------------------------"
+ BEL_Leopold_III: "§C[BEL.GetNameWithFlag]§!国王"
+ BEL_Leopold_III_desc: "§C[BEL.GetName]§!国王陛下：\n\n§Hレオポルド3世§!\n\n\n\n\n\n\n\n£BEL_Leopold_III\n\n\n\n\n\n\n\n\n-------------------------------------"
+ BEL_Baudouin_I_50s: "§C[BEL.GetNameWithFlag]§!国王"
+ BEL_Baudouin_I_50s_desc: "§C[BEL.GetName]§!国王陛下：\n\n§Hボードゥアン1世§!\n\n\n\n\n\n\n\n£BEL_Baudouin_I_50s\n\n\n\n\n\n\n\n\n-------------------------------------"
+ BEL_Baudouin_I_80s: "§C[BEL.GetNameWithFlag]§!国王"
+ BEL_Baudouin_I_80s_desc: "§C[BEL.GetName]§!国王陛下：\n\n§Hボードゥアン1世§!\n\n\n\n\n\n\n\n£BEL_Baudouin_I_80s\n\n\n\n\n\n\n\n\n-------------------------------------"
+ BEL_Albert_II: "§C[BEL.GetNameWithFlag]§!国王"
+ BEL_Albert_II_desc: "§C[BEL.GetName]§!国王陛下：\n\n§Hアルベール2世§!\n\n\n\n\n\n\n\n£BEL_Albert_II\n\n\n\n\n\n\n\n\n-------------------------------------"
+ #Greece
+ GRE_Paul: "§C[GRE.GetNameWithFlag]§!国王"
+ GRE_Paul_desc: "§C[GRE.GetName]§!国王陛下：\n\n§Hパウロス§!\n\n\n\n\n\n\n\n£GRE_Paul\n\n\n\n\n\n\n\n\n-------------------------------------"
+ GRE_Constantine_II: "§C[GRE.GetNameWithFlag]§!国王"
+ GRE_Constantine_II_desc: "§C[GRE.GetName]§!国王陛下：\n\n§Hコンスタンティノス2世§!\n\n\n\n\n\n\n\n£GRE_Constantine_II\n\n\n\n\n\n\n\n\n-------------------------------------"
+ GRE_Junta: "§C[GRE.GetNameWithFlag]§!摂政"
+ GRE_Junta_desc: "§C[GRE.GetNameWithFlag]§!将軍および摂政：\n\n§Hゲオルギオス・ゾイタキス§!\n\n\n\n\n\n\n\n£GRE_Junta\n\n\n\n\n\n\n\n\n-------------------------------------"
+ #Norway
+ NOR_Haakon_VII: "§C[NOR.GetNameWithFlag]§!国王"
+ NOR_Haakon_VII_desc: "§C[NOR.GetName]§!国王陛下：\n\n§Hホーコン7世§!\n\n\n\n\n\n\n\n£NOR_Haakon_VII\n\n\n\n\n\n\n\n\n-------------------------------------"
+ NOR_Olav_V_60s: "§C[NOR.GetNameWithFlag]§!国王"
+ NOR_Olav_V_60s_desc: "§C[NOR.GetName]§!国王陛下：\n\n§Hオーラヴ5世§!\n\n\n\n\n\n\n\n£NOR_Olav_V_60s\n\n\n\n\n\n\n\n\n-------------------------------------"
+ NOR_Olav_V_80s: "§C[NOR.GetNameWithFlag]§!国王"
+ NOR_Olav_V_80s_desc: "§C[NOR.GetName]§!国王陛下：\n\n§Hオーラヴ5世§!\n\n\n\n\n\n\n\n£NOR_Olav_V_80s\n\n\n\n\n\n\n\n\n-------------------------------------"
+ NOR_Harald_V: "§C[NOR.GetNameWithFlag]§!国王"
+ NOR_Harald_V_desc: "§C[NOR.GetName]§!国王陛下：\n\n§Hハーラル5世§!\n\n\n\n\n\n\n\n£NOR_Harald_V\n\n\n\n\n\n\n\n\n-------------------------------------"
