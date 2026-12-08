@@ -1,4 +1,4 @@
-# Cold War Iron Curtain (CWIC) 日本語化 MOD
+# Cold War Iron Curtain (CWIC) 日本語化
 
 Hearts of Iron IV の大型 MOD **Cold War Iron Curtain: A World Divided (CWIC)** の翻訳プロジェクトです。
 
